@@ -1,0 +1,48 @@
+baseURL = 'https://akitaonrails.github.io/frank-japanese/'
+locale = 'en'
+defaultContentLanguage = "en"
+title = 'Frank Japanese'
+enableRobotsTXT = true
+
+[module]
+  noJSConfigInAssets = true
+  [[module.imports]]
+    path = 'github.com/imfing/hextra'
+  [[module.mounts]]
+    source = 'static'
+    target = 'assets/frank-japanese'
+    files = ['*.mjs', 'site.css', 'audio/index.json', 'audio/examples/index.json', 'word-examples.json']
+
+[outputs]
+  home = ['HTML']
+
+[params]
+  description = 'A quiet place to learn hiragana, katakana and kanji, then read Japanese folktales.'
+  navbar.displayTitle = false
+  search.enable = false
+  theme.default = "light"
+  theme.displayToggle = false
+  footer.displayCopyright = false
+  footer.displayPoweredBy = false
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 2
+
+[languages.en]
+  locale = 'en'
+  label = 'English'
+  weight = 1
+  contentDir = 'content'
+
+[languages.pt-br]
+  locale = 'pt-BR'
+  label = 'Português (Brasil)'
+  weight = 2
+  contentDir = 'content-pt-br'
+
+[languages.pt-br.params]
+  description = 'Um lugar tranquilo para aprender hiragana, katakana e kanji e depois ler contos populares japoneses.'

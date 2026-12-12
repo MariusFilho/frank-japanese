@@ -1,0 +1,8 @@
+<div class="compass" role="group" aria-label="{{ T "frank-compass" }}">
+  {{- $pt := eq site.Language.Lang "pt-br" }}
+  <span class="north">{{ partial "word.html" (dict "surface" "北[きた]" "gloss" (cond $pt "norte" "north")) }}</span>
+  <span class="west">{{ partial "word.html" (dict "surface" "西[にし]" "gloss" (cond $pt "oeste" "west")) }}</span>
+  <span class="center" aria-hidden="true">✦</span>
+  <span class="east">{{ partial "word.html" (dict "surface" "東[ひがし]" "gloss" (cond $pt "leste" "east")) }}</span>
+  <span class="south">{{ partial "word.html" (dict "surface" "南[みなみ]" "gloss" (cond $pt "sul" "south")) }}</span>
+</div>

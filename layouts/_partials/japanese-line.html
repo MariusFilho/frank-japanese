@@ -1,0 +1,7 @@
+{{- /* Space words apart, as Japanese picture books do for young readers, except after punctuation. */ -}}
+{{- $previous := "" -}}
+{{- range $i, $token := . -}}
+  {{- if and $i (not (findRE `[、。！？」』）…]$` $previous)) }}{{ " " }}{{ end -}}
+  {{- partial "word.html" $token -}}
+  {{- $previous = $token.plain -}}
+{{- end -}}

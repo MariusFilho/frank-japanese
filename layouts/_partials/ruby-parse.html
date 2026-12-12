@@ -1,0 +1,10 @@
+{{- /* Parse text with readings such as 桃[もも]太郎[たろう]は into display, plain and kana forms. */ -}}
+{{- $text := . -}}
+{{- $pattern := `([\p{Han}々〆ヶ0-9０-９]+)\[([^\]]+)\]` -}}
+{{- $plain := replaceRE $pattern "$1" $text -}}
+{{- $kana := replaceRE $pattern "$2" $text -}}
+{{- if or (findRE `[\[\]]` $plain) (findRE `[\p{Han}]` $kana) -}}
+  {{- errorf "Give every kanji a [reading] and close every bracket in %q" $text -}}
+{{- end -}}
+{{- $html := replaceRE $pattern "<ruby>$1<rt>$2</rt></ruby>" (htmlEscape $text) -}}
+{{- return dict "plain" $plain "kana" $kana "html" ($html | safeHTML) -}}

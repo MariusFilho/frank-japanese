@@ -1,0 +1,31 @@
+{{- $parts := split (strings.TrimSpace .Inner) "\n---\n" -}}
+{{- if ne (len $parts) 2 -}}
+  {{- errorf "A story scene at %s needs Japanese and a translation separated by a line containing ---" .Position -}}
+{{- else -}}
+  {{- $paragraphs := slice -}}
+  {{- $spoken := slice -}}
+  {{- $ruby := slice -}}
+  {{- range split (strings.TrimSpace (index $parts 0)) "\n" -}}
+    {{- with strings.TrimSpace . -}}
+      {{- $tokens := partial "japanese-tokens.html" . -}}
+      {{- $paragraphs = $paragraphs | append (dict "tokens" $tokens) -}}
+      {{- $spoken = $spoken | append (delimit (apply $tokens "index" "." "plain") "") -}}
+      {{- $ruby = $ruby | append (delimit (apply $tokens "index" "." "surface") "") -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $script := delimit $spoken "\n" -}}
+  {{- $audio := printf "audio/passages/%s.mp3" (substr (sha256 $script) 0 20) -}}
+  <section class="spread">
+    <figure class="spread-art"><img src="{{ .Get 0 | relURL }}" alt="{{ .Get 1 }}" loading="lazy"></figure>
+    <div class="spread-text">
+      <div class="passage-audio">
+        <p>{{ T "frank-listen-passage" }}</p>
+        <audio controls preload="none" src="{{ $audio | relURL }}" aria-label="{{ T "frank-listen-passage" }}" data-passage="{{ $script }}" data-passage-ruby="{{ delimit $ruby "\n" }}"></audio>
+      </div>
+      {{ range $paragraphs }}<p class="japanese-line" lang="ja">{{ partial "japanese-line.html" .tokens }}</p>{{ end }}
+      <details><summary>{{ T "frank-translation" }}</summary>
+        {{ range split (strings.TrimSpace (index $parts 1)) "\n" }}{{ with strings.TrimSpace . }}<p>{{ . }}</p>{{ end }}{{ end }}
+      </details>
+    </div>
+  </section>
+{{- end -}}

@@ -1,0 +1,12 @@
+{{- $fields := split . "~" -}}
+{{- if ne (len $fields) 3 -}}
+  {{- errorf "A color swatch needs a hex color, Japanese name, and gloss: %q" . -}}
+{{- else if not (findRE "^#[A-Fa-f0-9]{6}$" (index $fields 0)) -}}
+  {{- errorf "Invalid color swatch: %q" . -}}
+{{- else -}}
+  <div class="swatch">
+    <span class="swatch-color" style="{{ printf "background:%s" (index $fields 0) | safeCSS }}" aria-hidden="true"></span>
+    {{ partial "word.html" (dict "surface" (index $fields 1) "gloss" (index $fields 2)) }}
+    <small>{{ index $fields 2 }}</small>
+  </div>
+{{- end -}}

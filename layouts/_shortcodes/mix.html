@@ -1,0 +1,11 @@
+{{- $colors := split (.Get 0) "|" -}}
+{{- if ne (len $colors) 3 -}}
+  {{- errorf "A paint mix at %s needs two source colors and one result" .Position -}}
+{{- else -}}
+  <div class="color-mix" role="group" aria-label="{{ T "frank-color-mix" }}">
+    {{ range $i, $color := $colors }}
+      {{ if eq $i 1 }}<span class="mix-sign">+</span>{{ else if eq $i 2 }}<span class="mix-sign">→</span>{{ end }}
+      {{ partial "swatch.html" $color }}
+    {{ end }}
+  </div>
+{{- end -}}

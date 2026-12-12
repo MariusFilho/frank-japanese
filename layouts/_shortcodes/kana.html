@@ -1,0 +1,14 @@
+{{- /* A kana chart row: {{< kana "あ~a~the vowel a|い~i~the vowel i" >}}. Empty cells use "-".
+       Add the sound in braces when it differs from the usual reading: は{は}, を{お}. */ -}}
+<div class="kana-row" role="group"{{ with .Get 1 }} aria-label="{{ . }}"{{ end }}>
+  {{- range split (.Get 0) "|" -}}
+    {{- $cell := strings.TrimSpace . -}}
+    {{- if eq $cell "-" -}}
+      <span class="kana-cell is-empty" aria-hidden="true"></span>
+    {{- else -}}
+      {{- $f := split $cell "~" -}}
+      {{- if ne (len $f) 3 }}{{ errorf "A kana cell needs kana~romaji~gloss: %q" $cell }}{{ end -}}
+      <span class="kana-cell">{{ partial "word.html" (dict "surface" (index $f 0) "gloss" (index $f 2)) }}<small>{{ index $f 1 }}</small></span>
+    {{- end -}}
+  {{- end -}}
+</div>

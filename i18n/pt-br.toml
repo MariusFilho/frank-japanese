@@ -1,0 +1,170 @@
+[frank-lessons]
+other = "Lições"
+
+[frank-stories]
+other = "Histórias"
+
+[frank-words]
+other = "Minhas palavras"
+
+[frank-nav]
+other = "Navegação principal"
+
+[frank-browse]
+other = "Explorar"
+
+[frank-browse-all]
+other = "Explorar todas as páginas"
+
+[frank-home]
+other = "Início"
+
+[frank-jump-stories]
+other = "Ir para as histórias"
+
+[frank-level-first-stories]
+other = "Primeiras histórias"
+
+[frank-level-growing-readers]
+other = "Para quem já lê um pouco"
+
+[frank-level-longer-tales]
+other = "Contos mais longos"
+
+[frank-reading-room]
+other = "Sala de leitura em japonês"
+
+[frank-hero-title]
+other = "Leia em japonês,"
+
+[frank-hero-title-end]
+other = "um som de cada vez."
+
+[frank-hero-intro]
+other = "Três escritas, uma sala de leitura tranquila. Aprenda os kana, conheça os primeiros kanji e reencontre tudo em contos populares japoneses."
+
+[frank-start-words]
+other = "Começar pelas primeiras palavras"
+
+[frank-hero-alt]
+other = "Uma aldeia à beira do rio, cerejeiras em flor e o monte Fuji saem das páginas de um livro aberto, onde um menino caminha com um cachorro, um macaco e um faisão."
+
+[frank-path]
+other = "Seu caminho de leitura"
+
+[frank-kana]
+other = "Kana e kanji"
+
+[frank-kana-desc]
+other = "Hiragana, katakana, os primeiros kanji e as partículas que os ligam."
+
+[frank-everyday]
+other = "Japonês do dia a dia"
+
+[frank-everyday-desc]
+other = "Cumprimentos, contagem e palavras úteis em contexto."
+
+[frank-illustrated]
+other = "Histórias ilustradas"
+
+[frank-illustrated-desc]
+other = "Contos populares japoneses, de Momotarō à princesa do bambu."
+
+[frank-first-story]
+other = "Primeira história"
+
+[frank-read-story]
+other = "Ler a história"
+
+[frank-guide]
+other = "Guia de estudo"
+
+[frank-in-lesson]
+other = "Nesta lição"
+
+[frank-reading-order]
+other = "Ordem de leitura"
+
+[frank-previous]
+other = "Anterior"
+
+[frank-next]
+other = "Próxima"
+
+[frank-start-kana]
+other = "Começar pelo hiragana"
+
+[frank-close-reference]
+other = "Fechar referência"
+
+[frank-source-article]
+other = "Artigo da fonte"
+
+[frank-original-source]
+other = "Visitar a fonte original"
+
+[frank-listen-passage]
+other = "Ouvir este trecho"
+
+[frank-translation]
+other = "Português"
+
+[frank-listen]
+other = "Ouvir"
+
+[frank-listen-phrase]
+other = "Ouvir a frase"
+
+[frank-side-by-side]
+other = "Lado a lado"
+
+[frank-top-to-bottom]
+other = "De cima para baixo"
+
+[frank-final-below]
+other = "Consoante final embaixo"
+
+[frank-compass]
+other = "Pontos cardeais"
+
+[frank-color-mix]
+other = "Mistura de tintas"
+
+[frank-notebook-local]
+other = "As palavras ficam salvas neste navegador."
+
+[frank-notebook-instruction]
+other = "Toque em uma palavra em japonês em uma lição ou história e selecione"
+
+[frank-save-word]
+other = "Salvar palavra"
+
+[frank-find-word]
+other = "Buscar uma palavra salva"
+
+[frank-no-results]
+other = "Nenhuma palavra encontrada."
+
+[frank-enable-js]
+other = "Ative o JavaScript para usar o caderno de palavras."
+
+[skipToContent]
+other = "Ir para o conteúdo"
+
+[permalinkLabel]
+other = "Link para esta seção"
+
+[frank-page-missing]
+other = "Página não encontrada"
+
+[frank-furigana]
+other = "Furigana"
+
+[frank-furigana-label]
+other = "Mostrar a leitura furigana sobre os kanji"
+
+[frank-language]
+other = "Idioma"
+
+[frank-credits]
+other = 'Áudio: <span lang="ja">VOICEVOX:冥鳴ひまり</span>. Dados de kanji: <a rel="license" href="https://www.edrdg.org/edrdg/licence.html">EDRDG KANJIDIC2 e KRADFILE</a>, CC BY-SA 4.0.'

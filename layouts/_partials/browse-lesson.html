@@ -1,0 +1,10 @@
+<li>
+  {{ partial "browse-page.html" . }}
+  {{ if .page.IsSection }}
+    <ul>
+      {{ range .page.Pages.ByWeight }}
+        {{ partial "browse-lesson.html" (dict "page" . "current" $.current) }}
+      {{ end }}
+    </ul>
+  {{ end }}
+</li>

@@ -1,0 +1,164 @@
+[frank-lessons]
+other = "Lessons"
+
+[frank-stories]
+other = "Stories"
+
+[frank-words]
+other = "My words"
+
+[frank-nav]
+other = "Main navigation"
+
+[frank-browse]
+other = "Browse"
+
+[frank-browse-all]
+other = "Browse all pages"
+
+[frank-home]
+other = "Home"
+
+[frank-jump-stories]
+other = "Jump to stories"
+
+[frank-level-first-stories]
+other = "First stories"
+
+[frank-level-growing-readers]
+other = "Growing readers"
+
+[frank-level-longer-tales]
+other = "Longer tales"
+
+[frank-reading-room]
+other = "Japanese reading room"
+
+[frank-hero-title]
+other = "Read Japanese,"
+
+[frank-hero-title-end]
+other = "one sound at a time."
+
+[frank-hero-intro]
+other = "Three scripts, one calm reading room. Learn the kana, meet your first kanji, then read them again in classic Japanese folktales."
+
+[frank-start-words]
+other = "Start with first words"
+
+[frank-hero-alt]
+other = "A riverside village, cherry blossoms and Mount Fuji rise from the pages of an open book, where a boy walks with a dog, a monkey and a pheasant."
+
+[frank-path]
+other = "Your reading path"
+
+[frank-kana]
+other = "Kana & kanji"
+
+[frank-kana-desc]
+other = "Hiragana, katakana, first kanji, and the particles that join them."
+
+[frank-everyday]
+other = "Everyday Japanese"
+
+[frank-everyday-desc]
+other = "Greetings, counting, and useful words in context."
+
+[frank-illustrated]
+other = "Illustrated stories"
+
+[frank-illustrated-desc]
+other = "Japanese folktales, from Momotarō to the bamboo princess."
+
+[frank-first-story]
+other = "First story"
+
+[frank-read-story]
+other = "Read the story"
+
+[frank-guide]
+other = "Study guide"
+
+[frank-in-lesson]
+other = "In this lesson"
+
+[frank-reading-order]
+other = "Reading order"
+
+[frank-previous]
+other = "Previous"
+
+[frank-next]
+other = "Next"
+
+[frank-start-kana]
+other = "Start with hiragana"
+
+[frank-close-reference]
+other = "Close reference"
+
+[frank-source-article]
+other = "Source article"
+
+[frank-original-source]
+other = "Visit original source"
+
+[frank-listen-passage]
+other = "Listen to this passage"
+
+[frank-translation]
+other = "English"
+
+[frank-listen]
+other = "Listen"
+
+[frank-listen-phrase]
+other = "Listen to phrase"
+
+[frank-side-by-side]
+other = "Side by side"
+
+[frank-top-to-bottom]
+other = "Top to bottom"
+
+[frank-final-below]
+other = "Final below"
+
+[frank-compass]
+other = "Compass directions"
+
+[frank-color-mix]
+other = "Paint color mix"
+
+[frank-notebook-local]
+other = "Words are saved in this browser."
+
+[frank-notebook-instruction]
+other = "Tap a Japanese word in a lesson or story, then choose"
+
+[frank-save-word]
+other = "Save word"
+
+[frank-find-word]
+other = "Find a saved word"
+
+[frank-no-results]
+other = "No matching words."
+
+[frank-enable-js]
+other = "Enable JavaScript to use the word notebook."
+
+[frank-page-missing]
+other = "Page not found"
+
+[frank-furigana]
+other = "Furigana"
+
+[frank-furigana-label]
+other = "Show furigana readings above kanji"
+
+[frank-language]
+other = "Language"
+
+[frank-credits]
+other = 'Audio: <span lang="ja">VOICEVOX:冥鳴ひまり</span>. Kanji data: <a rel="license" href="https://www.edrdg.org/edrdg/licence.html">EDRDG KANJIDIC2 and KRADFILE</a>, CC BY-SA 4.0.'

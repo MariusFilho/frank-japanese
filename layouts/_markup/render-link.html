@@ -1,0 +1,28 @@
+{{- $destination := .Destination -}}
+{{- $url := urls.Parse $destination -}}
+{{- $external := and (in (slice "http" "https") $url.Scheme) (ne $url.Host (urls.Parse site.BaseURL).Host) -}}
+{{- if $external -}}
+  {{- $references := dict -}}
+  {{- range hugo.Data.refs }}{{ $references = merge $references . }}{{ end -}}
+  {{- $reference := index $references $destination | default dict -}}
+  {{- $title := $reference.title | default .PlainText -}}
+  {{- $publisher := $reference.publisher | default $url.Host -}}
+  {{- $note := $reference.note | default "" -}}
+  {{- $embedNote := $reference.embed_note | default "" -}}
+  {{- if eq site.Language.Lang "pt-br" -}}
+    {{- $title = $reference.title_pt | default $title -}}
+    {{- $publisher = $reference.publisher_pt | default $publisher -}}
+    {{- $note = $reference.note_pt | default $note -}}
+    {{- $embedNote = $reference.embed_note_pt | default $embedNote -}}
+  {{- end -}}
+  <a href="{{ $destination }}" aria-haspopup="dialog" data-reference="{{ $title }}" data-publisher="{{ $publisher }}" data-reference-note="{{ $note }}"{{ with $reference.embed }} data-reference-embed="{{ . }}" data-embed-publisher="{{ $reference.embed_publisher }}"{{ end }}{{ with $embedNote }} data-embed-note="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- else -}}
+  {{- if and (not $url.IsAbs) (strings.HasSuffix $url.Path ".md") -}}
+    {{- with .PageInner.GetPage $url.Path -}}
+      {{- $destination = .RelPermalink -}}
+      {{- with $url.RawQuery }}{{ $destination = printf "%s?%s" $destination . }}{{ end -}}
+      {{- with $url.Fragment }}{{ $destination = printf "%s#%s" $destination . }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+  <a href="{{ $destination }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- end -}}

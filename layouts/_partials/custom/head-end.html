@@ -1,0 +1,23 @@
+<link rel="icon" href="{{ "mark.svg" | relURL }}" type="image/svg+xml">
+{{- /* Apply the saved furigana choice before the first paint. */}}
+<script>try{if(localStorage.getItem("frank-japanese.furigana")==="off")document.documentElement.dataset.furigana="off"}catch(e){}</script>
+{{- /* Pin the reader bundle and its fetched data to the same build as the HTML. */ -}}
+{{- $css := resources.Get "frank-japanese/site.css" | resources.Copy "site.css" | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+{{- $scriptOptions := dict "format" "esm" "minify" true "charset" "utf8" }}
+{{- $vocabulary := resources.Get "frank-japanese/vocabulary.mjs" | js.Build (merge $scriptOptions (dict "targetPath" "vocabulary.mjs")) | fingerprint }}
+{{- $audio := resources.Get "frank-japanese/audio/index.json" | resources.Copy "audio/index.json" | fingerprint }}
+{{- $phraseAudio := resources.Get "frank-japanese/audio/examples/index.json" | resources.Copy "audio/examples/index.json" | fingerprint }}
+{{- $examples := resources.Get "frank-japanese/word-examples.json" | resources.Copy "word-examples.json" | fingerprint }}
+<script type="module" id="frank-vocabulary" src="{{ $vocabulary.RelPermalink }}"
+  data-audio-index="{{ $audio.RelPermalink }}" data-phrase-audio-index="{{ $phraseAudio.RelPermalink }}"
+  data-examples="{{ $examples.RelPermalink }}"></script>
+{{- range slice "references.mjs" "browse.mjs" }}
+  {{- $script := resources.Get (printf "frank-japanese/%s" .) | js.Build (merge $scriptOptions (dict "targetPath" .)) | fingerprint }}
+<script type="module" src="{{ $script.RelPermalink }}"></script>
+{{- end }}
+{{ if .IsTranslated }}
+  {{ range .AllTranslations }}
+  <link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
+  {{ end }}
+{{ end }}

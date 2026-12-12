@@ -1,0 +1,13 @@
+<footer class="site-footer"><div><a class="brand" href="{{ site.Home.RelPermalink }}"><span class="brand-mark" lang="ja">日</span><span>Frank <strong>Japanese</strong></span></a><a href="{{ (site.GetPage "/lessons/kana/hiragana").RelPermalink }}">{{ T "frank-start-kana" }}</a><p class="footer-credits">{{ T "frank-credits" | safeHTML }}</p></div></footer>
+<dialog id="reference-dialog" class="reference-dialog" aria-labelledby="reference-title" aria-describedby="reference-note">
+  <form method="dialog"><button class="dialog-close" type="submit" aria-label="{{ T "frank-close-reference" }}" autofocus>×</button></form>
+  <p class="eyebrow" id="reference-publisher"></p>
+  <h2 id="reference-title"></h2>
+  <section id="reference-preview" hidden>
+    <p id="reference-embed-publisher"></p>
+    <iframe id="reference-frame" title="{{ T "frank-source-article" }}" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe>
+  </section>
+  <p id="reference-embed-note" hidden></p>
+  <p id="reference-note"></p>
+  <a class="text-link" id="reference-source">{{ T "frank-original-source" }} →</a>
+</dialog>

@@ -1,0 +1,3 @@
+<div class="swatches">
+  {{ range split (.Get 0) "|" }}{{ partial "swatch.html" . }}{{ end }}
+</div>

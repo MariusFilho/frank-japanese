@@ -1,0 +1,3797 @@
+{
+ "words": {
+  "いる": [
+   [
+    "部屋[へや]に父[ちち]がいます。",
+    "My father is in the room.",
+    "Meu pai está no quarto.",
+    "います"
+   ],
+   [
+    "ねこはどこにいますか？",
+    "Where is the cat?",
+    "Onde está o gato?",
+    "います"
+   ],
+   [
+    "私[わたし]は今[いま]、家[いえ]にいます。",
+    "I'm at home now.",
+    "Agora estou em casa.",
+    "います"
+   ]
+  ],
+  "うさぎ": [
+   [
+    "うさぎがいます。",
+    "There's a rabbit.",
+    "Há um coelho.",
+    "うさぎ"
+   ],
+   [
+    "白[しろ]いうさぎです。",
+    "It's a white rabbit.",
+    "É um coelho branco.",
+    "うさぎ"
+   ],
+   [
+    "うさぎは耳[みみ]が長[なが]いです。",
+    "Rabbits have long ears.",
+    "Coelhos têm orelhas compridas.",
+    "うさぎ"
+   ]
+  ],
+  "かに": [
+   [
+    "海[うみ]にかにがいます。",
+    "There are crabs in the sea.",
+    "Há caranguejos no mar.",
+    "かに"
+   ],
+   [
+    "かには横[よこ]に歩[ある]きます。",
+    "Crabs walk sideways.",
+    "Caranguejos andam de lado.",
+    "かに"
+   ],
+   [
+    "かにを食[た]べました。",
+    "I ate crab.",
+    "Comi caranguejo.",
+    "かに"
+   ]
+  ],
+  "きじ": [
+   [
+    "きじは日本[にほん]の鳥[とり]です。",
+    "The pheasant is a Japanese bird.",
+    "O faisão é uma ave japonesa.",
+    "きじ"
+   ],
+   [
+    "山[やま]にきじがいます。",
+    "There's a pheasant on the mountain.",
+    "Há um faisão na montanha.",
+    "きじ"
+   ],
+   [
+    "きじが飛[と]びました。",
+    "The pheasant flew off.",
+    "O faisão voou.",
+    "きじ"
+   ]
+  ],
+  "きつね": [
+   [
+    "きつねは山[やま]にいます。",
+    "The fox is on the mountain.",
+    "A raposa está na montanha.",
+    "きつね"
+   ],
+   [
+    "赤[あか]いきつねを見[み]ました。",
+    "I saw a red fox.",
+    "Vi uma raposa vermelha.",
+    "きつね"
+   ],
+   [
+    "きつねのしっぽは長[なが]いです。",
+    "The fox's tail is long.",
+    "O rabo da raposa é comprido.",
+    "きつね"
+   ]
+  ],
+  "ごはん": [
+   [
+    "ごはんを食[た]べます。",
+    "I eat rice.",
+    "Como arroz.",
+    "ごはん"
+   ],
+   [
+    "朝[あさ]ごはんは何[なん]ですか？",
+    "What's for breakfast?",
+    "O que tem no café da manhã?",
+    "ごはん"
+   ],
+   [
+    "ごはんですよ。",
+    "It's time to eat!",
+    "Hora de comer!",
+    "ごはん"
+   ]
+  ],
+  "さる": [
+   [
+    "木[き]の上[うえ]にさるがいます。",
+    "There's a monkey up in the tree.",
+    "Há um macaco em cima da árvore.",
+    "さる"
+   ],
+   [
+    "さるはバナナが好[す]きです。",
+    "Monkeys like bananas.",
+    "Macacos gostam de banana.",
+    "さる"
+   ],
+   [
+    "さるが木[き]に登[のぼ]りました。",
+    "The monkey climbed the tree.",
+    "O macaco subiu na árvore.",
+    "さる"
+   ]
+  ],
+  "すずめ": [
+   [
+    "すずめが鳴[な]いています。",
+    "A sparrow is chirping.",
+    "Um pardal está piando.",
+    "すずめ"
+   ],
+   [
+    "小[ちい]さいすずめを見[み]ました。",
+    "I saw a little sparrow.",
+    "Vi um pardalzinho.",
+    "すずめ"
+   ],
+   [
+    "すずめは茶色[ちゃいろ]い鳥[とり]です。",
+    "The sparrow is a brown bird.",
+    "O pardal é um pássaro marrom.",
+    "すずめ"
+   ]
+  ],
+  "たぬき": [
+   [
+    "山[やま]にたぬきがいます。",
+    "There's a tanuki on the mountain.",
+    "Há um tanuki na montanha.",
+    "たぬき"
+   ],
+   [
+    "たぬきは夜[よる]に出[で]ます。",
+    "Tanuki come out at night.",
+    "Os tanukis saem à noite.",
+    "たぬき"
+   ],
+   [
+    "たぬきが木[き]の下[した]で寝[ね]ています。",
+    "A tanuki is sleeping under the tree.",
+    "Um tanuki está dormindo debaixo da árvore.",
+    "たぬき"
+   ]
+  ],
+  "ねこ": [
+   [
+    "ねこが好[す]きです。",
+    "I like cats.",
+    "Gosto de gatos.",
+    "ねこ"
+   ],
+   [
+    "ねこがいすの上[うえ]にいます。",
+    "The cat is on the chair.",
+    "O gato está em cima da cadeira.",
+    "ねこ"
+   ],
+   [
+    "黒[くろ]いねこを見[み]ました。",
+    "I saw a black cat.",
+    "Vi um gato preto.",
+    "ねこ"
+   ]
+  ],
+  "ねずみ": [
+   [
+    "ねずみが一匹[いっぴき]います。",
+    "There's a mouse.",
+    "Há um rato.",
+    "ねずみ"
+   ],
+   [
+    "ねこがねずみを見[み]ています。",
+    "The cat is watching the mouse.",
+    "O gato está olhando o rato.",
+    "ねずみ"
+   ],
+   [
+    "ねずみはチーズが好[す]きです。",
+    "Mice like cheese.",
+    "Ratos gostam de queijo.",
+    "ねずみ"
+   ]
+  ],
+  "一匹": [
+   [
+    "ねこが一匹[いっぴき]います。",
+    "There's one cat.",
+    "Há um gato.",
+    "一匹"
+   ],
+   [
+    "魚[さかな]を一匹[いっぴき]買[か]いました。",
+    "I bought one fish.",
+    "Comprei um peixe.",
+    "一匹"
+   ],
+   [
+    "犬[いぬ]が一匹[いっぴき]来[き]ました。",
+    "A dog came.",
+    "Veio um cachorro.",
+    "一匹"
+   ]
+  ],
+  "一羽": [
+   [
+    "鳥[とり]が一羽[いちわ]います。",
+    "There's one bird.",
+    "Há um pássaro.",
+    "一羽"
+   ],
+   [
+    "一羽[いちわ]のすずめが来[き]ました。",
+    "A sparrow came.",
+    "Veio um pardal.",
+    "一羽"
+   ],
+   [
+    "鶴[つる]が一羽[いちわ]飛[と]んでいます。",
+    "One crane is flying.",
+    "Um grou está voando.",
+    "一羽"
+   ]
+  ],
+  "三匹": [
+   [
+    "子[こ]ねこが三匹[さんびき]います。",
+    "There are three kittens.",
+    "Há três gatinhos.",
+    "三匹"
+   ],
+   [
+    "犬[いぬ]を三匹[さんびき]飼[か]っています。",
+    "I have three dogs.",
+    "Tenho três cachorros.",
+    "三匹"
+   ],
+   [
+    "魚[さかな]が三匹[さんびき]泳[およ]いでいます。",
+    "Three fish are swimming.",
+    "Três peixes estão nadando.",
+    "三匹"
+   ]
+  ],
+  "亀": [
+   [
+    "亀[かめ]はゆっくり歩[ある]きます。",
+    "Turtles walk slowly.",
+    "A tartaruga anda devagar.",
+    "亀"
+   ],
+   [
+    "海[うみ]に亀[かめ]がいます。",
+    "There's a turtle in the sea.",
+    "Há uma tartaruga no mar.",
+    "亀"
+   ],
+   [
+    "亀[かめ]を助[たす]けました。",
+    "He helped a turtle.",
+    "Ele ajudou uma tartaruga.",
+    "亀"
+   ]
+  ],
+  "二匹": [
+   [
+    "ねこが二匹[にひき]います。",
+    "There are two cats.",
+    "Há dois gatos.",
+    "二匹"
+   ],
+   [
+    "魚[さかな]を二匹[にひき]釣[つ]りました。",
+    "I caught two fish.",
+    "Pesquei dois peixes.",
+    "二匹"
+   ],
+   [
+    "犬[いぬ]が二匹[にひき]走[はし]っています。",
+    "Two dogs are running.",
+    "Dois cachorros estão correndo.",
+    "二匹"
+   ]
+  ],
+  "二羽": [
+   [
+    "鳥[とり]が二羽[にわ]います。",
+    "There are two birds.",
+    "Há dois pássaros.",
+    "二羽"
+   ],
+   [
+    "すずめが二羽[にわ]来[き]ました。",
+    "Two sparrows came.",
+    "Vieram dois pardais.",
+    "二羽"
+   ],
+   [
+    "鶴[つる]が二羽[にわ]飛[と]んでいます。",
+    "Two cranes are flying.",
+    "Dois grous estão voando.",
+    "二羽"
+   ]
+  ],
+  "山": [
+   [
+    "山[やま]に登[のぼ]ります。",
+    "I climb the mountain.",
+    "Eu subo a montanha.",
+    "山"
+   ],
+   [
+    "あの山[やま]は高[たか]いです。",
+    "That mountain is tall.",
+    "Aquela montanha é alta.",
+    "山"
+   ],
+   [
+    "山[やま]で木[き]を切[き]ります。",
+    "I cut wood on the mountain.",
+    "Corto lenha na montanha.",
+    "山"
+   ]
+  ],
+  "川": [
+   [
+    "川[かわ]で泳[およ]ぎます。",
+    "I swim in the river.",
+    "Nado no rio.",
+    "川"
+   ],
+   [
+    "川[かわ]の水[みず]はきれいです。",
+    "The river water is clean.",
+    "A água do rio é limpa.",
+    "川"
+   ],
+   [
+    "川[かわ]に橋[はし]があります。",
+    "There is a bridge over the river.",
+    "Há uma ponte sobre o rio.",
+    "川"
+   ]
+  ],
+  "後ろ": [
+   [
+    "駅[えき]の後[うし]ろに公園[こうえん]があります。",
+    "There's a park behind the station.",
+    "Há um parque atrás da estação.",
+    "後ろ"
+   ],
+   [
+    "ねこがドアの後[うし]ろにいます。",
+    "The cat is behind the door.",
+    "O gato está atrás da porta.",
+    "後ろ"
+   ],
+   [
+    "後[うし]ろを見[み]てください。",
+    "Please look behind you.",
+    "Por favor, olhe para trás.",
+    "後ろ"
+   ]
+  ],
+  "木": [
+   [
+    "庭[にわ]に大[おお]きい木[き]があります。",
+    "There's a big tree in the garden.",
+    "Há uma árvore grande no jardim.",
+    "木"
+   ],
+   [
+    "木[き]の下[した]で休[やす]みます。",
+    "I rest under the tree.",
+    "Descanso debaixo da árvore.",
+    "木"
+   ],
+   [
+    "木[き]に花[はな]が咲[さ]きました。",
+    "The tree burst into bloom.",
+    "A árvore floresceu.",
+    "木"
+   ]
+  ],
+  "牛": [
+   [
+    "牛[うし]が草[くさ]を食[た]べています。",
+    "The cow is eating grass.",
+    "A vaca está comendo capim.",
+    "牛"
+   ],
+   [
+    "牧場[ぼくじょう]に牛[うし]がいます。",
+    "There are cows on the farm.",
+    "Há vacas na fazenda.",
+    "牛"
+   ],
+   [
+    "牛[うし]は大[おお]きいです。",
+    "Cows are big.",
+    "Vacas são grandes.",
+    "牛"
+   ]
+  ],
+  "犬": [
+   [
+    "犬[いぬ]が好[す]きです。",
+    "I like dogs.",
+    "Gosto de cachorros.",
+    "犬"
+   ],
+   [
+    "犬[いぬ]と散歩[さんぽ]します。",
+    "I go for a walk with my dog.",
+    "Passeio com meu cachorro.",
+    "犬"
+   ],
+   [
+    "白[しろ]い犬[いぬ]がいます。",
+    "There's a white dog.",
+    "Há um cachorro branco.",
+    "犬"
+   ]
+  ],
+  "食べる": [
+   [
+    "朝[あさ]、パンを食[た]べます。",
+    "I eat bread in the morning.",
+    "De manhã, como pão.",
+    "食べます"
+   ],
+   [
+    "一緒[いっしょ]に食[た]べましょう。",
+    "Let's eat together.",
+    "Vamos comer juntos.",
+    "食べましょう"
+   ],
+   [
+    "昼[ひる]ごはんを食[た]べましたか？",
+    "Have you eaten lunch?",
+    "Você já almoçou?",
+    "食べました"
+   ]
+  ],
+  "馬": [
+   [
+    "馬[うま]は速[はや]く走[はし]ります。",
+    "Horses run fast.",
+    "Cavalos correm rápido.",
+    "馬"
+   ],
+   [
+    "馬[うま]に乗[の]りました。",
+    "I rode a horse.",
+    "Andei a cavalo.",
+    "馬"
+   ],
+   [
+    "白[しろ]い馬[うま]がいます。",
+    "There's a white horse.",
+    "Há um cavalo branco.",
+    "馬"
+   ]
+  ],
+  "魚": [
+   [
+    "魚[さかな]が好[す]きです。",
+    "I like fish.",
+    "Gosto de peixe.",
+    "魚"
+   ],
+   [
+    "川[かわ]に魚[さかな]がいます。",
+    "There are fish in the river.",
+    "Há peixes no rio.",
+    "魚"
+   ],
+   [
+    "魚[さかな]を焼[や]きます。",
+    "I grill fish.",
+    "Asso peixe.",
+    "魚"
+   ]
+  ],
+  "鳥": [
+   [
+    "鳥[とり]が飛[と]んでいます。",
+    "A bird is flying.",
+    "Um pássaro está voando.",
+    "鳥"
+   ],
+   [
+    "木[き]の上[うえ]に鳥[とり]がいます。",
+    "There's a bird up in the tree.",
+    "Há um pássaro em cima da árvore.",
+    "鳥"
+   ],
+   [
+    "鳥[とり]が鳴[な]いています。",
+    "A bird is singing.",
+    "Um pássaro está cantando.",
+    "鳥"
+   ]
+  ],
+  "鶴": [
+   [
+    "鶴[つる]は白[しろ]い鳥[とり]です。",
+    "The crane is a white bird.",
+    "O grou é uma ave branca.",
+    "鶴"
+   ],
+   [
+    "空[そら]を鶴[つる]が飛[と]んでいます。",
+    "A crane is flying across the sky.",
+    "Um grou está voando pelo céu.",
+    "鶴"
+   ],
+   [
+    "紙[かみ]で鶴[つる]を折[お]ります。",
+    "I fold a paper crane.",
+    "Dobro um grou de papel.",
+    "鶴"
+   ]
+  ],
+  "ある": [
+   [
+    "冷蔵庫[れいぞうこ]に牛乳[ぎゅうにゅう]があります。",
+    "There's milk in the fridge.",
+    "Tem leite na geladeira.",
+    "あります"
+   ],
+   [
+    "近[ちか]くに駅[えき]がありますか？",
+    "Is there a station nearby?",
+    "Há uma estação aqui perto?",
+    "あります"
+   ],
+   [
+    "時間[じかん]がありません。",
+    "I don't have time.",
+    "Não tenho tempo.",
+    "ありません"
+   ]
+  ],
+  "かさ": [
+   [
+    "かさを持[も]っていきます。",
+    "I'll take an umbrella.",
+    "Vou levar um guarda-chuva.",
+    "かさ"
+   ],
+   [
+    "雨[あめ]なので、かさをさします。",
+    "It's raining, so I open my umbrella.",
+    "Está chovendo, então abro o guarda-chuva.",
+    "かさ"
+   ],
+   [
+    "このかさは私[わたし]のです。",
+    "This umbrella is mine.",
+    "Este guarda-chuva é meu.",
+    "かさ"
+   ]
+  ],
+  "これ": [
+   [
+    "これは何[なん]ですか？",
+    "What is this?",
+    "O que é isto?",
+    "これ"
+   ],
+   [
+    "これはペンです。",
+    "This is a pen.",
+    "Isto é uma caneta.",
+    "これ"
+   ],
+   [
+    "これをください。",
+    "I'll take this, please.",
+    "Quero isto, por favor.",
+    "これ"
+   ]
+  ],
+  "オレンジ": [
+   [
+    "オレンジのシャツを買[か]いました。",
+    "I bought an orange shirt.",
+    "Comprei uma camisa laranja.",
+    "オレンジ"
+   ],
+   [
+    "空[そら]がオレンジ色[いろ]です。",
+    "The sky is orange.",
+    "O céu está laranja.",
+    "オレンジ"
+   ],
+   [
+    "オレンジのかばんです。",
+    "It's an orange bag.",
+    "É uma bolsa laranja.",
+    "オレンジ"
+   ]
+  ],
+  "ピンク": [
+   [
+    "ピンクの花[はな]が好[す]きです。",
+    "I like pink flowers.",
+    "Gosto de flores cor-de-rosa.",
+    "ピンク"
+   ],
+   [
+    "ピンクのかさです。",
+    "It's a pink umbrella.",
+    "É um guarda-chuva rosa.",
+    "ピンク"
+   ],
+   [
+    "桜[さくら]はピンクです。",
+    "Cherry blossoms are pink.",
+    "As flores de cerejeira são cor-de-rosa.",
+    "ピンク"
+   ]
+  ],
+  "何色": [
+   [
+    "何色[なにいろ]が好[す]きですか？",
+    "What color do you like?",
+    "De que cor você gosta?",
+    "何色"
+   ],
+   [
+    "その車[くるま]は何色[なにいろ]ですか？",
+    "What color is that car?",
+    "De que cor é esse carro?",
+    "何色"
+   ],
+   [
+    "空[そら]は何色[なにいろ]ですか？",
+    "What color is the sky?",
+    "De que cor é o céu?",
+    "何色"
+   ]
+  ],
+  "大きい": [
+   [
+    "大[おお]きい犬[いぬ]ですね。",
+    "That's a big dog.",
+    "Que cachorro grande!",
+    "大きい"
+   ],
+   [
+    "この家[いえ]は大[おお]きいです。",
+    "This house is big.",
+    "Esta casa é grande.",
+    "大きい"
+   ],
+   [
+    "大[おお]きな桃[もも]が流[なが]れてきました。",
+    "A big peach came floating down.",
+    "Um pêssego grande veio boiando.",
+    "大きな"
+   ]
+  ],
+  "桃": [
+   [
+    "桃[もも]が好[す]きです。",
+    "I like peaches.",
+    "Gosto de pêssego.",
+    "桃"
+   ],
+   [
+    "川[かわ]で大[おお]きな桃[もも]を見[み]つけました。",
+    "She found a big peach in the river.",
+    "Ela encontrou um pêssego grande no rio.",
+    "桃"
+   ],
+   [
+    "桃[もも]の花[はな]がきれいです。",
+    "The peach blossoms are pretty.",
+    "As flores do pessegueiro são bonitas.",
+    "桃"
+   ]
+  ],
+  "桃色": [
+   [
+    "桃色[ももいろ]の花[はな]が咲[さ]いています。",
+    "Peach-pink flowers are blooming.",
+    "Flores rosa-pêssego estão desabrochando.",
+    "桃色"
+   ],
+   [
+    "桃色[ももいろ]の着物[きもの]です。",
+    "It's a peach-pink kimono.",
+    "É um quimono rosa-pêssego.",
+    "桃色"
+   ],
+   [
+    "空[そら]が桃色[ももいろ]になりました。",
+    "The sky turned peach pink.",
+    "O céu ficou rosa-pêssego.",
+    "桃色"
+   ]
+  ],
+  "水色": [
+   [
+    "水色[みずいろ]のシャツです。",
+    "It's a light blue shirt.",
+    "É uma camisa azul-clara.",
+    "水色"
+   ],
+   [
+    "空[そら]は水色[みずいろ]です。",
+    "The sky is light blue.",
+    "O céu está azul-claro.",
+    "水色"
+   ],
+   [
+    "水色[みずいろ]が好[す]きです。",
+    "I like light blue.",
+    "Gosto de azul-claro.",
+    "水色"
+   ]
+  ],
+  "灰色": [
+   [
+    "空[そら]が灰色[はいいろ]です。",
+    "The sky is gray.",
+    "O céu está cinza.",
+    "灰色"
+   ],
+   [
+    "灰色[はいいろ]のねこがいます。",
+    "There's a gray cat.",
+    "Há um gato cinza.",
+    "灰色"
+   ],
+   [
+    "灰色[はいいろ]のコートを買[か]いました。",
+    "I bought a gray coat.",
+    "Comprei um casaco cinza.",
+    "灰色"
+   ]
+  ],
+  "白": [
+   [
+    "白[しろ]が好[す]きです。",
+    "I like white.",
+    "Gosto de branco.",
+    "白"
+   ],
+   [
+    "白[しろ]のシャツを着[き]ます。",
+    "I'll wear a white shirt.",
+    "Vou usar uma camisa branca.",
+    "白"
+   ],
+   [
+    "白[しろ]と黒[くろ]のねこです。",
+    "It's a black-and-white cat.",
+    "É um gato preto e branco.",
+    "白"
+   ]
+  ],
+  "白い": [
+   [
+    "白[しろ]い雪[ゆき]が降[ふ]っています。",
+    "White snow is falling.",
+    "Está caindo neve branca.",
+    "白い"
+   ],
+   [
+    "白[しろ]い花[はな]が咲[さ]きました。",
+    "White flowers bloomed.",
+    "Flores brancas desabrocharam.",
+    "白い"
+   ],
+   [
+    "この紙[かみ]は白[しろ]いです。",
+    "This paper is white.",
+    "Este papel é branco.",
+    "白い"
+   ]
+  ],
+  "空": [
+   [
+    "空[そら]が青[あお]いです。",
+    "The sky is blue.",
+    "O céu está azul.",
+    "空"
+   ],
+   [
+    "空[そら]を見[み]てください。",
+    "Look at the sky.",
+    "Olhe para o céu.",
+    "空"
+   ],
+   [
+    "空[そら]に星[ほし]が見[み]えます。",
+    "I can see stars in the sky.",
+    "Dá para ver estrelas no céu.",
+    "空"
+   ]
+  ],
+  "紫": [
+   [
+    "紫[むらさき]の花[はな]がきれいです。",
+    "The purple flowers are pretty.",
+    "As flores roxas são bonitas.",
+    "紫"
+   ],
+   [
+    "紫[むらさき]が好[す]きです。",
+    "I like purple.",
+    "Gosto de roxo.",
+    "紫"
+   ],
+   [
+    "紫[むらさき]のかさを買[か]いました。",
+    "I bought a purple umbrella.",
+    "Comprei um guarda-chuva roxo.",
+    "紫"
+   ]
+  ],
+  "紺": [
+   [
+    "紺[こん]のスーツを着[き]ます。",
+    "I wear a navy blue suit.",
+    "Uso um terno azul-marinho.",
+    "紺"
+   ],
+   [
+    "紺[こん]のかばんです。",
+    "It's a navy blue bag.",
+    "É uma bolsa azul-marinho.",
+    "紺"
+   ],
+   [
+    "学校[がっこう]の制服[せいふく]は紺[こん]です。",
+    "The school uniform is navy blue.",
+    "O uniforme da escola é azul-marinho.",
+    "紺"
+   ]
+  ],
+  "緑": [
+   [
+    "緑[みどり]の葉[は]がきれいです。",
+    "The green leaves are pretty.",
+    "As folhas verdes são bonitas.",
+    "緑"
+   ],
+   [
+    "緑[みどり]が好[す]きです。",
+    "I like green.",
+    "Gosto de verde.",
+    "緑"
+   ],
+   [
+    "山[やま]は緑[みどり]でいっぱいです。",
+    "The mountains are full of green.",
+    "As montanhas estão cheias de verde.",
+    "緑"
+   ]
+  ],
+  "茶色": [
+   [
+    "茶色[ちゃいろ]の犬[いぬ]がいます。",
+    "There's a brown dog.",
+    "Há um cachorro marrom.",
+    "茶色"
+   ],
+   [
+    "茶色[ちゃいろ]のくつを買[か]いました。",
+    "I bought brown shoes.",
+    "Comprei sapatos marrons.",
+    "茶色"
+   ],
+   [
+    "かばんは茶色[ちゃいろ]です。",
+    "The bag is brown.",
+    "A bolsa é marrom.",
+    "茶色"
+   ]
+  ],
+  "茶色い": [
+   [
+    "茶色[ちゃいろ]いねこです。",
+    "It's a brown cat.",
+    "É um gato marrom.",
+    "茶色い"
+   ],
+   [
+    "その茶色[ちゃいろ]いかばんは私[わたし]のです。",
+    "That brown bag is mine.",
+    "Essa bolsa marrom é minha.",
+    "茶色い"
+   ],
+   [
+    "茶色[ちゃいろ]い葉[は]が落[お]ちました。",
+    "Brown leaves fell.",
+    "Folhas marrons caíram.",
+    "茶色い"
+   ]
+  ],
+  "買う": [
+   [
+    "パンを買[か]いました。",
+    "I bought bread.",
+    "Comprei pão.",
+    "買いました"
+   ],
+   [
+    "新[あたら]しいくつを買[か]いたいです。",
+    "I want to buy new shoes.",
+    "Quero comprar sapatos novos.",
+    "買いたいです"
+   ],
+   [
+    "スーパーで野菜[やさい]を買[か]います。",
+    "I buy vegetables at the supermarket.",
+    "Compro verduras no supermercado.",
+    "買います"
+   ]
+  ],
+  "赤": [
+   [
+    "赤[あか]が好[す]きです。",
+    "I like red.",
+    "Gosto de vermelho.",
+    "赤"
+   ],
+   [
+    "赤[あか]の服[ふく]を着[き]ます。",
+    "I'll wear red clothes.",
+    "Vou usar roupa vermelha.",
+    "赤"
+   ],
+   [
+    "赤[あか]のペンをください。",
+    "A red pen, please.",
+    "Uma caneta vermelha, por favor.",
+    "赤"
+   ]
+  ],
+  "赤い": [
+   [
+    "赤[あか]い花[はな]が好[す]きです。",
+    "I like red flowers.",
+    "Gosto de flores vermelhas.",
+    "赤い"
+   ],
+   [
+    "赤[あか]い車[くるま]があります。",
+    "There's a red car.",
+    "Há um carro vermelho.",
+    "赤い"
+   ],
+   [
+    "顔[かお]が赤[あか]いです。",
+    "Your face is red.",
+    "Seu rosto está vermelho.",
+    "赤い"
+   ]
+  ],
+  "金色": [
+   [
+    "金色[きんいろ]の時計[とけい]です。",
+    "It's a gold watch.",
+    "É um relógio dourado.",
+    "金色"
+   ],
+   [
+    "金色[きんいろ]の鳥[とり]が飛[と]んでいます。",
+    "A golden bird is flying.",
+    "Um pássaro dourado está voando.",
+    "金色"
+   ],
+   [
+    "月[つき]が金色[きんいろ]に光[ひか]っています。",
+    "The moon is shining gold.",
+    "A lua está brilhando dourada.",
+    "金色"
+   ]
+  ],
+  "銀色": [
+   [
+    "銀色[ぎんいろ]の車[くるま]です。",
+    "It's a silver car.",
+    "É um carro prateado.",
+    "銀色"
+   ],
+   [
+    "銀色[ぎんいろ]のスプーンがあります。",
+    "There's a silver spoon.",
+    "Há uma colher prateada.",
+    "銀色"
+   ],
+   [
+    "雪[ゆき]で町[まち]が銀色[ぎんいろ]になりました。",
+    "The town turned silver with snow.",
+    "A cidade ficou prateada com a neve.",
+    "銀色"
+   ]
+  ],
+  "青": [
+   [
+    "青[あお]が好[す]きです。",
+    "I like blue.",
+    "Gosto de azul.",
+    "青"
+   ],
+   [
+    "青[あお]のシャツを着[き]ます。",
+    "I'll wear a blue shirt.",
+    "Vou usar uma camisa azul.",
+    "青"
+   ],
+   [
+    "青[あお]と白[しろ]の旗[はた]です。",
+    "It's a blue and white flag.",
+    "É uma bandeira azul e branca.",
+    "青"
+   ]
+  ],
+  "青い": [
+   [
+    "青[あお]い海[うみ]がきれいです。",
+    "The blue sea is beautiful.",
+    "O mar azul é lindo.",
+    "青い"
+   ],
+   [
+    "空[そら]は青[あお]いです。",
+    "The sky is blue.",
+    "O céu é azul.",
+    "青い"
+   ],
+   [
+    "青[あお]いかさを買[か]いました。",
+    "I bought a blue umbrella.",
+    "Comprei um guarda-chuva azul.",
+    "青い"
+   ]
+  ],
+  "黄緑": [
+   [
+    "黄緑[きみどり]の葉[は]が出[で]てきました。",
+    "Yellow-green leaves came out.",
+    "Brotaram folhas verde-amareladas.",
+    "黄緑"
+   ],
+   [
+    "黄緑[きみどり]のシャツです。",
+    "It's a yellow-green shirt.",
+    "É uma camisa verde-amarelada.",
+    "黄緑"
+   ],
+   [
+    "この野菜[やさい]は黄緑[きみどり]です。",
+    "This vegetable is yellow-green.",
+    "Esta verdura é verde-amarelada.",
+    "黄緑"
+   ]
+  ],
+  "黄色": [
+   [
+    "黄色[きいろ]の花[はな]が咲[さ]いています。",
+    "Yellow flowers are blooming.",
+    "Flores amarelas estão desabrochando.",
+    "黄色"
+   ],
+   [
+    "黄色[きいろ]が好[す]きです。",
+    "I like yellow.",
+    "Gosto de amarelo.",
+    "黄色"
+   ],
+   [
+    "バナナは黄色[きいろ]です。",
+    "Bananas are yellow.",
+    "Bananas são amarelas.",
+    "黄色"
+   ]
+  ],
+  "黄色い": [
+   [
+    "黄色[きいろ]いかさです。",
+    "It's a yellow umbrella.",
+    "É um guarda-chuva amarelo.",
+    "黄色い"
+   ],
+   [
+    "黄色[きいろ]いバスが来[き]ました。",
+    "A yellow bus came.",
+    "Veio um ônibus amarelo.",
+    "黄色い"
+   ],
+   [
+    "黄色[きいろ]いレモンを買[か]いました。",
+    "I bought a yellow lemon.",
+    "Comprei um limão amarelo.",
+    "黄色い"
+   ]
+  ],
+  "黒": [
+   [
+    "黒[くろ]が好[す]きです。",
+    "I like black.",
+    "Gosto de preto.",
+    "黒"
+   ],
+   [
+    "黒[くろ]のかばんを買[か]いました。",
+    "I bought a black bag.",
+    "Comprei uma bolsa preta.",
+    "黒"
+   ],
+   [
+    "黒[くろ]のくつをはきます。",
+    "I wear black shoes.",
+    "Uso sapatos pretos.",
+    "黒"
+   ]
+  ],
+  "黒い": [
+   [
+    "黒[くろ]いねこがいます。",
+    "There's a black cat.",
+    "Há um gato preto.",
+    "黒い"
+   ],
+   [
+    "黒[くろ]い雲[くも]が出[で]てきました。",
+    "Black clouds appeared.",
+    "Apareceram nuvens pretas.",
+    "黒い"
+   ],
+   [
+    "彼[かれ]の髪[かみ]は黒[くろ]いです。",
+    "His hair is black.",
+    "O cabelo dele é preto.",
+    "黒い"
+   ]
+  ],
+  "あそこ": [
+   [
+    "駅[えき]はあそこです。",
+    "The station is over there.",
+    "A estação fica lá.",
+    "あそこ"
+   ],
+   [
+    "あそこに銀行[ぎんこう]があります。",
+    "There's a bank over there.",
+    "Há um banco lá.",
+    "あそこ"
+   ],
+   [
+    "あそこを見[み]てください。",
+    "Please look over there.",
+    "Por favor, olhe lá.",
+    "あそこ"
+   ]
+  ],
+  "いす": [
+   [
+    "いすに座[すわ]ってください。",
+    "Please sit on the chair.",
+    "Sente-se na cadeira, por favor.",
+    "いす"
+   ],
+   [
+    "このいすは新[あたら]しいです。",
+    "This chair is new.",
+    "Esta cadeira é nova.",
+    "いす"
+   ],
+   [
+    "いすの下[した]にねこがいます。",
+    "There's a cat under the chair.",
+    "Há um gato debaixo da cadeira.",
+    "いす"
+   ]
+  ],
+  "くださる": [
+   [
+    "すみません、メニューをください。",
+    "Excuse me, the menu, please.",
+    "Com licença, o cardápio, por favor.",
+    "ください"
+   ],
+   [
+    "窓[まど]を開[あ]けてください。",
+    "Please open the window.",
+    "Abra a janela, por favor.",
+    "ください"
+   ],
+   [
+    "切手[きって]を三枚[さんまい]ください。",
+    "Three stamps, please.",
+    "Três selos, por favor.",
+    "ください"
+   ]
+  ],
+  "ここ": [
+   [
+    "ここに座[すわ]ってください。",
+    "Please sit here.",
+    "Sente-se aqui, por favor.",
+    "ここ"
+   ],
+   [
+    "ここはどこですか？",
+    "Where am I?",
+    "Onde estou?",
+    "ここ"
+   ],
+   [
+    "ここで写真[しゃしん]を撮[と]ってもいいですか？",
+    "May I take a photo here?",
+    "Posso tirar uma foto aqui?",
+    "ここ"
+   ]
+  ],
+  "そこ": [
+   [
+    "そこに置[お]いてください。",
+    "Please put it there.",
+    "Coloque aí, por favor.",
+    "そこ"
+   ],
+   [
+    "そこは私[わたし]の席[せき]です。",
+    "That's my seat.",
+    "Esse é o meu lugar.",
+    "そこ"
+   ],
+   [
+    "そこで待[ま]っていてください。",
+    "Please wait there.",
+    "Espere aí, por favor.",
+    "そこ"
+   ]
+  ],
+  "つくえ": [
+   [
+    "つくえの上[うえ]に本[ほん]があります。",
+    "There's a book on the desk.",
+    "Há um livro em cima da mesa.",
+    "つくえ"
+   ],
+   [
+    "つくえの下[した]にかばんがあります。",
+    "There's a bag under the desk.",
+    "Há uma bolsa debaixo da mesa.",
+    "つくえ"
+   ],
+   [
+    "新[あたら]しいつくえを買[か]いました。",
+    "I bought a new desk.",
+    "Comprei uma mesa nova.",
+    "つくえ"
+   ]
+  ],
+  "となり": [
+   [
+    "駅[えき]のとなりにコンビニがあります。",
+    "There's a convenience store next to the station.",
+    "Há uma loja de conveniência ao lado da estação.",
+    "となり"
+   ],
+   [
+    "私[わたし]のとなりに座[すわ]ってください。",
+    "Please sit next to me.",
+    "Sente-se ao meu lado, por favor.",
+    "となり"
+   ],
+   [
+    "となりの人[ひと]は親切[しんせつ]です。",
+    "The person next door is kind.",
+    "O vizinho é gentil.",
+    "となり"
+   ]
+  ],
+  "どこ": [
+   [
+    "銀行[ぎんこう]はどこですか？",
+    "Where is the bank?",
+    "Onde fica o banco?",
+    "どこ"
+   ],
+   [
+    "どこに行[い]きますか？",
+    "Where are you going?",
+    "Aonde você vai?",
+    "どこ"
+   ],
+   [
+    "どこで買[か]いましたか？",
+    "Where did you buy it?",
+    "Onde você comprou?",
+    "どこ"
+   ]
+  ],
+  "まっすぐ": [
+   [
+    "まっすぐ行[い]ってください。",
+    "Please go straight ahead.",
+    "Siga em frente, por favor.",
+    "まっすぐ"
+   ],
+   [
+    "この道[みち]をまっすぐです。",
+    "It's straight down this road.",
+    "É reto nesta rua.",
+    "まっすぐ"
+   ],
+   [
+    "まっすぐ家[いえ]に帰[かえ]ります。",
+    "I'll go straight home.",
+    "Vou direto para casa.",
+    "まっすぐ"
+   ]
+  ],
+  "トイレ": [
+   [
+    "トイレはどこですか？",
+    "Where is the restroom?",
+    "Onde fica o banheiro?",
+    "トイレ"
+   ],
+   [
+    "トイレに行[い]ってもいいですか？",
+    "May I go to the restroom?",
+    "Posso ir ao banheiro?",
+    "トイレ"
+   ],
+   [
+    "トイレはあちらです。",
+    "The restroom is that way.",
+    "O banheiro é por ali.",
+    "トイレ"
+   ]
+  ],
+  "上": [
+   [
+    "テーブルの上[うえ]にかぎがあります。",
+    "The key is on the table.",
+    "A chave está em cima da mesa.",
+    "上"
+   ],
+   [
+    "上[うえ]を見[み]てください。",
+    "Please look up.",
+    "Olhe para cima, por favor.",
+    "上"
+   ],
+   [
+    "山[やま]の上[うえ]に雲[くも]があります。",
+    "There are clouds above the mountain.",
+    "Há nuvens acima da montanha.",
+    "上"
+   ]
+  ],
+  "下": [
+   [
+    "テーブルの下[した]に犬[いぬ]がいます。",
+    "There's a dog under the table.",
+    "Há um cachorro debaixo da mesa.",
+    "下"
+   ],
+   [
+    "橋[はし]の下[した]を川[かわ]が流[なが]れています。",
+    "A river flows under the bridge.",
+    "Um rio corre debaixo da ponte.",
+    "下"
+   ],
+   [
+    "下[した]を見[み]ないでください。",
+    "Please don't look down.",
+    "Por favor, não olhe para baixo.",
+    "下"
+   ]
+  ],
+  "中": [
+   [
+    "かばんの中[なか]に本[ほん]があります。",
+    "There's a book in the bag.",
+    "Há um livro dentro da bolsa.",
+    "中"
+   ],
+   [
+    "家[いえ]の中[なか]に入[はい]ってください。",
+    "Please come inside the house.",
+    "Entre na casa, por favor.",
+    "中"
+   ],
+   [
+    "箱[はこ]の中[なか]を見[み]ました。",
+    "I looked inside the box.",
+    "Olhei dentro da caixa.",
+    "中"
+   ]
+  ],
+  "信号": [
+   [
+    "信号[しんごう]が赤[あか]です。",
+    "The light is red.",
+    "O semáforo está vermelho.",
+    "信号"
+   ],
+   [
+    "次[つぎ]の信号[しんごう]を右[みぎ]に曲[ま]がってください。",
+    "Turn right at the next light.",
+    "Vire à direita no próximo semáforo.",
+    "信号"
+   ],
+   [
+    "信号[しんごう]を渡[わた]ります。",
+    "I cross at the light.",
+    "Atravesso no semáforo.",
+    "信号"
+   ]
+  ],
+  "前": [
+   [
+    "駅[えき]の前[まえ]で会[あ]いましょう。",
+    "Let's meet in front of the station.",
+    "Vamos nos encontrar na frente da estação.",
+    "前"
+   ],
+   [
+    "家[いえ]の前[まえ]に車[くるま]があります。",
+    "There's a car in front of the house.",
+    "Há um carro na frente da casa.",
+    "前"
+   ],
+   [
+    "前[まえ]を見[み]てください。",
+    "Please look ahead.",
+    "Olhe para a frente, por favor.",
+    "前"
+   ]
+  ],
+  "北": [
+   [
+    "北[きた]は寒[さむ]いです。",
+    "The north is cold.",
+    "O norte é frio.",
+    "北"
+   ],
+   [
+    "駅[えき]は北[きた]にあります。",
+    "The station is to the north.",
+    "A estação fica ao norte.",
+    "北"
+   ],
+   [
+    "北[きた]へ行[い]きます。",
+    "I'm going north.",
+    "Vou para o norte.",
+    "北"
+   ]
+  ],
+  "南": [
+   [
+    "南[みなみ]は暖[あたた]かいです。",
+    "The south is warm.",
+    "O sul é quente.",
+    "南"
+   ],
+   [
+    "南[みなみ]の海[うみ]はきれいです。",
+    "The southern sea is beautiful.",
+    "O mar do sul é lindo.",
+    "南"
+   ],
+   [
+    "公園[こうえん]は駅[えき]の南[みなみ]にあります。",
+    "The park is south of the station.",
+    "O parque fica ao sul da estação.",
+    "南"
+   ]
+  ],
+  "右": [
+   [
+    "右[みぎ]に曲[ま]がってください。",
+    "Please turn right.",
+    "Vire à direita, por favor.",
+    "右"
+   ],
+   [
+    "右[みぎ]を見[み]てください。",
+    "Please look to the right.",
+    "Olhe para a direita, por favor.",
+    "右"
+   ],
+   [
+    "銀行[ぎんこう]は右[みぎ]にあります。",
+    "The bank is on the right.",
+    "O banco fica à direita.",
+    "右"
+   ]
+  ],
+  "外": [
+   [
+    "外[そと]は寒[さむ]いです。",
+    "It's cold outside.",
+    "Está frio lá fora.",
+    "外"
+   ],
+   [
+    "外[そと]で遊[あそ]びましょう。",
+    "Let's play outside.",
+    "Vamos brincar lá fora.",
+    "外"
+   ],
+   [
+    "犬[いぬ]が外[そと]にいます。",
+    "The dog is outside.",
+    "O cachorro está lá fora.",
+    "外"
+   ]
+  ],
+  "家": [
+   [
+    "家[いえ]に帰[かえ]ります。",
+    "I'm going home.",
+    "Vou para casa.",
+    "家"
+   ],
+   [
+    "私[わたし]の家[いえ]は駅[えき]の近[ちか]くです。",
+    "My house is near the station.",
+    "Minha casa fica perto da estação.",
+    "家"
+   ],
+   [
+    "家[いえ]で本[ほん]を読[よ]みます。",
+    "I read books at home.",
+    "Leio livros em casa.",
+    "家"
+   ]
+  ],
+  "左": [
+   [
+    "左[ひだり]に曲[ま]がってください。",
+    "Please turn left.",
+    "Vire à esquerda, por favor.",
+    "左"
+   ],
+   [
+    "左[ひだり]にトイレがあります。",
+    "The restroom is on the left.",
+    "O banheiro fica à esquerda.",
+    "左"
+   ],
+   [
+    "左[ひだり]を見[み]てください。",
+    "Please look to the left.",
+    "Olhe para a esquerda, por favor.",
+    "左"
+   ]
+  ],
+  "曲がる": [
+   [
+    "ここで右[みぎ]に曲[ま]がってください。",
+    "Please turn right here.",
+    "Vire à direita aqui, por favor.",
+    "曲がって"
+   ],
+   [
+    "その道[みち]を左[ひだり]に曲[ま]がります。",
+    "I turn left on that road.",
+    "Viro à esquerda nessa rua.",
+    "曲がります"
+   ],
+   [
+    "車[くるま]が角[かど]を曲[ま]がりました。",
+    "The car turned the corner.",
+    "O carro virou a esquina.",
+    "曲がりました"
+   ]
+  ],
+  "本": [
+   [
+    "本[ほん]を読[よ]みます。",
+    "I read a book.",
+    "Leio um livro.",
+    "本"
+   ],
+   [
+    "これは私[わたし]の本[ほん]です。",
+    "This is my book.",
+    "Este é o meu livro.",
+    "本"
+   ],
+   [
+    "図書館[としょかん]で本[ほん]を借[か]りました。",
+    "I borrowed a book from the library.",
+    "Peguei um livro emprestado na biblioteca.",
+    "本"
+   ]
+  ],
+  "東": [
+   [
+    "日[ひ]は東[ひがし]から昇[のぼ]ります。",
+    "The sun rises in the east.",
+    "O sol nasce no leste.",
+    "東"
+   ],
+   [
+    "東[ひがし]の空[そら]が明[あか]るいです。",
+    "The eastern sky is bright.",
+    "O céu a leste está claro.",
+    "東"
+   ],
+   [
+    "駅[えき]の東[ひがし]に公園[こうえん]があります。",
+    "There's a park east of the station.",
+    "Há um parque a leste da estação.",
+    "東"
+   ]
+  ],
+  "次": [
+   [
+    "次[つぎ]の駅[えき]で降[お]ります。",
+    "I'll get off at the next station.",
+    "Vou descer na próxima estação.",
+    "次"
+   ],
+   [
+    "次[つぎ]は東京[とうきょう]です。",
+    "The next stop is Tokyo.",
+    "A próxima é Tóquio.",
+    "次"
+   ],
+   [
+    "次[つぎ]の電車[でんしゃ]は何時[なんじ]ですか？",
+    "What time is the next train?",
+    "A que horas é o próximo trem?",
+    "次"
+   ]
+  ],
+  "行く": [
+   [
+    "学校[がっこう]に行[い]きます。",
+    "I go to school.",
+    "Vou à escola.",
+    "行きます"
+   ],
+   [
+    "昨日[きのう]、海[うみ]へ行[い]きました。",
+    "I went to the beach yesterday.",
+    "Ontem fui à praia.",
+    "行きました"
+   ],
+   [
+    "一緒[いっしょ]に行[い]きませんか？",
+    "Would you like to go together?",
+    "Quer ir junto?",
+    "行きません"
+   ]
+  ],
+  "西": [
+   [
+    "日[ひ]は西[にし]に沈[しず]みます。",
+    "The sun sets in the west.",
+    "O sol se põe no oeste.",
+    "西"
+   ],
+   [
+    "西[にし]の空[そら]が赤[あか]いです。",
+    "The western sky is red.",
+    "O céu a oeste está vermelho.",
+    "西"
+   ],
+   [
+    "西[にし]へ行[い]きます。",
+    "I'm going west.",
+    "Vou para o oeste.",
+    "西"
+   ]
+  ],
+  "角": [
+   [
+    "あの角[かど]を左[ひだり]に曲[ま]がってください。",
+    "Please turn left at that corner.",
+    "Vire à esquerda naquela esquina, por favor.",
+    "角"
+   ],
+   [
+    "角[かど]に店[みせ]があります。",
+    "There's a shop on the corner.",
+    "Há uma loja na esquina.",
+    "角"
+   ],
+   [
+    "次[つぎ]の角[かど]で止[と]まってください。",
+    "Please stop at the next corner.",
+    "Pare na próxima esquina, por favor.",
+    "角"
+   ]
+  ],
+  "道": [
+   [
+    "この道[みち]はせまいです。",
+    "This road is narrow.",
+    "Esta rua é estreita.",
+    "道"
+   ],
+   [
+    "道[みち]を教[おし]えてください。",
+    "Could you tell me the way?",
+    "Pode me ensinar o caminho?",
+    "道"
+   ],
+   [
+    "道[みち]をまっすぐ行[い]きます。",
+    "I go straight along the road.",
+    "Sigo reto pela rua.",
+    "道"
+   ]
+  ],
+  "郵便局": [
+   [
+    "郵便局[ゆうびんきょく]はどこですか？",
+    "Where is the post office?",
+    "Onde fica o correio?",
+    "郵便局"
+   ],
+   [
+    "郵便局[ゆうびんきょく]で切手[きって]を買[か]います。",
+    "I buy stamps at the post office.",
+    "Compro selos no correio.",
+    "郵便局"
+   ],
+   [
+    "郵便局[ゆうびんきょく]は駅[えき]の前[まえ]です。",
+    "The post office is in front of the station.",
+    "O correio fica em frente à estação.",
+    "郵便局"
+   ]
+  ],
+  "駅": [
+   [
+    "駅[えき]はどこですか？",
+    "Where is the station?",
+    "Onde fica a estação?",
+    "駅"
+   ],
+   [
+    "駅[えき]で友[とも]だちに会[あ]いました。",
+    "I met a friend at the station.",
+    "Encontrei um amigo na estação.",
+    "駅"
+   ],
+   [
+    "駅[えき]まで歩[ある]きます。",
+    "I walk to the station.",
+    "Vou a pé até a estação.",
+    "駅"
+   ]
+  ],
+  "おじいさん": [
+   [
+    "おじいさんは山[やま]へ行[い]きました。",
+    "The old man went to the mountain.",
+    "O velhinho foi para a montanha.",
+    "おじいさん"
+   ],
+   [
+    "私[わたし]のおじいさんは元気[げんき]です。",
+    "My grandfather is doing well.",
+    "Meu avô está bem.",
+    "おじいさん"
+   ],
+   [
+    "おじいさんと散歩[さんぽ]します。",
+    "I take a walk with Grandpa.",
+    "Passeio com o vovô.",
+    "おじいさん"
+   ]
+  ],
+  "おばあさん": [
+   [
+    "おばあさんは川[かわ]へ洗濯[せんたく]に行[い]きました。",
+    "The old woman went to the river to do laundry.",
+    "A velhinha foi ao rio lavar roupa.",
+    "おばあさん"
+   ],
+   [
+    "おばあさんの料理[りょうり]はおいしいです。",
+    "Grandma's cooking is delicious.",
+    "A comida da vovó é deliciosa.",
+    "おばあさん"
+   ],
+   [
+    "おばあさんに手紙[てがみ]を書[か]きます。",
+    "I write a letter to Grandma.",
+    "Escrevo uma carta para a vovó.",
+    "おばあさん"
+   ]
+  ],
+  "人": [
+   [
+    "あの人[ひと]はだれですか？",
+    "Who is that person?",
+    "Quem é aquela pessoa?",
+    "人"
+   ],
+   [
+    "駅[えき]に人[ひと]がたくさんいます。",
+    "There are many people at the station.",
+    "Há muitas pessoas na estação.",
+    "人"
+   ],
+   [
+    "やさしい人[ひと]です。",
+    "He's a kind person.",
+    "É uma pessoa gentil.",
+    "人"
+   ]
+  ],
+  "子ども": [
+   [
+    "子[こ]どもが公園[こうえん]で遊[あそ]んでいます。",
+    "Children are playing in the park.",
+    "As crianças estão brincando no parque.",
+    "子ども"
+   ],
+   [
+    "子[こ]どもが二人[ふたり]います。",
+    "I have two children.",
+    "Tenho dois filhos.",
+    "子ども"
+   ],
+   [
+    "子[こ]どもの本[ほん]を買[か]いました。",
+    "I bought a children's book.",
+    "Comprei um livro infantil.",
+    "子ども"
+   ]
+  ],
+  "水": [
+   [
+    "水[みず]を飲[の]みます。",
+    "I drink water.",
+    "Bebo água.",
+    "水"
+   ],
+   [
+    "水[みず]を一杯[いっぱい]ください。",
+    "A glass of water, please.",
+    "Um copo de água, por favor.",
+    "水"
+   ],
+   [
+    "この水[みず]は冷[つめ]たいです。",
+    "This water is cold.",
+    "Esta água está gelada.",
+    "水"
+   ]
+  ],
+  "見る": [
+   [
+    "テレビを見[み]ます。",
+    "I watch TV.",
+    "Assisto TV.",
+    "見ます"
+   ],
+   [
+    "昨日[きのう]、映画[えいが]を見[み]ました。",
+    "I saw a movie yesterday.",
+    "Ontem vi um filme.",
+    "見ました"
+   ],
+   [
+    "写真[しゃしん]を見[み]てもいいですか？",
+    "May I look at the photos?",
+    "Posso ver as fotos?",
+    "見て"
+   ]
+  ],
+  "鬼": [
+   [
+    "鬼[おに]は強[つよ]いです。",
+    "Ogres are strong.",
+    "Os ogros são fortes.",
+    "鬼"
+   ],
+   [
+    "桃太郎[ももたろう]は鬼[おに]を退治[たいじ]しました。",
+    "Momotaro defeated the ogres.",
+    "Momotaro derrotou os ogros.",
+    "鬼"
+   ],
+   [
+    "鬼[おに]は外[そと]、福[ふく]は内[うち]。",
+    "Ogres out, good luck in!",
+    "Fora, ogros; dentro, boa sorte!",
+    "鬼"
+   ]
+  ],
+  "ありがとうございます": [
+   [
+    "本当[ほんとう]にありがとうございます。",
+    "Thank you very much.",
+    "Muito obrigado mesmo.",
+    "ありがとうございます"
+   ],
+   [
+    "手伝[てつだ]ってくれて、ありがとうございます。",
+    "Thank you for helping me.",
+    "Obrigado por me ajudar.",
+    "ありがとうございます"
+   ],
+   [
+    "プレゼント、ありがとうございます。",
+    "Thank you for the gift.",
+    "Obrigado pelo presente.",
+    "ありがとうございます"
+   ]
+  ],
+  "いいえ": [
+   [
+    "いいえ、違[ちが]います。",
+    "No, that's not right.",
+    "Não, não é isso.",
+    "いいえ"
+   ],
+   [
+    "いいえ、学生[がくせい]ではありません。",
+    "No, I'm not a student.",
+    "Não, não sou estudante.",
+    "いいえ"
+   ],
+   [
+    "いいえ、大丈夫[だいじょうぶ]です。",
+    "No, I'm fine.",
+    "Não, tudo bem.",
+    "いいえ"
+   ]
+  ],
+  "おはようございます": [
+   [
+    "先生[せんせい]、おはようございます。",
+    "Good morning, teacher.",
+    "Bom dia, professor.",
+    "おはようございます"
+   ],
+   [
+    "みなさん、おはようございます。",
+    "Good morning, everyone.",
+    "Bom dia a todos.",
+    "おはようございます"
+   ],
+   [
+    "おはようございます。今日[きょう]も暑[あつ]いですね。",
+    "Good morning. Another hot day, isn't it?",
+    "Bom dia. Hoje está quente de novo, né?",
+    "おはようございます"
+   ]
+  ],
+  "おやすみなさい": [
+   [
+    "お母[かあ]さん、おやすみなさい。",
+    "Good night, Mom.",
+    "Boa noite, mãe.",
+    "おやすみなさい"
+   ],
+   [
+    "もう寝[ね]ます。おやすみなさい。",
+    "I'm going to bed now. Good night.",
+    "Já vou dormir. Boa noite.",
+    "おやすみなさい"
+   ],
+   [
+    "おやすみなさい、また明日[あした]。",
+    "Good night, see you tomorrow.",
+    "Boa noite, até amanhã.",
+    "おやすみなさい"
+   ]
+  ],
+  "お願いする": [
+   [
+    "コーヒーをお願[ねが]いします。",
+    "A coffee, please.",
+    "Um café, por favor.",
+    "お願いします"
+   ],
+   [
+    "駅[えき]までお願[ねが]いします。",
+    "To the station, please.",
+    "Até a estação, por favor.",
+    "お願いします"
+   ],
+   [
+    "これ、お願[ねが]いします。",
+    "This one, please.",
+    "Este aqui, por favor.",
+    "お願いします"
+   ]
+  ],
+  "くる": [
+   [
+    "友[とも]だちが家[いえ]に来[き]ました。",
+    "A friend came to my house.",
+    "Um amigo veio à minha casa.",
+    "来ました"
+   ],
+   [
+    "バスが来[き]ません。",
+    "The bus isn't coming.",
+    "O ônibus não vem.",
+    "来ません"
+   ],
+   [
+    "また来[き]てください。",
+    "Please come again.",
+    "Volte sempre, por favor.",
+    "来て"
+   ]
+  ],
+  "こんにちは": [
+   [
+    "こんにちは、田中[たなか]さん。",
+    "Hello, Mr. Tanaka.",
+    "Olá, senhor Tanaka.",
+    "こんにちは"
+   ],
+   [
+    "みなさん、こんにちは。",
+    "Hello, everyone.",
+    "Olá a todos.",
+    "こんにちは"
+   ],
+   [
+    "こんにちは、いい天気[てんき]ですね。",
+    "Hello, nice weather, isn't it?",
+    "Olá, que tempo bom, né?",
+    "こんにちは"
+   ]
+  ],
+  "こんばんは": [
+   [
+    "こんばんは、お元気[げんき]ですか？",
+    "Good evening, how are you?",
+    "Boa noite, como vai?",
+    "こんばんは"
+   ],
+   [
+    "みなさん、こんばんは。",
+    "Good evening, everyone.",
+    "Boa noite a todos.",
+    "こんばんは"
+   ],
+   [
+    "こんばんは、寒[さむ]いですね。",
+    "Good evening, it's cold, isn't it?",
+    "Boa noite, está frio, né?",
+    "こんばんは"
+   ]
+  ],
+  "ごめんなさい": [
+   [
+    "待[ま]たせて、ごめんなさい。",
+    "Sorry to keep you waiting.",
+    "Desculpe a demora.",
+    "ごめんなさい"
+   ],
+   [
+    "ごめんなさい、忘[わす]れました。",
+    "Sorry, I forgot.",
+    "Desculpe, esqueci.",
+    "ごめんなさい"
+   ],
+   [
+    "本当[ほんとう]にごめんなさい。",
+    "I'm really sorry.",
+    "Desculpe mesmo.",
+    "ごめんなさい"
+   ]
+  ],
+  "さようなら": [
+   [
+    "先生[せんせい]、さようなら。",
+    "Goodbye, teacher.",
+    "Tchau, professor.",
+    "さようなら"
+   ],
+   [
+    "みなさん、さようなら。",
+    "Goodbye, everyone.",
+    "Adeus a todos.",
+    "さようなら"
+   ],
+   [
+    "さようなら、お元気[げんき]で。",
+    "Goodbye, take care.",
+    "Adeus, se cuide.",
+    "さようなら"
+   ]
+  ],
+  "すみません": [
+   [
+    "すみません、ちょっといいですか？",
+    "Excuse me, do you have a moment?",
+    "Com licença, tem um minutinho?",
+    "すみません"
+   ],
+   [
+    "遅[おく]れて、すみません。",
+    "Sorry I'm late.",
+    "Desculpe o atraso.",
+    "すみません"
+   ],
+   [
+    "すみません、水[みず]をください。",
+    "Excuse me, some water, please.",
+    "Com licença, água, por favor.",
+    "すみません"
+   ]
+  ],
+  "です": [
+   [
+    "今日[きょう]はいい天気[てんき]です。",
+    "It's nice weather today.",
+    "Hoje o tempo está bom.",
+    "です"
+   ],
+   [
+    "これは本[ほん]です。",
+    "This is a book.",
+    "Isto é um livro.",
+    "です"
+   ],
+   [
+    "今日[きょう]は月曜日[げつようび]ですか？",
+    "Is today Monday?",
+    "Hoje é segunda-feira?",
+    "です"
+   ]
+  ],
+  "はい": [
+   [
+    "はい、そうです。",
+    "Yes, that's right.",
+    "Sim, é isso.",
+    "はい"
+   ],
+   [
+    "はい、わかりました。",
+    "Yes, I understand.",
+    "Sim, entendi.",
+    "はい"
+   ],
+   [
+    "はい、どうぞ。",
+    "Here you go.",
+    "Aqui está.",
+    "はい"
+   ]
+  ],
+  "はじめまして": [
+   [
+    "はじめまして、ケンです。",
+    "Nice to meet you, I'm Ken.",
+    "Muito prazer, sou o Ken.",
+    "はじめまして"
+   ],
+   [
+    "はじめまして、田中[たなか]です。",
+    "Nice to meet you, I'm Tanaka.",
+    "Muito prazer, sou o Tanaka.",
+    "はじめまして"
+   ],
+   [
+    "はじめまして、マリアです。",
+    "Nice to meet you, I'm Maria.",
+    "Muito prazer, sou a Maria.",
+    "はじめまして"
+   ]
+  ],
+  "もう一度": [
+   [
+    "もう一度[いちど]言[い]ってください。",
+    "Please say it one more time.",
+    "Por favor, diga mais uma vez.",
+    "もう一度"
+   ],
+   [
+    "もう一度[いちど]お願[ねが]いします。",
+    "One more time, please.",
+    "Mais uma vez, por favor.",
+    "もう一度"
+   ],
+   [
+    "もう一度[いちど]見[み]たいです。",
+    "I want to see it once more.",
+    "Quero ver mais uma vez.",
+    "もう一度"
+   ]
+  ],
+  "ゆっくり": [
+   [
+    "ゆっくり話[はな]してください。",
+    "Please speak slowly.",
+    "Por favor, fale devagar.",
+    "ゆっくり"
+   ],
+   [
+    "ゆっくり歩[ある]きましょう。",
+    "Let's walk slowly.",
+    "Vamos andar devagar.",
+    "ゆっくり"
+   ],
+   [
+    "ゆっくり食[た]べてください。",
+    "Please eat slowly.",
+    "Coma devagar, por favor.",
+    "ゆっくり"
+   ]
+  ],
+  "よろしく": [
+   [
+    "どうぞよろしく。",
+    "Pleased to meet you.",
+    "Prazer em conhecer.",
+    "よろしく"
+   ],
+   [
+    "よろしく伝[つた]えてください。",
+    "Please give them my regards.",
+    "Mande lembranças, por favor.",
+    "よろしく"
+   ],
+   [
+    "よろしくね。",
+    "I'm counting on you, okay?",
+    "Conto com você, tá?",
+    "よろしく"
+   ]
+  ],
+  "よろしくお願いします": [
+   [
+    "ケンです。よろしくお願[ねが]いします。",
+    "I'm Ken. Nice to meet you.",
+    "Sou o Ken. Prazer em conhecer.",
+    "よろしくお願いします"
+   ],
+   [
+    "今年[ことし]もよろしくお願[ねが]いします。",
+    "I look forward to another year with you.",
+    "Conto com você este ano também.",
+    "よろしくお願いします"
+   ],
+   [
+    "明日[あした]からよろしくお願[ねが]いします。",
+    "I look forward to working with you from tomorrow.",
+    "A partir de amanhã, conto com você.",
+    "よろしくお願いします"
+   ]
+  ],
+  "ケン": [
+   [
+    "私[わたし]はケンです。",
+    "I'm Ken.",
+    "Eu sou o Ken.",
+    "ケン"
+   ],
+   [
+    "ケンさんは学生[がくせい]です。",
+    "Ken is a student.",
+    "O Ken é estudante.",
+    "ケン"
+   ],
+   [
+    "ケンさんはブラジルに行[い]きました。",
+    "Ken went to Brazil.",
+    "O Ken foi para o Brasil.",
+    "ケン"
+   ]
+  ],
+  "ブラジル": [
+   [
+    "ブラジルから来[き]ました。",
+    "I came from Brazil.",
+    "Vim do Brasil.",
+    "ブラジル"
+   ],
+   [
+    "ブラジルは大[おお]きい国[くに]です。",
+    "Brazil is a big country.",
+    "O Brasil é um país grande.",
+    "ブラジル"
+   ],
+   [
+    "ブラジルのコーヒーはおいしいです。",
+    "Brazilian coffee is delicious.",
+    "O café brasileiro é delicioso.",
+    "ブラジル"
+   ]
+  ],
+  "何": [
+   [
+    "これは何[なん]ですか？",
+    "What is this?",
+    "O que é isto?",
+    "何"
+   ],
+   [
+    "何[なに]を食[た]べますか？",
+    "What will you eat?",
+    "O que você vai comer?",
+    "何"
+   ],
+   [
+    "趣味[しゅみ]は何[なん]ですか？",
+    "What is your hobby?",
+    "Qual é o seu hobby?",
+    "何"
+   ]
+  ],
+  "勉強する": [
+   [
+    "日本語[にほんご]を勉強[べんきょう]しています。",
+    "I'm studying Japanese.",
+    "Estou estudando japonês.",
+    "勉強して"
+   ],
+   [
+    "毎日[まいにち]勉強[べんきょう]します。",
+    "I study every day.",
+    "Estudo todos os dias.",
+    "勉強します"
+   ],
+   [
+    "図書館[としょかん]で勉強[べんきょう]しました。",
+    "I studied at the library.",
+    "Estudei na biblioteca.",
+    "勉強しました"
+   ]
+  ],
+  "名前": [
+   [
+    "お名前[なまえ]は何[なん]ですか？",
+    "What's your name?",
+    "Qual é o seu nome?",
+    "名前"
+   ],
+   [
+    "私[わたし]の名前[なまえ]はケンです。",
+    "My name is Ken.",
+    "Meu nome é Ken.",
+    "名前"
+   ],
+   [
+    "ここに名前[なまえ]を書[か]いてください。",
+    "Please write your name here.",
+    "Escreva seu nome aqui, por favor.",
+    "名前"
+   ]
+  ],
+  "大丈夫": [
+   [
+    "大丈夫[だいじょうぶ]ですか？",
+    "Are you okay?",
+    "Você está bem?",
+    "大丈夫"
+   ],
+   [
+    "はい、大丈夫[だいじょうぶ]です。",
+    "Yes, I'm fine.",
+    "Sim, estou bem.",
+    "大丈夫"
+   ],
+   [
+    "袋[ふくろ]は大丈夫[だいじょうぶ]です。",
+    "I don't need a bag, thanks.",
+    "Não preciso de sacola, obrigado.",
+    "大丈夫"
+   ]
+  ],
+  "日本語": [
+   [
+    "日本語[にほんご]を話[はな]しますか？",
+    "Do you speak Japanese?",
+    "Você fala japonês?",
+    "日本語"
+   ],
+   [
+    "日本語[にほんご]は難[むずか]しいです。",
+    "Japanese is difficult.",
+    "O japonês é difícil.",
+    "日本語"
+   ],
+   [
+    "日本語[にほんご]が少[すこ]しわかります。",
+    "I understand a little Japanese.",
+    "Entendo um pouco de japonês.",
+    "日本語"
+   ]
+  ],
+  "私": [
+   [
+    "私[わたし]は学生[がくせい]です。",
+    "I'm a student.",
+    "Sou estudante.",
+    "私"
+   ],
+   [
+    "私[わたし]もコーヒーが好[す]きです。",
+    "I like coffee too.",
+    "Eu também gosto de café.",
+    "私"
+   ],
+   [
+    "これは私[わたし]のかばんです。",
+    "This is my bag.",
+    "Esta é a minha bolsa.",
+    "私"
+   ]
+  ],
+  "話す": [
+   [
+    "友[とも]だちと話[はな]しました。",
+    "I talked with a friend.",
+    "Conversei com um amigo.",
+    "話しました"
+   ],
+   [
+    "先生[せんせい]に話[はな]してください。",
+    "Please tell the teacher.",
+    "Por favor, conte ao professor.",
+    "話して"
+   ],
+   [
+    "電話[でんわ]で話[はな]します。",
+    "I talk on the phone.",
+    "Falo ao telefone.",
+    "話します"
+   ]
+  ],
+  "いくら": [
+   [
+    "これはいくらですか？",
+    "How much is this?",
+    "Quanto custa isto?",
+    "いくら"
+   ],
+   [
+    "全部[ぜんぶ]でいくらですか？",
+    "How much is it altogether?",
+    "Quanto é tudo?",
+    "いくら"
+   ],
+   [
+    "このりんごはいくらですか？",
+    "How much is this apple?",
+    "Quanto custa esta maçã?",
+    "いくら"
+   ]
+  ],
+  "りんご": [
+   [
+    "りんごが好[す]きです。",
+    "I like apples.",
+    "Gosto de maçã.",
+    "りんご"
+   ],
+   [
+    "りんごを食[た]べました。",
+    "I ate an apple.",
+    "Comi uma maçã.",
+    "りんご"
+   ],
+   [
+    "このりんごは甘[あま]いです。",
+    "This apple is sweet.",
+    "Esta maçã é doce.",
+    "りんご"
+   ]
+  ],
+  "ゼロ": [
+   [
+    "答[こた]えはゼロです。",
+    "The answer is zero.",
+    "A resposta é zero.",
+    "ゼロ"
+   ],
+   [
+    "電話番号[でんわばんごう]はゼロから始[はじ]まります。",
+    "The phone number starts with zero.",
+    "O número de telefone começa com zero.",
+    "ゼロ"
+   ],
+   [
+    "ゼロから始[はじ]めます。",
+    "I'll start from zero.",
+    "Vou começar do zero.",
+    "ゼロ"
+   ]
+  ],
+  "ペン": [
+   [
+    "ペンがありますか？",
+    "Do you have a pen?",
+    "Você tem uma caneta?",
+    "ペン"
+   ],
+   [
+    "これは私[わたし]のペンです。",
+    "This is my pen.",
+    "Esta é a minha caneta.",
+    "ペン"
+   ],
+   [
+    "赤[あか]いペンで書[か]きます。",
+    "I write with a red pen.",
+    "Escrevo com uma caneta vermelha.",
+    "ペン"
+   ]
+  ],
+  "一": [
+   [
+    "一[いち]、二[に]、三[さん]。",
+    "One, two, three.",
+    "Um, dois, três.",
+    "一"
+   ],
+   [
+    "一[いち]から十[じゅう]まで数[かぞ]えます。",
+    "I count from one to ten.",
+    "Conto de um a dez.",
+    "一"
+   ],
+   [
+    "一月[いちがつ]は寒[さむ]いです。",
+    "January is cold.",
+    "Janeiro é frio.",
+    "一"
+   ]
+  ],
+  "一つ": [
+   [
+    "りんごを一[ひと]つください。",
+    "One apple, please.",
+    "Uma maçã, por favor.",
+    "一つ"
+   ],
+   [
+    "質問[しつもん]が一[ひと]つあります。",
+    "I have one question.",
+    "Tenho uma pergunta.",
+    "一つ"
+   ],
+   [
+    "一[ひと]つだけ食[た]べました。",
+    "I ate only one.",
+    "Comi só um.",
+    "一つ"
+   ]
+  ],
+  "一万": [
+   [
+    "一万[いちまん]円[えん]です。",
+    "It's ten thousand yen.",
+    "São dez mil ienes.",
+    "一万"
+   ],
+   [
+    "一万[いちまん]人[にん]が来[き]ました。",
+    "Ten thousand people came.",
+    "Vieram dez mil pessoas.",
+    "一万"
+   ],
+   [
+    "一万[いちまん]歩[ぽ]歩[ある]きました。",
+    "I walked ten thousand steps.",
+    "Andei dez mil passos.",
+    "一万"
+   ]
+  ],
+  "一人": [
+   [
+    "一人[ひとり]で行[い]きます。",
+    "I'll go alone.",
+    "Vou sozinho.",
+    "一人"
+   ],
+   [
+    "一人[ひとり]です。",
+    "Just one person.",
+    "Só uma pessoa.",
+    "一人"
+   ],
+   [
+    "子[こ]どもが一人[ひとり]います。",
+    "I have one child.",
+    "Tenho um filho.",
+    "一人"
+   ]
+  ],
+  "一本": [
+   [
+    "ペンを一本[いっぽん]ください。",
+    "One pen, please.",
+    "Uma caneta, por favor.",
+    "一本"
+   ],
+   [
+    "水[みず]を一本[いっぽん]買[か]いました。",
+    "I bought one bottle of water.",
+    "Comprei uma garrafa de água.",
+    "一本"
+   ],
+   [
+    "木[き]が一本[いっぽん]あります。",
+    "There's one tree.",
+    "Há uma árvore.",
+    "一本"
+   ]
+  ],
+  "一枚": [
+   [
+    "紙[かみ]を一枚[いちまい]ください。",
+    "One sheet of paper, please.",
+    "Uma folha de papel, por favor.",
+    "一枚"
+   ],
+   [
+    "切手[きって]を一枚[いちまい]買[か]いました。",
+    "I bought one stamp.",
+    "Comprei um selo.",
+    "一枚"
+   ],
+   [
+    "写真[しゃしん]を一枚[いちまい]撮[と]ります。",
+    "I'll take one photo.",
+    "Vou tirar uma foto.",
+    "一枚"
+   ]
+  ],
+  "七": [
+   [
+    "七[なな]、八[はち]、九[きゅう]。",
+    "Seven, eight, nine.",
+    "Sete, oito, nove.",
+    "七"
+   ],
+   [
+    "七月[しちがつ]に海[うみ]へ行[い]きます。",
+    "I go to the beach in July.",
+    "Vou à praia em julho.",
+    "七"
+   ],
+   [
+    "七人[ななにん]います。",
+    "There are seven people.",
+    "Há sete pessoas.",
+    "七"
+   ]
+  ],
+  "七つ": [
+   [
+    "りんごが七[なな]つあります。",
+    "There are seven apples.",
+    "Há sete maçãs.",
+    "七つ"
+   ],
+   [
+    "虹[にじ]には七[なな]つの色[いろ]があります。",
+    "A rainbow has seven colors.",
+    "O arco-íris tem sete cores.",
+    "七つ"
+   ],
+   [
+    "七[なな]つください。",
+    "Seven, please.",
+    "Sete, por favor.",
+    "七つ"
+   ]
+  ],
+  "三": [
+   [
+    "三[さん]、二[に]、一[いち]。",
+    "Three, two, one.",
+    "Três, dois, um.",
+    "三"
+   ],
+   [
+    "三月[さんがつ]に桜[さくら]が咲[さ]きます。",
+    "Cherry blossoms bloom in March.",
+    "As cerejeiras florescem em março.",
+    "三"
+   ],
+   [
+    "三年[さんねん]日本[にほん]に住[す]んでいます。",
+    "I've lived in Japan for three years.",
+    "Moro no Japão há três anos.",
+    "三"
+   ]
+  ],
+  "三つ": [
+   [
+    "三[みっ]つください。",
+    "Three, please.",
+    "Três, por favor.",
+    "三つ"
+   ],
+   [
+    "部屋[へや]が三[みっ]つあります。",
+    "There are three rooms.",
+    "Há três quartos.",
+    "三つ"
+   ],
+   [
+    "ケーキを三[みっ]つ買[か]いました。",
+    "I bought three cakes.",
+    "Comprei três bolos.",
+    "三つ"
+   ]
+  ],
+  "三人": [
+   [
+    "家族[かぞく]は三人[さんにん]です。",
+    "There are three people in my family.",
+    "Minha família tem três pessoas.",
+    "三人"
+   ],
+   [
+    "三人[さんにん]で行[い]きました。",
+    "The three of us went.",
+    "Fomos em três.",
+    "三人"
+   ],
+   [
+    "子[こ]どもが三人[さんにん]います。",
+    "I have three children.",
+    "Tenho três filhos.",
+    "三人"
+   ]
+  ],
+  "三千": [
+   [
+    "三千[さんぜん]円[えん]です。",
+    "It's three thousand yen.",
+    "São três mil ienes.",
+    "三千"
+   ],
+   [
+    "この本[ほん]は三千[さんぜん]円[えん]でした。",
+    "This book was three thousand yen.",
+    "Este livro custou três mil ienes.",
+    "三千"
+   ],
+   [
+    "三千[さんぜん]人[にん]が来[き]ました。",
+    "Three thousand people came.",
+    "Vieram três mil pessoas.",
+    "三千"
+   ]
+  ],
+  "三本": [
+   [
+    "ペンが三本[さんぼん]あります。",
+    "There are three pens.",
+    "Há três canetas.",
+    "三本"
+   ],
+   [
+    "かさを三本[さんぼん]買[か]いました。",
+    "I bought three umbrellas.",
+    "Comprei três guarda-chuvas.",
+    "三本"
+   ],
+   [
+    "木[き]が三本[さんぼん]あります。",
+    "There are three trees.",
+    "Há três árvores.",
+    "三本"
+   ]
+  ],
+  "三枚": [
+   [
+    "切手[きって]を三枚[さんまい]ください。",
+    "Three stamps, please.",
+    "Três selos, por favor.",
+    "三枚"
+   ],
+   [
+    "紙[かみ]が三枚[さんまい]あります。",
+    "There are three sheets of paper.",
+    "Há três folhas de papel.",
+    "三枚"
+   ],
+   [
+    "シャツを三枚[さんまい]買[か]いました。",
+    "I bought three shirts.",
+    "Comprei três camisas.",
+    "三枚"
+   ]
+  ],
+  "三百": [
+   [
+    "三百[さんびゃく]円[えん]です。",
+    "It's three hundred yen.",
+    "São trezentos ienes.",
+    "三百"
+   ],
+   [
+    "このパンは三百[さんびゃく]円[えん]です。",
+    "This bread is three hundred yen.",
+    "Este pão custa trezentos ienes.",
+    "三百"
+   ],
+   [
+    "三百[さんびゃく]人[にん]います。",
+    "There are three hundred people.",
+    "Há trezentas pessoas.",
+    "三百"
+   ]
+  ],
+  "九": [
+   [
+    "八[はち]、九[きゅう]、十[じゅう]。",
+    "Eight, nine, ten.",
+    "Oito, nove, dez.",
+    "九"
+   ],
+   [
+    "九時[くじ]に寝[ね]ます。",
+    "I go to bed at nine.",
+    "Durmo às nove.",
+    "九"
+   ],
+   [
+    "九月[くがつ]に日本[にほん]へ行[い]きます。",
+    "I'll go to Japan in September.",
+    "Vou ao Japão em setembro.",
+    "九"
+   ]
+  ],
+  "九つ": [
+   [
+    "りんごが九[ここの]つあります。",
+    "There are nine apples.",
+    "Há nove maçãs.",
+    "九つ"
+   ],
+   [
+    "部屋[へや]が九[ここの]つあります。",
+    "There are nine rooms.",
+    "Há nove quartos.",
+    "九つ"
+   ],
+   [
+    "星[ほし]を九[ここの]つ数[かぞ]えました。",
+    "I counted nine stars.",
+    "Contei nove estrelas.",
+    "九つ"
+   ]
+  ],
+  "二": [
+   [
+    "二月[にがつ]は短[みじか]いです。",
+    "February is short.",
+    "Fevereiro é curto.",
+    "二"
+   ],
+   [
+    "二[に]たす三[さん]は五[ご]です。",
+    "Two plus three is five.",
+    "Dois mais três é cinco.",
+    "二"
+   ],
+   [
+    "二年生[にねんせい]です。",
+    "I'm a second-year student.",
+    "Estou no segundo ano.",
+    "二"
+   ]
+  ],
+  "二つ": [
+   [
+    "りんごを二[ふた]つ買[か]いました。",
+    "I bought two apples.",
+    "Comprei duas maçãs.",
+    "二つ"
+   ],
+   [
+    "二[ふた]つください。",
+    "Two, please.",
+    "Dois, por favor.",
+    "二つ"
+   ],
+   [
+    "質問[しつもん]が二[ふた]つあります。",
+    "I have two questions.",
+    "Tenho duas perguntas.",
+    "二つ"
+   ]
+  ],
+  "二人": [
+   [
+    "二人[ふたり]で映画[えいが]を見[み]ました。",
+    "The two of us watched a movie.",
+    "Nós dois vimos um filme.",
+    "二人"
+   ],
+   [
+    "二人[ふたり]は友[とも]だちです。",
+    "The two of them are friends.",
+    "Os dois são amigos.",
+    "二人"
+   ],
+   [
+    "二人[ふたり]にお茶[ちゃ]を出[だ]しました。",
+    "I served tea to the two of them.",
+    "Servi chá para os dois.",
+    "二人"
+   ]
+  ],
+  "二十": [
+   [
+    "二十[にじゅう]人[にん]います。",
+    "There are twenty people.",
+    "Há vinte pessoas.",
+    "二十"
+   ],
+   [
+    "二十[にじゅう]ページ読[よ]みました。",
+    "I read twenty pages.",
+    "Li vinte páginas.",
+    "二十"
+   ],
+   [
+    "二十[にじゅう]円[えん]です。",
+    "It's twenty yen.",
+    "São vinte ienes.",
+    "二十"
+   ]
+  ],
+  "二十三": [
+   [
+    "二十三[にじゅうさん]番[ばん]です。",
+    "It's number twenty-three.",
+    "É o número vinte e três.",
+    "二十三"
+   ],
+   [
+    "二十三[にじゅうさん]歳[さい]です。",
+    "I'm twenty-three years old.",
+    "Tenho vinte e três anos.",
+    "二十三"
+   ],
+   [
+    "今日[きょう]は二十三日[にじゅうさんにち]です。",
+    "Today is the twenty-third.",
+    "Hoje é dia vinte e três.",
+    "二十三"
+   ]
+  ],
+  "二本": [
+   [
+    "ペンを二本[にほん]買[か]いました。",
+    "I bought two pens.",
+    "Comprei duas canetas.",
+    "二本"
+   ],
+   [
+    "バナナが二本[にほん]あります。",
+    "There are two bananas.",
+    "Há duas bananas.",
+    "二本"
+   ],
+   [
+    "二本[にほん]の木[き]があります。",
+    "There are two trees.",
+    "Há duas árvores.",
+    "二本"
+   ]
+  ],
+  "五": [
+   [
+    "五月[ごがつ]に花[はな]が咲[さ]きます。",
+    "Flowers bloom in May.",
+    "As flores desabrocham em maio.",
+    "五"
+   ],
+   [
+    "五人[ごにん]います。",
+    "There are five people.",
+    "Há cinco pessoas.",
+    "五"
+   ],
+   [
+    "四[よん]、五[ご]、六[ろく]。",
+    "Four, five, six.",
+    "Quatro, cinco, seis.",
+    "五"
+   ]
+  ],
+  "五つ": [
+   [
+    "りんごが五[いつ]つあります。",
+    "There are five apples.",
+    "Há cinco maçãs.",
+    "五つ"
+   ],
+   [
+    "五[いつ]つ買[か]いました。",
+    "I bought five.",
+    "Comprei cinco.",
+    "五つ"
+   ],
+   [
+    "箱[はこ]が五[いつ]つあります。",
+    "There are five boxes.",
+    "Há cinco caixas.",
+    "五つ"
+   ]
+  ],
+  "五枚": [
+   [
+    "切手[きって]を五枚[ごまい]ください。",
+    "Five stamps, please.",
+    "Cinco selos, por favor.",
+    "五枚"
+   ],
+   [
+    "紙[かみ]を五枚[ごまい]使[つか]いました。",
+    "I used five sheets of paper.",
+    "Usei cinco folhas de papel.",
+    "五枚"
+   ],
+   [
+    "写真[しゃしん]を五枚[ごまい]撮[と]りました。",
+    "I took five photos.",
+    "Tirei cinco fotos.",
+    "五枚"
+   ]
+  ],
+  "五百": [
+   [
+    "五百[ごひゃく]円[えん]です。",
+    "It's five hundred yen.",
+    "São quinhentos ienes.",
+    "五百"
+   ],
+   [
+    "このお茶[ちゃ]は五百[ごひゃく]円[えん]です。",
+    "This tea is five hundred yen.",
+    "Este chá custa quinhentos ienes.",
+    "五百"
+   ],
+   [
+    "五百[ごひゃく]人[にん]が来[き]ました。",
+    "Five hundred people came.",
+    "Vieram quinhentas pessoas.",
+    "五百"
+   ]
+  ],
+  "何人": [
+   [
+    "何人[なんにん]いますか？",
+    "How many people are there?",
+    "Quantas pessoas há?",
+    "何人"
+   ],
+   [
+    "家族[かぞく]は何人[なんにん]ですか？",
+    "How many people are in your family?",
+    "Quantas pessoas há na sua família?",
+    "何人"
+   ],
+   [
+    "何人[なんにん]で行[い]きますか？",
+    "How many of you are going?",
+    "Quantas pessoas vão?",
+    "何人"
+   ]
+  ],
+  "八": [
+   [
+    "八時[はちじ]に起[お]きます。",
+    "I get up at eight.",
+    "Acordo às oito.",
+    "八"
+   ],
+   [
+    "八月[はちがつ]は暑[あつ]いです。",
+    "August is hot.",
+    "Agosto é quente.",
+    "八"
+   ],
+   [
+    "八[はち]たす二[に]は十[じゅう]です。",
+    "Eight plus two is ten.",
+    "Oito mais dois é dez.",
+    "八"
+   ]
+  ],
+  "八つ": [
+   [
+    "りんごが八[やっ]つあります。",
+    "There are eight apples.",
+    "Há oito maçãs.",
+    "八つ"
+   ],
+   [
+    "八[やっ]つください。",
+    "Eight, please.",
+    "Oito, por favor.",
+    "八つ"
+   ],
+   [
+    "ケーキを八[やっ]つに切[き]りました。",
+    "I cut the cake into eight pieces.",
+    "Cortei o bolo em oito pedaços.",
+    "八つ"
+   ]
+  ],
+  "八百": [
+   [
+    "八百[はっぴゃく]円[えん]です。",
+    "It's eight hundred yen.",
+    "São oitocentos ienes.",
+    "八百"
+   ],
+   [
+    "このかさは八百[はっぴゃく]円[えん]です。",
+    "This umbrella is eight hundred yen.",
+    "Este guarda-chuva custa oitocentos ienes.",
+    "八百"
+   ],
+   [
+    "八百[はっぴゃく]メートル歩[ある]きました。",
+    "I walked eight hundred meters.",
+    "Andei oitocentos metros.",
+    "八百"
+   ]
+  ],
+  "六": [
+   [
+    "六時[ろくじ]に帰[かえ]ります。",
+    "I go home at six.",
+    "Volto para casa às seis.",
+    "六"
+   ],
+   [
+    "六月[ろくがつ]は雨[あめ]が多[おお]いです。",
+    "It rains a lot in June.",
+    "Chove muito em junho.",
+    "六"
+   ],
+   [
+    "六[ろく]たす四[よん]は十[じゅう]です。",
+    "Six plus four is ten.",
+    "Seis mais quatro é dez.",
+    "六"
+   ]
+  ],
+  "六つ": [
+   [
+    "卵[たまご]が六[むっ]つあります。",
+    "There are six eggs.",
+    "Há seis ovos.",
+    "六つ"
+   ],
+   [
+    "六[むっ]つください。",
+    "Six, please.",
+    "Seis, por favor.",
+    "六つ"
+   ],
+   [
+    "りんごを六[むっ]つ買[か]いました。",
+    "I bought six apples.",
+    "Comprei seis maçãs.",
+    "六つ"
+   ]
+  ],
+  "六本": [
+   [
+    "ペンが六本[ろっぽん]あります。",
+    "There are six pens.",
+    "Há seis canetas.",
+    "六本"
+   ],
+   [
+    "花[はな]を六本[ろっぽん]買[か]いました。",
+    "I bought six flowers.",
+    "Comprei seis flores.",
+    "六本"
+   ],
+   [
+    "六本[ろっぽん]の木[き]があります。",
+    "There are six trees.",
+    "Há seis árvores.",
+    "六本"
+   ]
+  ],
+  "六百": [
+   [
+    "六百[ろっぴゃく]円[えん]です。",
+    "It's six hundred yen.",
+    "São seiscentos ienes.",
+    "六百"
+   ],
+   [
+    "コーヒーは六百[ろっぴゃく]円[えん]です。",
+    "The coffee is six hundred yen.",
+    "O café custa seiscentos ienes.",
+    "六百"
+   ],
+   [
+    "六百[ろっぴゃく]人[にん]います。",
+    "There are six hundred people.",
+    "Há seiscentas pessoas.",
+    "六百"
+   ]
+  ],
+  "円": [
+   [
+    "このペンは二百[にひゃく]円[えん]です。",
+    "This pen is two hundred yen.",
+    "Esta caneta custa duzentos ienes.",
+    "円"
+   ],
+   [
+    "これは千[せん]円[えん]です。",
+    "This is a thousand yen.",
+    "Isto custa mil ienes.",
+    "円"
+   ],
+   [
+    "日本[にほん]のお金[かね]は円[えん]です。",
+    "Japan's money is the yen.",
+    "O dinheiro do Japão é o iene.",
+    "円"
+   ]
+  ],
+  "切手": [
+   [
+    "切手[きって]を貼[は]ります。",
+    "I put a stamp on it.",
+    "Colo um selo.",
+    "切手"
+   ],
+   [
+    "切手[きって]を集[あつ]めています。",
+    "I collect stamps.",
+    "Coleciono selos.",
+    "切手"
+   ],
+   [
+    "この切手[きって]はきれいです。",
+    "This stamp is pretty.",
+    "Este selo é bonito.",
+    "切手"
+   ]
+  ],
+  "十": [
+   [
+    "十[じゅう]まで数[かぞ]えます。",
+    "I count to ten.",
+    "Conto até dez.",
+    "十"
+   ],
+   [
+    "十月[じゅうがつ]は涼[すず]しいです。",
+    "October is cool.",
+    "Outubro é fresco.",
+    "十"
+   ],
+   [
+    "十人[じゅうにん]います。",
+    "There are ten people.",
+    "Há dez pessoas.",
+    "十"
+   ]
+  ],
+  "十一": [
+   [
+    "十一月[じゅういちがつ]に雪[ゆき]が降[ふ]りました。",
+    "It snowed in November.",
+    "Nevou em novembro.",
+    "十一"
+   ],
+   [
+    "十一時[じゅういちじ]に寝[ね]ます。",
+    "I go to bed at eleven.",
+    "Durmo às onze.",
+    "十一"
+   ],
+   [
+    "十一人[じゅういちにん]います。",
+    "There are eleven people.",
+    "Há onze pessoas.",
+    "十一"
+   ]
+  ],
+  "十本": [
+   [
+    "ペンが十本[じゅっぽん]あります。",
+    "There are ten pens.",
+    "Há dez canetas.",
+    "十本"
+   ],
+   [
+    "花[はな]を十本[じゅっぽん]ください。",
+    "Ten flowers, please.",
+    "Dez flores, por favor.",
+    "十本"
+   ],
+   [
+    "木[き]が十本[じゅっぽん]あります。",
+    "There are ten trees.",
+    "Há dez árvores.",
+    "十本"
+   ]
+  ],
+  "千": [
+   [
+    "千[せん]円[えん]です。",
+    "It's a thousand yen.",
+    "São mil ienes.",
+    "千"
+   ],
+   [
+    "千[せん]人[にん]が来[き]ました。",
+    "A thousand people came.",
+    "Vieram mil pessoas.",
+    "千"
+   ],
+   [
+    "千羽鶴[せんばづる]を折[お]りました。",
+    "I folded a thousand paper cranes.",
+    "Dobrei mil grous de papel.",
+    "千"
+   ]
+  ],
+  "四": [
+   [
+    "四月[しがつ]に学校[がっこう]が始[はじ]まります。",
+    "School starts in April.",
+    "A escola começa em abril.",
+    "四"
+   ],
+   [
+    "四[よん]たす四[よん]は八[はち]です。",
+    "Four plus four is eight.",
+    "Quatro mais quatro é oito.",
+    "四"
+   ],
+   [
+    "四階[よんかい]に住[す]んでいます。",
+    "I live on the fourth floor.",
+    "Moro no quarto andar.",
+    "四"
+   ]
+  ],
+  "四つ": [
+   [
+    "りんごが四[よっ]つあります。",
+    "There are four apples.",
+    "Há quatro maçãs.",
+    "四つ"
+   ],
+   [
+    "四[よっ]つください。",
+    "Four, please.",
+    "Quatro, por favor.",
+    "四つ"
+   ],
+   [
+    "季節[きせつ]は四[よっ]つあります。",
+    "There are four seasons.",
+    "Há quatro estações.",
+    "四つ"
+   ]
+  ],
+  "四人": [
+   [
+    "四人[よにん]家族[かぞく]です。",
+    "We're a family of four.",
+    "Somos uma família de quatro.",
+    "四人"
+   ],
+   [
+    "四人[よにん]で食[た]べました。",
+    "The four of us ate together.",
+    "Nós quatro comemos juntos.",
+    "四人"
+   ],
+   [
+    "四人[よにん]の子[こ]どもがいます。",
+    "I have four children.",
+    "Tenho quatro filhos.",
+    "四人"
+   ]
+  ],
+  "百": [
+   [
+    "百[ひゃく]円[えん]です。",
+    "It's a hundred yen.",
+    "São cem ienes.",
+    "百"
+   ],
+   [
+    "テストで百点[ひゃくてん]を取[と]りました。",
+    "I got a hundred on the test.",
+    "Tirei cem na prova.",
+    "百"
+   ],
+   [
+    "百人[ひゃくにん]います。",
+    "There are a hundred people.",
+    "Há cem pessoas.",
+    "百"
+   ]
+  ],
+  "あ": [
+   [
+    "あめが降[ふ]っています。",
+    "It's raining.",
+    "Está chovendo.",
+    "あ"
+   ],
+   [
+    "あさごはんを食[た]べます。",
+    "I eat breakfast.",
+    "Tomo café da manhã.",
+    "あ"
+   ],
+   [
+    "あしたは休[やす]みです。",
+    "Tomorrow is a day off.",
+    "Amanhã é folga.",
+    "あ"
+   ]
+  ],
+  "い": [
+   [
+    "いぬがいます。",
+    "There's a dog.",
+    "Há um cachorro.",
+    "い"
+   ],
+   [
+    "いえに帰[かえ]ります。",
+    "I'm going home.",
+    "Vou para casa.",
+    "い"
+   ],
+   [
+    "いすに座[すわ]ります。",
+    "I sit on the chair.",
+    "Sento na cadeira.",
+    "い"
+   ]
+  ],
+  "う": [
+   [
+    "うみへ行[い]きます。",
+    "I'm going to the sea.",
+    "Vou ao mar.",
+    "う"
+   ],
+   [
+    "うさぎがいます。",
+    "There's a rabbit.",
+    "Há um coelho.",
+    "う"
+   ],
+   [
+    "うたを歌[うた]います。",
+    "I sing a song.",
+    "Canto uma música.",
+    "う"
+   ]
+  ],
+  "え": [
+   [
+    "えきはどこですか？",
+    "Where is the station?",
+    "Onde fica a estação?",
+    "え"
+   ],
+   [
+    "えんぴつで書[か]きます。",
+    "I write with a pencil.",
+    "Escrevo com lápis.",
+    "え"
+   ],
+   [
+    "えいがを見[み]ます。",
+    "I watch a movie.",
+    "Assisto a um filme.",
+    "え"
+   ]
+  ],
+  "お": [
+   [
+    "おにが来[き]ました。",
+    "An ogre came.",
+    "Um ogro veio.",
+    "お"
+   ],
+   [
+    "おちゃを飲[の]みます。",
+    "I drink tea.",
+    "Bebo chá.",
+    "お"
+   ],
+   [
+    "おかねがありません。",
+    "I have no money.",
+    "Não tenho dinheiro.",
+    "お"
+   ]
+  ],
+  "か": [
+   [
+    "かさをさします。",
+    "I open my umbrella.",
+    "Abro o guarda-chuva.",
+    "か"
+   ],
+   [
+    "かばんを買[か]いました。",
+    "I bought a bag.",
+    "Comprei uma bolsa.",
+    "か"
+   ],
+   [
+    "かぜがつよいです。",
+    "The wind is strong.",
+    "O vento está forte.",
+    "か"
+   ]
+  ],
+  "き": [
+   [
+    "きつねがいます。",
+    "There's a fox.",
+    "Há uma raposa.",
+    "き"
+   ],
+   [
+    "きってを買[か]います。",
+    "I buy stamps.",
+    "Compro selos.",
+    "き"
+   ],
+   [
+    "きのうは雨[あめ]でした。",
+    "It rained yesterday.",
+    "Ontem choveu.",
+    "き"
+   ]
+  ],
+  "きれい": [
+   [
+    "この花[はな]はきれいです。",
+    "This flower is pretty.",
+    "Esta flor é bonita.",
+    "きれい"
+   ],
+   [
+    "きれいな空[そら]ですね。",
+    "What a beautiful sky.",
+    "Que céu lindo.",
+    "きれい"
+   ],
+   [
+    "富士山[ふじさん]はきれいです。",
+    "Mount Fuji is beautiful.",
+    "O monte Fuji é lindo.",
+    "きれい"
+   ]
+  ],
+  "く": [
+   [
+    "くちを開[あ]けてください。",
+    "Please open your mouth.",
+    "Abra a boca, por favor.",
+    "く"
+   ],
+   [
+    "くつをはきます。",
+    "I put on my shoes.",
+    "Calço os sapatos.",
+    "く"
+   ],
+   [
+    "くるまで行[い]きます。",
+    "I go by car.",
+    "Vou de carro.",
+    "く"
+   ]
+  ]
+ },
+ "senses": {
+  "いる": [
+   {
+    "match": [
+     "(ongoing)",
+     "em andamento"
+    ],
+    "examples": [
+     [
+      "雨[あめ]が降[ふ]っています。",
+      "It's raining.",
+      "Está chovendo.",
+      "います"
+     ],
+     [
+      "本[ほん]を読[よ]んでいます。",
+      "I'm reading a book.",
+      "Estou lendo um livro.",
+      "います"
+     ],
+     [
+      "ねこが寝[ね]ています。",
+      "The cat is sleeping.",
+      "O gato está dormindo.",
+      "います"
+     ]
+    ]
+   }
+  ],
+  "ある": [
+   {
+    "match": [
+     "a certain",
+     "um certo",
+     "uma certa"
+    ],
+    "examples": [
+     [
+      "ある日[ひ]、雨[あめ]が降[ふ]りました。",
+      "One day, it rained.",
+      "Um certo dia, choveu.",
+      "ある"
+     ],
+     [
+      "ある人[ひと]が来[き]ました。",
+      "A certain person came.",
+      "Uma certa pessoa veio.",
+      "ある"
+     ],
+     [
+      "ある所[ところ]におじいさんがいました。",
+      "In a certain place, there lived an old man.",
+      "Em um certo lugar, vivia um velhinho.",
+      "ある"
+     ]
+    ]
+   }
+  ],
+  "かさ": [
+   {
+    "match": [
+     "hat",
+     "chapéu"
+    ],
+    "examples": [
+     [
+      "おじいさんはかさを売[う]ります。",
+      "The old man sells straw hats.",
+      "O velhinho vende chapéus de palha.",
+      "かさ"
+     ],
+     [
+      "かさをかぶります。",
+      "I put on a straw hat.",
+      "Coloco um chapéu de palha.",
+      "かさ"
+     ],
+     [
+      "雪[ゆき]の日[ひ]にかさを作[つく]りました。",
+      "He made straw hats on a snowy day.",
+      "Ele fez chapéus de palha num dia de neve.",
+      "かさ"
+     ]
+    ]
+   }
+  ],
+  "青い": [
+   {
+    "match": [
+     "pale",
+     "pálid"
+    ],
+    "examples": [
+     [
+      "顔[かお]が青[あお]いですよ。",
+      "You look pale.",
+      "Você está pálido.",
+      "青い"
+     ],
+     [
+      "顔[かお]が青[あお]くなりました。",
+      "His face turned pale.",
+      "O rosto dele ficou pálido.",
+      "青く"
+     ]
+    ]
+   }
+  ],
+  "くださる": [
+   {
+    "match": [
+     "gave",
+     "gentilmente"
+    ],
+    "examples": [
+     [
+      "先生[せんせい]が本[ほん]をくださいました。",
+      "The teacher kindly gave me a book.",
+      "O professor gentilmente me deu um livro.",
+      "くださいました"
+     ],
+     [
+      "おばあさんがお菓子[かし]をくださいました。",
+      "The old woman kindly gave me sweets.",
+      "A velhinha gentilmente me deu doces.",
+      "くださいました"
+     ]
+    ]
+   }
+  ],
+  "そこ": [
+   {
+    "match": [
+     "just then",
+     "nessa hora"
+    ],
+    "examples": [
+     [
+      "そこへ犬[いぬ]が来[き]ました。",
+      "Just then, a dog came.",
+      "Bem nessa hora, veio um cachorro.",
+      "そこ"
+     ],
+     [
+      "そこへ友[とも]だちが来[き]ました。",
+      "Just then, a friend arrived.",
+      "Bem nessa hora, chegou um amigo.",
+      "そこ"
+     ]
+    ]
+   }
+  ]
+ }
+}

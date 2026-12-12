@@ -1,0 +1,3708 @@
+{
+ "words": {
+  "け": [
+   [
+    "けさは寒[さむ]いです。",
+    "It's cold this morning.",
+    "Está frio hoje de manhã.",
+    "け"
+   ],
+   [
+    "けいたいを忘[わす]れました。",
+    "I forgot my cell phone.",
+    "Esqueci meu celular.",
+    "け"
+   ],
+   [
+    "けしゴムを貸[か]してください。",
+    "Please lend me an eraser.",
+    "Me empresta uma borracha, por favor.",
+    "け"
+   ]
+  ],
+  "こ": [
+   [
+    "こどもが遊[あそ]んでいます。",
+    "The children are playing.",
+    "As crianças estão brincando.",
+    "こ"
+   ],
+   [
+    "これは何[なん]ですか？",
+    "What is this?",
+    "O que é isto?",
+    "こ"
+   ],
+   [
+    "ここで待[ま]ってください。",
+    "Please wait here.",
+    "Espere aqui, por favor.",
+    "こ"
+   ]
+  ],
+  "さ": [
+   [
+    "さるが木[き]に登[のぼ]ります。",
+    "The monkey climbs the tree.",
+    "O macaco sobe na árvore.",
+    "さ"
+   ],
+   [
+    "さかなを食[た]べます。",
+    "I eat fish.",
+    "Eu como peixe.",
+    "さ"
+   ],
+   [
+    "さくらがきれいです。",
+    "The cherry blossoms are pretty.",
+    "As flores de cerejeira são bonitas.",
+    "さ"
+   ]
+  ],
+  "し": [
+   [
+    "しおを取[と]ってください。",
+    "Please pass the salt.",
+    "Me passa o sal, por favor.",
+    "し"
+   ],
+   [
+    "しずかにしてください。",
+    "Please be quiet.",
+    "Fique em silêncio, por favor.",
+    "し"
+   ],
+   [
+    "しろい猫[ねこ]がいます。",
+    "There's a white cat.",
+    "Tem um gato branco.",
+    "し"
+   ]
+  ],
+  "す": [
+   [
+    "すしが好[す]きです。",
+    "I like sushi.",
+    "Eu gosto de sushi.",
+    "す"
+   ],
+   [
+    "すこし待[ま]ってください。",
+    "Please wait a little.",
+    "Espere um pouco, por favor.",
+    "す"
+   ],
+   [
+    "すみません。",
+    "Excuse me.",
+    "Com licença.",
+    "す"
+   ]
+  ],
+  "せ": [
+   [
+    "せかいは広[ひろ]いです。",
+    "The world is big.",
+    "O mundo é grande.",
+    "せ"
+   ],
+   [
+    "せんせいに聞[き]きます。",
+    "I'll ask the teacher.",
+    "Vou perguntar ao professor.",
+    "せ"
+   ],
+   [
+    "かれはせが高[たか]いです。",
+    "He is tall.",
+    "Ele é alto.",
+    "せ"
+   ]
+  ],
+  "そ": [
+   [
+    "そらが青[あお]いです。",
+    "The sky is blue.",
+    "O céu está azul.",
+    "そ"
+   ],
+   [
+    "そとは寒[さむ]いです。",
+    "It's cold outside.",
+    "Está frio lá fora.",
+    "そ"
+   ],
+   [
+    "それはわたしのです。",
+    "That's mine.",
+    "Isso é meu.",
+    "そ"
+   ]
+  ],
+  "た": [
+   [
+    "たまごを食[た]べます。",
+    "I eat eggs.",
+    "Eu como ovos.",
+    "た"
+   ],
+   [
+    "たかい山[やま]です。",
+    "It's a tall mountain.",
+    "É uma montanha alta.",
+    "た"
+   ],
+   [
+    "たのしいです。",
+    "It's fun.",
+    "É divertido.",
+    "た"
+   ]
+  ],
+  "ち": [
+   [
+    "ちずを見[み]ます。",
+    "I look at the map.",
+    "Eu olho o mapa.",
+    "ち"
+   ],
+   [
+    "ちいさい犬[いぬ]です。",
+    "It's a small dog.",
+    "É um cachorro pequeno.",
+    "ち"
+   ],
+   [
+    "ちかくに駅[えき]があります。",
+    "There's a station nearby.",
+    "Tem uma estação aqui perto.",
+    "ち"
+   ]
+  ],
+  "つ": [
+   [
+    "つきがきれいです。",
+    "The moon is beautiful.",
+    "A lua está linda.",
+    "つ"
+   ],
+   [
+    "つくえの上[うえ]に本[ほん]があります。",
+    "There's a book on the desk.",
+    "Tem um livro em cima da mesa.",
+    "つ"
+   ],
+   [
+    "つめたい水[みず]です。",
+    "It's cold water.",
+    "É água gelada.",
+    "つ"
+   ]
+  ],
+  "て": [
+   [
+    "てを洗[あら]います。",
+    "I wash my hands.",
+    "Eu lavo as mãos.",
+    "て"
+   ],
+   [
+    "てがみを書[か]きます。",
+    "I write a letter.",
+    "Eu escrevo uma carta.",
+    "て"
+   ],
+   [
+    "てんきがいいです。",
+    "The weather is nice.",
+    "O tempo está bom.",
+    "て"
+   ]
+  ],
+  "と": [
+   [
+    "パンとたまごを食[た]べます。",
+    "I eat bread and eggs.",
+    "Eu como pão e ovos.",
+    "と"
+   ],
+   [
+    "友[とも]だちと行[い]きます。",
+    "I'll go with a friend.",
+    "Vou com um amigo.",
+    "と"
+   ],
+   [
+    "犬[いぬ]と猫[ねこ]がいます。",
+    "There are a dog and a cat.",
+    "Tem um cachorro e um gato.",
+    "と"
+   ]
+  ],
+  "な": [
+   [
+    "なつは暑[あつ]いです。",
+    "Summer is hot.",
+    "O verão é quente.",
+    "な"
+   ],
+   [
+    "なまえを書[か]いてください。",
+    "Please write your name.",
+    "Escreva seu nome, por favor.",
+    "な"
+   ],
+   [
+    "なにを食[た]べますか？",
+    "What will you eat?",
+    "O que você vai comer?",
+    "な"
+   ]
+  ],
+  "に": [
+   [
+    "学校[がっこう]に行[い]きます。",
+    "I go to school.",
+    "Eu vou para a escola.",
+    "に"
+   ],
+   [
+    "六時[ろくじ]に起[お]きます。",
+    "I get up at six.",
+    "Eu acordo às seis.",
+    "に"
+   ],
+   [
+    "部屋[へや]に猫[ねこ]がいます。",
+    "There's a cat in the room.",
+    "Tem um gato no quarto.",
+    "に"
+   ]
+  ],
+  "ぬ": [
+   [
+    "ぬいぐるみが好[す]きです。",
+    "I like stuffed animals.",
+    "Eu gosto de bichos de pelúcia.",
+    "ぬ"
+   ],
+   [
+    "いぬが走[はし]っています。",
+    "The dog is running.",
+    "O cachorro está correndo.",
+    "ぬ"
+   ],
+   [
+    "雨[あめ]でふくがぬれました。",
+    "My clothes got wet in the rain.",
+    "Minha roupa molhou com a chuva.",
+    "ぬ"
+   ]
+  ],
+  "ね": [
+   [
+    "ねこが寝[ね]ています。",
+    "The cat is sleeping.",
+    "O gato está dormindo.",
+    "ね"
+   ],
+   [
+    "ねつがあります。",
+    "I have a fever.",
+    "Estou com febre.",
+    "ね"
+   ],
+   [
+    "いい天気[てんき]ですね。",
+    "Nice weather, isn't it?",
+    "Que tempo bom, né?",
+    "ね"
+   ]
+  ],
+  "の": [
+   [
+    "わたしの本[ほん]です。",
+    "It's my book.",
+    "É o meu livro.",
+    "の"
+   ],
+   [
+    "母[はは]のかばんです。",
+    "It's my mother's bag.",
+    "É a bolsa da minha mãe.",
+    "の"
+   ],
+   [
+    "日本[にほん]の車[くるま]です。",
+    "It's a Japanese car.",
+    "É um carro japonês.",
+    "の"
+   ]
+  ],
+  "は": [
+   [
+    "わたしは学生[がくせい]です。",
+    "I am a student.",
+    "Eu sou estudante.",
+    "は"
+   ],
+   [
+    "今日[きょう]は暑[あつ]いです。",
+    "It's hot today.",
+    "Hoje está quente.",
+    "は"
+   ],
+   [
+    "これはペンです。",
+    "This is a pen.",
+    "Isto é uma caneta.",
+    "は"
+   ]
+  ],
+  "ひ": [
+   [
+    "ひとがたくさんいます。",
+    "There are a lot of people.",
+    "Tem muita gente.",
+    "ひ"
+   ],
+   [
+    "ひるごはんを食[た]べます。",
+    "I eat lunch.",
+    "Eu almoço.",
+    "ひ"
+   ],
+   [
+    "ひこうきに乗[の]ります。",
+    "I take a plane.",
+    "Eu pego um avião.",
+    "ひ"
+   ]
+  ],
+  "ふ": [
+   [
+    "ふねに乗[の]ります。",
+    "I get on a boat.",
+    "Eu entro no barco.",
+    "ふ"
+   ],
+   [
+    "ふゆは寒[さむ]いです。",
+    "Winter is cold.",
+    "O inverno é frio.",
+    "ふ"
+   ],
+   [
+    "ふくを買[か]いました。",
+    "I bought clothes.",
+    "Eu comprei roupas.",
+    "ふ"
+   ]
+  ],
+  "へ": [
+   [
+    "東京[とうきょう]へ行[い]きます。",
+    "I'm going to Tokyo.",
+    "Eu vou para Tóquio.",
+    "へ"
+   ],
+   [
+    "家[いえ]へ帰[かえ]ります。",
+    "I'm going back home.",
+    "Eu volto para casa.",
+    "へ"
+   ],
+   [
+    "右[みぎ]へ曲[ま]がってください。",
+    "Please turn right.",
+    "Vire à direita, por favor.",
+    "へ"
+   ]
+  ],
+  "ほ": [
+   [
+    "ほしがきれいです。",
+    "The stars are beautiful.",
+    "As estrelas estão lindas.",
+    "ほ"
+   ],
+   [
+    "ほんを読[よ]みます。",
+    "I read a book.",
+    "Eu leio um livro.",
+    "ほ"
+   ],
+   [
+    "水[みず]がほしいです。",
+    "I want water.",
+    "Eu quero água.",
+    "ほ"
+   ]
+  ],
+  "ま": [
+   [
+    "まどを開[あ]けます。",
+    "I open the window.",
+    "Eu abro a janela.",
+    "ま"
+   ],
+   [
+    "また来[き]てください。",
+    "Please come again.",
+    "Volte sempre.",
+    "ま"
+   ],
+   [
+    "まいにち歩[ある]きます。",
+    "I walk every day.",
+    "Eu caminho todo dia.",
+    "ま"
+   ]
+  ],
+  "み": [
+   [
+    "みみが痛[いた]いです。",
+    "My ear hurts.",
+    "Meu ouvido está doendo.",
+    "み"
+   ],
+   [
+    "みずを飲[の]みます。",
+    "I drink water.",
+    "Eu bebo água.",
+    "み"
+   ],
+   [
+    "みせが開[あ]いています。",
+    "The store is open.",
+    "A loja está aberta.",
+    "み"
+   ]
+  ],
+  "む": [
+   [
+    "むしがいます。",
+    "There's a bug.",
+    "Tem um inseto.",
+    "む"
+   ],
+   [
+    "むずかしいです。",
+    "It's difficult.",
+    "É difícil.",
+    "む"
+   ],
+   [
+    "むらに住[す]んでいます。",
+    "I live in a village.",
+    "Eu moro num vilarejo.",
+    "む"
+   ]
+  ],
+  "め": [
+   [
+    "めが大[おお]きいです。",
+    "She has big eyes.",
+    "Ela tem olhos grandes.",
+    "め"
+   ],
+   [
+    "めがねをかけます。",
+    "I put on my glasses.",
+    "Eu coloco os óculos.",
+    "め"
+   ],
+   [
+    "めをとじてください。",
+    "Please close your eyes.",
+    "Feche os olhos, por favor.",
+    "め"
+   ]
+  ],
+  "も": [
+   [
+    "わたしも行[い]きます。",
+    "I'll go too.",
+    "Eu também vou.",
+    "も"
+   ],
+   [
+    "猫[ねこ]も好[す]きです。",
+    "I like cats too.",
+    "Eu também gosto de gatos.",
+    "も"
+   ],
+   [
+    "これもください。",
+    "This one too, please.",
+    "Este também, por favor.",
+    "も"
+   ]
+  ],
+  "や": [
+   [
+    "やまに登[のぼ]ります。",
+    "I climb the mountain.",
+    "Eu subo a montanha.",
+    "や"
+   ],
+   [
+    "やさいを食[た]べます。",
+    "I eat vegetables.",
+    "Eu como verduras.",
+    "や"
+   ],
+   [
+    "やすみの日[ひ]です。",
+    "It's a day off.",
+    "É dia de folga.",
+    "や"
+   ]
+  ],
+  "ゆ": [
+   [
+    "ゆきが降[ふ]っています。",
+    "It's snowing.",
+    "Está nevando.",
+    "ゆ"
+   ],
+   [
+    "ゆっくり話[はな]してください。",
+    "Please speak slowly.",
+    "Fale devagar, por favor.",
+    "ゆ"
+   ],
+   [
+    "ゆめを見[み]ました。",
+    "I had a dream.",
+    "Eu tive um sonho.",
+    "ゆ"
+   ]
+  ],
+  "よ": [
+   [
+    "よるは静[しず]かです。",
+    "The night is quiet.",
+    "A noite é tranquila.",
+    "よ"
+   ],
+   [
+    "よく寝[ね]ました。",
+    "I slept well.",
+    "Eu dormi bem.",
+    "よ"
+   ],
+   [
+    "よろしくお願[ねが]いします。",
+    "Nice to meet you.",
+    "Muito prazer.",
+    "よ"
+   ]
+  ],
+  "ら": [
+   [
+    "さくらが咲[さ]きました。",
+    "The cherry blossoms bloomed.",
+    "As cerejeiras floresceram.",
+    "ら"
+   ],
+   [
+    "らいねん日本[にほん]へ行[い]きます。",
+    "I'm going to Japan next year.",
+    "Ano que vem eu vou ao Japão.",
+    "ら"
+   ],
+   [
+    "らくな仕事[しごと]です。",
+    "It's an easy job.",
+    "É um trabalho tranquilo.",
+    "ら"
+   ]
+  ],
+  "り": [
+   [
+    "りんごを食[た]べます。",
+    "I eat an apple.",
+    "Eu como uma maçã.",
+    "り"
+   ],
+   [
+    "りすがいます。",
+    "There's a squirrel.",
+    "Tem um esquilo.",
+    "り"
+   ],
+   [
+    "とりが鳴[な]いています。",
+    "A bird is singing.",
+    "Um pássaro está cantando.",
+    "り"
+   ]
+  ],
+  "る": [
+   [
+    "さるがいます。",
+    "There's a monkey.",
+    "Tem um macaco.",
+    "る"
+   ],
+   [
+    "くるまが来[き]ます。",
+    "A car is coming.",
+    "Vem vindo um carro.",
+    "る"
+   ],
+   [
+    "父[ちち]はるすです。",
+    "My father is out.",
+    "Meu pai não está em casa.",
+    "る"
+   ]
+  ],
+  "れ": [
+   [
+    "これをください。",
+    "I'll take this, please.",
+    "Quero este, por favor.",
+    "れ"
+   ],
+   [
+    "れいぞうこに入[い]れます。",
+    "I put it in the fridge.",
+    "Eu coloco na geladeira.",
+    "れ"
+   ],
+   [
+    "れきしを勉強[べんきょう]します。",
+    "I study history.",
+    "Eu estudo história.",
+    "れ"
+   ]
+  ],
+  "ろ": [
+   [
+    "このいろが好[す]きです。",
+    "I like this color.",
+    "Eu gosto desta cor.",
+    "ろ"
+   ],
+   [
+    "ろうそくをつけます。",
+    "I light a candle.",
+    "Eu acendo uma vela.",
+    "ろ"
+   ],
+   [
+    "しろいねこです。",
+    "It's a white cat.",
+    "É um gato branco.",
+    "ろ"
+   ]
+  ],
+  "わ": [
+   [
+    "わにがいます。",
+    "There's a crocodile.",
+    "Tem um crocodilo.",
+    "わ"
+   ],
+   [
+    "わたしは学生[がくせい]です。",
+    "I am a student.",
+    "Eu sou estudante.",
+    "わ"
+   ],
+   [
+    "わかりました。",
+    "I understand.",
+    "Entendi.",
+    "わ"
+   ]
+  ],
+  "を": [
+   [
+    "水[みず]を飲[の]みます。",
+    "I drink water.",
+    "Eu bebo água.",
+    "を"
+   ],
+   [
+    "本[ほん]を読[よ]みます。",
+    "I read a book.",
+    "Eu leio um livro.",
+    "を"
+   ],
+   [
+    "テレビを見[み]ます。",
+    "I watch TV.",
+    "Eu assisto TV.",
+    "を"
+   ]
+  ],
+  "ん": [
+   [
+    "ほんを読[よ]みます。",
+    "I read a book.",
+    "Eu leio um livro.",
+    "ん"
+   ],
+   [
+    "みかんを食[た]べます。",
+    "I eat a mandarin orange.",
+    "Eu como uma tangerina.",
+    "ん"
+   ],
+   [
+    "てんきがいいです。",
+    "The weather is nice.",
+    "O tempo está bom.",
+    "ん"
+   ]
+  ],
+  "元気": [
+   [
+    "お元気[げんき]ですか？",
+    "How are you?",
+    "Como vai você?",
+    "元気"
+   ],
+   [
+    "はい、元気[げんき]です。",
+    "Yes, I'm fine.",
+    "Sim, estou bem.",
+    "元気"
+   ],
+   [
+    "子[こ]どもたちは元気[げんき]です。",
+    "The kids are doing well.",
+    "As crianças estão bem.",
+    "元気"
+   ]
+  ],
+  "桜": [
+   [
+    "桜[さくら]が咲[さ]きました。",
+    "The cherry blossoms bloomed.",
+    "As cerejeiras floresceram.",
+    "桜"
+   ],
+   [
+    "桜[さくら]はきれいです。",
+    "Cherry blossoms are beautiful.",
+    "As flores de cerejeira são lindas.",
+    "桜"
+   ],
+   [
+    "春[はる]に桜[さくら]を見[み]ます。",
+    "In spring we look at the cherry blossoms.",
+    "Na primavera, a gente vê as flores de cerejeira.",
+    "桜"
+   ]
+  ],
+  "猫": [
+   [
+    "猫[ねこ]が好[す]きです。",
+    "I like cats.",
+    "Eu gosto de gatos.",
+    "猫"
+   ],
+   [
+    "猫[ねこ]が寝[ね]ています。",
+    "The cat is sleeping.",
+    "O gato está dormindo.",
+    "猫"
+   ],
+   [
+    "黒[くろ]い猫[ねこ]がいます。",
+    "There's a black cat.",
+    "Tem um gato preto.",
+    "猫"
+   ]
+  ],
+  "猿": [
+   [
+    "猿[さる]が木[き]に登[のぼ]りました。",
+    "The monkey climbed the tree.",
+    "O macaco subiu na árvore.",
+    "猿"
+   ],
+   [
+    "山[やま]に猿[さる]がいます。",
+    "There are monkeys on the mountain.",
+    "Tem macacos na montanha.",
+    "猿"
+   ],
+   [
+    "猿[さる]はバナナが好[す]きです。",
+    "Monkeys like bananas.",
+    "Macacos gostam de banana.",
+    "猿"
+   ]
+  ],
+  "人口": [
+   [
+    "東京[とうきょう]は人口[じんこう]が多[おお]いです。",
+    "Tokyo has a large population.",
+    "Tóquio tem uma população grande.",
+    "人口"
+   ],
+   [
+    "この町[まち]は人口[じんこう]が少[すく]ないです。",
+    "This town has a small population.",
+    "Esta cidade tem uma população pequena.",
+    "人口"
+   ],
+   [
+    "日本[にほん]の人口[じんこう]は減[へ]っています。",
+    "Japan's population is shrinking.",
+    "A população do Japão está diminuindo.",
+    "人口"
+   ]
+  ],
+  "休む": [
+   [
+    "少[すこ]し休[やす]みましょう。",
+    "Let's rest a little.",
+    "Vamos descansar um pouco.",
+    "休みましょう"
+   ],
+   [
+    "今日[きょう]は会社[かいしゃ]を休[やす]みます。",
+    "I'm taking today off work.",
+    "Hoje vou tirar folga do trabalho.",
+    "休みます"
+   ],
+   [
+    "休[やす]まずに働[はたら]きました。",
+    "She worked without resting.",
+    "Ela trabalhou sem descansar.",
+    "休まずに"
+   ]
+  ],
+  "口": [
+   [
+    "口[くち]を開[あ]けてください。",
+    "Please open your mouth.",
+    "Abra a boca, por favor.",
+    "口"
+   ],
+   [
+    "口[くち]が大[おお]きいです。",
+    "It has a big mouth.",
+    "Ele tem a boca grande.",
+    "口"
+   ],
+   [
+    "手[て]で口[くち]をかくします。",
+    "I cover my mouth with my hand.",
+    "Eu cubro a boca com a mão.",
+    "口"
+   ]
+  ],
+  "富士山": [
+   [
+    "富士山[ふじさん]が見[み]えます。",
+    "I can see Mount Fuji.",
+    "Dá para ver o monte Fuji.",
+    "富士山"
+   ],
+   [
+    "富士山[ふじさん]は高[たか]いです。",
+    "Mount Fuji is tall.",
+    "O monte Fuji é alto.",
+    "富士山"
+   ],
+   [
+    "富士山[ふじさん]に登[のぼ]りたいです。",
+    "I want to climb Mount Fuji.",
+    "Eu quero subir o monte Fuji.",
+    "富士山"
+   ]
+  ],
+  "日": [
+   [
+    "日[ひ]が昇[のぼ]ります。",
+    "The sun rises.",
+    "O sol nasce.",
+    "日"
+   ],
+   [
+    "日[ひ]が沈[しず]みました。",
+    "The sun has set.",
+    "O sol se pôs.",
+    "日"
+   ],
+   [
+    "その日[ひ]は雨[あめ]でした。",
+    "It rained that day.",
+    "Naquele dia, choveu.",
+    "日"
+   ]
+  ],
+  "日本人": [
+   [
+    "わたしは日本人[にほんじん]です。",
+    "I'm Japanese.",
+    "Eu sou japonês.",
+    "日本人"
+   ],
+   [
+    "日本人[にほんじん]の友[とも]だちがいます。",
+    "I have a Japanese friend.",
+    "Eu tenho um amigo japonês.",
+    "日本人"
+   ],
+   [
+    "あの人[ひと]は日本人[にほんじん]ですか？",
+    "Is that person Japanese?",
+    "Aquela pessoa é japonesa?",
+    "日本人"
+   ]
+  ],
+  "明るい": [
+   [
+    "この部屋[へや]は明[あか]るいです。",
+    "This room is bright.",
+    "Este quarto é claro.",
+    "明るい"
+   ],
+   [
+    "今夜[こんや]は月[つき]が明[あか]るいです。",
+    "The moon is bright tonight.",
+    "Hoje à noite a lua está brilhante.",
+    "明るい"
+   ],
+   [
+    "外[そと]はまだ明[あか]るかったです。",
+    "It was still light outside.",
+    "Lá fora ainda estava claro.",
+    "明るかった"
+   ]
+  ],
+  "月": [
+   [
+    "月[つき]がきれいです。",
+    "The moon is beautiful.",
+    "A lua está linda.",
+    "月"
+   ],
+   [
+    "月[つき]を見[み]ました。",
+    "I looked at the moon.",
+    "Eu olhei para a lua.",
+    "月"
+   ],
+   [
+    "空[そら]に月[つき]が出[で]ています。",
+    "The moon is out in the sky.",
+    "A lua está no céu.",
+    "月"
+   ]
+  ],
+  "木曜日": [
+   [
+    "木曜日[もくようび]に会[あ]いましょう。",
+    "Let's meet on Thursday.",
+    "Vamos nos encontrar na quinta-feira.",
+    "木曜日"
+   ],
+   [
+    "今日[きょう]は木曜日[もくようび]です。",
+    "Today is Thursday.",
+    "Hoje é quinta-feira.",
+    "木曜日"
+   ],
+   [
+    "木曜日[もくようび]は休[やす]みです。",
+    "Thursday is my day off.",
+    "Quinta-feira é minha folga.",
+    "木曜日"
+   ]
+  ],
+  "林": [
+   [
+    "林[はやし]の中[なか]を歩[ある]きます。",
+    "I walk through the woods.",
+    "Eu caminho pelo bosque.",
+    "林"
+   ],
+   [
+    "家[いえ]の後[うし]ろに林[はやし]があります。",
+    "There's a grove behind the house.",
+    "Tem um bosque atrás da casa.",
+    "林"
+   ],
+   [
+    "林[はやし]で鳥[とり]が鳴[な]いています。",
+    "Birds are singing in the woods.",
+    "Os pássaros estão cantando no bosque.",
+    "林"
+   ]
+  ],
+  "森": [
+   [
+    "森[もり]に鳥[とり]がいます。",
+    "There are birds in the forest.",
+    "Tem pássaros na floresta.",
+    "森"
+   ],
+   [
+    "森[もり]の中[なか]は静[しず]かです。",
+    "It's quiet in the forest.",
+    "Dentro da floresta é silencioso.",
+    "森"
+   ],
+   [
+    "大[おお]きな森[もり]があります。",
+    "There's a big forest.",
+    "Tem uma floresta grande.",
+    "森"
+   ]
+  ],
+  "毎日": [
+   [
+    "毎日[まいにち]学校[がっこう]へ行[い]きます。",
+    "I go to school every day.",
+    "Eu vou à escola todo dia.",
+    "毎日"
+   ],
+   [
+    "毎日[まいにち]コーヒーを飲[の]みます。",
+    "I drink coffee every day.",
+    "Eu tomo café todo dia.",
+    "毎日"
+   ],
+   [
+    "毎日[まいにち]楽[たの]しいです。",
+    "Every day is fun.",
+    "Todo dia é divertido.",
+    "毎日"
+   ]
+  ],
+  "目": [
+   [
+    "目[め]が痛[いた]いです。",
+    "My eyes hurt.",
+    "Meus olhos estão doendo.",
+    "目"
+   ],
+   [
+    "目[め]を閉[と]じてください。",
+    "Please close your eyes.",
+    "Feche os olhos, por favor.",
+    "目"
+   ],
+   [
+    "猫[ねこ]の目[め]は大[おお]きいです。",
+    "Cats have big eyes.",
+    "Os gatos têm olhos grandes.",
+    "目"
+   ]
+  ],
+  "ア": [
+   [
+    "アイスを食[た]べます。",
+    "I eat ice cream.",
+    "Eu tomo sorvete.",
+    "ア"
+   ],
+   [
+    "アメリカへ行[い]きます。",
+    "I'm going to America.",
+    "Eu vou para os Estados Unidos.",
+    "ア"
+   ],
+   [
+    "アニメが好[す]きです。",
+    "I like anime.",
+    "Eu gosto de anime.",
+    "ア"
+   ]
+  ],
+  "イ": [
+   [
+    "インクがありません。",
+    "I'm out of ink.",
+    "Acabou a tinta.",
+    "イ"
+   ],
+   [
+    "イタリアのパンです。",
+    "It's Italian bread.",
+    "É pão italiano.",
+    "イ"
+   ],
+   [
+    "イヤホンを買[か]いました。",
+    "I bought earphones.",
+    "Comprei fones de ouvido.",
+    "イ"
+   ]
+  ],
+  "ウ": [
+   [
+    "ウールのセーターです。",
+    "It's a wool sweater.",
+    "É um suéter de lã.",
+    "ウ"
+   ],
+   [
+    "ウエイターを呼[よ]びます。",
+    "I call the waiter.",
+    "Eu chamo o garçom.",
+    "ウ"
+   ],
+   [
+    "ウクレレをひきます。",
+    "I play the ukulele.",
+    "Eu toco ukulele.",
+    "ウ"
+   ]
+  ],
+  "エ": [
+   [
+    "エアコンをつけます。",
+    "I turn on the air conditioner.",
+    "Eu ligo o ar-condicionado.",
+    "エ"
+   ],
+   [
+    "エレベーターに乗[の]ります。",
+    "I take the elevator.",
+    "Eu pego o elevador.",
+    "エ"
+   ],
+   [
+    "エンジンがかかりました。",
+    "The engine started.",
+    "O motor pegou.",
+    "エ"
+   ]
+  ],
+  "オ": [
+   [
+    "オレンジを食[た]べます。",
+    "I eat an orange.",
+    "Eu como uma laranja.",
+    "オ"
+   ],
+   [
+    "オーブンでパンを焼[や]きます。",
+    "I bake bread in the oven.",
+    "Eu asso pão no forno.",
+    "オ"
+   ],
+   [
+    "オフィスで働[はたら]きます。",
+    "I work in an office.",
+    "Eu trabalho num escritório.",
+    "オ"
+   ]
+  ],
+  "カ": [
+   [
+    "カメラを買[か]いました。",
+    "I bought a camera.",
+    "Comprei uma câmera.",
+    "カ"
+   ],
+   [
+    "カレーが好[す]きです。",
+    "I like curry.",
+    "Eu gosto de curry.",
+    "カ"
+   ],
+   [
+    "カードで払[はら]います。",
+    "I'll pay by card.",
+    "Vou pagar com cartão.",
+    "カ"
+   ]
+  ],
+  "キ": [
+   [
+    "キウイを食[た]べます。",
+    "I eat a kiwi.",
+    "Eu como um kiwi.",
+    "キ"
+   ],
+   [
+    "キッチンはきれいです。",
+    "The kitchen is clean.",
+    "A cozinha está limpa.",
+    "キ"
+   ],
+   [
+    "三[さん]キロ歩[ある]きました。",
+    "I walked three kilometers.",
+    "Andei três quilômetros.",
+    "キ"
+   ]
+  ],
+  "ク": [
+   [
+    "クラスに学生[がくせい]が十人[じゅうにん]います。",
+    "There are ten students in the class.",
+    "Tem dez alunos na turma.",
+    "ク"
+   ],
+   [
+    "クッキーを食[た]べます。",
+    "I eat cookies.",
+    "Eu como biscoitos.",
+    "ク"
+   ],
+   [
+    "クリスマスが好[す]きです。",
+    "I like Christmas.",
+    "Eu gosto do Natal.",
+    "ク"
+   ]
+  ],
+  "ケ": [
+   [
+    "ケーキが好[す]きです。",
+    "I like cake.",
+    "Eu gosto de bolo.",
+    "ケ"
+   ],
+   [
+    "ケチャップをかけます。",
+    "I put ketchup on it.",
+    "Eu coloco ketchup.",
+    "ケ"
+   ],
+   [
+    "ケースに入[い]れます。",
+    "I put it in the case.",
+    "Eu coloco no estojo.",
+    "ケ"
+   ]
+  ],
+  "ケーキ": [
+   [
+    "ケーキを買[か]いました。",
+    "I bought a cake.",
+    "Comprei um bolo.",
+    "ケーキ"
+   ],
+   [
+    "このケーキはおいしいです。",
+    "This cake is delicious.",
+    "Este bolo está gostoso.",
+    "ケーキ"
+   ],
+   [
+    "誕生日[たんじょうび]にケーキを食[た]べます。",
+    "I eat cake on my birthday.",
+    "Eu como bolo no meu aniversário.",
+    "ケーキ"
+   ]
+  ],
+  "コ": [
+   [
+    "コンビニへ行[い]きます。",
+    "I'm going to the convenience store.",
+    "Vou à loja de conveniência.",
+    "コ"
+   ],
+   [
+    "コップに水[みず]を入[い]れます。",
+    "I pour water into a cup.",
+    "Eu coloco água no copo.",
+    "コ"
+   ],
+   [
+    "コートを着[き]ます。",
+    "I put on my coat.",
+    "Eu visto o casaco.",
+    "コ"
+   ]
+  ],
+  "コーヒー": [
+   [
+    "コーヒーをください。",
+    "A coffee, please.",
+    "Um café, por favor.",
+    "コーヒー"
+   ],
+   [
+    "朝[あさ]コーヒーを飲[の]みます。",
+    "I drink coffee in the morning.",
+    "Eu tomo café de manhã.",
+    "コーヒー"
+   ],
+   [
+    "このコーヒーは熱[あつ]いです。",
+    "This coffee is hot.",
+    "Este café está quente.",
+    "コーヒー"
+   ]
+  ],
+  "サ": [
+   [
+    "サラダを食[た]べます。",
+    "I eat salad.",
+    "Eu como salada.",
+    "サ"
+   ],
+   [
+    "サッカーをします。",
+    "I play soccer.",
+    "Eu jogo futebol.",
+    "サ"
+   ],
+   [
+    "サンドイッチを作[つく]ります。",
+    "I make a sandwich.",
+    "Eu faço um sanduíche.",
+    "サ"
+   ]
+  ],
+  "シ": [
+   [
+    "タクシーに乗[の]ります。",
+    "I take a taxi.",
+    "Eu pego um táxi.",
+    "シ"
+   ],
+   [
+    "シートベルトをしてください。",
+    "Please fasten your seat belt.",
+    "Coloque o cinto de segurança, por favor.",
+    "シ"
+   ],
+   [
+    "シンプルな服[ふく]が好[す]きです。",
+    "I like simple clothes.",
+    "Eu gosto de roupas simples.",
+    "シ"
+   ]
+  ],
+  "シーソー": [
+   [
+    "公園[こうえん]にシーソーがあります。",
+    "There's a seesaw in the park.",
+    "Tem uma gangorra no parque.",
+    "シーソー"
+   ],
+   [
+    "子[こ]どもがシーソーで遊[あそ]んでいます。",
+    "A child is playing on the seesaw.",
+    "Uma criança está brincando na gangorra.",
+    "シーソー"
+   ],
+   [
+    "シーソーに乗[の]りましょう。",
+    "Let's ride the seesaw.",
+    "Vamos andar de gangorra.",
+    "シーソー"
+   ]
+  ],
+  "ス": [
+   [
+    "スープを飲[の]みます。",
+    "I have soup.",
+    "Eu tomo sopa.",
+    "ス"
+   ],
+   [
+    "スポーツが好[す]きです。",
+    "I like sports.",
+    "Eu gosto de esportes.",
+    "ス"
+   ],
+   [
+    "スーパーで買[か]います。",
+    "I buy it at the supermarket.",
+    "Eu compro no supermercado.",
+    "ス"
+   ]
+  ],
+  "スーツ": [
+   [
+    "スーツを着[き]ます。",
+    "I wear a suit.",
+    "Eu visto um terno.",
+    "スーツ"
+   ],
+   [
+    "新[あたら]しいスーツを買[か]いました。",
+    "I bought a new suit.",
+    "Comprei um terno novo.",
+    "スーツ"
+   ],
+   [
+    "父[ちち]はスーツで会社[かいしゃ]へ行[い]きます。",
+    "My father goes to work in a suit.",
+    "Meu pai vai ao trabalho de terno.",
+    "スーツ"
+   ]
+  ],
+  "セ": [
+   [
+    "セーターを着[き]ます。",
+    "I put on a sweater.",
+    "Eu visto um suéter.",
+    "セ"
+   ],
+   [
+    "セールで買[か]いました。",
+    "I bought it on sale.",
+    "Comprei na liquidação.",
+    "セ"
+   ],
+   [
+    "セロテープで貼[は]ります。",
+    "I stick it on with tape.",
+    "Eu colo com fita adesiva.",
+    "セ"
+   ]
+  ],
+  "ソ": [
+   [
+    "ソースをかけます。",
+    "I pour sauce on it.",
+    "Eu coloco molho.",
+    "ソ"
+   ],
+   [
+    "ソファに座[すわ]ります。",
+    "I sit on the sofa.",
+    "Eu me sento no sofá.",
+    "ソ"
+   ],
+   [
+    "ソフトクリームを食[た]べます。",
+    "I eat soft-serve ice cream.",
+    "Eu tomo sorvete de máquina.",
+    "ソ"
+   ]
+  ],
+  "タ": [
+   [
+    "タオルを使[つか]います。",
+    "I use a towel.",
+    "Eu uso uma toalha.",
+    "タ"
+   ],
+   [
+    "タクシーを呼[よ]びます。",
+    "I call a taxi.",
+    "Eu chamo um táxi.",
+    "タ"
+   ],
+   [
+    "タイ料理[りょうり]が好[す]きです。",
+    "I like Thai food.",
+    "Eu gosto de comida tailandesa.",
+    "タ"
+   ]
+  ],
+  "チ": [
+   [
+    "チーズを食[た]べます。",
+    "I eat cheese.",
+    "Eu como queijo.",
+    "チ"
+   ],
+   [
+    "チケットを買[か]います。",
+    "I buy a ticket.",
+    "Eu compro um ingresso.",
+    "チ"
+   ],
+   [
+    "チームで働[はたら]きます。",
+    "I work on a team.",
+    "Eu trabalho em equipe.",
+    "チ"
+   ]
+  ],
+  "チーズ": [
+   [
+    "チーズを買[か]いました。",
+    "I bought cheese.",
+    "Comprei queijo.",
+    "チーズ"
+   ],
+   [
+    "パンにチーズをのせます。",
+    "I put cheese on the bread.",
+    "Eu coloco queijo no pão.",
+    "チーズ"
+   ],
+   [
+    "このチーズはおいしいです。",
+    "This cheese is tasty.",
+    "Este queijo é gostoso.",
+    "チーズ"
+   ]
+  ],
+  "ツ": [
+   [
+    "ツアーに参加[さんか]します。",
+    "I'm joining a tour.",
+    "Eu vou participar de uma excursão.",
+    "ツ"
+   ],
+   [
+    "ツナのサンドイッチです。",
+    "It's a tuna sandwich.",
+    "É um sanduíche de atum.",
+    "ツ"
+   ],
+   [
+    "シャツを洗[あら]います。",
+    "I wash my shirt.",
+    "Eu lavo a camisa.",
+    "ツ"
+   ]
+  ],
+  "テ": [
+   [
+    "テストがあります。",
+    "I have a test.",
+    "Eu tenho uma prova.",
+    "テ"
+   ],
+   [
+    "テーブルの上[うえ]です。",
+    "It's on the table.",
+    "Está em cima da mesa.",
+    "テ"
+   ],
+   [
+    "テニスをします。",
+    "I play tennis.",
+    "Eu jogo tênis.",
+    "テ"
+   ]
+  ],
+  "テレビ": [
+   [
+    "夜[よる]テレビを見[み]ます。",
+    "I watch TV at night.",
+    "Eu assisto TV à noite.",
+    "テレビ"
+   ],
+   [
+    "テレビをつけてください。",
+    "Please turn on the TV.",
+    "Ligue a TV, por favor.",
+    "テレビ"
+   ],
+   [
+    "新[あたら]しいテレビを買[か]いました。",
+    "I bought a new TV.",
+    "Comprei uma TV nova.",
+    "テレビ"
+   ]
+  ],
+  "ト": [
+   [
+    "トマトを切[き]ります。",
+    "I cut a tomato.",
+    "Eu corto um tomate.",
+    "ト"
+   ],
+   [
+    "トイレはどこですか？",
+    "Where is the restroom?",
+    "Onde fica o banheiro?",
+    "ト"
+   ],
+   [
+    "トラックが走[はし]っています。",
+    "A truck is driving by.",
+    "Um caminhão está passando.",
+    "ト"
+   ]
+  ],
+  "ナ": [
+   [
+    "バナナを食[た]べます。",
+    "I eat a banana.",
+    "Eu como uma banana.",
+    "ナ"
+   ],
+   [
+    "ナイフで切[き]ります。",
+    "I cut it with a knife.",
+    "Eu corto com uma faca.",
+    "ナ"
+   ],
+   [
+    "ナプキンをください。",
+    "A napkin, please.",
+    "Um guardanapo, por favor.",
+    "ナ"
+   ]
+  ],
+  "ニ": [
+   [
+    "テニスが好[す]きです。",
+    "I like tennis.",
+    "Eu gosto de tênis.",
+    "ニ"
+   ],
+   [
+    "ニンジンを切[き]ります。",
+    "I cut a carrot.",
+    "Eu corto uma cenoura.",
+    "ニ"
+   ],
+   [
+    "アニメを見[み]ます。",
+    "I watch anime.",
+    "Eu assisto anime.",
+    "ニ"
+   ]
+  ],
+  "ヌ": [
+   [
+    "カヌーに乗[の]ります。",
+    "I ride in a canoe.",
+    "Eu ando de canoa.",
+    "ヌ"
+   ],
+   [
+    "カップヌードルを食[た]べます。",
+    "I eat cup noodles.",
+    "Eu como macarrão instantâneo.",
+    "ヌ"
+   ]
+  ],
+  "ネ": [
+   [
+    "ネクタイをします。",
+    "I put on a necktie.",
+    "Eu coloco a gravata.",
+    "ネ"
+   ],
+   [
+    "ネットで買[か]います。",
+    "I buy it online.",
+    "Eu compro pela internet.",
+    "ネ"
+   ],
+   [
+    "ネックレスをもらいました。",
+    "I got a necklace.",
+    "Ganhei um colar.",
+    "ネ"
+   ]
+  ],
+  "ノ": [
+   [
+    "ノートに書[か]きます。",
+    "I write in my notebook.",
+    "Eu escrevo no caderno.",
+    "ノ"
+   ],
+   [
+    "ピアノをひきます。",
+    "I play the piano.",
+    "Eu toco piano.",
+    "ノ"
+   ],
+   [
+    "ドアをノックします。",
+    "I knock on the door.",
+    "Eu bato na porta.",
+    "ノ"
+   ]
+  ],
+  "ノート": [
+   [
+    "ノートを買[か]いました。",
+    "I bought a notebook.",
+    "Comprei um caderno.",
+    "ノート"
+   ],
+   [
+    "ノートに名前[なまえ]を書[か]きます。",
+    "I write my name in the notebook.",
+    "Eu escrevo meu nome no caderno.",
+    "ノート"
+   ],
+   [
+    "ノートを見[み]せてください。",
+    "Please show me your notebook.",
+    "Me mostre seu caderno, por favor.",
+    "ノート"
+   ]
+  ],
+  "ハ": [
+   [
+    "ハンカチを持[も]っています。",
+    "I have a handkerchief.",
+    "Eu tenho um lenço.",
+    "ハ"
+   ],
+   [
+    "ハンバーガーを食[た]べます。",
+    "I eat a hamburger.",
+    "Eu como um hambúrguer.",
+    "ハ"
+   ],
+   [
+    "ハサミで切[き]ります。",
+    "I cut it with scissors.",
+    "Eu corto com a tesoura.",
+    "ハ"
+   ]
+  ],
+  "パン": [
+   [
+    "パンを食[た]べます。",
+    "I eat bread.",
+    "Eu como pão.",
+    "パン"
+   ],
+   [
+    "パンと牛乳[ぎゅうにゅう]を買[か]いました。",
+    "I bought bread and milk.",
+    "Comprei pão e leite.",
+    "パン"
+   ],
+   [
+    "このパンはおいしいです。",
+    "This bread is good.",
+    "Este pão é gostoso.",
+    "パン"
+   ]
+  ],
+  "パーティー": [
+   [
+    "パーティーに行[い]きます。",
+    "I'm going to a party.",
+    "Vou a uma festa.",
+    "パーティー"
+   ],
+   [
+    "誕生日[たんじょうび]のパーティーをします。",
+    "We're having a birthday party.",
+    "Vamos fazer uma festa de aniversário.",
+    "パーティー"
+   ],
+   [
+    "パーティーは楽[たの]しかったです。",
+    "The party was fun.",
+    "A festa foi divertida.",
+    "パーティー"
+   ]
+  ],
+  "ヒ": [
+   [
+    "コーヒーが好[す]きです。",
+    "I like coffee.",
+    "Eu gosto de café.",
+    "ヒ"
+   ],
+   [
+    "ヒーターをつけます。",
+    "I turn on the heater.",
+    "Eu ligo o aquecedor.",
+    "ヒ"
+   ],
+   [
+    "ヒントをください。",
+    "Give me a hint, please.",
+    "Me dá uma dica, por favor.",
+    "ヒ"
+   ]
+  ],
+  "フ": [
+   [
+    "ナイフを使[つか]います。",
+    "I use a knife.",
+    "Eu uso uma faca.",
+    "フ"
+   ],
+   [
+    "フランスへ行[い]きます。",
+    "I'm going to France.",
+    "Vou para a França.",
+    "フ"
+   ],
+   [
+    "フルーツが好[す]きです。",
+    "I like fruit.",
+    "Eu gosto de frutas.",
+    "フ"
+   ]
+  ],
+  "フォーク": [
+   [
+    "フォークで食[た]べます。",
+    "I eat with a fork.",
+    "Eu como com garfo.",
+    "フォーク"
+   ],
+   [
+    "フォークをください。",
+    "A fork, please.",
+    "Um garfo, por favor.",
+    "フォーク"
+   ],
+   [
+    "ナイフとフォークがあります。",
+    "There's a knife and a fork.",
+    "Tem faca e garfo.",
+    "フォーク"
+   ]
+  ],
+  "ヘ": [
+   [
+    "ヘルメットをかぶります。",
+    "I put on a helmet.",
+    "Eu coloco o capacete.",
+    "ヘ"
+   ],
+   [
+    "ヘリコプターが飛[と]んでいます。",
+    "A helicopter is flying.",
+    "Um helicóptero está voando.",
+    "ヘ"
+   ],
+   [
+    "ヘアスタイルを変[か]えました。",
+    "I changed my hairstyle.",
+    "Eu mudei o penteado.",
+    "ヘ"
+   ]
+  ],
+  "ホ": [
+   [
+    "ホテルに泊[と]まります。",
+    "I stay at a hotel.",
+    "Eu fico num hotel.",
+    "ホ"
+   ],
+   [
+    "ホームで待[ま]ちます。",
+    "I wait on the platform.",
+    "Eu espero na plataforma.",
+    "ホ"
+   ],
+   [
+    "ホットコーヒーをください。",
+    "A hot coffee, please.",
+    "Um café quente, por favor.",
+    "ホ"
+   ]
+  ],
+  "マ": [
+   [
+    "マスクをします。",
+    "I wear a mask.",
+    "Eu uso máscara.",
+    "マ"
+   ],
+   [
+    "マンガを読[よ]みます。",
+    "I read manga.",
+    "Eu leio mangá.",
+    "マ"
+   ],
+   [
+    "マンションに住[す]んでいます。",
+    "I live in an apartment building.",
+    "Eu moro num prédio de apartamentos.",
+    "マ"
+   ]
+  ],
+  "ミ": [
+   [
+    "ミルクを飲[の]みます。",
+    "I drink milk.",
+    "Eu tomo leite.",
+    "ミ"
+   ],
+   [
+    "ミスをしました。",
+    "I made a mistake.",
+    "Cometi um erro.",
+    "ミ"
+   ],
+   [
+    "ミカンを買[か]いました。",
+    "I bought mandarin oranges.",
+    "Comprei tangerinas.",
+    "ミ"
+   ]
+  ],
+  "ム": [
+   [
+    "ゲームをします。",
+    "I play video games.",
+    "Eu jogo videogame.",
+    "ム"
+   ],
+   [
+    "チームが勝[か]ちました。",
+    "Our team won.",
+    "Nosso time ganhou.",
+    "ム"
+   ],
+   [
+    "ハムを食[た]べます。",
+    "I eat ham.",
+    "Eu como presunto.",
+    "ム"
+   ]
+  ],
+  "メ": [
+   [
+    "メロンを食[た]べます。",
+    "I eat melon.",
+    "Eu como melão.",
+    "メ"
+   ],
+   [
+    "メールを送[おく]ります。",
+    "I send an email.",
+    "Eu mando um e-mail.",
+    "メ"
+   ],
+   [
+    "メニューをください。",
+    "The menu, please.",
+    "O cardápio, por favor.",
+    "メ"
+   ]
+  ],
+  "モ": [
+   [
+    "メモを書[か]きます。",
+    "I write a memo.",
+    "Eu escrevo uma anotação.",
+    "モ"
+   ],
+   [
+    "レモンを切[き]ります。",
+    "I slice a lemon.",
+    "Eu corto um limão-siciliano.",
+    "モ"
+   ],
+   [
+    "モノレールに乗[の]ります。",
+    "I take the monorail.",
+    "Eu pego o monotrilho.",
+    "モ"
+   ]
+  ],
+  "ヤ": [
+   [
+    "タイヤがパンクしました。",
+    "The tire went flat.",
+    "O pneu furou.",
+    "ヤ"
+   ],
+   [
+    "イヤホンで聞[き]きます。",
+    "I listen with earphones.",
+    "Eu ouço com fones de ouvido.",
+    "ヤ"
+   ]
+  ],
+  "ユ": [
+   [
+    "かれはユーモアがあります。",
+    "He has a sense of humor.",
+    "Ele tem senso de humor.",
+    "ユ"
+   ],
+   [
+    "ユニフォームを着[き]ます。",
+    "I put on the uniform.",
+    "Eu visto o uniforme.",
+    "ユ"
+   ]
+  ],
+  "ヨ": [
+   [
+    "ヨーグルトを食[た]べます。",
+    "I eat yogurt.",
+    "Eu como iogurte.",
+    "ヨ"
+   ],
+   [
+    "ヨーロッパへ行[い]きます。",
+    "I'm going to Europe.",
+    "Vou para a Europa.",
+    "ヨ"
+   ],
+   [
+    "ヨガをします。",
+    "I do yoga.",
+    "Eu faço ioga.",
+    "ヨ"
+   ]
+  ],
+  "ラ": [
+   [
+    "ラジオを聞[き]きます。",
+    "I listen to the radio.",
+    "Eu ouço rádio.",
+    "ラ"
+   ],
+   [
+    "ラーメンを食[た]べます。",
+    "I eat ramen.",
+    "Eu como lámen.",
+    "ラ"
+   ],
+   [
+    "ライオンがいます。",
+    "There's a lion.",
+    "Tem um leão.",
+    "ラ"
+   ]
+  ],
+  "リ": [
+   [
+    "リボンをつけます。",
+    "I put on a ribbon.",
+    "Eu coloco uma fita.",
+    "リ"
+   ],
+   [
+    "リモコンはどこですか？",
+    "Where's the remote?",
+    "Cadê o controle remoto?",
+    "リ"
+   ],
+   [
+    "リュックを持[も]っていきます。",
+    "I'll take my backpack.",
+    "Vou levar minha mochila.",
+    "リ"
+   ]
+  ],
+  "ル": [
+   [
+    "ボールを投[な]げます。",
+    "I throw the ball.",
+    "Eu jogo a bola.",
+    "ル"
+   ],
+   [
+    "ルールを守[まも]ります。",
+    "I follow the rules.",
+    "Eu sigo as regras.",
+    "ル"
+   ],
+   [
+    "ビールを飲[の]みます。",
+    "I drink beer.",
+    "Eu bebo cerveja.",
+    "ル"
+   ]
+  ],
+  "レ": [
+   [
+    "レモンが好[す]きです。",
+    "I like lemons.",
+    "Eu gosto de limão-siciliano.",
+    "レ"
+   ],
+   [
+    "レストランで食[た]べます。",
+    "I eat at a restaurant.",
+    "Eu como num restaurante.",
+    "レ"
+   ],
+   [
+    "レシートをください。",
+    "The receipt, please.",
+    "O recibo, por favor.",
+    "レ"
+   ]
+  ],
+  "ロ": [
+   [
+    "ロビーで待[ま]ちます。",
+    "I'll wait in the lobby.",
+    "Eu espero no saguão.",
+    "ロ"
+   ],
+   [
+    "ロッカーに入[い]れます。",
+    "I put it in the locker.",
+    "Eu coloco no armário.",
+    "ロ"
+   ],
+   [
+    "ロボットが動[うご]きます。",
+    "The robot moves.",
+    "O robô se mexe.",
+    "ロ"
+   ]
+  ],
+  "ロボット": [
+   [
+    "ロボットが好[す]きです。",
+    "I like robots.",
+    "Eu gosto de robôs.",
+    "ロボット"
+   ],
+   [
+    "ロボットを作[つく]りました。",
+    "I built a robot.",
+    "Eu montei um robô.",
+    "ロボット"
+   ],
+   [
+    "このロボットは話[はな]せます。",
+    "This robot can talk.",
+    "Este robô sabe falar.",
+    "ロボット"
+   ]
+  ],
+  "ワ": [
+   [
+    "ワインを飲[の]みます。",
+    "I drink wine.",
+    "Eu bebo vinho.",
+    "ワ"
+   ],
+   [
+    "ワイシャツを着[き]ます。",
+    "I put on a dress shirt.",
+    "Eu visto uma camisa social.",
+    "ワ"
+   ],
+   [
+    "ワンピースを買[か]いました。",
+    "I bought a dress.",
+    "Comprei um vestido.",
+    "ワ"
+   ]
+  ],
+  "ヲ": [
+   [
+    "ミズヲノミマス。",
+    "I drink water.",
+    "Eu bebo água.",
+    "ヲ"
+   ],
+   [
+    "ホンヲヨミマス。",
+    "I read a book.",
+    "Eu leio um livro.",
+    "ヲ"
+   ]
+  ],
+  "ン": [
+   [
+    "パンを買[か]います。",
+    "I buy bread.",
+    "Eu compro pão.",
+    "ン"
+   ],
+   [
+    "ペンで書[か]きます。",
+    "I write with a pen.",
+    "Eu escrevo com caneta.",
+    "ン"
+   ],
+   [
+    "ラーメンが好[す]きです。",
+    "I like ramen.",
+    "Eu gosto de lámen.",
+    "ン"
+   ]
+  ],
+  "が": [
+   [
+    "猫[ねこ]がいます。",
+    "There's a cat.",
+    "Tem um gato.",
+    "が"
+   ],
+   [
+    "雨[あめ]が降[ふ]っています。",
+    "It's raining.",
+    "Está chovendo.",
+    "が"
+   ],
+   [
+    "だれが来[き]ましたか？",
+    "Who came?",
+    "Quem veio?",
+    "が"
+   ]
+  ],
+  "で": [
+   [
+    "図書館[としょかん]で勉強[べんきょう]します。",
+    "I study at the library.",
+    "Eu estudo na biblioteca.",
+    "で"
+   ],
+   [
+    "バスで行[い]きます。",
+    "I go by bus.",
+    "Eu vou de ônibus.",
+    "で"
+   ],
+   [
+    "はしで食[た]べます。",
+    "I eat with chopsticks.",
+    "Eu como de hashi.",
+    "で"
+   ]
+  ],
+  "わたし": [
+   [
+    "わたしは学生[がくせい]です。",
+    "I'm a student.",
+    "Eu sou estudante.",
+    "わたし"
+   ],
+   [
+    "わたしの名前[なまえ]はケンです。",
+    "My name is Ken.",
+    "Meu nome é Ken.",
+    "わたし"
+   ],
+   [
+    "わたしも行[い]きたいです。",
+    "I want to go too.",
+    "Eu também quero ir.",
+    "わたし"
+   ]
+  ],
+  "学校": [
+   [
+    "学校[がっこう]へ行[い]きます。",
+    "I go to school.",
+    "Eu vou para a escola.",
+    "学校"
+   ],
+   [
+    "学校[がっこう]は九時[くじ]からです。",
+    "School starts at nine.",
+    "A escola começa às nove.",
+    "学校"
+   ],
+   [
+    "学校[がっこう]で友[とも]だちに会[あ]います。",
+    "I meet my friends at school.",
+    "Eu encontro meus amigos na escola.",
+    "学校"
+   ]
+  ],
+  "学生": [
+   [
+    "わたしは学生[がくせい]です。",
+    "I'm a student.",
+    "Eu sou estudante.",
+    "学生"
+   ],
+   [
+    "兄[あに]は大学生[だいがくせい]です。",
+    "My older brother is a college student.",
+    "Meu irmão mais velho é universitário.",
+    "学生"
+   ],
+   [
+    "あの学生[がくせい]はまじめです。",
+    "That student is hardworking.",
+    "Aquele estudante é dedicado.",
+    "学生"
+   ]
+  ],
+  "おじさん": [
+   [
+    "おじさんは東京[とうきょう]に住[す]んでいます。",
+    "My uncle lives in Tokyo.",
+    "Meu tio mora em Tóquio.",
+    "おじさん"
+   ],
+   [
+    "となりのおじさんは親切[しんせつ]です。",
+    "The man next door is kind.",
+    "O senhor da casa ao lado é gentil.",
+    "おじさん"
+   ],
+   [
+    "おじさんにもらいました。",
+    "I got it from my uncle.",
+    "Ganhei do meu tio.",
+    "おじさん"
+   ]
+  ],
+  "おばさん": [
+   [
+    "おばさんの家[いえ]へ行[い]きます。",
+    "I'm going to my aunt's house.",
+    "Vou à casa da minha tia.",
+    "おばさん"
+   ],
+   [
+    "おばさんはやさしいです。",
+    "My aunt is kind.",
+    "Minha tia é carinhosa.",
+    "おばさん"
+   ],
+   [
+    "店[みせ]のおばさんに聞[き]きました。",
+    "I asked the lady at the shop.",
+    "Perguntei para a senhora da loja.",
+    "おばさん"
+   ]
+  ],
+  "お茶": [
+   [
+    "お茶[ちゃ]を飲[の]みます。",
+    "I drink tea.",
+    "Eu tomo chá.",
+    "お茶"
+   ],
+   [
+    "お茶[ちゃ]をどうぞ。",
+    "Here's some tea.",
+    "Aceita um chá?",
+    "お茶"
+   ],
+   [
+    "冷[つめ]たいお茶[ちゃ]をください。",
+    "Cold tea, please.",
+    "Um chá gelado, por favor.",
+    "お茶"
+   ]
+  ],
+  "きゃ": [
+   [
+    "おきゃくさんが来[き]ました。",
+    "A customer came in.",
+    "Chegou um cliente.",
+    "きゃ"
+   ],
+   [
+    "きゃくがおおぜい来[き]ます。",
+    "Lots of guests are coming.",
+    "Vêm muitas visitas.",
+    "きゃ"
+   ]
+  ],
+  "きゅ": [
+   [
+    "きゅうりを食[た]べます。",
+    "I eat cucumber.",
+    "Eu como pepino.",
+    "きゅ"
+   ],
+   [
+    "きゅうに雨[あめ]が降[ふ]りました。",
+    "It suddenly started raining.",
+    "De repente começou a chover.",
+    "きゅ"
+   ],
+   [
+    "きゅうきゅうしゃが来[き]ました。",
+    "An ambulance came.",
+    "Chegou uma ambulância.",
+    "きゅ"
+   ]
+  ],
+  "きょ": [
+   [
+    "きょうは暑[あつ]いです。",
+    "It's hot today.",
+    "Hoje está quente.",
+    "きょ"
+   ],
+   [
+    "きょねん日本[にほん]へ行[い]きました。",
+    "I went to Japan last year.",
+    "Ano passado eu fui ao Japão.",
+    "きょ"
+   ],
+   [
+    "毎日[まいにち]べんきょうします。",
+    "I study every day.",
+    "Eu estudo todo dia.",
+    "きょ"
+   ]
+  ],
+  "ぎ": [
+   [
+    "かぎをなくしました。",
+    "I lost my key.",
+    "Perdi a chave.",
+    "ぎ"
+   ],
+   [
+    "ぎんこうへ行[い]きます。",
+    "I'm going to the bank.",
+    "Vou ao banco.",
+    "ぎ"
+   ],
+   [
+    "つぎの駅[えき]で降[お]ります。",
+    "I get off at the next station.",
+    "Eu desço na próxima estação.",
+    "ぎ"
+   ]
+  ],
+  "ぎゃ": [
+   [
+    "ぎゃくに回[まわ]してください。",
+    "Please turn it the other way.",
+    "Gire para o outro lado, por favor.",
+    "ぎゃ"
+   ],
+   [
+    "それはぎゃくです。",
+    "That's the other way around.",
+    "É o contrário.",
+    "ぎゃ"
+   ]
+  ],
+  "ぎゅ": [
+   [
+    "ぎゅうにゅうを飲[の]みます。",
+    "I drink milk.",
+    "Eu tomo leite.",
+    "ぎゅ"
+   ],
+   [
+    "ぎゅうどんを食[た]べます。",
+    "I eat a beef bowl.",
+    "Eu como gyudon.",
+    "ぎゅ"
+   ]
+  ],
+  "ぎょ": [
+   [
+    "ぎょうざを食[た]べます。",
+    "I eat gyoza.",
+    "Eu como guioza.",
+    "ぎょ"
+   ],
+   [
+    "きんぎょがいます。",
+    "There's a goldfish.",
+    "Tem um peixinho dourado.",
+    "ぎょ"
+   ]
+  ],
+  "ぐ": [
+   [
+    "ぐみを食[た]べます。",
+    "I eat gummy candy.",
+    "Eu como bala de goma.",
+    "ぐ"
+   ],
+   [
+    "すぐ行[い]きます。",
+    "I'll go right away.",
+    "Já vou.",
+    "ぐ"
+   ],
+   [
+    "ぐあいが悪[わる]いです。",
+    "I don't feel well.",
+    "Não estou me sentindo bem.",
+    "ぐ"
+   ]
+  ],
+  "げ": [
+   [
+    "げんきです。",
+    "I'm fine.",
+    "Estou bem.",
+    "げ"
+   ],
+   [
+    "げつようびに会[あ]いましょう。",
+    "Let's meet on Monday.",
+    "Vamos nos encontrar na segunda.",
+    "げ"
+   ],
+   [
+    "げんかんで待[ま]ちます。",
+    "I'll wait at the entrance.",
+    "Eu espero na entrada.",
+    "げ"
+   ]
+  ],
+  "ご": [
+   [
+    "ごはんを食[た]べます。",
+    "I eat rice.",
+    "Eu como arroz.",
+    "ご"
+   ],
+   [
+    "ごめんなさい。",
+    "I'm sorry.",
+    "Desculpe.",
+    "ご"
+   ],
+   [
+    "ごちそうさまでした。",
+    "Thank you for the meal.",
+    "Obrigado pela refeição.",
+    "ご"
+   ]
+  ],
+  "ざ": [
+   [
+    "ざっしを読[よ]みます。",
+    "I read a magazine.",
+    "Eu leio uma revista.",
+    "ざ"
+   ],
+   [
+    "ざんねんです。",
+    "That's too bad.",
+    "Que pena.",
+    "ざ"
+   ]
+  ],
+  "しゃ": [
+   [
+    "しゃしんを撮[と]ります。",
+    "I take a picture.",
+    "Eu tiro uma foto.",
+    "しゃ"
+   ],
+   [
+    "でんしゃに乗[の]ります。",
+    "I take the train.",
+    "Eu pego o trem.",
+    "しゃ"
+   ],
+   [
+    "いしゃに行[い]きます。",
+    "I'm going to the doctor.",
+    "Vou ao médico.",
+    "しゃ"
+   ]
+  ],
+  "しゅ": [
+   [
+    "しゅくだいをします。",
+    "I do my homework.",
+    "Eu faço a lição de casa.",
+    "しゅ"
+   ],
+   [
+    "しゅみは何[なん]ですか？",
+    "What's your hobby?",
+    "Qual é o seu hobby?",
+    "しゅ"
+   ]
+  ],
+  "しょ": [
+   [
+    "しょうゆをかけます。",
+    "I put soy sauce on it.",
+    "Eu coloco shoyu.",
+    "しょ"
+   ],
+   [
+    "としょかんで読[よ]みます。",
+    "I read at the library.",
+    "Eu leio na biblioteca.",
+    "しょ"
+   ],
+   [
+    "いっしょに行[い]きましょう。",
+    "Let's go together.",
+    "Vamos juntos.",
+    "しょ"
+   ]
+  ],
+  "じ": [
+   [
+    "じかんがありません。",
+    "I don't have time.",
+    "Não tenho tempo.",
+    "じ"
+   ],
+   [
+    "じしょを引[ひ]きます。",
+    "I look it up in the dictionary.",
+    "Eu consulto o dicionário.",
+    "じ"
+   ],
+   [
+    "じてんしゃに乗[の]ります。",
+    "I ride a bicycle.",
+    "Eu ando de bicicleta.",
+    "じ"
+   ]
+  ],
+  "じゃ": [
+   [
+    "じゃあ、またね。",
+    "See you, then.",
+    "Então, até mais.",
+    "じゃ"
+   ],
+   [
+    "じゃがいもを切[き]ります。",
+    "I cut potatoes.",
+    "Eu corto batatas.",
+    "じゃ"
+   ]
+  ],
+  "じゅ": [
+   [
+    "じゅぎょうが始[はじ]まります。",
+    "Class is starting.",
+    "A aula vai começar.",
+    "じゅ"
+   ],
+   [
+    "じゅんびをします。",
+    "I get ready.",
+    "Eu me preparo.",
+    "じゅ"
+   ]
+  ],
+  "じょ": [
+   [
+    "じょうずですね。",
+    "You're good at it!",
+    "Você é bom nisso!",
+    "じょ"
+   ],
+   [
+    "じょうぶなかばんです。",
+    "It's a sturdy bag.",
+    "É uma bolsa resistente.",
+    "じょ"
+   ]
+  ],
+  "ず": [
+   [
+    "ずっと待[ま]っていました。",
+    "I was waiting the whole time.",
+    "Eu fiquei esperando o tempo todo.",
+    "ず"
+   ],
+   [
+    "ずつうがします。",
+    "I have a headache.",
+    "Estou com dor de cabeça.",
+    "ず"
+   ],
+   [
+    "ちずをください。",
+    "A map, please.",
+    "Um mapa, por favor.",
+    "ず"
+   ]
+  ],
+  "ぜ": [
+   [
+    "かぜが強[つよ]いです。",
+    "The wind is strong.",
+    "O vento está forte.",
+    "ぜ"
+   ],
+   [
+    "ぜんぶ食[た]べました。",
+    "I ate all of it.",
+    "Eu comi tudo.",
+    "ぜ"
+   ],
+   [
+    "ぜひ来[き]てください。",
+    "Please be sure to come.",
+    "Venha sem falta.",
+    "ぜ"
+   ]
+  ],
+  "ぞ": [
+   [
+    "ぞうは大[おお]きいです。",
+    "Elephants are big.",
+    "Elefantes são grandes.",
+    "ぞ"
+   ],
+   [
+    "どうぞ。",
+    "Here you go.",
+    "Aqui está.",
+    "ぞ"
+   ],
+   [
+    "ぞうきんでふきます。",
+    "I wipe it with a rag.",
+    "Eu limpo com um pano.",
+    "ぞ"
+   ]
+  ],
+  "だ": [
+   [
+    "だれですか？",
+    "Who is it?",
+    "Quem é?",
+    "だ"
+   ],
+   [
+    "だいじょうぶです。",
+    "I'm okay.",
+    "Estou bem.",
+    "だ"
+   ],
+   [
+    "だいどころで料理[りょうり]します。",
+    "I cook in the kitchen.",
+    "Eu cozinho na cozinha.",
+    "だ"
+   ]
+  ],
+  "ちゃ": [
+   [
+    "おちゃを飲[の]みます。",
+    "I drink tea.",
+    "Eu tomo chá.",
+    "ちゃ"
+   ],
+   [
+    "ちゃんと食[た]べてください。",
+    "Please eat properly.",
+    "Coma direito, por favor.",
+    "ちゃ"
+   ],
+   [
+    "ちゃいろの犬[いぬ]です。",
+    "It's a brown dog.",
+    "É um cachorro marrom.",
+    "ちゃ"
+   ]
+  ],
+  "ちゅ": [
+   [
+    "ちゅうしゃじょうはどこですか？",
+    "Where's the parking lot?",
+    "Onde fica o estacionamento?",
+    "ちゅ"
+   ],
+   [
+    "ちゅうごくへ行[い]きます。",
+    "I'm going to China.",
+    "Vou para a China.",
+    "ちゅ"
+   ]
+  ],
+  "ちょ": [
+   [
+    "ちょっと待[ま]ってください。",
+    "Please wait a moment.",
+    "Espere um pouco, por favor.",
+    "ちょ"
+   ],
+   [
+    "ちょうどいいです。",
+    "It's just right.",
+    "Está na medida certa.",
+    "ちょ"
+   ]
+  ],
+  "ぢ": [
+   [
+    "はなぢが出[で]ました。",
+    "My nose started bleeding.",
+    "Meu nariz começou a sangrar.",
+    "ぢ"
+   ],
+   [
+    "セーターがちぢみました。",
+    "The sweater shrank.",
+    "O suéter encolheu.",
+    "ぢ"
+   ]
+  ],
+  "づ": [
+   [
+    "雨[あめ]がつづきます。",
+    "The rain keeps going.",
+    "A chuva continua.",
+    "づ"
+   ],
+   [
+    "つづけてください。",
+    "Please go on.",
+    "Continue, por favor.",
+    "づ"
+   ]
+  ],
+  "ど": [
+   [
+    "まどを閉[し]めます。",
+    "I close the window.",
+    "Eu fecho a janela.",
+    "ど"
+   ],
+   [
+    "どこですか？",
+    "Where is it?",
+    "Onde fica?",
+    "ど"
+   ],
+   [
+    "どうぞよろしく。",
+    "Nice to meet you.",
+    "Muito prazer.",
+    "ど"
+   ]
+  ],
+  "にゃ": [
+   [
+    "ねこがにゃあと鳴[な]きます。",
+    "The cat goes meow.",
+    "O gato faz miau.",
+    "にゃ"
+   ],
+   [
+    "こんにゃくを食[た]べます。",
+    "I eat konjac.",
+    "Eu como konnyaku.",
+    "にゃ"
+   ]
+  ],
+  "にゅ": [
+   [
+    "ぎゅうにゅうを買[か]います。",
+    "I buy milk.",
+    "Eu compro leite.",
+    "にゅ"
+   ],
+   [
+    "にゅういんしました。",
+    "I was hospitalized.",
+    "Fui internado.",
+    "にゅ"
+   ]
+  ],
+  "にょ": [
+   [
+    "へびがにょろにょろ動[うご]きます。",
+    "The snake slithers along.",
+    "A cobra vai rastejando.",
+    "にょ"
+   ],
+   [
+    "たけのこがにょきにょき出[で]ます。",
+    "Bamboo shoots pop up one after another.",
+    "Os brotos de bambu brotam um atrás do outro.",
+    "にょ"
+   ]
+  ],
+  "ば": [
+   [
+    "かばんを持[も]ちます。",
+    "I carry a bag.",
+    "Eu carrego a bolsa.",
+    "ば"
+   ],
+   [
+    "ばんごはんを食[た]べます。",
+    "I eat dinner.",
+    "Eu janto.",
+    "ば"
+   ],
+   [
+    "ばしょはどこですか？",
+    "Where is the place?",
+    "Onde é o lugar?",
+    "ば"
+   ]
+  ],
+  "ぱ": [
+   [
+    "おなかがいっぱいです。",
+    "I'm full.",
+    "Estou satisfeito.",
+    "ぱ"
+   ],
+   [
+    "しんぱいです。",
+    "I'm worried.",
+    "Estou preocupado.",
+    "ぱ"
+   ],
+   [
+    "かんぱい。",
+    "Cheers.",
+    "Saúde.",
+    "ぱ"
+   ]
+  ],
+  "ひゃ": [
+   [
+    "ひゃくえんです。",
+    "It's a hundred yen.",
+    "Custa cem ienes.",
+    "ひゃ"
+   ],
+   [
+    "ひゃっかてんへ行[い]きます。",
+    "I'm going to the department store.",
+    "Vou à loja de departamentos.",
+    "ひゃ"
+   ]
+  ],
+  "ひゅ": [
+   [
+    "かぜがひゅうひゅう吹[ふ]いています。",
+    "The wind is whistling.",
+    "O vento está assobiando.",
+    "ひゅ"
+   ],
+   [
+    "ボールがひゅっと飛[と]びました。",
+    "The ball whizzed by.",
+    "A bola passou zunindo.",
+    "ひゅ"
+   ]
+  ],
+  "ひょ": [
+   [
+    "ひょうを見[み]てください。",
+    "Please look at the table.",
+    "Olhe a tabela, por favor.",
+    "ひょ"
+   ],
+   [
+    "ひょうが降[ふ]りました。",
+    "It hailed.",
+    "Caiu granizo.",
+    "ひょ"
+   ]
+  ],
+  "び": [
+   [
+    "えびを食[た]べます。",
+    "I eat shrimp.",
+    "Eu como camarão.",
+    "び"
+   ],
+   [
+    "びじゅつかんへ行[い]きます。",
+    "I'm going to the art museum.",
+    "Vou ao museu de arte.",
+    "び"
+   ],
+   [
+    "くびが痛[いた]いです。",
+    "My neck hurts.",
+    "Meu pescoço está doendo.",
+    "び"
+   ]
+  ],
+  "びゃ": [
+   [
+    "さんびゃくえんです。",
+    "It's three hundred yen.",
+    "Custa trezentos ienes.",
+    "びゃ"
+   ],
+   [
+    "さんびゃくにん来[き]ました。",
+    "Three hundred people came.",
+    "Vieram trezentas pessoas.",
+    "びゃ"
+   ]
+  ],
+  "びゅ": [
+   [
+    "かぜがびゅうびゅう吹[ふ]いています。",
+    "The wind is howling.",
+    "O vento está uivando.",
+    "びゅ"
+   ],
+   [
+    "くるまがびゅんびゅん走[はし]ります。",
+    "Cars zoom past.",
+    "Os carros passam voando.",
+    "びゅ"
+   ]
+  ],
+  "びょ": [
+   [
+    "びょういんへ行[い]きます。",
+    "I'm going to the hospital.",
+    "Vou ao hospital.",
+    "びょ"
+   ],
+   [
+    "びょうきです。",
+    "I'm sick.",
+    "Estou doente.",
+    "びょ"
+   ]
+  ],
+  "ぴ": [
+   [
+    "えんぴつで書[か]きます。",
+    "I write with a pencil.",
+    "Eu escrevo a lápis.",
+    "ぴ"
+   ],
+   [
+    "くつがぴかぴかです。",
+    "The shoes are shiny.",
+    "Os sapatos estão brilhando.",
+    "ぴ"
+   ],
+   [
+    "サイズがぴったりです。",
+    "The size is just right.",
+    "O tamanho ficou perfeito.",
+    "ぴ"
+   ]
+  ],
+  "ぴゃ": [
+   [
+    "ろっぴゃくえんです。",
+    "It's six hundred yen.",
+    "Custa seiscentos ienes.",
+    "ぴゃ"
+   ],
+   [
+    "はっぴゃくえんです。",
+    "It's eight hundred yen.",
+    "Custa oitocentos ienes.",
+    "ぴゃ"
+   ]
+  ],
+  "ぴゅ": [
+   [
+    "かぜがぴゅうぴゅう吹[ふ]きます。",
+    "The wind whistles.",
+    "O vento assobia.",
+    "ぴゅ"
+   ],
+   [
+    "水[みず]がぴゅっと出[で]ました。",
+    "Water squirted out.",
+    "A água esguichou.",
+    "ぴゅ"
+   ]
+  ],
+  "ぴょ": [
+   [
+    "うさぎがぴょんぴょん跳[と]びます。",
+    "The rabbit hops along.",
+    "O coelho vai pulando.",
+    "ぴょ"
+   ],
+   [
+    "ぴょんと跳[と]びました。",
+    "It hopped.",
+    "Deu um pulinho.",
+    "ぴょ"
+   ]
+  ],
+  "ぶ": [
+   [
+    "ぶたがいます。",
+    "There's a pig.",
+    "Tem um porco.",
+    "ぶ"
+   ],
+   [
+    "ぶどうを食[た]べます。",
+    "I eat grapes.",
+    "Eu como uvas.",
+    "ぶ"
+   ],
+   [
+    "ぜんぶ買[か]いました。",
+    "I bought all of it.",
+    "Eu comprei tudo.",
+    "ぶ"
+   ]
+  ],
+  "ぷ": [
+   [
+    "てんぷらを食[た]べます。",
+    "I eat tempura.",
+    "Eu como tempurá.",
+    "ぷ"
+   ],
+   [
+    "きっぷを買[か]います。",
+    "I buy a ticket.",
+    "Eu compro a passagem.",
+    "ぷ"
+   ],
+   [
+    "ボールがぷかぷか浮[う]いています。",
+    "The ball is bobbing on the water.",
+    "A bola está boiando.",
+    "ぷ"
+   ]
+  ],
+  "べ": [
+   [
+    "かべに絵[え]があります。",
+    "There's a picture on the wall.",
+    "Tem um quadro na parede.",
+    "べ"
+   ],
+   [
+    "べんとうを食[た]べます。",
+    "I eat a boxed lunch.",
+    "Eu como um bentô.",
+    "べ"
+   ],
+   [
+    "べんりです。",
+    "It's convenient.",
+    "É prático.",
+    "べ"
+   ]
+  ],
+  "ぺ": [
+   [
+    "おなかがぺこぺこです。",
+    "I'm starving.",
+    "Estou morrendo de fome.",
+    "ぺ"
+   ],
+   [
+    "かのじょは英語[えいご]がぺらぺらです。",
+    "She's fluent in English.",
+    "Ela é fluente em inglês.",
+    "ぺ"
+   ]
+  ],
+  "ぼ": [
+   [
+    "ぼうしをかぶります。",
+    "I put on a hat.",
+    "Eu coloco o chapéu.",
+    "ぼ"
+   ],
+   [
+    "ぼくは学生[がくせい]です。",
+    "I'm a student.",
+    "Eu sou estudante.",
+    "ぼ"
+   ]
+  ],
+  "ぽ": [
+   [
+    "さんぽをします。",
+    "I take a walk.",
+    "Eu faço um passeio.",
+    "ぽ"
+   ],
+   [
+    "しっぽが長[なが]いです。",
+    "It has a long tail.",
+    "Ele tem o rabo comprido.",
+    "ぽ"
+   ],
+   [
+    "今日[きょう]はぽかぽかです。",
+    "It's nice and warm today.",
+    "Hoje está quentinho.",
+    "ぽ"
+   ]
+  ],
+  "みゃ": [
+   [
+    "みゃくを測[はか]ります。",
+    "I take the pulse.",
+    "Eu meço o pulso.",
+    "みゃ"
+   ],
+   [
+    "こねこがみゃあと鳴[な]きます。",
+    "The kitten mews.",
+    "O gatinho mia.",
+    "みゃ"
+   ]
+  ],
+  "みゅ": [
+   [
+    "ミュージカルを見[み]ます。",
+    "I watch a musical.",
+    "Eu assisto a um musical.",
+    "ミュ"
+   ],
+   [
+    "コミュニケーションは大切[たいせつ]です。",
+    "Communication is important.",
+    "A comunicação é importante.",
+    "ミュ"
+   ]
+  ],
+  "みょ": [
+   [
+    "みょうじを書[か]いてください。",
+    "Please write your family name.",
+    "Escreva seu sobrenome, por favor.",
+    "みょ"
+   ],
+   [
+    "みょうな音[おと]がします。",
+    "I hear a strange sound.",
+    "Estou ouvindo um barulho estranho.",
+    "みょ"
+   ]
+  ],
+  "りゃ": [
+   [
+    "りゃくして書[か]きます。",
+    "I write it in short form.",
+    "Eu escrevo abreviado.",
+    "りゃ"
+   ],
+   [
+    "せつめいをしょうりゃくします。",
+    "I'll skip the explanation.",
+    "Vou pular a explicação.",
+    "りゃ"
+   ]
+  ],
+  "りゅ": [
+   [
+    "りゅうがくします。",
+    "I'm going to study abroad.",
+    "Vou fazer intercâmbio.",
+    "りゅ"
+   ],
+   [
+    "りゅうが空[そら]を飛[と]びます。",
+    "A dragon flies through the sky.",
+    "Um dragão voa pelo céu.",
+    "りゅ"
+   ]
+  ],
+  "りょ": [
+   [
+    "りょこうに行[い]きます。",
+    "I'm going on a trip.",
+    "Vou viajar.",
+    "りょ"
+   ],
+   [
+    "りょうりをします。",
+    "I cook.",
+    "Eu cozinho.",
+    "りょ"
+   ],
+   [
+    "りょうしんと住[す]んでいます。",
+    "I live with my parents.",
+    "Eu moro com meus pais.",
+    "りょ"
+   ]
+  ],
+  "作家": [
+   [
+    "作家[さっか]になりたいです。",
+    "I want to become a writer.",
+    "Eu quero ser escritor.",
+    "作家"
+   ],
+   [
+    "好[す]きな作家[さっか]はだれですか？",
+    "Who's your favorite writer?",
+    "Quem é o seu escritor favorito?",
+    "作家"
+   ],
+   [
+    "母[はは]は作家[さっか]です。",
+    "My mother is a writer.",
+    "Minha mãe é escritora.",
+    "作家"
+   ]
+  ],
+  "先生": [
+   [
+    "先生[せんせい]に聞[き]きます。",
+    "I'll ask the teacher.",
+    "Vou perguntar ao professor.",
+    "先生"
+   ],
+   [
+    "田中[たなか]先生[せんせい]はやさしいです。",
+    "Professor Tanaka is kind.",
+    "O professor Tanaka é gentil.",
+    "先生"
+   ],
+   [
+    "先生[せんせい]、おはようございます。",
+    "Good morning, teacher.",
+    "Bom dia, professor.",
+    "先生"
+   ]
+  ],
+  "坂": [
+   [
+    "坂[さか]を登[のぼ]ります。",
+    "I walk up the slope.",
+    "Eu subo a ladeira.",
+    "坂"
+   ],
+   [
+    "この坂[さか]は急[きゅう]です。",
+    "This slope is steep.",
+    "Esta ladeira é íngreme.",
+    "坂"
+   ],
+   [
+    "坂[さか]の上[うえ]に家[いえ]があります。",
+    "There's a house at the top of the slope.",
+    "Tem uma casa no alto da ladeira.",
+    "坂"
+   ]
+  ],
+  "橋": [
+   [
+    "橋[はし]を渡[わた]ります。",
+    "I cross the bridge.",
+    "Eu atravesso a ponte.",
+    "橋"
+   ],
+   [
+    "川[かわ]に橋[はし]があります。",
+    "There's a bridge over the river.",
+    "Tem uma ponte sobre o rio.",
+    "橋"
+   ],
+   [
+    "あの橋[はし]は長[なが]いです。",
+    "That bridge is long.",
+    "Aquela ponte é comprida.",
+    "橋"
+   ]
+  ],
+  "渡る": [
+   [
+    "道[みち]を渡[わた]ります。",
+    "I cross the street.",
+    "Eu atravesso a rua.",
+    "渡ります"
+   ],
+   [
+    "橋[はし]を渡[わた]りました。",
+    "I crossed the bridge.",
+    "Eu atravessei a ponte.",
+    "渡りました"
+   ],
+   [
+    "青[あお]で渡[わた]りましょう。",
+    "Let's cross on green.",
+    "Vamos atravessar no verde.",
+    "渡りましょう"
+   ]
+  ],
+  "箸": [
+   [
+    "箸[はし]で食[た]べます。",
+    "I eat with chopsticks.",
+    "Eu como de hashi.",
+    "箸"
+   ],
+   [
+    "箸[はし]をください。",
+    "Chopsticks, please.",
+    "Um hashi, por favor.",
+    "箸"
+   ],
+   [
+    "箸[はし]を一本[いっぽん]落[お]としました。",
+    "I dropped one chopstick.",
+    "Deixei cair um dos palitinhos.",
+    "箸"
+   ]
+  ]
+ },
+ "senses": {
+  "と": [
+   {
+    "match": [
+     "the sound to",
+     "o som to"
+    ],
+    "examples": [
+     [
+      "とりが飛[と]んでいます。",
+      "A bird is flying.",
+      "Um pássaro está voando.",
+      "と"
+     ],
+     [
+      "とけいを見[み]ます。",
+      "I look at the clock.",
+      "Eu olho o relógio.",
+      "と"
+     ],
+     [
+      "ともだちが来[き]ます。",
+      "A friend is coming.",
+      "Um amigo vem.",
+      "と"
+     ]
+    ]
+   },
+   {
+    "match": [
+     "quoting",
+     "citação"
+    ],
+    "examples": [
+     [
+      "「はい」と言[い]いました。",
+      "He said \"yes.\"",
+      "Ele disse \"sim\".",
+      "と"
+     ],
+     [
+      "行[い]くと言[い]いました。",
+      "She said she would go.",
+      "Ela disse que ia.",
+      "と"
+     ],
+     [
+      "明日[あした]は雨[あめ]だと思[おも]います。",
+      "I think it will rain tomorrow.",
+      "Acho que amanhã vai chover.",
+      "と"
+     ]
+    ]
+   }
+  ],
+  "に": [
+   {
+    "match": [
+     "the sound ni",
+     "o som ni"
+    ],
+    "examples": [
+     [
+      "にくを食[た]べます。",
+      "I eat meat.",
+      "Eu como carne.",
+      "に"
+     ],
+     [
+      "にわに花[はな]があります。",
+      "There are flowers in the garden.",
+      "Tem flores no jardim.",
+      "に"
+     ],
+     [
+      "にほんへ行[い]きます。",
+      "I'm going to Japan.",
+      "Eu vou para o Japão.",
+      "に"
+     ]
+    ]
+   }
+  ],
+  "の": [
+   {
+    "match": [
+     "the sound no",
+     "o som no"
+    ],
+    "examples": [
+     [
+      "のりを食[た]べます。",
+      "I eat seaweed.",
+      "Eu como alga nori.",
+      "の"
+     ],
+     [
+      "のどがかわきました。",
+      "I'm thirsty.",
+      "Estou com sede.",
+      "の"
+     ],
+     [
+      "バスにのります。",
+      "I get on the bus.",
+      "Eu pego o ônibus.",
+      "の"
+     ]
+    ]
+   }
+  ],
+  "は": [
+   {
+    "match": [
+     "the sound ha",
+     "o som ha"
+    ],
+    "examples": [
+     [
+      "はなが咲[さ]きました。",
+      "The flowers bloomed.",
+      "As flores desabrocharam.",
+      "は"
+     ],
+     [
+      "はやく来[き]てください。",
+      "Please come quickly.",
+      "Venha rápido, por favor.",
+      "は"
+     ],
+     [
+      "はるが来[き]ました。",
+      "Spring has come.",
+      "A primavera chegou.",
+      "は"
+     ]
+    ]
+   }
+  ],
+  "へ": [
+   {
+    "match": [
+     "the sound he",
+     "o som he"
+    ],
+    "examples": [
+     [
+      "へやをそうじします。",
+      "I clean the room.",
+      "Eu limpo o quarto.",
+      "へ"
+     ],
+     [
+      "へびがいます。",
+      "There's a snake.",
+      "Tem uma cobra.",
+      "へ"
+     ],
+     [
+      "へいわがいちばんです。",
+      "Peace is what matters most.",
+      "A paz é o mais importante.",
+      "へ"
+     ]
+    ]
+   }
+  ],
+  "め": [
+   {
+    "match": [
+     "sprout",
+     "broto"
+    ],
+    "examples": [
+     [
+      "種[たね]から芽[め]が出[で]ました。",
+      "A sprout came up from the seed.",
+      "Um broto saiu da semente.",
+      "芽"
+     ],
+     [
+      "小[ちい]さな芽[め]が見[み]えます。",
+      "I can see a little sprout.",
+      "Dá para ver um brotinho.",
+      "芽"
+     ],
+     [
+      "春[はる]に芽[め]が出[で]ます。",
+      "Sprouts come up in spring.",
+      "Os brotos nascem na primavera.",
+      "芽"
+     ]
+    ]
+   }
+  ],
+  "も": [
+   {
+    "match": [
+     "the sound mo",
+     "o som mo"
+    ],
+    "examples": [
+     [
+      "ももを食[た]べます。",
+      "I eat a peach.",
+      "Eu como um pêssego.",
+      "も"
+     ],
+     [
+      "もりを歩[ある]きます。",
+      "I walk in the forest.",
+      "Eu caminho na floresta.",
+      "も"
+     ],
+     [
+      "もう一度[いちど]お願[ねが]いします。",
+      "One more time, please.",
+      "Mais uma vez, por favor.",
+      "も"
+     ]
+    ]
+   }
+  ],
+  "が": [
+   {
+    "match": [
+     "the sound ga",
+     "o som ga"
+    ],
+    "examples": [
+     [
+      "めがねをかけます。",
+      "I wear glasses.",
+      "Eu uso óculos.",
+      "が"
+     ],
+     [
+      "がっこうへ行[い]きます。",
+      "I go to school.",
+      "Eu vou para a escola.",
+      "が"
+     ],
+     [
+      "がんばってください。",
+      "Do your best!",
+      "Dê o seu melhor!",
+      "が"
+     ]
+    ]
+   }
+  ],
+  "で": [
+   {
+    "match": [
+     "the sound de",
+     "o som de"
+    ],
+    "examples": [
+     [
+      "でんわをかけます。",
+      "I make a phone call.",
+      "Eu faço uma ligação.",
+      "で"
+     ],
+     [
+      "でんしゃに乗[の]ります。",
+      "I take the train.",
+      "Eu pego o trem.",
+      "で"
+     ],
+     [
+      "でぐちはあちらです。",
+      "The exit is over there.",
+      "A saída é por ali.",
+      "で"
+     ]
+    ]
+   }
+  ]
+ }
+}

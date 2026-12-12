@@ -1,0 +1,3 @@
+{{- $parsed := partial "ruby-parse.html" . -}}
+<p class="pronunciation-hint" data-phrase-pronunciation="{{ $parsed.plain }}" data-ruby="{{ . }}"></p>
+{{ partial "sound-button.html" (dict "text" $parsed.plain "ruby" . "label" (T "frank-listen-phrase") "library" "examples") }}

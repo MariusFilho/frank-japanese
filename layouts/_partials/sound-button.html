@@ -1,0 +1,4 @@
+<span class="sound-example">
+  <button class="audio" type="button" data-say="{{ .text }}"{{ with .ruby }} data-ruby="{{ . }}"{{ end }}{{ with .library }} data-audio-library="{{ . }}"{{ end }}>{{ .label }}</button>
+  <span class="sound-status" role="status"></span>
+</span>

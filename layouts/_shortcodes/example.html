@@ -1,0 +1,7 @@
+{{- $tokens := partial "japanese-tokens.html" (.Get 0) -}}
+{{- $ruby := delimit (apply $tokens "index" "." "surface") "" -}}
+<div class="example">
+  <p class="japanese-line" lang="ja">{{ partial "japanese-line.html" $tokens }}</p>
+  <p class="gloss-line">{{ .Get 1 }}</p>
+  {{ partial "phrase-reading.html" $ruby }}
+</div>

@@ -1,0 +1,178 @@
+{
+  "style": "Warm hand-drawn children's picture-book illustration: fine sepia ink linework with soft watercolor washes and light colored pencil texture, muted earthy palette with indigo, persimmon and pine green accents, gentle lighting,  A thin cream paper border frames the picture. Absolutely no text, letters, kana, kanji, signs with writing, captions or watermarks anywhere in the image.",
+  "images": {
+    "hero": {
+      "ratio": "4:3",
+      "size": [
+        1250,
+        938
+      ],
+      "prompt": "An open picture book on a low wooden table; from its pages rise a riverside village with thatched farmhouses, a red arched bridge, cherry blossoms, Mount Fuji in the distance, and a small boy with a peach-pattern banner walking with a dog, a monkey and a pheasant. Cozy, inviting, calm.",
+      "era": "folk"
+    },
+    "hiragana": {
+      "prompt": "A child kneeling at a low desk practicing flowing brush calligraphy strokes on washi paper with an ink stone, brush and paper weights, morning light through a shoji screen. The strokes on the paper are abstract swirls, not readable characters.",
+      "era": "folk"
+    },
+    "kanji": {
+      "prompt": "Visual metaphor for kanji origins: a single tree, then a pair of trees, then a dense forest, standing beside a mountain with a rising sun and a flowing river, drawn as a calm landscape on a scroll unrolled on tatami.",
+      "era": "folk"
+    },
+    "greetings": {
+      "prompt": "A neighbor and a schoolchild bowing politely to each other in front of a wooden house gate in a modern quiet Japanese residential street, morning, bicycles and potted plants.",
+      "era": "modern"
+    },
+    "numbers": {
+      "prompt": "A small modern Japanese fruit stand with neat rows of apples, mandarins and persimmons in baskets, a hand holding coins, price tags shown only as blank wooden tags.",
+      "era": "modern"
+    },
+    "directions": {
+      "prompt": "A modern Japanese town crossroads seen from above at an angle: a station, a post office, a park with a pond, a shrine gate, roads and a person holding a paper map with blank paper.",
+      "era": "modern"
+    },
+    "colors": {
+      "prompt": "A paint palette and brushes beside folded origami cranes in red, blue, yellow, green, white and black on a wooden table, with a window showing autumn maple leaves.",
+      "era": "modern"
+    },
+    "animals": {
+      "prompt": "Japanese animals gathered at the edge of a forest: a fox, a tanuki, a rabbit, a monkey, a crane, a sparrow, a dog and a cat, friendly and calm, morning mist.",
+      "era": "folk"
+    },
+    "home": {
+      "prompt": "Interior of a modern Japanese home: a tatami room with a low table and cushions opening to a small kitchen, a genkan entryway with shoes, a window with a balcony and laundry.",
+      "era": "modern"
+    },
+    "neighborhood": {
+      "prompt": "A modern Japanese neighborhood street at dusk: convenience store, small bakery, vending machines, a bus stop, a crosswalk, power lines, warm shop lights, people walking.",
+      "era": "modern"
+    },
+    "buildings": {
+      "prompt": "A small modern Japanese town square with a train station, a hospital, a bank, a library, a school and a post office, gentle daylight, people and bicycles.",
+      "era": "modern"
+    },
+    "digital": {
+      "prompt": "A young person at a desk in a small Japanese apartment using a laptop and a smartphone, a wifi router, notebooks, tea, city lights through the window. Screens show only abstract shapes.",
+      "era": "modern"
+    },
+    "office": {
+      "prompt": "A modern Japanese office: colleagues at desks with computers, a meeting table, a whiteboard with abstract diagrams, plants, large window over a city.",
+      "era": "modern"
+    },
+    "shopping": {
+      "prompt": "Inside a Japanese department store: clothes on racks, a shopper trying on a jacket, a clerk at a register handing over a paper bag, soft lighting.",
+      "era": "modern"
+    },
+    "market": {
+      "prompt": "A Japanese supermarket aisle and checkout: fresh vegetables, fish on ice, rice bags, bento boxes, a shopping basket, a cashier, tidy and bright.",
+      "era": "modern"
+    },
+    "airport": {
+      "prompt": "A modern Japanese airport terminal: travelers with suitcases at check-in counters, a departures board showing only abstract blocks, a plane visible through big windows.",
+      "era": "modern"
+    },
+    "train": {
+      "prompt": "A Japanese commuter train platform: a train arriving, people queuing on marked lines, ticket gates, a station clock, a passenger holding a transit card.",
+      "era": "modern"
+    },
+    "momotaro-1": {
+      "prompt": "An old woman in a simple kimono washing clothes at a clear mountain river sees an enormous peach floating toward her; willows, stones, morning light.",
+      "era": "folk"
+    },
+    "momotaro-2": {
+      "prompt": "A brave young boy in a headband with a peach emblem sails a small boat across the sea toward a rocky island, with a dog, a monkey and a pheasant beside him and a pouch of millet dumplings.",
+      "era": "folk"
+    },
+    "omusubi-1": {
+      "prompt": "A kind old man sitting on a mountain slope at lunchtime; a round white rice ball rolls away from his hand down the grass into a small hole among tree roots.",
+      "era": "folk"
+    },
+    "omusubi-2": {
+      "prompt": "Beneath the ground, a warm hall where many small mice in kimono pound mochi with a mallet, sing and dance, welcoming the smiling old man who sits with them.",
+      "era": "folk"
+    },
+    "kasajizo-1": {
+      "prompt": "A snowy country road at dusk; a poor old man ties woven straw hats onto a row of six small stone Jizo statues dusted with snow, using his own towel for the last one.",
+      "era": "folk"
+    },
+    "kasajizo-2": {
+      "prompt": "Night in deep snow: six small stone Jizo statues wearing straw hats walk in a line pulling a sled of rice bales and gifts toward a lit thatched cottage.",
+      "era": "folk"
+    },
+    "sarukani-1": {
+      "prompt": "A crafty monkey sitting in a persimmon tree full of orange fruit, tossing a hard green persimmon down toward a worried crab below; a rice ball and a seed lie on the ground.",
+      "era": "folk"
+    },
+    "sarukani-2": {
+      "prompt": "The crab's little children plotting with friends inside a farmhouse: a chestnut by the hearth, a bee near a water bucket, and a heavy wooden rice mortar on the roof beam, while the monkey enters, playful not violent.",
+      "era": "folk"
+    },
+    "hanasaka-1": {
+      "prompt": "A white dog pawing and barking at the ground under a tree in a field; a kind old man and old woman dig and find a pot of shining gold coins.",
+      "era": "folk"
+    },
+    "hanasaka-2": {
+      "prompt": "A kind old man in a tree scatters ash from a basket, and bare branches burst into pink cherry blossoms while a feudal lord and attendants watch in delight from the road.",
+      "era": "folk"
+    },
+    "suzume-1": {
+      "prompt": "Deep in a green bamboo grove, a little inn of sparrows; sparrows in tiny kimono dance and serve tea and food to a smiling old man.",
+      "era": "folk"
+    },
+    "suzume-2": {
+      "prompt": "Two woven wicker baskets, one small and one large, on the porch of the sparrow inn; an old woman hurries away carrying the large heavy basket on her back, sparrows watching.",
+      "era": "folk"
+    },
+    "urashima-1": {
+      "prompt": "A young fisherman rides on the back of a large sea turtle diving down through blue water toward a glowing coral palace at the bottom of the sea, fish swimming around.",
+      "era": "folk"
+    },
+    "urashima-2": {
+      "prompt": "On a lonely beach, a fisherman opens a black lacquer treasure box and white smoke curls out around him, his hair turning white; the sea and the setting sun behind him.",
+      "era": "folk"
+    },
+    "tsuru-1": {
+      "prompt": "A young man kneels in deep snow freeing a white crane caught in a hunter's trap among reeds, gentle snowfall, a straw raincoat.",
+      "era": "folk"
+    },
+    "tsuru-2": {
+      "prompt": "At night inside a farmhouse, lamplight behind a closed paper shoji screen shows the silhouette of a crane weaving at a wooden loom, a few white feathers on the floor.",
+      "era": "folk"
+    },
+    "issun-1": {
+      "prompt": "A boy no taller than a thumb rides a lacquered rice bowl boat down a wide river, rowing with a chopstick, a sewing needle sword at his waist, reeds and dragonflies around him.",
+      "era": "folk"
+    },
+    "issun-2": {
+      "prompt": "A tiny hero with a needle sword stands bravely before a big blue oni at a temple gate, a princess in layered robes behind him, a small golden magic mallet lying on the ground.",
+      "era": "folk"
+    },
+    "kaguya-1": {
+      "prompt": "In a moonlit bamboo forest, an old bamboo cutter discovers one glowing bamboo stalk; inside sits a tiny radiant baby girl.",
+      "era": "folk"
+    },
+    "kaguya-2": {
+      "prompt": "Under a huge full moon, a beautiful princess in a feathered robe rises toward the moon on a cloud carriage with celestial attendants, while the old couple and guards watch from a mansion courtyard.",
+      "era": "folk"
+    },
+    "yukionna-1": {
+      "prompt": "Inside a small woodcutters' hut during a blizzard, snow drifting through the door; a pale tall woman in a white kimono with long black hair leans over a sleeping old man while a young man watches, frightened. Quiet and eerie, not gory.",
+      "era": "folk"
+    },
+    "yukionna-2": {
+      "prompt": "Years later, a cozy farmhouse at night lit by a paper lantern: a gentle wife sewing, children asleep, the husband speaking to her; behind her a faint swirl of snowflakes rises toward the open window. Melancholy, not gory.",
+      "era": "folk"
+    },
+    "hoichi-1": {
+      "prompt": "At night, a blind young biwa player in monk's robes plays among an assembly of ghostly samurai and court ladies with pale blue light and floating will-o-the-wisps near old graves by the sea.",
+      "era": "folk"
+    },
+    "hoichi-2": {
+      "prompt": "A blind monk sits calmly on a temple veranda at night, his skin covered with dense abstract ink patterns everywhere except his ears; a translucent ghostly samurai in armor looms nearby, searching. Eerie but not gory, no blood, the patterns are not readable writing.",
+      "era": "folk"
+    }
+  },
+  "era": {
+    "folk": "Set in rural Japan of the Edo period, people in simple kimono.",
+    "modern": "Set in present-day Japan in the 2020s: people in ordinary modern clothes (no kimono), modern devices, vehicles and architecture."
+  }
+}

@@ -1,0 +1,26 @@
+{{- $surface := .surface -}}
+{{- $override := .spoken | default "" -}}
+{{- /* A trailing {kana} gives the exact sound: は{は} is the letter ha, not the particle wa. */ -}}
+{{- with findRESubmatch `\{([^}]+)\}$` $surface 1 -}}
+  {{- $override = index (index . 0) 1 -}}
+  {{- $surface = replaceRE `\{[^}]+\}$` "" $surface -}}
+{{- end -}}
+{{- if or (not $surface) (not .gloss) -}}{{ errorf "A word needs Japanese text and a gloss: %v" . }}{{- end -}}
+{{- $openers := `^[「『（(“‘]+` -}}
+{{- $closers := `[。、．，！？!?…:;・」』）)”’]+$` -}}
+{{- $prefix := "" -}}{{- with findRE $openers $surface 1 }}{{ $prefix = index . 0 }}{{ end -}}
+{{- $rest := strings.TrimPrefix $prefix $surface -}}
+{{- $suffix := "" -}}{{- with findRE $closers $rest 1 }}{{ $suffix = index . 0 }}{{ end -}}
+{{- $core := strings.TrimSuffix $suffix $rest -}}
+{{- $word := partial "ruby-parse.html" $core -}}
+{{- $lemmaSource := .lemma | default $core -}}
+{{- $lemma := partial "ruby-parse.html" $lemmaSource -}}
+{{- $spoken := $override -}}
+{{- if not $spoken -}}
+  {{- $spoken = replace $word.kana "を" "お" -}}
+  {{- if and (gt (strings.RuneCount $word.plain) 1) (findRE `[はへ]$` $word.plain) -}}
+    {{- $spoken = replaceRE `は$` "わ" $spoken -}}
+    {{- $spoken = replaceRE `へ$` "え" $spoken -}}
+  {{- end -}}
+{{- end -}}
+{{- $prefix -}}<button type="button" class="word{{ if .focus }} is-focus{{ end }}" lang="ja" data-word="{{ $lemma.plain }}" data-lemma-reading="{{ $lemma.kana }}" data-surface="{{ $word.plain }}"{{ if ne $core $word.plain }} data-ruby="{{ $core }}"{{ end }}{{ if ne $lemmaSource $lemma.plain }} data-lemma-ruby="{{ $lemmaSource }}"{{ end }} data-reading="{{ $word.kana }}" data-spoken="{{ $spoken }}"{{ with $override }} data-key="{{ $word.plain }}{{ "{" }}{{ . }}{{ "}" }}"{{ end }} data-gloss="{{ .gloss }}" aria-haspopup="dialog">{{ $word.html }}</button>{{- $suffix -}}

@@ -1,0 +1,3645 @@
+{
+ "words": {
+  "読む": [
+   [
+    "毎朝[まいあさ]新聞[しんぶん]を読[よ]みます。",
+    "I read the newspaper every morning.",
+    "Eu leio o jornal toda manhã.",
+    "読みます"
+   ],
+   [
+    "この本[ほん]を読[よ]みましたか？",
+    "Did you read this book?",
+    "Você leu este livro?",
+    "読みました"
+   ],
+   [
+    "ひらがなを読[よ]んでください。",
+    "Please read the hiragana.",
+    "Por favor, leia o hiragana.",
+    "読んで"
+   ]
+  ],
+  "お寺": [
+   [
+    "古[ふる]いお寺[てら]があります。",
+    "There is an old temple.",
+    "Há um templo antigo.",
+    "お寺"
+   ],
+   [
+    "日曜日[にちようび]にお寺[てら]へ行[い]きました。",
+    "I went to a temple on Sunday.",
+    "Fui a um templo no domingo.",
+    "お寺"
+   ],
+   [
+    "お寺[てら]の庭[にわ]はきれいです。",
+    "The temple's garden is beautiful.",
+    "O jardim do templo é bonito.",
+    "お寺"
+   ]
+  ],
+  "エレベーター": [
+   [
+    "エレベーターはあちらです。",
+    "The elevator is over there.",
+    "O elevador fica ali.",
+    "エレベーター"
+   ],
+   [
+    "エレベーターで上[うえ]に行[い]きます。",
+    "I go up by elevator.",
+    "Eu subo de elevador.",
+    "エレベーター"
+   ],
+   [
+    "エレベーターが来[き]ました。",
+    "The elevator has come.",
+    "O elevador chegou.",
+    "エレベーター"
+   ]
+  ],
+  "デパート": [
+   [
+    "デパートで服[ふく]を買[か]いました。",
+    "I bought clothes at the department store.",
+    "Comprei roupas na loja de departamentos.",
+    "デパート"
+   ],
+   [
+    "駅[えき]の前[まえ]にデパートがあります。",
+    "There is a department store in front of the station.",
+    "Há uma loja de departamentos em frente à estação.",
+    "デパート"
+   ],
+   [
+    "デパートは十時[じゅうじ]からです。",
+    "The department store opens at ten.",
+    "A loja de departamentos abre às dez.",
+    "デパート"
+   ]
+  ],
+  "ホテル": [
+   [
+    "ホテルに泊[と]まります。",
+    "I'll stay at a hotel.",
+    "Vou me hospedar em um hotel.",
+    "ホテル"
+   ],
+   [
+    "ホテルはどこですか？",
+    "Where is the hotel?",
+    "Onde fica o hotel?",
+    "ホテル"
+   ],
+   [
+    "いいホテルですね。",
+    "It's a nice hotel, isn't it?",
+    "É um bom hotel, não é?",
+    "ホテル"
+   ]
+  ],
+  "ポスト": [
+   [
+    "ポストに手紙[てがみ]を入[い]れます。",
+    "I put a letter in the mailbox.",
+    "Coloco uma carta na caixa de correio.",
+    "ポスト"
+   ],
+   [
+    "ポストは赤[あか]いです。",
+    "The mailbox is red.",
+    "A caixa de correio é vermelha.",
+    "ポスト"
+   ],
+   [
+    "近[ちか]くにポストがありますか？",
+    "Is there a mailbox nearby?",
+    "Tem uma caixa de correio por perto?",
+    "ポスト"
+   ]
+  ],
+  "レストラン": [
+   [
+    "レストランで晩[ばん]ご飯[はん]を食[た]べます。",
+    "I eat dinner at a restaurant.",
+    "Janto em um restaurante.",
+    "レストラン"
+   ],
+   [
+    "このレストランはおいしいです。",
+    "This restaurant is good.",
+    "Este restaurante é gostoso.",
+    "レストラン"
+   ],
+   [
+    "レストランを予約[よやく]しました。",
+    "I booked a restaurant.",
+    "Reservei um restaurante.",
+    "レストラン"
+   ]
+  ],
+  "一階": [
+   [
+    "トイレは一階[いっかい]です。",
+    "The restroom is on the ground floor.",
+    "O banheiro fica no térreo.",
+    "一階"
+   ],
+   [
+    "一階[いっかい]に受付[うけつけ]があります。",
+    "The reception is on the ground floor.",
+    "A recepção fica no térreo.",
+    "一階"
+   ],
+   [
+    "一階[いっかい]で待[ま]っています。",
+    "I'm waiting on the ground floor.",
+    "Estou esperando no térreo.",
+    "一階"
+   ]
+  ],
+  "二階": [
+   [
+    "私[わたし]の部屋[へや]は二階[にかい]です。",
+    "My room is on the second floor.",
+    "Meu quarto fica no segundo piso.",
+    "二階"
+   ],
+   [
+    "二階[にかい]にレストランがあります。",
+    "There's a restaurant on the second floor.",
+    "Há um restaurante no segundo piso.",
+    "二階"
+   ],
+   [
+    "階段[かいだん]で二階[にかい]に行[い]きます。",
+    "I take the stairs to the second floor.",
+    "Vou ao segundo piso pela escada.",
+    "二階"
+   ]
+  ],
+  "何時": [
+   [
+    "今[いま]、何時[なんじ]ですか？",
+    "What time is it now?",
+    "Que horas são agora?",
+    "何時"
+   ],
+   [
+    "何時[なんじ]に起[お]きますか？",
+    "What time do you get up?",
+    "A que horas você acorda?",
+    "何時"
+   ],
+   [
+    "お店[みせ]は何時[なんじ]までですか？",
+    "Until what time is the shop open?",
+    "Até que horas a loja fica aberta?",
+    "何時"
+   ]
+  ],
+  "入口": [
+   [
+    "入口[いりぐち]はどこですか？",
+    "Where is the entrance?",
+    "Onde fica a entrada?",
+    "入口"
+   ],
+   [
+    "入口[いりぐち]で待[ま]ちます。",
+    "I'll wait at the entrance.",
+    "Vou esperar na entrada.",
+    "入口"
+   ],
+   [
+    "公園[こうえん]の入口[いりぐち]です。",
+    "This is the park entrance.",
+    "Esta é a entrada do parque.",
+    "入口"
+   ]
+  ],
+  "出口": [
+   [
+    "出口[でぐち]はあちらです。",
+    "The exit is over there.",
+    "A saída fica ali.",
+    "出口"
+   ],
+   [
+    "出口[でぐち]から出[で]てください。",
+    "Please go out through the exit.",
+    "Por favor, saia pela saída.",
+    "出口"
+   ],
+   [
+    "出口[でぐち]がわかりません。",
+    "I can't find the exit.",
+    "Não sei onde fica a saída.",
+    "出口"
+   ]
+  ],
+  "博物館": [
+   [
+    "博物館[はくぶつかん]に行[い]きたいです。",
+    "I want to go to the museum.",
+    "Quero ir ao museu.",
+    "博物館"
+   ],
+   [
+    "博物館[はくぶつかん]は月曜日[げつようび]休[やす]みです。",
+    "The museum is closed on Mondays.",
+    "O museu fecha às segundas.",
+    "博物館"
+   ],
+   [
+    "大[おお]きい博物館[はくぶつかん]ですね。",
+    "It's a big museum, isn't it?",
+    "É um museu grande, não é?",
+    "博物館"
+   ]
+  ],
+  "受付": [
+   [
+    "受付[うけつけ]はどこですか？",
+    "Where is the reception desk?",
+    "Onde fica a recepção?",
+    "受付"
+   ],
+   [
+    "受付[うけつけ]で名前[なまえ]を書[か]きます。",
+    "I write my name at reception.",
+    "Escrevo meu nome na recepção.",
+    "受付"
+   ],
+   [
+    "受付[うけつけ]は一階[いっかい]です。",
+    "Reception is on the ground floor.",
+    "A recepção fica no térreo.",
+    "受付"
+   ]
+  ],
+  "図書館": [
+   [
+    "図書館[としょかん]で本[ほん]を借[か]ります。",
+    "I borrow books at the library.",
+    "Pego livros emprestados na biblioteca.",
+    "図書館"
+   ],
+   [
+    "図書館[としょかん]は静[しず]かです。",
+    "The library is quiet.",
+    "A biblioteca é silenciosa.",
+    "図書館"
+   ],
+   [
+    "毎日[まいにち]図書館[としょかん]で勉強[べんきょう]します。",
+    "I study at the library every day.",
+    "Estudo na biblioteca todos os dias.",
+    "図書館"
+   ]
+  ],
+  "地下": [
+   [
+    "地下[ちか]に駐車場[ちゅうしゃじょう]があります。",
+    "There's a parking lot in the basement.",
+    "Há um estacionamento no subsolo.",
+    "地下"
+   ],
+   [
+    "食[た]べ物[もの]は地下[ちか]で売[う]っています。",
+    "Food is sold in the basement.",
+    "A comida é vendida no subsolo.",
+    "地下"
+   ],
+   [
+    "地下[ちか]一階[いっかい]です。",
+    "It's on the first basement floor.",
+    "Fica no primeiro subsolo.",
+    "地下"
+   ]
+  ],
+  "大学": [
+   [
+    "兄[あに]は大学[だいがく]の学生[がくせい]です。",
+    "My older brother is a university student.",
+    "Meu irmão mais velho é universitário.",
+    "大学"
+   ],
+   [
+    "大学[だいがく]で日本語[にほんご]を勉強[べんきょう]します。",
+    "I study Japanese at university.",
+    "Estudo japonês na universidade.",
+    "大学"
+   ],
+   [
+    "大学[だいがく]は駅[えき]から近[ちか]いです。",
+    "The university is near the station.",
+    "A universidade fica perto da estação.",
+    "大学"
+   ]
+  ],
+  "市役所": [
+   [
+    "市役所[しやくしょ]はどこですか？",
+    "Where is city hall?",
+    "Onde fica a prefeitura?",
+    "市役所"
+   ],
+   [
+    "市役所[しやくしょ]で手続[てつづ]きをします。",
+    "I do the paperwork at city hall.",
+    "Faço os trâmites na prefeitura.",
+    "市役所"
+   ],
+   [
+    "市役所[しやくしょ]は九時[くじ]からです。",
+    "City hall opens at nine.",
+    "A prefeitura abre às nove.",
+    "市役所"
+   ]
+  ],
+  "映画館": [
+   [
+    "映画館[えいがかん]で映画[えいが]を見[み]ます。",
+    "I watch a movie at the movie theater.",
+    "Assisto a um filme no cinema.",
+    "映画館"
+   ],
+   [
+    "駅[えき]の近[ちか]くに映画館[えいがかん]があります。",
+    "There's a movie theater near the station.",
+    "Há um cinema perto da estação.",
+    "映画館"
+   ],
+   [
+    "映画館[えいがかん]に行[い]きませんか？",
+    "Shall we go to the movies?",
+    "Vamos ao cinema?",
+    "映画館"
+   ]
+  ],
+  "病院": [
+   [
+    "病院[びょういん]に行[い]きます。",
+    "I'm going to the hospital.",
+    "Vou ao hospital.",
+    "病院"
+   ],
+   [
+    "病院[びょういん]はどこですか？",
+    "Where is the hospital?",
+    "Onde fica o hospital?",
+    "病院"
+   ],
+   [
+    "母[はは]は病院[びょういん]で働[はたら]いています。",
+    "My mother works at a hospital.",
+    "Minha mãe trabalha em um hospital.",
+    "病院"
+   ]
+  ],
+  "神社": [
+   [
+    "神社[じんじゃ]にお参[まい]りします。",
+    "I visit a shrine to pray.",
+    "Vou rezar em um santuário.",
+    "神社"
+   ],
+   [
+    "古[ふる]い神社[じんじゃ]があります。",
+    "There is an old shrine.",
+    "Há um santuário antigo.",
+    "神社"
+   ],
+   [
+    "お正月[しょうがつ]に神社[じんじゃ]へ行[い]きます。",
+    "I go to a shrine at New Year.",
+    "Vou a um santuário no Ano-Novo.",
+    "神社"
+   ]
+  ],
+  "窓口": [
+   [
+    "窓口[まどぐち]で切符[きっぷ]を買[か]います。",
+    "I buy a ticket at the counter.",
+    "Compro a passagem no guichê.",
+    "窓口"
+   ],
+   [
+    "二番[にばん]の窓口[まどぐち]へどうぞ。",
+    "Please go to counter number two.",
+    "Dirija-se ao guichê dois, por favor.",
+    "窓口"
+   ],
+   [
+    "窓口[まどぐち]は五時[ごじ]までです。",
+    "The counter is open until five.",
+    "O guichê funciona até as cinco.",
+    "窓口"
+   ]
+  ],
+  "美術館": [
+   [
+    "美術館[びじゅつかん]で絵[え]を見[み]ます。",
+    "I look at paintings at the art museum.",
+    "Vejo quadros no museu de arte.",
+    "美術館"
+   ],
+   [
+    "美術館[びじゅつかん]は静[しず]かです。",
+    "The art museum is quiet.",
+    "O museu de arte é silencioso.",
+    "美術館"
+   ],
+   [
+    "週末[しゅうまつ]に美術館[びじゅつかん]へ行[い]きました。",
+    "I went to the art museum on the weekend.",
+    "Fui ao museu de arte no fim de semana.",
+    "美術館"
+   ]
+  ],
+  "警察署": [
+   [
+    "警察署[けいさつしょ]はどこですか？",
+    "Where is the police station?",
+    "Onde fica a delegacia?",
+    "警察署"
+   ],
+   [
+    "財布[さいふ]を警察署[けいさつしょ]に届[とど]けました。",
+    "I took the wallet to the police station.",
+    "Levei a carteira à delegacia.",
+    "警察署"
+   ],
+   [
+    "警察署[けいさつしょ]は駅[えき]の前[まえ]です。",
+    "The police station is in front of the station.",
+    "A delegacia fica em frente à estação.",
+    "警察署"
+   ]
+  ],
+  "銀行": [
+   [
+    "銀行[ぎんこう]でお金[かね]を下[お]ろします。",
+    "I withdraw money at the bank.",
+    "Saco dinheiro no banco.",
+    "銀行"
+   ],
+   [
+    "銀行[ぎんこう]は三時[さんじ]までです。",
+    "The bank is open until three.",
+    "O banco funciona até as três.",
+    "銀行"
+   ],
+   [
+    "近[ちか]くに銀行[ぎんこう]がありますか？",
+    "Is there a bank nearby?",
+    "Tem um banco por perto?",
+    "銀行"
+   ]
+  ],
+  "階段": [
+   [
+    "階段[かいだん]を上[のぼ]ります。",
+    "I go up the stairs.",
+    "Subo a escada.",
+    "階段"
+   ],
+   [
+    "階段[かいだん]に気[き]をつけてください。",
+    "Please watch the stairs.",
+    "Cuidado com a escada.",
+    "階段"
+   ],
+   [
+    "エレベーターより階段[かいだん]が速[はや]いです。",
+    "The stairs are faster than the elevator.",
+    "A escada é mais rápida que o elevador.",
+    "階段"
+   ]
+  ],
+  "つながる": [
+   [
+    "電話[でんわ]がつながりません。",
+    "The call won't go through.",
+    "A ligação não completa.",
+    "つながりません"
+   ],
+   [
+    "ネットにつながりました。",
+    "I'm connected to the internet.",
+    "Conectei à internet.",
+    "つながりました"
+   ],
+   [
+    "ワイファイがつながりますか？",
+    "Does the Wi-Fi connect?",
+    "O Wi-Fi conecta?",
+    "つながります"
+   ]
+  ],
+  "アプリ": [
+   [
+    "このアプリは便利[べんり]です。",
+    "This app is handy.",
+    "Este aplicativo é prático.",
+    "アプリ"
+   ],
+   [
+    "新[あたら]しいアプリを入[い]れました。",
+    "I installed a new app.",
+    "Instalei um aplicativo novo.",
+    "アプリ"
+   ],
+   [
+    "アプリで地図[ちず]を見[み]ます。",
+    "I look at the map in an app.",
+    "Vejo o mapa em um aplicativo.",
+    "アプリ"
+   ]
+  ],
+  "インターネット": [
+   [
+    "インターネットで調[しら]べます。",
+    "I'll look it up on the internet.",
+    "Vou pesquisar na internet.",
+    "インターネット"
+   ],
+   [
+    "ホテルにインターネットはありますか？",
+    "Does the hotel have internet?",
+    "O hotel tem internet?",
+    "インターネット"
+   ],
+   [
+    "インターネットが遅[おそ]いです。",
+    "The internet is slow.",
+    "A internet está lenta.",
+    "インターネット"
+   ]
+  ],
+  "スマホ": [
+   [
+    "スマホを忘[わす]れました。",
+    "I forgot my smartphone.",
+    "Esqueci o celular.",
+    "スマホ"
+   ],
+   [
+    "スマホで写真[しゃしん]を撮[と]ります。",
+    "I take photos with my smartphone.",
+    "Tiro fotos com o celular.",
+    "スマホ"
+   ],
+   [
+    "新[あたら]しいスマホを買[か]いました。",
+    "I bought a new smartphone.",
+    "Comprei um celular novo.",
+    "スマホ"
+   ]
+  ],
+  "タブレット": [
+   [
+    "タブレットで本[ほん]を読[よ]みます。",
+    "I read books on a tablet.",
+    "Leio livros no tablet.",
+    "タブレット"
+   ],
+   [
+    "子[こ]どもがタブレットで遊[あそ]んでいます。",
+    "The child is playing on a tablet.",
+    "A criança está brincando no tablet.",
+    "タブレット"
+   ],
+   [
+    "タブレットは軽[かる]いです。",
+    "The tablet is light.",
+    "O tablet é leve.",
+    "タブレット"
+   ]
+  ],
+  "ネット": [
+   [
+    "ネットで買[か]いました。",
+    "I bought it online.",
+    "Comprei pela internet.",
+    "ネット"
+   ],
+   [
+    "ネットが使[つか]えません。",
+    "I can't use the internet.",
+    "Não consigo usar a internet.",
+    "ネット"
+   ],
+   [
+    "ここはネットが速[はや]いです。",
+    "The internet is fast here.",
+    "Aqui a internet é rápida.",
+    "ネット"
+   ]
+  ],
+  "ノートパソコン": [
+   [
+    "ノートパソコンを持[も]って行[い]きます。",
+    "I'll take my laptop.",
+    "Vou levar o notebook.",
+    "ノートパソコン"
+   ],
+   [
+    "カフェでノートパソコンを使[つか]います。",
+    "I use my laptop at a café.",
+    "Uso o notebook em um café.",
+    "ノートパソコン"
+   ],
+   [
+    "このノートパソコンは軽[かる]いです。",
+    "This laptop is light.",
+    "Este notebook é leve.",
+    "ノートパソコン"
+   ]
+  ],
+  "パスワード": [
+   [
+    "パスワードを忘[わす]れました。",
+    "I forgot my password.",
+    "Esqueci a senha.",
+    "パスワード"
+   ],
+   [
+    "ワイファイのパスワードは何[なん]ですか？",
+    "What's the Wi-Fi password?",
+    "Qual é a senha do Wi-Fi?",
+    "パスワード"
+   ],
+   [
+    "パスワードを入[い]れてください。",
+    "Please enter the password.",
+    "Por favor, digite a senha.",
+    "パスワード"
+   ]
+  ],
+  "パソコン": [
+   [
+    "パソコンで仕事[しごと]をします。",
+    "I work on a computer.",
+    "Trabalho no computador.",
+    "パソコン"
+   ],
+   [
+    "パソコンが壊[こわ]れました。",
+    "My computer broke.",
+    "Meu computador quebrou.",
+    "パソコン"
+   ],
+   [
+    "新[あたら]しいパソコンがほしいです。",
+    "I want a new computer.",
+    "Quero um computador novo.",
+    "パソコン"
+   ]
+  ],
+  "メール": [
+   [
+    "メールを送[おく]ります。",
+    "I'll send an email.",
+    "Vou mandar um e-mail.",
+    "メール"
+   ],
+   [
+    "メールで連絡[れんらく]します。",
+    "I'll contact you by email.",
+    "Entro em contato por e-mail.",
+    "メール"
+   ],
+   [
+    "友[とも]だちからメールが来[き]ました。",
+    "I got a message from a friend.",
+    "Chegou uma mensagem de um amigo.",
+    "メール"
+   ]
+  ],
+  "ワイファイ": [
+   [
+    "ワイファイはありますか？",
+    "Is there Wi-Fi?",
+    "Tem Wi-Fi?",
+    "ワイファイ"
+   ],
+   [
+    "ワイファイのパスワードを教[おし]えてください。",
+    "Please tell me the Wi-Fi password.",
+    "Por favor, me diga a senha do Wi-Fi.",
+    "ワイファイ"
+   ],
+   [
+    "ホテルのワイファイは無料[むりょう]です。",
+    "The hotel Wi-Fi is free.",
+    "O Wi-Fi do hotel é grátis.",
+    "ワイファイ"
+   ]
+  ],
+  "使う": [
+   [
+    "このパソコンを使[つか]えますか？",
+    "Can I use this computer?",
+    "Posso usar este computador?",
+    "使えますか"
+   ],
+   [
+    "カードは使[つか]えますか？",
+    "Can I use a card?",
+    "Dá para usar cartão?",
+    "使えますか"
+   ],
+   [
+    "毎日[まいにち]スマホを使[つか]います。",
+    "I use my smartphone every day.",
+    "Uso o celular todos os dias.",
+    "使います"
+   ]
+  ],
+  "充電する": [
+   [
+    "スマホを充電[じゅうでん]したいです。",
+    "I want to charge my phone.",
+    "Quero carregar o celular.",
+    "充電したい"
+   ],
+   [
+    "ここで充電[じゅうでん]できますか？",
+    "Can I charge it here?",
+    "Posso carregar aqui?",
+    "充電できます"
+   ],
+   [
+    "夜[よる]に携帯[けいたい]を充電[じゅうでん]します。",
+    "I charge my phone at night.",
+    "Carrego o celular à noite.",
+    "充電します"
+   ]
+  ],
+  "充電器": [
+   [
+    "充電器[じゅうでんき]を忘[わす]れました。",
+    "I forgot my charger.",
+    "Esqueci o carregador.",
+    "充電器"
+   ],
+   [
+    "充電器[じゅうでんき]を貸[か]してください。",
+    "Please lend me a charger.",
+    "Por favor, me empreste um carregador.",
+    "充電器"
+   ],
+   [
+    "この充電器[じゅうでんき]は使[つか]えますか？",
+    "Can I use this charger?",
+    "Dá para usar este carregador?",
+    "充電器"
+   ]
+  ],
+  "写真": [
+   [
+    "写真[しゃしん]を撮[と]ってもいいですか？",
+    "May I take a photo?",
+    "Posso tirar uma foto?",
+    "写真"
+   ],
+   [
+    "家族[かぞく]の写真[しゃしん]です。",
+    "It's a photo of my family.",
+    "É uma foto da minha família.",
+    "写真"
+   ],
+   [
+    "写真[しゃしん]を送[おく]ります。",
+    "I'll send the photo.",
+    "Vou mandar a foto.",
+    "写真"
+   ]
+  ],
+  "携帯": [
+   [
+    "携帯[けいたい]の番号[ばんごう]を教[おし]えてください。",
+    "Please tell me your cell number.",
+    "Por favor, me diga o número do seu celular.",
+    "携帯"
+   ],
+   [
+    "携帯[けいたい]を家[いえ]に忘[わす]れました。",
+    "I left my phone at home.",
+    "Esqueci o celular em casa.",
+    "携帯"
+   ],
+   [
+    "電車[でんしゃ]で携帯[けいたい]を見[み]ます。",
+    "I look at my phone on the train.",
+    "Olho o celular no trem.",
+    "携帯"
+   ]
+  ],
+  "画面": [
+   [
+    "画面[がめん]が暗[くら]いです。",
+    "The screen is dark.",
+    "A tela está escura.",
+    "画面"
+   ],
+   [
+    "画面[がめん]を見[み]てください。",
+    "Please look at the screen.",
+    "Por favor, olhe a tela.",
+    "画面"
+   ],
+   [
+    "スマホの画面[がめん]が割[わ]れました。",
+    "My phone screen cracked.",
+    "A tela do celular rachou.",
+    "画面"
+   ]
+  ],
+  "送る": [
+   [
+    "写真[しゃしん]を送[おく]ってください。",
+    "Please send the photo.",
+    "Por favor, envie a foto.",
+    "送ってください"
+   ],
+   [
+    "母[はは]に手紙[てがみ]を送[おく]ります。",
+    "I send a letter to my mother.",
+    "Envio uma carta para minha mãe.",
+    "送ります"
+   ],
+   [
+    "メールを送[おく]りました。",
+    "I sent the email.",
+    "Enviei o e-mail.",
+    "送りました"
+   ]
+  ],
+  "電池": [
+   [
+    "電池[でんち]がありません。",
+    "The battery is dead.",
+    "Estou sem bateria.",
+    "電池"
+   ],
+   [
+    "電池[でんち]を買[か]います。",
+    "I'll buy batteries.",
+    "Vou comprar pilhas.",
+    "電池"
+   ],
+   [
+    "スマホの電池[でんち]が少[すく]ないです。",
+    "My phone battery is low.",
+    "A bateria do celular está fraca.",
+    "電池"
+   ]
+  ],
+  "おふろ": [
+   [
+    "毎晩[まいばん]おふろに入[はい]ります。",
+    "I take a bath every night.",
+    "Tomo banho de banheira toda noite.",
+    "おふろ"
+   ],
+   [
+    "おふろが沸[わ]きました。",
+    "The bath is ready.",
+    "O banho está pronto.",
+    "おふろ"
+   ],
+   [
+    "おふろはどこですか？",
+    "Where is the bathroom?",
+    "Onde fica o banheiro?",
+    "おふろ"
+   ]
+  ],
+  "エアコン": [
+   [
+    "エアコンをつけます。",
+    "I'll turn on the air conditioner.",
+    "Vou ligar o ar-condicionado.",
+    "エアコン"
+   ],
+   [
+    "エアコンを消[け]してください。",
+    "Please turn off the air conditioner.",
+    "Por favor, desligue o ar-condicionado.",
+    "エアコン"
+   ],
+   [
+    "この部屋[へや]はエアコンがあります。",
+    "This room has air conditioning.",
+    "Este quarto tem ar-condicionado.",
+    "エアコン"
+   ]
+  ],
+  "スリッパ": [
+   [
+    "スリッパをどうぞ。",
+    "Here are some slippers.",
+    "Aqui estão os chinelos.",
+    "スリッパ"
+   ],
+   [
+    "スリッパを履[は]きます。",
+    "I put on slippers.",
+    "Calço os chinelos.",
+    "スリッパ"
+   ],
+   [
+    "畳[たたみ]の上[うえ]ではスリッパを脱[ぬ]ぎます。",
+    "You take off slippers on tatami.",
+    "No tatame, tiramos os chinelos.",
+    "スリッパ"
+   ]
+  ],
+  "テーブル": [
+   [
+    "テーブルの上[うえ]に本[ほん]があります。",
+    "There's a book on the table.",
+    "Há um livro em cima da mesa.",
+    "テーブル"
+   ],
+   [
+    "テーブルを拭[ふ]きます。",
+    "I wipe the table.",
+    "Limpo a mesa.",
+    "テーブル"
+   ],
+   [
+    "大[おお]きいテーブルですね。",
+    "It's a big table, isn't it?",
+    "É uma mesa grande, não é?",
+    "テーブル"
+   ]
+  ],
+  "ドア": [
+   [
+    "ドアを開[あ]けてください。",
+    "Please open the door.",
+    "Por favor, abra a porta.",
+    "ドア"
+   ],
+   [
+    "ドアを閉[し]めます。",
+    "I close the door.",
+    "Fecho a porta.",
+    "ドア"
+   ],
+   [
+    "ドアが開[あ]きます。",
+    "The door is opening.",
+    "A porta vai abrir.",
+    "ドア"
+   ]
+  ],
+  "ベッド": [
+   [
+    "ベッドで寝[ね]ます。",
+    "I sleep in a bed.",
+    "Durmo na cama.",
+    "ベッド"
+   ],
+   [
+    "このベッドは大[おお]きいです。",
+    "This bed is big.",
+    "Esta cama é grande.",
+    "ベッド"
+   ],
+   [
+    "ベッドの上[うえ]に猫[ねこ]がいます。",
+    "There's a cat on the bed.",
+    "Tem um gato em cima da cama.",
+    "ベッド"
+   ]
+  ],
+  "ベランダ": [
+   [
+    "ベランダに花[はな]があります。",
+    "There are flowers on the balcony.",
+    "Há flores na varanda.",
+    "ベランダ"
+   ],
+   [
+    "ベランダで洗濯物[せんたくもの]を干[ほ]します。",
+    "I hang the laundry on the balcony.",
+    "Estendo a roupa na varanda.",
+    "ベランダ"
+   ],
+   [
+    "ベランダから海[うみ]が見[み]えます。",
+    "You can see the sea from the balcony.",
+    "Dá para ver o mar da varanda.",
+    "ベランダ"
+   ]
+  ],
+  "冷蔵庫": [
+   [
+    "牛乳[ぎゅうにゅう]は冷蔵庫[れいぞうこ]にあります。",
+    "The milk is in the fridge.",
+    "O leite está na geladeira.",
+    "冷蔵庫"
+   ],
+   [
+    "冷蔵庫[れいぞうこ]が空[から]です。",
+    "The fridge is empty.",
+    "A geladeira está vazia.",
+    "冷蔵庫"
+   ],
+   [
+    "新[あたら]しい冷蔵庫[れいぞうこ]を買[か]いました。",
+    "I bought a new refrigerator.",
+    "Comprei uma geladeira nova.",
+    "冷蔵庫"
+   ]
+  ],
+  "台所": [
+   [
+    "母[はは]は台所[だいどころ]にいます。",
+    "My mother is in the kitchen.",
+    "Minha mãe está na cozinha.",
+    "台所"
+   ],
+   [
+    "台所[だいどころ]で料理[りょうり]をします。",
+    "I cook in the kitchen.",
+    "Cozinho na cozinha.",
+    "台所"
+   ],
+   [
+    "台所[だいどころ]はきれいです。",
+    "The kitchen is clean.",
+    "A cozinha está limpa.",
+    "台所"
+   ]
+  ],
+  "和室": [
+   [
+    "和室[わしつ]で寝[ね]ます。",
+    "I sleep in the tatami room.",
+    "Durmo no quarto de tatame.",
+    "和室"
+   ],
+   [
+    "この家[いえ]には和室[わしつ]があります。",
+    "This house has a tatami room.",
+    "Esta casa tem um quarto de tatame.",
+    "和室"
+   ],
+   [
+    "和室[わしつ]ではスリッパを脱[ぬ]ぎます。",
+    "You take off slippers in a tatami room.",
+    "No quarto de tatame, tiramos os chinelos.",
+    "和室"
+   ]
+  ],
+  "居間": [
+   [
+    "家族[かぞく]は居間[いま]にいます。",
+    "My family is in the living room.",
+    "Minha família está na sala de estar.",
+    "居間"
+   ],
+   [
+    "居間[いま]でテレビを見[み]ます。",
+    "I watch TV in the living room.",
+    "Vejo TV na sala de estar.",
+    "居間"
+   ],
+   [
+    "居間[いま]は広[ひろ]いです。",
+    "The living room is spacious.",
+    "A sala de estar é ampla.",
+    "居間"
+   ]
+  ],
+  "布団": [
+   [
+    "布団[ふとん]を敷[し]きます。",
+    "I lay out the futon.",
+    "Estendo o futon.",
+    "布団"
+   ],
+   [
+    "布団[ふとん]で寝[ね]ます。",
+    "I sleep on a futon.",
+    "Durmo em um futon.",
+    "布団"
+   ],
+   [
+    "布団[ふとん]を干[ほ]します。",
+    "I air out the futon in the sun.",
+    "Ponho o futon para tomar sol.",
+    "布団"
+   ]
+  ],
+  "干す": [
+   [
+    "洗濯物[せんたくもの]を干[ほ]します。",
+    "I hang the laundry out to dry.",
+    "Estendo a roupa para secar.",
+    "干します"
+   ],
+   [
+    "ベランダに布団[ふとん]を干[ほ]しました。",
+    "I hung the futon on the balcony.",
+    "Pus o futon para secar na varanda.",
+    "干しました"
+   ],
+   [
+    "外[そと]に干[ほ]してください。",
+    "Please hang it outside to dry.",
+    "Por favor, estenda lá fora.",
+    "干して"
+   ]
+  ],
+  "母": [
+   [
+    "母[はは]は先生[せんせい]です。",
+    "My mother is a teacher.",
+    "Minha mãe é professora.",
+    "母"
+   ],
+   [
+    "母[はは]は料理[りょうり]が上手[じょうず]です。",
+    "My mother is a good cook.",
+    "Minha mãe cozinha bem.",
+    "母"
+   ],
+   [
+    "母[はは]に電話[でんわ]します。",
+    "I'll call my mother.",
+    "Vou ligar para minha mãe.",
+    "母"
+   ]
+  ],
+  "洗濯機": [
+   [
+    "洗濯機[せんたくき]を使[つか]います。",
+    "I use the washing machine.",
+    "Uso a máquina de lavar.",
+    "洗濯機"
+   ],
+   [
+    "洗濯機[せんたくき]が壊[こわ]れました。",
+    "The washing machine broke.",
+    "A máquina de lavar quebrou.",
+    "洗濯機"
+   ],
+   [
+    "洗濯機[せんたくき]はベランダにあります。",
+    "The washing machine is on the balcony.",
+    "A máquina de lavar fica na varanda.",
+    "洗濯機"
+   ]
+  ],
+  "洗濯物": [
+   [
+    "洗濯物[せんたくもの]を干[ほ]します。",
+    "I hang out the laundry.",
+    "Estendo a roupa lavada.",
+    "洗濯物"
+   ],
+   [
+    "洗濯物[せんたくもの]がたくさんあります。",
+    "There's a lot of laundry.",
+    "Tem muita roupa para lavar.",
+    "洗濯物"
+   ],
+   [
+    "雨[あめ]なので洗濯物[せんたくもの]を入[い]れます。",
+    "It's raining, so I'll bring in the laundry.",
+    "Está chovendo, então vou recolher a roupa.",
+    "洗濯物"
+   ]
+  ],
+  "玄関": [
+   [
+    "玄関[げんかん]で靴[くつ]を脱[ぬ]ぎます。",
+    "I take off my shoes in the entryway.",
+    "Tiro os sapatos na entrada.",
+    "玄関"
+   ],
+   [
+    "玄関[げんかん]に傘[かさ]があります。",
+    "There's an umbrella in the entryway.",
+    "Há um guarda-chuva na entrada.",
+    "玄関"
+   ],
+   [
+    "誰[だれ]か玄関[げんかん]に来[き]ました。",
+    "Someone came to the door.",
+    "Alguém chegou à entrada.",
+    "玄関"
+   ]
+  ],
+  "畳": [
+   [
+    "畳[たたみ]の部屋[へや]が好[す]きです。",
+    "I like tatami rooms.",
+    "Gosto de quartos de tatame.",
+    "畳"
+   ],
+   [
+    "畳[たたみ]の上[うえ]に座[すわ]ります。",
+    "I sit on the tatami.",
+    "Sento no tatame.",
+    "畳"
+   ],
+   [
+    "新[あたら]しい畳[たたみ]はいい匂[にお]いです。",
+    "New tatami smells nice.",
+    "Tatame novo tem um cheiro bom.",
+    "畳"
+   ]
+  ],
+  "窓": [
+   [
+    "窓[まど]を開[あ]けてもいいですか？",
+    "May I open the window?",
+    "Posso abrir a janela?",
+    "窓"
+   ],
+   [
+    "窓[まど]から山[やま]が見[み]えます。",
+    "I can see the mountains through the window.",
+    "Dá para ver as montanhas pela janela.",
+    "窓"
+   ],
+   [
+    "窓[まど]を閉[し]めてください。",
+    "Please close the window.",
+    "Por favor, feche a janela.",
+    "窓"
+   ]
+  ],
+  "脱ぐ": [
+   [
+    "ここで靴[くつ]を脱[ぬ]ぎます。",
+    "I take off my shoes here.",
+    "Tiro os sapatos aqui.",
+    "脱ぎます"
+   ],
+   [
+    "コートを脱[ぬ]いでください。",
+    "Please take off your coat.",
+    "Por favor, tire o casaco.",
+    "脱いで"
+   ],
+   [
+    "暑[あつ]いので上着[うわぎ]を脱[ぬ]ぎました。",
+    "It was hot, so I took off my jacket.",
+    "Estava calor, então tirei o casaco.",
+    "脱ぎました"
+   ]
+  ],
+  "部屋": [
+   [
+    "私[わたし]の部屋[へや]は狭[せま]いです。",
+    "My room is small.",
+    "Meu quarto é pequeno.",
+    "部屋"
+   ],
+   [
+    "部屋[へや]で音楽[おんがく]を聞[き]きます。",
+    "I listen to music in my room.",
+    "Ouço música no meu quarto.",
+    "部屋"
+   ],
+   [
+    "部屋[へや]を掃除[そうじ]します。",
+    "I clean my room.",
+    "Limpo meu quarto.",
+    "部屋"
+   ]
+  ],
+  "電子レンジ": [
+   [
+    "電子[でんし]レンジで温[あたた]めます。",
+    "I heat it in the microwave.",
+    "Esquento no micro-ondas.",
+    "電子レンジ"
+   ],
+   [
+    "電子[でんし]レンジはどこですか？",
+    "Where is the microwave?",
+    "Onde fica o micro-ondas?",
+    "電子レンジ"
+   ],
+   [
+    "新[あたら]しい電子[でんし]レンジです。",
+    "It's a new microwave.",
+    "É um micro-ondas novo.",
+    "電子レンジ"
+   ]
+  ],
+  "靴": [
+   [
+    "靴[くつ]を脱[ぬ]いでください。",
+    "Please take off your shoes.",
+    "Por favor, tire os sapatos.",
+    "靴"
+   ],
+   [
+    "新[あたら]しい靴[くつ]を買[か]いました。",
+    "I bought new shoes.",
+    "Comprei sapatos novos.",
+    "靴"
+   ],
+   [
+    "この靴[くつ]は大[おお]きいです。",
+    "These shoes are big.",
+    "Estes sapatos são grandes.",
+    "靴"
+   ]
+  ],
+  "おにぎり": [
+   [
+    "おにぎりを食[た]べます。",
+    "I eat a rice ball.",
+    "Como um bolinho de arroz.",
+    "おにぎり"
+   ],
+   [
+    "コンビニでおにぎりを買[か]いました。",
+    "I bought a rice ball at the convenience store.",
+    "Comprei um bolinho de arroz na loja de conveniência.",
+    "おにぎり"
+   ],
+   [
+    "母[はは]のおにぎりはおいしいです。",
+    "My mother's rice balls are tasty.",
+    "O bolinho de arroz da minha mãe é gostoso.",
+    "おにぎり"
+   ]
+  ],
+  "お弁当": [
+   [
+    "お弁当[べんとう]を作[つく]ります。",
+    "I make a bento.",
+    "Preparo uma marmita.",
+    "お弁当"
+   ],
+   [
+    "昼[ひる]にお弁当[べんとう]を食[た]べます。",
+    "I eat a bento at lunch.",
+    "Como marmita no almoço.",
+    "お弁当"
+   ],
+   [
+    "駅[えき]でお弁当[べんとう]を買[か]いました。",
+    "I bought a bento at the station.",
+    "Comprei um bentô na estação.",
+    "お弁当"
+   ]
+  ],
+  "お箸": [
+   [
+    "お箸[はし]を使[つか]います。",
+    "I use chopsticks.",
+    "Uso hashi.",
+    "お箸"
+   ],
+   [
+    "お箸[はし]をください。",
+    "Chopsticks, please.",
+    "Hashi, por favor.",
+    "お箸"
+   ],
+   [
+    "お箸[はし]は要[い]りますか？",
+    "Do you need chopsticks?",
+    "Precisa de hashi?",
+    "お箸"
+   ]
+  ],
+  "かご": [
+   [
+    "かごを持[も]ってください。",
+    "Please take a basket.",
+    "Por favor, pegue uma cestinha.",
+    "かご"
+   ],
+   [
+    "りんごをかごに入[い]れます。",
+    "I put apples in the basket.",
+    "Coloco maçãs no cesto.",
+    "かご"
+   ],
+   [
+    "かごはどこですか？",
+    "Where are the baskets?",
+    "Onde ficam as cestinhas?",
+    "かご"
+   ]
+  ],
+  "ご飯": [
+   [
+    "ご飯[はん]を食[た]べましたか？",
+    "Have you eaten?",
+    "Você já comeu?",
+    "ご飯"
+   ],
+   [
+    "ご飯[はん]を炊[た]きます。",
+    "I cook rice.",
+    "Faço arroz.",
+    "ご飯"
+   ],
+   [
+    "朝[あさ]ご飯[はん]はパンです。",
+    "I have bread for breakfast.",
+    "No café da manhã eu como pão.",
+    "ご飯"
+   ]
+  ],
+  "じゃがいも": [
+   [
+    "じゃがいもを切[き]ります。",
+    "I cut the potatoes.",
+    "Corto as batatas.",
+    "じゃがいも"
+   ],
+   [
+    "カレーにじゃがいもを入[い]れます。",
+    "I put potatoes in the curry.",
+    "Ponho batata no curry.",
+    "じゃがいも"
+   ],
+   [
+    "じゃがいもは安[やす]いです。",
+    "Potatoes are cheap.",
+    "A batata é barata.",
+    "じゃがいも"
+   ]
+  ],
+  "たまねぎ": [
+   [
+    "たまねぎを切[き]ります。",
+    "I cut the onion.",
+    "Corto a cebola.",
+    "たまねぎ"
+   ],
+   [
+    "たまねぎを買[か]ってください。",
+    "Please buy onions.",
+    "Por favor, compre cebolas.",
+    "たまねぎ"
+   ],
+   [
+    "たまねぎは甘[あま]いです。",
+    "Onions are sweet.",
+    "A cebola é doce.",
+    "たまねぎ"
+   ]
+  ],
+  "にんじん": [
+   [
+    "にんじんが好[す]きです。",
+    "I like carrots.",
+    "Gosto de cenoura.",
+    "にんじん"
+   ],
+   [
+    "にんじんを洗[あら]います。",
+    "I wash the carrots.",
+    "Lavo as cenouras.",
+    "にんじん"
+   ],
+   [
+    "にんじんを三本[さんぼん]ください。",
+    "Three carrots, please.",
+    "Três cenouras, por favor.",
+    "にんじん"
+   ]
+  ],
+  "ねぎ": [
+   [
+    "ねぎを切[き]ります。",
+    "I chop the green onion.",
+    "Pico a cebolinha.",
+    "ねぎ"
+   ],
+   [
+    "みそ汁[しる]にねぎを入[い]れます。",
+    "I put green onion in the miso soup.",
+    "Ponho cebolinha na sopa de missô.",
+    "ねぎ"
+   ],
+   [
+    "ねぎは要[い]りません。",
+    "No green onion, please.",
+    "Sem cebolinha, por favor.",
+    "ねぎ"
+   ]
+  ],
+  "キャベツ": [
+   [
+    "キャベツを切[き]ります。",
+    "I cut the cabbage.",
+    "Corto o repolho.",
+    "キャベツ"
+   ],
+   [
+    "キャベツはいくらですか？",
+    "How much is the cabbage?",
+    "Quanto custa o repolho?",
+    "キャベツ"
+   ],
+   [
+    "大[おお]きいキャベツですね。",
+    "That's a big cabbage.",
+    "Que repolho grande.",
+    "キャベツ"
+   ]
+  ],
+  "レジ": [
+   [
+    "レジはあちらです。",
+    "The register is over there.",
+    "O caixa fica ali.",
+    "レジ"
+   ],
+   [
+    "レジで払[はら]います。",
+    "I pay at the register.",
+    "Pago no caixa.",
+    "レジ"
+   ],
+   [
+    "レジに並[なら]びます。",
+    "I line up at the checkout.",
+    "Entro na fila do caixa.",
+    "レジ"
+   ]
+  ],
+  "卵": [
+   [
+    "卵[たまご]を二[ふた]つ買[か]います。",
+    "I'll buy two eggs.",
+    "Vou comprar dois ovos.",
+    "卵"
+   ],
+   [
+    "朝[あさ]は卵[たまご]を食[た]べます。",
+    "I eat eggs in the morning.",
+    "De manhã como ovos.",
+    "卵"
+   ],
+   [
+    "卵[たまご]は冷蔵庫[れいぞうこ]にあります。",
+    "The eggs are in the fridge.",
+    "Os ovos estão na geladeira.",
+    "卵"
+   ]
+  ],
+  "大根": [
+   [
+    "大根[だいこん]を一本[いっぽん]ください。",
+    "One daikon, please.",
+    "Um nabo japonês, por favor.",
+    "大根"
+   ],
+   [
+    "大根[だいこん]は冬[ふゆ]がおいしいです。",
+    "Daikon is tasty in winter.",
+    "O daikon é gostoso no inverno.",
+    "大根"
+   ],
+   [
+    "大根[だいこん]を切[き]ります。",
+    "I cut the daikon.",
+    "Corto o daikon.",
+    "大根"
+   ]
+  ],
+  "果物": [
+   [
+    "果物[くだもの]が好[す]きです。",
+    "I like fruit.",
+    "Gosto de fruta.",
+    "果物"
+   ],
+   [
+    "毎朝[まいあさ]果物[くだもの]を食[た]べます。",
+    "I eat fruit every morning.",
+    "Como fruta toda manhã.",
+    "果物"
+   ],
+   [
+    "この果物[くだもの]は何[なん]ですか？",
+    "What is this fruit?",
+    "Que fruta é esta?",
+    "果物"
+   ]
+  ],
+  "温める": [
+   [
+    "お弁当[べんとう]を温[あたた]めますか？",
+    "Shall I heat up your bento?",
+    "Quer que esquente a marmita?",
+    "温めますか"
+   ],
+   [
+    "牛乳[ぎゅうにゅう]を温[あたた]めます。",
+    "I warm up the milk.",
+    "Esquento o leite.",
+    "温めます"
+   ],
+   [
+    "電子[でんし]レンジで温[あたた]めてください。",
+    "Please heat it in the microwave.",
+    "Por favor, esquente no micro-ondas.",
+    "温めて"
+   ]
+  ],
+  "牛乳": [
+   [
+    "牛乳[ぎゅうにゅう]を飲[の]みます。",
+    "I drink milk.",
+    "Bebo leite.",
+    "牛乳"
+   ],
+   [
+    "牛乳[ぎゅうにゅう]を買[か]ってください。",
+    "Please buy milk.",
+    "Por favor, compre leite.",
+    "牛乳"
+   ],
+   [
+    "牛乳[ぎゅうにゅう]は冷蔵庫[れいぞうこ]です。",
+    "The milk is in the fridge.",
+    "O leite está na geladeira.",
+    "牛乳"
+   ]
+  ],
+  "牛肉": [
+   [
+    "牛肉[ぎゅうにく]は高[たか]いです。",
+    "Beef is expensive.",
+    "Carne de boi é cara.",
+    "牛肉"
+   ],
+   [
+    "牛肉[ぎゅうにく]を焼[や]きます。",
+    "I grill the beef.",
+    "Asso a carne de boi.",
+    "牛肉"
+   ],
+   [
+    "牛肉[ぎゅうにく]が好[す]きです。",
+    "I like beef.",
+    "Gosto de carne de boi.",
+    "牛肉"
+   ]
+  ],
+  "米": [
+   [
+    "米[こめ]を洗[あら]います。",
+    "I wash the rice.",
+    "Lavo o arroz.",
+    "米"
+   ],
+   [
+    "米[こめ]を買[か]いに行[い]きます。",
+    "I'm going to buy rice.",
+    "Vou comprar arroz.",
+    "米"
+   ],
+   [
+    "日本[にほん]の米[こめ]はおいしいです。",
+    "Japanese rice is delicious.",
+    "O arroz japonês é gostoso.",
+    "米"
+   ]
+  ],
+  "肉": [
+   [
+    "肉[にく]を食[た]べます。",
+    "I eat meat.",
+    "Como carne.",
+    "肉"
+   ],
+   [
+    "肉[にく]と魚[さかな]、どちらが好[す]きですか？",
+    "Which do you like better, meat or fish?",
+    "Você prefere carne ou peixe?",
+    "肉"
+   ],
+   [
+    "肉[にく]を焼[や]きました。",
+    "I grilled the meat.",
+    "Assei a carne.",
+    "肉"
+   ]
+  ],
+  "豆腐": [
+   [
+    "豆腐[とうふ]を買[か]います。",
+    "I buy tofu.",
+    "Compro tofu.",
+    "豆腐"
+   ],
+   [
+    "みそ汁[しる]に豆腐[とうふ]を入[い]れます。",
+    "I put tofu in the miso soup.",
+    "Ponho tofu na sopa de missô.",
+    "豆腐"
+   ],
+   [
+    "豆腐[とうふ]は体[からだ]にいいです。",
+    "Tofu is good for you.",
+    "Tofu faz bem à saúde.",
+    "豆腐"
+   ]
+  ],
+  "豚肉": [
+   [
+    "豚肉[ぶたにく]を焼[や]きます。",
+    "I grill the pork.",
+    "Asso a carne de porco.",
+    "豚肉"
+   ],
+   [
+    "豚肉[ぶたにく]は安[やす]いです。",
+    "Pork is cheap.",
+    "A carne de porco é barata.",
+    "豚肉"
+   ],
+   [
+    "カレーに豚肉[ぶたにく]を入[い]れます。",
+    "I put pork in the curry.",
+    "Ponho carne de porco no curry.",
+    "豚肉"
+   ]
+  ],
+  "野菜": [
+   [
+    "野菜[やさい]を食[た]べてください。",
+    "Please eat your vegetables.",
+    "Por favor, coma as verduras.",
+    "野菜"
+   ],
+   [
+    "野菜[やさい]を洗[あら]います。",
+    "I wash the vegetables.",
+    "Lavo as verduras.",
+    "野菜"
+   ],
+   [
+    "この店[みせ]の野菜[やさい]は新[あたら]しいです。",
+    "This shop's vegetables are fresh.",
+    "As verduras desta loja são frescas.",
+    "野菜"
+   ]
+  ],
+  "鶏肉": [
+   [
+    "鶏肉[とりにく]を買[か]います。",
+    "I buy chicken.",
+    "Compro frango.",
+    "鶏肉"
+   ],
+   [
+    "鶏肉[とりにく]を焼[や]きます。",
+    "I grill the chicken.",
+    "Asso o frango.",
+    "鶏肉"
+   ],
+   [
+    "鶏肉[とりにく]が好[す]きです。",
+    "I like chicken.",
+    "Gosto de frango.",
+    "鶏肉"
+   ]
+  ],
+  "この": [
+   [
+    "この本[ほん]は面白[おもしろ]いです。",
+    "This book is interesting.",
+    "Este livro é interessante.",
+    "この"
+   ],
+   [
+    "この電車[でんしゃ]は東京[とうきょう]に行[い]きますか？",
+    "Does this train go to Tokyo?",
+    "Este trem vai para Tóquio?",
+    "この"
+   ],
+   [
+    "この道[みち]をまっすぐ行[い]きます。",
+    "Go straight along this road.",
+    "Siga reto por esta rua.",
+    "この"
+   ]
+  ],
+  "コンビニ": [
+   [
+    "コンビニは駅[えき]の前[まえ]です。",
+    "The convenience store is in front of the station.",
+    "A loja de conveniência fica em frente à estação.",
+    "コンビニ"
+   ],
+   [
+    "コンビニで水[みず]を買[か]います。",
+    "I buy water at the convenience store.",
+    "Compro água na loja de conveniência.",
+    "コンビニ"
+   ],
+   [
+    "近[ちか]くにコンビニがありますか？",
+    "Is there a convenience store nearby?",
+    "Tem uma loja de conveniência por perto?",
+    "コンビニ"
+   ]
+  ],
+  "スーパー": [
+   [
+    "スーパーで野菜[やさい]を買[か]います。",
+    "I buy vegetables at the supermarket.",
+    "Compro verduras no supermercado.",
+    "スーパー"
+   ],
+   [
+    "スーパーは九時[くじ]までです。",
+    "The supermarket is open until nine.",
+    "O supermercado funciona até as nove.",
+    "スーパー"
+   ],
+   [
+    "スーパーに行[い]きましょう。",
+    "Let's go to the supermarket.",
+    "Vamos ao supermercado.",
+    "スーパー"
+   ]
+  ],
+  "バス停": [
+   [
+    "バス停[てい]はどこですか？",
+    "Where is the bus stop?",
+    "Onde fica o ponto de ônibus?",
+    "バス停"
+   ],
+   [
+    "バス停[てい]でバスを待[ま]ちます。",
+    "I wait for the bus at the bus stop.",
+    "Espero o ônibus no ponto.",
+    "バス停"
+   ],
+   [
+    "バス停[てい]は駅[えき]の前[まえ]です。",
+    "The bus stop is in front of the station.",
+    "O ponto de ônibus fica em frente à estação.",
+    "バス停"
+   ]
+  ],
+  "パン屋": [
+   [
+    "パン屋[や]でパンを買[か]います。",
+    "I buy bread at the bakery.",
+    "Compro pão na padaria.",
+    "パン屋"
+   ],
+   [
+    "近[ちか]くにパン屋[や]があります。",
+    "There's a bakery nearby.",
+    "Tem uma padaria aqui perto.",
+    "パン屋"
+   ],
+   [
+    "あのパン屋[や]はおいしいです。",
+    "That bakery is good.",
+    "Aquela padaria é boa.",
+    "パン屋"
+   ]
+  ],
+  "交差点": [
+   [
+    "次[つぎ]の交差点[こうさてん]を右[みぎ]に曲[ま]がります。",
+    "Turn right at the next intersection.",
+    "Vire à direita no próximo cruzamento.",
+    "交差点"
+   ],
+   [
+    "交差点[こうさてん]を渡[わた]ります。",
+    "I cross the intersection.",
+    "Atravesso o cruzamento.",
+    "交差点"
+   ],
+   [
+    "交差点[こうさてん]に銀行[ぎんこう]があります。",
+    "There's a bank at the intersection.",
+    "Há um banco no cruzamento.",
+    "交差点"
+   ]
+  ],
+  "交番": [
+   [
+    "交番[こうばん]で道[みち]を聞[き]きます。",
+    "I ask the way at the police box.",
+    "Pergunto o caminho no posto policial.",
+    "交番"
+   ],
+   [
+    "駅[えき]の前[まえ]に交番[こうばん]があります。",
+    "There's a police box in front of the station.",
+    "Há um posto policial em frente à estação.",
+    "交番"
+   ],
+   [
+    "財布[さいふ]を交番[こうばん]に届[とど]けました。",
+    "I took the wallet to the police box.",
+    "Levei a carteira ao posto policial.",
+    "交番"
+   ]
+  ],
+  "公園": [
+   [
+    "公園[こうえん]を散歩[さんぽ]します。",
+    "I take a walk in the park.",
+    "Passeio no parque.",
+    "公園"
+   ],
+   [
+    "子[こ]どもが公園[こうえん]で遊[あそ]んでいます。",
+    "Children are playing in the park.",
+    "As crianças estão brincando no parque.",
+    "公園"
+   ],
+   [
+    "公園[こうえん]に桜[さくら]があります。",
+    "There are cherry trees in the park.",
+    "Há cerejeiras no parque.",
+    "公園"
+   ]
+  ],
+  "喫茶店": [
+   [
+    "喫茶店[きっさてん]でコーヒーを飲[の]みます。",
+    "I drink coffee at a coffee shop.",
+    "Tomo café em uma cafeteria.",
+    "喫茶店"
+   ],
+   [
+    "駅[えき]の前[まえ]の喫茶店[きっさてん]で会[あ]いましょう。",
+    "Let's meet at the coffee shop in front of the station.",
+    "Vamos nos encontrar na cafeteria em frente à estação.",
+    "喫茶店"
+   ],
+   [
+    "静[しず]かな喫茶店[きっさてん]ですね。",
+    "It's a quiet coffee shop, isn't it?",
+    "É uma cafeteria tranquila, não é?",
+    "喫茶店"
+   ]
+  ],
+  "本屋": [
+   [
+    "本屋[ほんや]で辞書[じしょ]を買[か]いました。",
+    "I bought a dictionary at the bookstore.",
+    "Comprei um dicionário na livraria.",
+    "本屋"
+   ],
+   [
+    "駅[えき]の中[なか]に本屋[ほんや]があります。",
+    "There's a bookstore inside the station.",
+    "Há uma livraria dentro da estação.",
+    "本屋"
+   ],
+   [
+    "本屋[ほんや]に行[い]きたいです。",
+    "I want to go to a bookstore.",
+    "Quero ir a uma livraria.",
+    "本屋"
+   ]
+  ],
+  "横断歩道": [
+   [
+    "横断歩道[おうだんほどう]を渡[わた]ります。",
+    "I cross at the crosswalk.",
+    "Atravesso na faixa de pedestres.",
+    "横断歩道"
+   ],
+   [
+    "横断歩道[おうだんほどう]はあそこです。",
+    "The crosswalk is over there.",
+    "A faixa de pedestres fica ali.",
+    "横断歩道"
+   ],
+   [
+    "横断歩道[おうだんほどう]で止[と]まってください。",
+    "Please stop at the crosswalk.",
+    "Por favor, pare na faixa de pedestres.",
+    "横断歩道"
+   ]
+  ],
+  "歩道": [
+   [
+    "歩道[ほどう]を歩[ある]きます。",
+    "I walk on the sidewalk.",
+    "Ando na calçada.",
+    "歩道"
+   ],
+   [
+    "歩道[ほどう]は広[ひろ]いです。",
+    "The sidewalk is wide.",
+    "A calçada é larga.",
+    "歩道"
+   ],
+   [
+    "自転車[じてんしゃ]は歩道[ほどう]を走[はし]らないでください。",
+    "Please don't ride bikes on the sidewalk.",
+    "Por favor, não ande de bicicleta na calçada.",
+    "歩道"
+   ]
+  ],
+  "自動販売機": [
+   [
+    "自動販売機[じどうはんばいき]でジュースを買[か]います。",
+    "I buy juice from a vending machine.",
+    "Compro suco na máquina de venda automática.",
+    "自動販売機"
+   ],
+   [
+    "あそこに自動販売機[じどうはんばいき]があります。",
+    "There's a vending machine over there.",
+    "Tem uma máquina de venda automática ali.",
+    "自動販売機"
+   ],
+   [
+    "日本[にほん]は自動販売機[じどうはんばいき]が多[おお]いです。",
+    "Japan has a lot of vending machines.",
+    "O Japão tem muitas máquinas de venda automática.",
+    "自動販売機"
+   ]
+  ],
+  "花屋": [
+   [
+    "花屋[はなや]で花[はな]を買[か]います。",
+    "I buy flowers at the flower shop.",
+    "Compro flores na floricultura.",
+    "花屋"
+   ],
+   [
+    "駅[えき]の前[まえ]に花屋[はなや]があります。",
+    "There's a flower shop in front of the station.",
+    "Há uma floricultura em frente à estação.",
+    "花屋"
+   ],
+   [
+    "花屋[はなや]はきれいです。",
+    "The flower shop is pretty.",
+    "A floricultura é bonita.",
+    "花屋"
+   ]
+  ],
+  "薬局": [
+   [
+    "薬局[やっきょく]で薬[くすり]を買[か]います。",
+    "I buy medicine at the pharmacy.",
+    "Compro remédio na farmácia.",
+    "薬局"
+   ],
+   [
+    "薬局[やっきょく]はどこですか？",
+    "Where is the pharmacy?",
+    "Onde fica a farmácia?",
+    "薬局"
+   ],
+   [
+    "薬局[やっきょく]は病院[びょういん]の隣[となり]です。",
+    "The pharmacy is next to the hospital.",
+    "A farmácia fica ao lado do hospital.",
+    "薬局"
+   ]
+  ],
+  "近く": [
+   [
+    "駅[えき]の近[ちか]くに住[す]んでいます。",
+    "I live near the station.",
+    "Moro perto da estação.",
+    "近く"
+   ],
+   [
+    "近[ちか]くにコンビニがあります。",
+    "There's a convenience store nearby.",
+    "Tem uma loja de conveniência por perto.",
+    "近く"
+   ],
+   [
+    "この近[ちか]くに銀行[ぎんこう]はありますか？",
+    "Is there a bank around here?",
+    "Tem um banco aqui perto?",
+    "近く"
+   ]
+  ],
+  "お先に失礼します": [
+   [
+    "では、お先[さき]に失礼[しつれい]します。",
+    "Well, excuse me for leaving first.",
+    "Bom, com licença, já vou indo.",
+    "お先に失礼します"
+   ],
+   [
+    "お先[さき]に失礼[しつれい]します。また明日[あした]。",
+    "Excuse me for leaving first. See you tomorrow.",
+    "Com licença, já vou indo. Até amanhã.",
+    "お先に失礼します"
+   ],
+   [
+    "すみません、お先[さき]に失礼[しつれい]します。",
+    "Sorry, I'm heading out first.",
+    "Desculpe, já vou indo.",
+    "お先に失礼します"
+   ]
+  ],
+  "お客さま": [
+   [
+    "お客[きゃく]さまが来[き]ました。",
+    "A client has arrived.",
+    "Chegou um cliente.",
+    "お客さま"
+   ],
+   [
+    "お客[きゃく]さま、こちらへどうぞ。",
+    "This way, please, sir or madam.",
+    "Por aqui, por favor, senhor ou senhora.",
+    "お客さま"
+   ],
+   [
+    "お客[きゃく]さまにお茶[ちゃ]を出[だ]します。",
+    "I serve tea to the client.",
+    "Sirvo chá ao cliente.",
+    "お客さま"
+   ]
+  ],
+  "お疲れさまです": [
+   [
+    "お疲[つか]れさまです。",
+    "Thanks for your hard work.",
+    "Obrigado pelo esforço.",
+    "お疲れさまです"
+   ],
+   [
+    "部長[ぶちょう]、お疲[つか]れさまです。",
+    "Thank you for your hard work, sir.",
+    "Obrigado pelo esforço, chefe.",
+    "お疲れさまです"
+   ],
+   [
+    "あ、お疲[つか]れさまです。",
+    "Oh, hi, good work today.",
+    "Ah, bom trabalho hoje.",
+    "お疲れさまです"
+   ]
+  ],
+  "どうぞ": [
+   [
+    "どうぞ、座[すわ]ってください。",
+    "Please, have a seat.",
+    "Por favor, sente-se.",
+    "どうぞ"
+   ],
+   [
+    "はい、どうぞ。",
+    "Here you are.",
+    "Aqui está.",
+    "どうぞ"
+   ],
+   [
+    "お茶[ちゃ]をどうぞ。",
+    "Please have some tea.",
+    "Tome um chá, por favor.",
+    "どうぞ"
+   ]
+  ],
+  "三時": [
+   [
+    "会議[かいぎ]は三時[さんじ]からです。",
+    "The meeting is from three o'clock.",
+    "A reunião é a partir das três.",
+    "三時"
+   ],
+   [
+    "三時[さんじ]に会[あ]いましょう。",
+    "Let's meet at three.",
+    "Vamos nos encontrar às três.",
+    "三時"
+   ],
+   [
+    "今[いま]、三時[さんじ]です。",
+    "It's three o'clock now.",
+    "Agora são três horas.",
+    "三時"
+   ]
+  ],
+  "上司": [
+   [
+    "上司[じょうし]に相談[そうだん]します。",
+    "I'll talk it over with my boss.",
+    "Vou consultar meu chefe.",
+    "上司"
+   ],
+   [
+    "私[わたし]の上司[じょうし]は優[やさ]しいです。",
+    "My boss is kind.",
+    "Meu chefe é gentil.",
+    "上司"
+   ],
+   [
+    "上司[じょうし]にメールを送[おく]りました。",
+    "I sent an email to my boss.",
+    "Mandei um e-mail para o meu chefe.",
+    "上司"
+   ]
+  ],
+  "予定": [
+   [
+    "明日[あした]の予定[よてい]は何[なん]ですか？",
+    "What are your plans for tomorrow?",
+    "Quais são seus planos para amanhã?",
+    "予定"
+   ],
+   [
+    "週末[しゅうまつ]は予定[よてい]がありません。",
+    "I have no plans this weekend.",
+    "Não tenho planos para o fim de semana.",
+    "予定"
+   ],
+   [
+    "会議[かいぎ]の予定[よてい]を確認[かくにん]します。",
+    "I'll check the meeting schedule.",
+    "Vou conferir a agenda da reunião.",
+    "予定"
+   ]
+  ],
+  "事務所": [
+   [
+    "事務所[じむしょ]は三階[さんがい]です。",
+    "The office is on the third floor.",
+    "O escritório fica no terceiro piso.",
+    "事務所"
+   ],
+   [
+    "事務所[じむしょ]に電話[でんわ]してください。",
+    "Please call the office.",
+    "Por favor, ligue para o escritório.",
+    "事務所"
+   ],
+   [
+    "九時[くじ]に事務所[じむしょ]に行[い]きます。",
+    "I go to the office at nine.",
+    "Vou ao escritório às nove.",
+    "事務所"
+   ]
+  ],
+  "五階": [
+   [
+    "会議室[かいぎしつ]は五階[ごかい]です。",
+    "The meeting room is on the fifth floor.",
+    "A sala de reunião fica no quinto piso.",
+    "五階"
+   ],
+   [
+    "五階[ごかい]までエレベーターで行[い]きます。",
+    "I take the elevator to the fifth floor.",
+    "Vou de elevador até o quinto piso.",
+    "五階"
+   ],
+   [
+    "レストランは五階[ごかい]にあります。",
+    "The restaurant is on the fifth floor.",
+    "O restaurante fica no quinto piso.",
+    "五階"
+   ]
+  ],
+  "仕事": [
+   [
+    "仕事[しごと]は何[なん]ですか？",
+    "What do you do for work?",
+    "Qual é o seu trabalho?",
+    "仕事"
+   ],
+   [
+    "今日[きょう]は仕事[しごと]が忙[いそが]しいです。",
+    "I'm busy with work today.",
+    "Hoje estou ocupado com o trabalho.",
+    "仕事"
+   ],
+   [
+    "仕事[しごと]は六時[ろくじ]に終[お]わります。",
+    "Work ends at six.",
+    "O trabalho termina às seis.",
+    "仕事"
+   ]
+  ],
+  "会社": [
+   [
+    "会社[かいしゃ]へ行[い]きます。",
+    "I'm going to the office.",
+    "Vou para a empresa.",
+    "会社"
+   ],
+   [
+    "父[ちち]は会社[かいしゃ]で働[はたら]いています。",
+    "My father works at a company.",
+    "Meu pai trabalha em uma empresa.",
+    "会社"
+   ],
+   [
+    "会社[かいしゃ]は駅[えき]から近[ちか]いです。",
+    "The company is close to the station.",
+    "A empresa fica perto da estação.",
+    "会社"
+   ]
+  ],
+  "会議": [
+   [
+    "会議[かいぎ]は十時[じゅうじ]からです。",
+    "The meeting starts at ten.",
+    "A reunião começa às dez.",
+    "会議"
+   ],
+   [
+    "今[いま]、会議中[かいぎちゅう]です。",
+    "I'm in a meeting right now.",
+    "Estou em reunião agora.",
+    "会議"
+   ],
+   [
+    "明日[あした]、会議[かいぎ]があります。",
+    "There's a meeting tomorrow.",
+    "Amanhã tem reunião.",
+    "会議"
+   ]
+  ],
+  "会議室": [
+   [
+    "会議室[かいぎしつ]は二階[にかい]です。",
+    "The meeting room is on the second floor.",
+    "A sala de reunião fica no segundo piso.",
+    "会議室"
+   ],
+   [
+    "会議室[かいぎしつ]を予約[よやく]しました。",
+    "I booked the meeting room.",
+    "Reservei a sala de reunião.",
+    "会議室"
+   ],
+   [
+    "会議室[かいぎしつ]で待[ま]ってください。",
+    "Please wait in the meeting room.",
+    "Por favor, espere na sala de reunião.",
+    "会議室"
+   ]
+  ],
+  "同僚": [
+   [
+    "同僚[どうりょう]と昼[ひる]ご飯[はん]を食[た]べます。",
+    "I eat lunch with my coworkers.",
+    "Almoço com meus colegas de trabalho.",
+    "同僚"
+   ],
+   [
+    "こちらは同僚[どうりょう]の田中[たなか]さんです。",
+    "This is my coworker, Mr. Tanaka.",
+    "Este é meu colega de trabalho, o senhor Tanaka.",
+    "同僚"
+   ],
+   [
+    "同僚[どうりょう]はみんな優[やさ]しいです。",
+    "My coworkers are all kind.",
+    "Meus colegas de trabalho são todos gentis.",
+    "同僚"
+   ]
+  ],
+  "名刺": [
+   [
+    "名刺[めいし]をどうぞ。",
+    "Here's my business card.",
+    "Aqui está meu cartão de visita.",
+    "名刺"
+   ],
+   [
+    "名刺[めいし]を両手[りょうて]で渡[わた]します。",
+    "I hand over business cards with both hands.",
+    "Entrego o cartão de visita com as duas mãos.",
+    "名刺"
+   ],
+   [
+    "名刺[めいし]を忘[わす]れました。",
+    "I forgot my business cards.",
+    "Esqueci meus cartões de visita.",
+    "名刺"
+   ]
+  ],
+  "失礼します": [
+   [
+    "失礼[しつれい]します。",
+    "Excuse me.",
+    "Com licença.",
+    "失礼します"
+   ],
+   [
+    "では、失礼[しつれい]します。",
+    "Well then, I'll be going.",
+    "Bom, com licença, já vou.",
+    "失礼します"
+   ],
+   [
+    "部長[ぶちょう]、失礼[しつれい]します。",
+    "Excuse me, sir.",
+    "Com licença, chefe.",
+    "失礼します"
+   ]
+  ],
+  "席": [
+   [
+    "この席[せき]は空[あ]いていますか？",
+    "Is this seat free?",
+    "Este lugar está livre?",
+    "席"
+   ],
+   [
+    "席[せき]に座[すわ]ってください。",
+    "Please take your seat.",
+    "Por favor, sente-se no seu lugar.",
+    "席"
+   ],
+   [
+    "部長[ぶちょう]は今[いま]、席[せき]にいません。",
+    "The manager isn't at his desk right now.",
+    "O gerente não está na mesa agora.",
+    "席"
+   ]
+  ],
+  "社員": [
+   [
+    "私[わたし]はこの会社[かいしゃ]の社員[しゃいん]です。",
+    "I'm an employee of this company.",
+    "Sou funcionário desta empresa.",
+    "社員"
+   ],
+   [
+    "新[あたら]しい社員[しゃいん]が来[き]ました。",
+    "A new employee has come.",
+    "Chegou um funcionário novo.",
+    "社員"
+   ],
+   [
+    "社員[しゃいん]は百人[ひゃくにん]います。",
+    "There are a hundred employees.",
+    "Há cem funcionários.",
+    "社員"
+   ]
+  ],
+  "資料": [
+   [
+    "資料[しりょう]を読[よ]んでください。",
+    "Please read the documents.",
+    "Por favor, leia os documentos.",
+    "資料"
+   ],
+   [
+    "会議[かいぎ]の資料[しりょう]です。",
+    "These are the materials for the meeting.",
+    "Este é o material da reunião.",
+    "資料"
+   ],
+   [
+    "資料[しりょう]をメールで送[おく]ります。",
+    "I'll send the documents by email.",
+    "Envio os documentos por e-mail.",
+    "資料"
+   ]
+  ],
+  "部長": [
+   [
+    "部長[ぶちょう]は会議中[かいぎちゅう]です。",
+    "The department head is in a meeting.",
+    "O gerente está em reunião.",
+    "部長"
+   ],
+   [
+    "部長[ぶちょう]に資料[しりょう]を渡[わた]します。",
+    "I give the documents to the department head.",
+    "Entrego os documentos ao gerente.",
+    "部長"
+   ],
+   [
+    "こちらは山田[やまだ]部長[ぶちょう]です。",
+    "This is Mr. Yamada, our department head.",
+    "Este é o senhor Yamada, nosso gerente.",
+    "部長"
+   ]
+  ],
+  "いい": [
+   [
+    "ここに座[すわ]ってもいいですか？",
+    "Is it OK if I sit here?",
+    "Tudo bem se eu sentar aqui?",
+    "いい"
+   ],
+   [
+    "写真[しゃしん]を撮[と]ってもいいですか？",
+    "Is it OK to take photos?",
+    "Tudo bem tirar fotos?",
+    "いい"
+   ],
+   [
+    "これでいいですか？",
+    "Is this OK?",
+    "Assim está bom?",
+    "いい"
+   ]
+  ],
+  "お会計": [
+   [
+    "お会計[かいけい]をお願[ねが]いします。",
+    "The bill, please.",
+    "A conta, por favor.",
+    "お会計"
+   ],
+   [
+    "お会計[かいけい]はレジでどうぞ。",
+    "Please pay at the register.",
+    "O pagamento é no caixa, por favor.",
+    "お会計"
+   ],
+   [
+    "お会計[かいけい]は別々[べつべつ]でお願[ねが]いします。",
+    "Separate checks, please.",
+    "Contas separadas, por favor.",
+    "お会計"
+   ]
+  ],
+  "もっと": [
+   [
+    "もっと安[やす]いのはありますか？",
+    "Do you have a cheaper one?",
+    "Tem um mais barato?",
+    "もっと"
+   ],
+   [
+    "もっとゆっくり話[はな]してください。",
+    "Please speak more slowly.",
+    "Por favor, fale mais devagar.",
+    "もっと"
+   ],
+   [
+    "もっと食[た]べたいです。",
+    "I want to eat more.",
+    "Quero comer mais.",
+    "もっと"
+   ]
+  ],
+  "カード": [
+   [
+    "カードで払[はら]えますか？",
+    "Can I pay by card?",
+    "Posso pagar no cartão?",
+    "カード"
+   ],
+   [
+    "カードは使[つか]えません。",
+    "Cards are not accepted.",
+    "Não aceitamos cartão.",
+    "カード"
+   ],
+   [
+    "カードを忘[わす]れました。",
+    "I forgot my card.",
+    "Esqueci o cartão.",
+    "カード"
+   ]
+  ],
+  "クレジットカード": [
+   [
+    "クレジットカードは使[つか]えますか？",
+    "Do you take credit cards?",
+    "Aceitam cartão de crédito?",
+    "クレジットカード"
+   ],
+   [
+    "クレジットカードで払[はら]います。",
+    "I'll pay by credit card.",
+    "Vou pagar com cartão de crédito.",
+    "クレジットカード"
+   ],
+   [
+    "クレジットカードをなくしました。",
+    "I lost my credit card.",
+    "Perdi meu cartão de crédito.",
+    "クレジットカード"
+   ]
+  ],
+  "サイズ": [
+   [
+    "サイズはいくつですか？",
+    "What size are you?",
+    "Qual é o seu tamanho?",
+    "サイズ"
+   ],
+   [
+    "もっと大[おお]きいサイズはありますか？",
+    "Do you have a bigger size?",
+    "Tem um tamanho maior?",
+    "サイズ"
+   ],
+   [
+    "サイズがちょうどいいです。",
+    "The size is just right.",
+    "O tamanho está perfeito.",
+    "サイズ"
+   ]
+  ],
+  "セール": [
+   [
+    "今日[きょう]はセールです。",
+    "There's a sale today.",
+    "Hoje tem liquidação.",
+    "セール"
+   ],
+   [
+    "セールで靴[くつ]を買[か]いました。",
+    "I bought shoes on sale.",
+    "Comprei sapatos na liquidação.",
+    "セール"
+   ],
+   [
+    "セールはいつまでですか？",
+    "Until when is the sale?",
+    "Até quando vai a liquidação?",
+    "セール"
+   ]
+  ],
+  "ポイントカード": [
+   [
+    "ポイントカードはありますか？",
+    "Do you have a loyalty card?",
+    "Tem cartão de pontos?",
+    "ポイントカード"
+   ],
+   [
+    "ポイントカードを作[つく]りますか？",
+    "Would you like to make a loyalty card?",
+    "Quer fazer um cartão de pontos?",
+    "ポイントカード"
+   ],
+   [
+    "ポイントカードは持[も]っていません。",
+    "I don't have a loyalty card.",
+    "Não tenho cartão de pontos.",
+    "ポイントカード"
+   ]
+  ],
+  "レシート": [
+   [
+    "レシートをください。",
+    "Can I have the receipt?",
+    "Me dá a nota, por favor.",
+    "レシート"
+   ],
+   [
+    "レシートは要[い]りません。",
+    "I don't need the receipt.",
+    "Não preciso da nota.",
+    "レシート"
+   ],
+   [
+    "レシートをどうぞ。",
+    "Here's your receipt.",
+    "Aqui está a nota.",
+    "レシート"
+   ]
+  ],
+  "値段": [
+   [
+    "この値段[ねだん]は高[たか]いです。",
+    "This price is high.",
+    "Este preço é alto.",
+    "値段"
+   ],
+   [
+    "値段[ねだん]はいくらですか？",
+    "What's the price?",
+    "Qual é o preço?",
+    "値段"
+   ],
+   [
+    "値段[ねだん]が安[やす]いですね。",
+    "The price is low, isn't it?",
+    "O preço está barato, não é?",
+    "値段"
+   ]
+  ],
+  "免税": [
+   [
+    "免税[めんぜい]できますか？",
+    "Can I buy this tax-free?",
+    "Posso comprar isento de imposto?",
+    "免税"
+   ],
+   [
+    "免税[めんぜい]にはパスポートが要[い]ります。",
+    "You need a passport for tax-free.",
+    "Para isenção de imposto é preciso passaporte.",
+    "免税"
+   ],
+   [
+    "空港[くうこう]の免税店[めんぜいてん]で買[か]いました。",
+    "I bought it at the airport duty-free shop.",
+    "Comprei na loja duty-free do aeroporto.",
+    "免税"
+   ]
+  ],
+  "割引": [
+   [
+    "学生[がくせい]割引[わりびき]はありますか？",
+    "Is there a student discount?",
+    "Tem desconto para estudante?",
+    "割引"
+   ],
+   [
+    "今日[きょう]は割引[わりびき]があります。",
+    "There's a discount today.",
+    "Hoje tem desconto.",
+    "割引"
+   ],
+   [
+    "割引[わりびき]で安[やす]く買[か]いました。",
+    "I bought it cheaply with a discount.",
+    "Comprei barato com desconto.",
+    "割引"
+   ]
+  ],
+  "店": [
+   [
+    "この店[みせ]は安[やす]いです。",
+    "This shop is cheap.",
+    "Esta loja é barata.",
+    "店"
+   ],
+   [
+    "店[みせ]は十時[じゅうじ]に開[あ]きます。",
+    "The shop opens at ten.",
+    "A loja abre às dez.",
+    "店"
+   ],
+   [
+    "いい店[みせ]を知[し]っていますか？",
+    "Do you know a good shop?",
+    "Você conhece uma boa loja?",
+    "店"
+   ]
+  ],
+  "店員": [
+   [
+    "店員[てんいん]さんに聞[き]きます。",
+    "I'll ask a clerk.",
+    "Vou perguntar ao atendente.",
+    "店員"
+   ],
+   [
+    "すみません、店員[てんいん]さん。",
+    "Excuse me, clerk.",
+    "Com licença, atendente.",
+    "店員"
+   ],
+   [
+    "店員[てんいん]さんは親切[しんせつ]です。",
+    "The clerk is kind.",
+    "O atendente é gentil.",
+    "店員"
+   ]
+  ],
+  "服": [
+   [
+    "新[あたら]しい服[ふく]を買[か]いました。",
+    "I bought new clothes.",
+    "Comprei roupa nova.",
+    "服"
+   ],
+   [
+    "この服[ふく]は高[たか]いです。",
+    "These clothes are expensive.",
+    "Esta roupa é cara.",
+    "服"
+   ],
+   [
+    "服[ふく]を着[き]替[が]えます。",
+    "I change my clothes.",
+    "Troco de roupa.",
+    "服"
+   ]
+  ],
+  "現金": [
+   [
+    "現金[げんきん]で払[はら]います。",
+    "I'll pay in cash.",
+    "Vou pagar em dinheiro.",
+    "現金"
+   ],
+   [
+    "現金[げんきん]だけです。",
+    "Cash only.",
+    "Só dinheiro.",
+    "現金"
+   ],
+   [
+    "現金[げんきん]がありません。",
+    "I don't have any cash.",
+    "Não tenho dinheiro vivo.",
+    "現金"
+   ]
+  ],
+  "色": [
+   [
+    "何色[なにいろ]が好[す]きですか？",
+    "What color do you like?",
+    "De que cor você gosta?",
+    "色"
+   ],
+   [
+    "ほかの色[いろ]はありますか？",
+    "Do you have other colors?",
+    "Tem outras cores?",
+    "色"
+   ],
+   [
+    "きれいな色[いろ]ですね。",
+    "What a pretty color.",
+    "Que cor bonita.",
+    "色"
+   ]
+  ],
+  "袋": [
+   [
+    "袋[ふくろ]は要[い]りますか？",
+    "Do you need a bag?",
+    "Precisa de sacola?",
+    "袋"
+   ],
+   [
+    "袋[ふくろ]をください。",
+    "A bag, please.",
+    "Uma sacola, por favor.",
+    "袋"
+   ],
+   [
+    "袋[ふくろ]は要[い]りません。",
+    "I don't need a bag.",
+    "Não preciso de sacola.",
+    "袋"
+   ]
+  ],
+  "試着": [
+   [
+    "試着[しちゃく]はできますか？",
+    "Can I try it on?",
+    "Posso provar?",
+    "試着"
+   ],
+   [
+    "試着[しちゃく]は三[みっ]つまでです。",
+    "You can try on up to three items.",
+    "Pode provar até três peças.",
+    "試着"
+   ],
+   [
+    "試着[しちゃく]をお願[ねが]いします。",
+    "I'd like to try this on, please.",
+    "Gostaria de provar, por favor.",
+    "試着"
+   ]
+  ],
+  "試着する": [
+   [
+    "試着[しちゃく]してもいいですか？",
+    "May I try it on?",
+    "Posso provar?",
+    "試着しても"
+   ],
+   [
+    "このシャツを試着[しちゃく]します。",
+    "I'll try on this shirt.",
+    "Vou provar esta camisa.",
+    "試着します"
+   ],
+   [
+    "試着[しちゃく]しましたが、小[ちい]さかったです。",
+    "I tried it on, but it was small.",
+    "Provei, mas ficou pequeno.",
+    "試着しました"
+   ]
+  ],
+  "試着室": [
+   [
+    "試着室[しちゃくしつ]はどこですか？",
+    "Where is the fitting room?",
+    "Onde fica o provador?",
+    "試着室"
+   ],
+   [
+    "試着室[しちゃくしつ]はあちらです。",
+    "The fitting room is over there.",
+    "O provador fica ali.",
+    "試着室"
+   ],
+   [
+    "試着室[しちゃくしつ]で靴[くつ]を脱[ぬ]ぎます。",
+    "You take off your shoes in the fitting room.",
+    "No provador, tiramos os sapatos.",
+    "試着室"
+   ]
+  ],
+  "スーツケース": [
+   [
+    "スーツケースが重[おも]いです。",
+    "My suitcase is heavy.",
+    "Minha mala está pesada.",
+    "スーツケース"
+   ],
+   [
+    "スーツケースを預[あず]けます。",
+    "I'll check my suitcase.",
+    "Vou despachar a mala.",
+    "スーツケース"
+   ],
+   [
+    "私[わたし]のスーツケースは青[あお]です。",
+    "My suitcase is blue.",
+    "Minha mala é azul.",
+    "スーツケース"
+   ]
+  ],
+  "チェックイン": [
+   [
+    "チェックインをお願[ねが]いします。",
+    "I'd like to check in, please.",
+    "Quero fazer o check-in, por favor.",
+    "チェックイン"
+   ],
+   [
+    "チェックインは三時[さんじ]からです。",
+    "Check-in is from three o'clock.",
+    "O check-in é a partir das três.",
+    "チェックイン"
+   ],
+   [
+    "空港[くうこう]でチェックインします。",
+    "I check in at the airport.",
+    "Faço o check-in no aeroporto.",
+    "チェックイン"
+   ]
+  ],
+  "チェックインカウンター": [
+   [
+    "チェックインカウンターはどこですか？",
+    "Where is the check-in counter?",
+    "Onde fica o balcão de check-in?",
+    "チェックインカウンター"
+   ],
+   [
+    "チェックインカウンターは二階[にかい]です。",
+    "The check-in counter is on the second floor.",
+    "O balcão de check-in fica no segundo piso.",
+    "チェックインカウンター"
+   ],
+   [
+    "チェックインカウンターに並[なら]びます。",
+    "I line up at the check-in counter.",
+    "Entro na fila do balcão de check-in.",
+    "チェックインカウンター"
+   ]
+  ],
+  "パスポート": [
+   [
+    "パスポートを見[み]せてください。",
+    "Please show me your passport.",
+    "Por favor, mostre o passaporte.",
+    "パスポート"
+   ],
+   [
+    "パスポートと搭乗券[とうじょうけん]です。",
+    "Here's my passport and boarding pass.",
+    "Aqui estão o passaporte e o cartão de embarque.",
+    "パスポート"
+   ],
+   [
+    "パスポートをなくしました。",
+    "I lost my passport.",
+    "Perdi meu passaporte.",
+    "パスポート"
+   ]
+  ],
+  "両替": [
+   [
+    "両替[りょうがえ]はどこでできますか？",
+    "Where can I exchange money?",
+    "Onde posso trocar dinheiro?",
+    "両替"
+   ],
+   [
+    "空港[くうこう]で両替[りょうがえ]します。",
+    "I exchange money at the airport.",
+    "Troco dinheiro no aeroporto.",
+    "両替"
+   ],
+   [
+    "両替[りょうがえ]は一階[いっかい]です。",
+    "Currency exchange is on the ground floor.",
+    "O câmbio fica no térreo.",
+    "両替"
+   ]
+  ],
+  "乗り継ぎ": [
+   [
+    "乗[の]り継[つ]ぎは大阪[おおさか]です。",
+    "My connection is in Osaka.",
+    "Minha conexão é em Osaka.",
+    "乗り継ぎ"
+   ],
+   [
+    "乗[の]り継[つ]ぎの時間[じかん]が短[みじか]いです。",
+    "The connection time is short.",
+    "O tempo de conexão é curto.",
+    "乗り継ぎ"
+   ],
+   [
+    "乗[の]り継[つ]ぎ便[びん]に遅[おく]れました。",
+    "I missed my connecting flight.",
+    "Perdi o voo de conexão.",
+    "乗り継ぎ"
+   ]
+  ],
+  "便": [
+   [
+    "次[つぎ]の便[びん]は何時[なんじ]ですか？",
+    "What time is the next flight?",
+    "A que horas é o próximo voo?",
+    "便"
+   ],
+   [
+    "朝[あさ]の便[びん]で行[い]きます。",
+    "I'll go on the morning flight.",
+    "Vou no voo da manhã.",
+    "便"
+   ],
+   [
+    "この便[びん]は欠航[けっこう]です。",
+    "This flight is cancelled.",
+    "Este voo foi cancelado.",
+    "便"
+   ]
+  ],
+  "入国審査": [
+   [
+    "入国審査[にゅうこくしんさ]に並[なら]びます。",
+    "I line up at immigration.",
+    "Entro na fila da imigração.",
+    "入国審査"
+   ],
+   [
+    "入国審査[にゅうこくしんさ]はあちらです。",
+    "Immigration is over there.",
+    "A imigração fica ali.",
+    "入国審査"
+   ],
+   [
+    "入国審査[にゅうこくしんさ]でパスポートを見[み]せます。",
+    "I show my passport at immigration.",
+    "Mostro o passaporte na imigração.",
+    "入国審査"
+   ]
+  ],
+  "出発": [
+   [
+    "出発[しゅっぱつ]は十時[じゅうじ]です。",
+    "Departure is at ten.",
+    "A partida é às dez.",
+    "出発"
+   ],
+   [
+    "明日[あした]の朝[あさ]、出発[しゅっぱつ]します。",
+    "We leave tomorrow morning.",
+    "Partimos amanhã de manhã.",
+    "出発"
+   ],
+   [
+    "出発[しゅっぱつ]ロビーはどこですか？",
+    "Where is the departure lobby?",
+    "Onde fica o saguão de embarque?",
+    "出発"
+   ]
+  ],
+  "到着": [
+   [
+    "到着[とうちゃく]は何時[なんじ]ですか？",
+    "What time is the arrival?",
+    "A que horas é a chegada?",
+    "到着"
+   ],
+   [
+    "飛行機[ひこうき]が到着[とうちゃく]しました。",
+    "The plane has arrived.",
+    "O avião chegou.",
+    "到着"
+   ],
+   [
+    "到着[とうちゃく]ロビーで待[ま]っています。",
+    "I'm waiting in the arrivals lobby.",
+    "Estou esperando no saguão de desembarque.",
+    "到着"
+   ]
+  ],
+  "十二番": [
+   [
+    "搭乗口[とうじょうぐち]は十二番[じゅうにばん]です。",
+    "The boarding gate is number twelve.",
+    "O portão de embarque é o número doze.",
+    "十二番"
+   ],
+   [
+    "十二番[じゅうにばん]の窓口[まどぐち]へどうぞ。",
+    "Please go to counter twelve.",
+    "Dirija-se ao guichê doze, por favor.",
+    "十二番"
+   ],
+   [
+    "私[わたし]の席[せき]は十二番[じゅうにばん]です。",
+    "My seat is number twelve.",
+    "Meu lugar é o número doze.",
+    "十二番"
+   ]
+  ],
+  "国内線": [
+   [
+    "国内線[こくないせん]で札幌[さっぽろ]に行[い]きます。",
+    "I'll take a domestic flight to Sapporo.",
+    "Vou a Sapporo em um voo doméstico.",
+    "国内線"
+   ],
+   [
+    "国内線[こくないせん]はこちらです。",
+    "Domestic flights are this way.",
+    "Os voos domésticos são por aqui.",
+    "国内線"
+   ],
+   [
+    "国内線[こくないせん]の乗[の]り場[ば]はどこですか？",
+    "Where do domestic flights board?",
+    "Onde é o embarque dos voos domésticos?",
+    "国内線"
+   ]
+  ],
+  "国際線": [
+   [
+    "国際線[こくさいせん]は二階[にかい]です。",
+    "International flights are on the second floor.",
+    "Os voos internacionais ficam no segundo piso.",
+    "国際線"
+   ],
+   [
+    "国際線[こくさいせん]で帰[かえ]ります。",
+    "I'll go home on an international flight.",
+    "Volto para casa em um voo internacional.",
+    "国際線"
+   ],
+   [
+    "国際線[こくさいせん]のターミナルはどこですか？",
+    "Where is the international terminal?",
+    "Onde fica o terminal internacional?",
+    "国際線"
+   ]
+  ],
+  "手荷物": [
+   [
+    "手荷物[てにもつ]は一[ひと]つです。",
+    "I have one carry-on bag.",
+    "Tenho uma bagagem de mão.",
+    "手荷物"
+   ],
+   [
+    "手荷物[てにもつ]が重[おも]いです。",
+    "My carry-on bag is heavy.",
+    "Minha bagagem de mão está pesada.",
+    "手荷物"
+   ],
+   [
+    "手荷物[てにもつ]を上[うえ]に置[お]きます。",
+    "I put my carry-on up above.",
+    "Coloco a bagagem de mão lá em cima.",
+    "手荷物"
+   ]
+  ],
+  "手荷物受取所": [
+   [
+    "手荷物受取所[てにもつうけとりじょ]はどこですか？",
+    "Where is baggage claim?",
+    "Onde fica a restituição de bagagem?",
+    "手荷物受取所"
+   ],
+   [
+    "手荷物受取所[てにもつうけとりじょ]で待[ま]ちます。",
+    "I wait at baggage claim.",
+    "Espero na restituição de bagagem.",
+    "手荷物受取所"
+   ],
+   [
+    "手荷物受取所[てにもつうけとりじょ]は一階[いっかい]です。",
+    "Baggage claim is on the ground floor.",
+    "A restituição de bagagem fica no térreo.",
+    "手荷物受取所"
+   ]
+  ],
+  "搭乗券": [
+   [
+    "搭乗券[とうじょうけん]を見[み]せてください。",
+    "Please show your boarding pass.",
+    "Por favor, mostre o cartão de embarque.",
+    "搭乗券"
+   ],
+   [
+    "搭乗券[とうじょうけん]をなくしました。",
+    "I lost my boarding pass.",
+    "Perdi o cartão de embarque.",
+    "搭乗券"
+   ],
+   [
+    "これが私[わたし]の搭乗券[とうじょうけん]です。",
+    "This is my boarding pass.",
+    "Este é o meu cartão de embarque.",
+    "搭乗券"
+   ]
+  ],
+  "搭乗口": [
+   [
+    "搭乗口[とうじょうぐち]はどこですか？",
+    "Where is the boarding gate?",
+    "Onde fica o portão de embarque?",
+    "搭乗口"
+   ],
+   [
+    "搭乗口[とうじょうぐち]は五番[ごばん]です。",
+    "The gate is number five.",
+    "O portão é o número cinco.",
+    "搭乗口"
+   ],
+   [
+    "搭乗口[とうじょうぐち]で待[ま]っています。",
+    "I'm waiting at the gate.",
+    "Estou esperando no portão.",
+    "搭乗口"
+   ]
+  ],
+  "欠航": [
+   [
+    "雪[ゆき]で欠航[けっこう]になりました。",
+    "The flight was cancelled because of snow.",
+    "O voo foi cancelado por causa da neve.",
+    "欠航"
+   ],
+   [
+    "その便[びん]は欠航[けっこう]です。",
+    "That flight is cancelled.",
+    "Esse voo foi cancelado.",
+    "欠航"
+   ],
+   [
+    "台風[たいふう]で欠航[けっこう]が多[おお]いです。",
+    "Many flights are cancelled due to the typhoon.",
+    "Muitos voos foram cancelados por causa do tufão.",
+    "欠航"
+   ]
+  ],
+  "税関": [
+   [
+    "税関[ぜいかん]で荷物[にもつ]を見[み]せます。",
+    "I show my luggage at customs.",
+    "Mostro a bagagem na alfândega.",
+    "税関"
+   ],
+   [
+    "税関[ぜいかん]はあちらです。",
+    "Customs is over there.",
+    "A alfândega fica ali.",
+    "税関"
+   ],
+   [
+    "税関[ぜいかん]を通[とお]ります。",
+    "I go through customs.",
+    "Passo pela alfândega.",
+    "税関"
+   ]
+  ],
+  "空港": [
+   [
+    "空港[くうこう]までバスで行[い]きます。",
+    "I go to the airport by bus.",
+    "Vou de ônibus até o aeroporto.",
+    "空港"
+   ],
+   [
+    "空港[くうこう]で友[とも]だちを待[ま]ちます。",
+    "I wait for a friend at the airport.",
+    "Espero um amigo no aeroporto.",
+    "空港"
+   ],
+   [
+    "空港[くうこう]は大[おお]きいです。",
+    "The airport is big.",
+    "O aeroporto é grande.",
+    "空港"
+   ]
+  ],
+  "荷物": [
+   [
+    "荷物[にもつ]を預[あず]けます。",
+    "I'll check my luggage.",
+    "Vou despachar a bagagem.",
+    "荷物"
+   ],
+   [
+    "荷物[にもつ]が多[おお]いです。",
+    "I have a lot of luggage.",
+    "Tenho muita bagagem.",
+    "荷物"
+   ],
+   [
+    "荷物[にもつ]を持[も]ちましょうか？",
+    "Shall I carry your bag?",
+    "Quer que eu leve sua bagagem?",
+    "荷物"
+   ]
+  ],
+  "見せる": [
+   [
+    "パスポートを見[み]せてください。",
+    "Please show me your passport.",
+    "Por favor, mostre o passaporte.",
+    "見せてください"
+   ],
+   [
+    "写真[しゃしん]を見[み]せます。",
+    "I'll show you the photo.",
+    "Vou mostrar a foto.",
+    "見せます"
+   ],
+   [
+    "ちょっと見[み]せてください。",
+    "Let me have a look, please.",
+    "Me mostra um pouco, por favor.",
+    "見せてください"
+   ]
+  ],
+  "遅れる": [
+   [
+    "電車[でんしゃ]が遅[おく]れています。",
+    "The train is running late.",
+    "O trem está atrasado.",
+    "遅れています"
+   ],
+   [
+    "飛行機[ひこうき]が一時間[いちじかん]遅[おく]れています。",
+    "The plane is an hour late.",
+    "O avião está uma hora atrasado.",
+    "遅れています"
+   ],
+   [
+    "すみません、遅[おく]れました。",
+    "Sorry, I'm late.",
+    "Desculpe, me atrasei.",
+    "遅れました"
+   ]
+  ],
+  "遅延": [
+   [
+    "電車[でんしゃ]の遅延[ちえん]があります。",
+    "There's a train delay.",
+    "Há atraso no trem.",
+    "遅延"
+   ],
+   [
+    "遅延[ちえん]の理由[りゆう]は雪[ゆき]です。",
+    "The reason for the delay is snow.",
+    "O motivo do atraso é a neve.",
+    "遅延"
+   ],
+   [
+    "三十分[さんじゅっぷん]の遅延[ちえん]です。",
+    "It's a thirty-minute delay.",
+    "É um atraso de trinta minutos.",
+    "遅延"
+   ]
+  ],
+  "預ける": [
+   [
+    "スーツケースを預[あず]けます。",
+    "I'll check my suitcase.",
+    "Vou despachar a mala.",
+    "預けます"
+   ],
+   [
+    "荷物[にもつ]をホテルに預[あず]けました。",
+    "I left my luggage at the hotel.",
+    "Deixei a bagagem no hotel.",
+    "預けました"
+   ],
+   [
+    "コートを預[あず]けてもいいですか？",
+    "May I leave my coat with you?",
+    "Posso deixar o casaco aos seus cuidados?",
+    "預けて"
+   ]
+  ],
+  "飛行機": [
+   [
+    "飛行機[ひこうき]で日本[にほん]に行[い]きます。",
+    "I'm going to Japan by plane.",
+    "Vou ao Japão de avião.",
+    "飛行機"
+   ],
+   [
+    "飛行機[ひこうき]が遅[おく]れています。",
+    "The plane is delayed.",
+    "O avião está atrasado.",
+    "飛行機"
+   ],
+   [
+    "飛行機[ひこうき]の中[なか]で寝[ね]ました。",
+    "I slept on the plane.",
+    "Dormi no avião.",
+    "飛行機"
+   ]
+  ],
+  "アイシーカード": [
+   [
+    "アイシーカードで乗[の]ります。",
+    "I ride with an IC card.",
+    "Embarco com o cartão IC.",
+    "アイシーカード"
+   ],
+   [
+    "アイシーカードにチャージします。",
+    "I top up my IC card.",
+    "Recarrego o cartão IC.",
+    "アイシーカード"
+   ],
+   [
+    "アイシーカードはコンビニでも使[つか]えます。",
+    "IC cards also work at convenience stores.",
+    "O cartão IC também funciona nas lojas de conveniência.",
+    "アイシーカード"
+   ]
+  ],
+  "チャージ": [
+   [
+    "チャージはどこでできますか？",
+    "Where can I top up?",
+    "Onde posso fazer recarga?",
+    "チャージ"
+   ],
+   [
+    "チャージは千円[せんえん]からです。",
+    "Top-ups start at one thousand yen.",
+    "A recarga começa a partir de mil ienes.",
+    "チャージ"
+   ],
+   [
+    "チャージが足[た]りません。",
+    "My balance isn't enough.",
+    "O saldo da recarga não é suficiente.",
+    "チャージ"
+   ]
+  ],
+  "チャージする": [
+   [
+    "千円[せんえん]チャージします。",
+    "I'll top up one thousand yen.",
+    "Vou recarregar mil ienes.",
+    "チャージします"
+   ],
+   [
+    "カードにチャージしました。",
+    "I topped up my card.",
+    "Recarreguei o cartão.",
+    "チャージしました"
+   ],
+   [
+    "駅[えき]でチャージしてください。",
+    "Please top up at the station.",
+    "Por favor, recarregue na estação.",
+    "チャージして"
+   ]
+  ],
+  "ホーム": [
+   [
+    "ホームで電車[でんしゃ]を待[ま]ちます。",
+    "I wait for the train on the platform.",
+    "Espero o trem na plataforma.",
+    "ホーム"
+   ],
+   [
+    "三番[さんばん]ホームはどこですか？",
+    "Where is platform three?",
+    "Onde fica a plataforma três?",
+    "ホーム"
+   ],
+   [
+    "ホームは混[こ]んでいます。",
+    "The platform is crowded.",
+    "A plataforma está lotada.",
+    "ホーム"
+   ]
+  ],
+  "三番線": [
+   [
+    "電車[でんしゃ]は三番線[さんばんせん]から出[で]ます。",
+    "The train leaves from track three.",
+    "O trem sai da linha três.",
+    "三番線"
+   ],
+   [
+    "東京[とうきょう]行[い]きは三番線[さんばんせん]です。",
+    "The train for Tokyo is on track three.",
+    "O trem para Tóquio sai da linha três.",
+    "三番線"
+   ],
+   [
+    "三番線[さんばんせん]に電車[でんしゃ]が来[き]ます。",
+    "A train is arriving on track three.",
+    "Um trem está chegando na linha três.",
+    "三番線"
+   ]
+  ],
+  "乗り換え": [
+   [
+    "次[つぎ]の駅[えき]で乗[の]り換[か]えです。",
+    "You transfer at the next station.",
+    "A baldeação é na próxima estação.",
+    "乗り換え"
+   ],
+   [
+    "乗[の]り換[か]えは一回[いっかい]です。",
+    "There's one transfer.",
+    "É uma baldeação só.",
+    "乗り換え"
+   ],
+   [
+    "乗[の]り換[か]えが便利[べんり]です。",
+    "Transferring is convenient.",
+    "A baldeação é prática.",
+    "乗り換え"
+   ]
+  ],
+  "乗り換える": [
+   [
+    "どこで乗[の]り換[か]えますか？",
+    "Where do I change trains?",
+    "Onde faço baldeação?",
+    "乗り換えますか"
+   ],
+   [
+    "新宿[しんじゅく]で乗[の]り換[か]えます。",
+    "I change trains at Shinjuku.",
+    "Faço baldeação em Shinjuku.",
+    "乗り換えます"
+   ],
+   [
+    "ここで乗[の]り換[か]えてください。",
+    "Please change trains here.",
+    "Por favor, faça baldeação aqui.",
+    "乗り換えて"
+   ]
+  ],
+  "座布団": [
+   [
+    "座布団[ざぶとん]をどうぞ。",
+    "Please take a cushion.",
+    "Pegue uma almofada, por favor.",
+    "座布団"
+   ],
+   [
+    "座布団[ざぶとん]に座[すわ]ります。",
+    "I sit on a floor cushion.",
+    "Sento em uma almofada no chão.",
+    "座布団"
+   ],
+   [
+    "座布団[ざぶとん]を出[だ]します。",
+    "I'll put out floor cushions.",
+    "Vou pegar as almofadas de sentar.",
+    "座布団"
+   ]
+  ]
+ },
+ "senses": {}
+}

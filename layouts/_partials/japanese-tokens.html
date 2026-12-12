@@ -1,0 +1,24 @@
+{{- /* Tokens look like 桃[もも]太郎[たろう]は~桃[もも]太郎[たろう]~Momotarō (topic). A leading * marks a word to notice. */ -}}
+{{- $tokens := slice -}}
+{{- range split . "|" -}}
+  {{- $encoded := strings.TrimSpace . -}}
+  {{- $parts := split $encoded "~" -}}
+  {{- $end := sub (len $parts) 1 -}}
+  {{- if or (lt $end 1) (gt $end 2) -}}
+    {{ errorf "Use surface~gloss or surface~lemma~gloss in Japanese token %q" $encoded }}
+  {{- else -}}
+    {{- $surface := index $parts 0 -}}
+    {{- $focus := hasPrefix $surface "*" -}}
+    {{- $surface = strings.TrimPrefix "*" $surface -}}
+    {{- $spoken := "" -}}
+    {{- with findRESubmatch `\{([^}]+)\}$` $surface 1 -}}
+      {{- $spoken = index (index . 0) 1 -}}
+      {{- $surface = replaceRE `\{[^}]+\}$` "" $surface -}}
+    {{- end -}}
+    {{- $lemma := "" -}}
+    {{- if eq $end 2 }}{{ $lemma = index $parts 1 }}{{ end -}}
+    {{- $parsed := partial "ruby-parse.html" $surface -}}
+    {{- $tokens = $tokens | append (dict "surface" $surface "plain" $parsed.plain "lemma" $lemma "gloss" (index $parts $end) "focus" $focus "spoken" $spoken) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $tokens -}}

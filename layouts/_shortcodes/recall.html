@@ -1,0 +1,10 @@
+{{- $answer := strings.TrimSpace (.Get 1 | default "") -}}
+{{- if not (findRE `[\p{Hiragana}\p{Katakana}\p{Han}]` $answer) -}}
+  {{- errorf "A recall card needs a Japanese answer to read and play at %s" .Position -}}
+{{- end -}}
+<details class="recall">
+  <summary>{{ (partial "ruby-parse.html" (.Get 0)).html }}</summary>
+  <p class="recall-answer" lang="ja">{{ (partial "ruby-parse.html" $answer).html }}</p>
+  {{ with .Get 2 }}<p class="gloss-line">{{ (partial "ruby-parse.html" .).html }}</p>{{ end }}
+  {{ partial "phrase-reading.html" $answer }}
+</details>
