@@ -53,3 +53,20 @@ The lord was overjoyed and gave the old man many rewards.
 {{< /scene >}}
 
 [Read more about Hanasaka Jiisan, the old man who made trees bloom](https://en.wikipedia.org/wiki/Hanasaka_Jiisan).
+
+{{< about >}}
+### Why it's loved
+
+Hanasaka Jiisan is one of Japan's best-known folktales, and its big moment is easy to picture: an old man climbs a bare tree, throws a handful of ash, and the branches burst into cherry blossom. Children love the clever white dog who barks "dig here!", and the clear contrast between the kind neighbor and the greedy one.
+
+### What it teaches
+
+Parents use it to talk about kindness and greed. The kind old man loves his dog and is rewarded again and again, while the greedy neighbor copies him only to get rich, and it never works. It is also a gentle story about remembering someone we have lost.
+
+### Did you know?
+
+- The story took shape between the late Muromachi and early Edo periods, roughly the 1500s and 1600s, and was a favorite of Edo-period picture books.
+- Most tellings have an extra step: the old man carves a mortar (臼[うす]) from the tree, the neighbor burns the mortar, and its ash is what makes the flowers bloom. Our version goes straight to the ash.
+- In old tellings the dog often had no name. A school song about the story, published in 1901, helped make *Pochi* the name most children know.
+- The folklorist Yanagita Kunio thought the tale grew out of an older one in which an old man uses ash to catch wild geese.
+{{< /about >}}

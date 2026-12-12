@@ -70,3 +70,19 @@ After that, O-Yuki never came back.
 {{< /scene >}}
 
 Read more about the tale, first written down in English by Lafcadio Hearn in *Kwaidan* (1904): [Yuki-onna](https://en.wikipedia.org/wiki/Yuki-onna).
+
+{{< about >}}
+### Why it's loved
+
+Snow-woman tales were told in many snowy parts of Japan, but the version most people know today comes from Lafcadio Hearn, a writer born in Greece who made his home in Japan and took the name Koizumi Yakumo (小泉[こいずみ]八雲[やくも]). He put it in his book *Kwaidan* in 1904. People keep telling it because it is more sad than scary: a spirit of the snow who becomes a loving wife and mother, and a husband who loses her by telling one secret.
+
+### What it teaches
+
+At heart it is a story about keeping promises. Minokichi is spared, lives happily for years, and then loses everything with a few careless words on a cozy winter night. Parents use it to talk about trust and secrets. It also shows that O-Yuki's love for her children is stronger than her anger.
+
+### Did you know?
+
+- In his preface Hearn says a farmer from Chōfu village in Musashi Province, west of Tokyo, told him the story. Since 2002 a monument by the Chōfu bridge over the Tama River in Ōme marks the place.
+- A much older book of travel tales, credited to the poet Sōgi, tells of a monk who saw a yuki-onna in Echigo, today's Niigata.
+- Director Kobayashi Masaki made it one of the four ghost stories in his 1964 film *Kwaidan*, which won a Special Jury Prize at the Cannes Film Festival.
+{{< /about >}}

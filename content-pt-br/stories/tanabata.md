@@ -55,3 +55,20 @@ Eles penduram as tirinhas no bambu.
 {{< /scene >}}
 
 Leia mais sobre o festival e a sua lenda (em inglês) na [Wikipédia](https://en.wikipedia.org/wiki/Tanabata).
+
+{{< about >}}
+### Por que é tão querida
+
+É uma história de amor escrita nas estrelas, e as crianças participam dela. Todo ano, por volta de 7 de julho, elas escrevem desejos em tiras de papel, penduram no bambu e cantam 「たなばたさま」, que começa com 「ささの葉[は]さらさら」 ("as folhas do bambu farfalham"). A canção foi escrita em 1941 para um livro de músicas escolares do segundo ano.
+
+### O que ensina
+
+Os pais usam a história para falar de equilíbrio: Orihime e Hikoboshi não são castigados por se amarem, e sim por esquecerem o trabalho. Quando voltam a trabalhar direito, podem se encontrar. É também uma história sobre paciência e sobre ter esperança naquilo que se deseja de verdade.
+
+### Você sabia?
+
+- Orihime e Hikoboshi são estrelas de verdade: Vega e Altair, que brilham uma de cada lado da Via Láctea no céu de verão.
+- A lenda da tecelã e do vaqueiro veio da China. No Japão, ela se misturou a uma história mais antiga de uma moça que tecia roupas para os deuses num tear chamado 棚機[たなばた], e essa é uma das explicações para 七夕[たなばた] ("a sétima noite") ser lido *tanabata*.
+- A chuva no Tanabata tem nome próprio: 催涙雨[さいるいう], "chuva de lágrimas". Dizem que o rio de estrelas sobe e o casal não consegue se encontrar, então a chuva são as lágrimas deles.
+- Sendai faz um dos festivais de Tanabata mais famosos do Japão um mês depois, de 6 a 8 de agosto, com enormes enfeites de papel coloridos.
+{{< /about >}}

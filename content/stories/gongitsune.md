@@ -72,3 +72,19 @@ The gun slipped from Hyōjū's hands and dropped to the ground.
 {{< /scene >}}
 
 Read more about Niimi Nankichi's story: [Gon, the Little Fox](https://en.wikipedia.org/wiki/Gon,_the_Little_Fox).
+
+{{< about >}}
+### Why it's loved
+
+*Gon-gitsune* is not an old folktale but a modern story by Niimi Nankichi, who wrote it as a teenager. It came out in the children's magazine *Akai Tori* (赤[あか]い鳥[とり]) in 1932. It has been in Japanese school readers since 1956, and today almost every child in Japan reads it in fourth grade. Many adults still remember the last moment, when the gun slips from Hyōjū's hands.
+
+### What it teaches
+
+The story is about loneliness, regret and making amends. Gon is sorry for the trouble he caused and tries to make up for it in secret, but he can never explain himself. Teachers use it to talk about how hard it is to understand someone else's feelings, and how sad it is when kindness goes unseen.
+
+### Did you know?
+
+- Niimi lost his mother when he was four, and he set the story around his own hometown, Handa in Aichi Prefecture. The original opens with the narrator saying he heard it as a child from an old man of the village.
+- The magazine's editor, Suzuki Miekichi, changed more than thirty places in Niimi's manuscript, and the edited version is the one children read today.
+- Since 1990, local people have planted red spider lilies along the Yakachi River in Handa, a place linked to the story. About three million bloom there in late September.
+{{< /about >}}

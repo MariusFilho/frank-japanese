@@ -59,3 +59,20 @@ Na capital, Kintarō se tornou um grande samurai.
 {{< /scene >}}
 
 Leia mais sobre a lenda (em inglês) na [Wikipédia](https://en.wikipedia.org/wiki/Kintar%C5%8D).
+
+{{< about >}}
+### Por que é tão querida
+
+Kintarō é o menino que toda criança gostaria de ser: forte a ponto de vencer um urso no sumô e melhor amigo de todos os bichos da montanha. As crianças japonesas o reconhecem pelo babador vermelho com o caractere 金[きん], e pela canção escolar de 1900 que começa com 「まさかり かついで きんたろう」 ("com o machado no ombro, Kintarō").
+
+### O que ensina
+
+Os pais usam a história para falar de crescer com saúde e força, e de usar a força para ajudar. Kintarō brinca de forma justa com os animais e, quando os amigos não conseguem atravessar o rio, constrói uma ponte para eles.
+
+### Você sabia?
+
+- Dizem que Kintarō era o nome de infância de Sakata no Kintoki (坂田[さかた]金時[きんとき]), um guerreiro que serviu ao famoso samurai Minamoto no Yorimitsu (源[みなもとの]頼光[よりみつ]) como um dos seus "quatro reis guardiões". Os historiadores não têm certeza de que ele existiu de verdade.
+- O monte Ashigara fica na divisa entre Kanagawa e Shizuoka, e os dois lados dizem ser a terra dele. Em Minamiashigara dá para visitar a cachoeira Yūhi (夕日[ゆうひ]の滝[たき]), onde o bebê Kintarō teria tomado o primeiro banho, e ali perto fica o monte Kintoki (金時山[きんときやま]).
+- No Dia das Crianças japonês, 5 de maio, muitas famílias expõem bonecos de Kintarō montado num urso, desejando que os filhos cresçam fortes como ele.
+- Em muitas regiões do Japão, o babador em forma de losango que os bebês usavam antigamente era chamado simplesmente de "kintarō".
+{{< /about >}}

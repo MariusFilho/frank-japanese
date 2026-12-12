@@ -49,3 +49,20 @@ The old man and the old woman welcomed a happy New Year.
 {{< /scene >}}
 
 Read the whole tale in English at [Highlighting Japan](https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201412/201412_09_en.html).
+
+{{< about >}}
+### Why it's loved
+
+It is a quiet, gentle winter story. The snow falls, the old man has sold nothing, and still he stops to keep the stone statues warm. Then comes the surprise: in the night, the Jizō walk to his house, singing as they pull a sled full of rice and rice cakes. A version called 「かさこじぞう」, by the writer 岩崎[いわさき]京子[きょうこ], has long been one of the best-loved stories in second-grade school readers.
+
+### What it teaches
+
+Parents use it to talk about kindness without expecting anything back. The old man has very little, but he gives what he has, even the towel from his own head. His wife does not scold him either; the two are content together, and their goodness is rewarded.
+
+### Did you know?
+
+- Jizō (お地蔵[じぞう]さま) is a Buddhist figure who watches over children and travelers. That is why small stone Jizō stand by roads all over Japan, often dressed by local people in red bibs and caps.
+- The number of statues changes from region to region, but six is the most common. The old man usually has only five hats, so the last Jizō gets his own hat or towel.
+- Every version takes place on New Year's Eve (大晦日[おおみそか]), when families want rice cakes ready for the New Year.
+- The tale is told all over Japan except Okinawa, where Jizō are not traditionally worshipped.
+{{< /about >}}

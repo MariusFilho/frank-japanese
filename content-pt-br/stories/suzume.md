@@ -58,3 +58,20 @@ A velhinha levou um susto tão grande que prometeu nunca mais ser gananciosa.
 {{< /scene >}}
 
 [Leia mais sobre Shita-kiri Suzume, o pardal de língua cortada](https://en.wikipedia.org/wiki/Shita-kiri_Suzume).
+
+{{< about >}}
+### Por que é tão querida
+
+Shita-kiri Suzume é uma das favoritas dos livros ilustrados japoneses, com a sua pousada secreta escondida num bambuzal, onde pardaizinhos de quimono dançam e servem um banquete. A melhor parte é a escolha no final: o cesto grande ou o pequeno?
+
+### O que ensina
+
+Os professores usam a história para falar de ganância e de gratidão. O velhinho escolhe o cesto pequeno porque não quer mais do que precisa, e encontra tesouros. A velhinha agarra o grande e encontra monstros. É também uma história sobre tratar bem os animais: o pardal lembra de quem cuidou dele, e a lição da velhinha termina com a promessa de mudar.
+
+### Você sabia?
+
+- O conto chegou cedo aos leitores de língua inglesa: A. B. Mitford o traduziu em *Tales of Old Japan*, em 1871, e Andrew Lang o incluiu depois no *The Pink Fairy Book*.
+- Os folcloristas o colocam junto de histórias do mundo inteiro em que uma pessoa bondosa e outra má recebem recompensas opostas, como o conto alemão da Dona Ola (*Frau Holle*).
+- Em muitas versões mais longas, as pessoas no caminho pedem ao velhinho que lave os seus cavalos ou as suas vacas antes de lhe mostrar a pousada dos pardais.
+- As versões antigas são mais duras com a velhinha gananciosa. A nossa deixa que ela só leve um susto e aprenda a lição.
+{{< /about >}}

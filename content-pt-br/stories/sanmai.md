@@ -69,3 +69,20 @@ O mestre colocou o grão num bolinho de arroz e o comeu todo numa bocada só.
 {{< /scene >}}
 
 Ouça o conto como era contado em Tottori, em japonês: [Sanmai no ofuda](https://www.pref.tottori.lg.jp/265923.htm).
+
+{{< about >}}
+### Por que é tão querida
+
+É uma das histórias de susto favoritas das crianças japonesas, contada em quase todas as regiões do país e até entre os ainus, no extremo norte. Tem uma velhinha simpática que na verdade é uma bruxa da montanha, uma fuga esperta pela janela do banheiro e três amuletos que levantam uma montanha e um rio atrás do menino. O final engraçado, em que o monge-chefe come a bruxa como um feijão grudado num bolinho de arroz, deixa todo mundo rir depois do medo.
+
+### O que ensina
+
+O pequeno monge vai para a montanha mesmo assim, mas ouve o mestre o bastante para levar os amuletos. Os pais usam a história para falar de cuidado com estranhos, de manter a calma quando se está com medo e de confiar nos adultos que cuidam da gente. E o monge-chefe vence com um truque, não com uma briga.
+
+### Você sabia?
+
+- Os estudiosos de folclore chamam isso de história de "fuga mágica": o herói escapa jogando para trás objetos que viram obstáculos. Contos parecidos existem no mundo inteiro.
+- Os mitos mais antigos do Japão têm uma cena parecida, em que o deus Izanagi joga objetos mágicos para trás para fugir do perigo.
+- O que os amuletos criam muda de lugar para lugar: na maioria das vezes, uma montanha, um rio ou um fogo.
+- Em algumas versões, quem responde "ainda não!" pelo menino é o deus do banheiro, e não um amuleto.
+{{< /about >}}

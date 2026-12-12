@@ -63,3 +63,20 @@ O velhinho e a velhinha ficaram olhando para a lua por muito, muito tempo.
 {{< /scene >}}
 
 Saiba mais sobre o conto: [O conto do cortador de bambu](https://en.wikipedia.org/wiki/The_Tale_of_the_Bamboo_Cutter).
+
+{{< about >}}
+### Por que é tão querida
+
+O *Taketori Monogatari* (竹取[たけとり]物語[ものがたり]), "O conto do cortador de bambu", costuma ser chamado de a história mais antiga do Japão que chegou até nós. Foi escrito há mais de mil anos, entre o fim do século IX e o começo do século X, por um autor desconhecido. As pessoas adoram suas imagens: um bambu brilhando no escuro, uma menininha lá dentro e uma princesa que precisa voltar para a lua.
+
+### O que ensina
+
+É uma história sobre amar e deixar ir. O casal de velhinhos cria Kaguya-hime com todo o carinho, mas ela nunca foi deles para sempre. Os professores usam o conto para falar de família e de despedidas, e de como o ouro, o poder e até os soldados do imperador não conseguem impedir o que mais importa.
+
+### Você sabia?
+
+- *O Conto de Genji*, escrito no começo do século XI, chama essa história de "a ancestral de todos os contos".
+- Na versão completa, cinco nobres pedem a mão dela. Ela dá a cada um uma tarefa impossível, como um manto feito do pelo de um rato de fogo, e todos fracassam.
+- Antes de partir, ela manda ao imperador um elixir da imortalidade. Ele manda queimá-lo na montanha mais alta do país. Uma explicação antiga para o nome Fuji é 不死[ふし], "sem morte".
+- A sonda lunar japonesa de 2007 ganhou o apelido *Kaguya*, escolhido pelo público. O filme *O Conto da Princesa Kaguya*, do Studio Ghibli (2013), reconta a história.
+{{< /about >}}

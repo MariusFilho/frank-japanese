@@ -70,8 +70,6 @@ other = "Histórias ilustradas"
 [frank-illustrated-desc]
 other = "Contos populares japoneses, de Momotarō à princesa do bambu."
 
-[frank-first-story]
-other = "Primeira história"
 
 [frank-read-story]
 other = "Ler a história"
@@ -171,3 +169,6 @@ other = 'Áudio: <span lang="ja">VOICEVOX:冥鳴ひまり</span>. Dados de kanji
 
 [frank-pronunciation]
 other = "Pronúncia"
+
+[frank-about-story]
+other = "Sobre esta história"

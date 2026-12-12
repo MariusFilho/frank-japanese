@@ -53,3 +53,20 @@ O senhor feudal ficou muito contente e deu ao velhinho muitas recompensas.
 {{< /scene >}}
 
 [Leia mais sobre Hanasaka Jiisan, o velhinho que fazia as árvores florescer](https://en.wikipedia.org/wiki/Hanasaka_Jiisan).
+
+{{< about >}}
+### Por que é tão querida
+
+Hanasaka Jiisan é um dos contos populares mais conhecidos do Japão, e a cena principal é fácil de imaginar: um velhinho sobe numa árvore seca, joga um punhado de cinzas e os galhos se enchem de flores de cerejeira. As crianças adoram o cachorro branco esperto que late "cave aqui!" e a diferença clara entre o vizinho bondoso e o ganancioso.
+
+### O que ensina
+
+Os pais usam a história para falar de bondade e de ganância. O velhinho bondoso ama o seu cachorro e é recompensado várias vezes, enquanto o vizinho ganancioso só copia o que ele faz para ficar rico, e nunca dá certo. É também uma história delicada sobre lembrar de quem perdemos.
+
+### Você sabia?
+
+- A história tomou forma entre o fim do período Muromachi e o começo do período Edo, por volta dos séculos XVI e XVII, e era uma das preferidas dos livros ilustrados da época Edo.
+- Na maioria das versões há uma etapa a mais: o velhinho faz um pilão (臼[うす]) com a madeira da árvore, o vizinho queima o pilão, e são as cinzas dele que fazem as flores nascerem. A nossa versão vai direto às cinzas.
+- Nas versões antigas o cachorro muitas vezes nem tinha nome. Uma canção escolar sobre a história, publicada em 1901, ajudou a tornar *Pochi* o nome que as crianças conhecem.
+- O folclorista Yanagita Kunio achava que o conto nasceu de outro mais antigo, em que um velhinho usa cinzas para pegar gansos selvagens.
+{{< /about >}}

@@ -53,3 +53,20 @@ O cabelo de Tarō ficou branquinho, e ele virou um velhinho.
 {{< /scene >}}
 
 [Leia mais sobre a lenda de Urashima Tarō](https://en.wikipedia.org/wiki/Urashima_Tar%C5%8D).
+
+{{< about >}}
+### Por que é tão querida
+
+Urashima Tarō é uma das histórias mais antigas do Japão, e uma das que mais ficam na memória. As crianças se encantam com a viagem nas costas de uma tartaruga até um palácio no fundo do mar, e depois prendem a respiração no final: será que ele vai abrir a caixa?
+
+### O que ensina
+
+Os pais usam a história para falar de cumprir promessas, e de como o tempo continua passando em casa mesmo quando estamos longe nos divertindo. Ela também começa com bondade: Tarō protege uma tartaruga das crianças que a maltratavam.
+
+### Você sabia?
+
+- A lenda tem mais de 1.300 anos. O *Nihon Shoki*, concluído em 720, a registra no ano de 478, e um longo poema do *Man'yōshū* fala de um pescador que abre uma caixa proibida e envelhece.
+- Nas versões mais antigas o herói se chama *Urashimako*. Ele pesca uma tartaruga de cinco cores, que se transforma numa mulher; o salvamento da tartaruga veio muito depois. No *Tango fudoki*, passam-se 300 anos enquanto ele está fora.
+- O santuário de Urashima, em Ine, na província de Quioto, homenageia Urashimako. Pela tradição ele foi fundado em 825, e guarda uma caixa laqueada do período Muromachi conhecida como o seu tamatebako.
+- Numa versão medieval, Urashima vira uma garça e sai voando, e Otohime vira uma tartaruga. Hoje os cientistas até falam em "efeito Urashima" para o jeito como o tempo pode passar em velocidades diferentes.
+{{< /about >}}

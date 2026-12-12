@@ -68,3 +68,20 @@ As pessoas o chamavam de “Hōichi sem orelhas” e vinham de longe para ouvir 
 {{< /scene >}}
 
 Saiba mais sobre o conto, recontado por Lafcadio Hearn em *Kwaidan* (1904): [Hōichi sem orelhas](https://en.wikipedia.org/wiki/Hoichi_the_Earless).
+
+{{< about >}}
+### Por que é tão querida
+
+É uma das histórias de fantasma mais conhecidas do Japão, recontada em inglês por Lafcadio Hearn em *Kwaidan* (1904). As pessoas continuam contando por causa de uma imagem inesquecível: um músico cego coberto da cabeça aos pés de escrita sagrada, sentado imóvel enquanto um samurai fantasma só encontra as duas orelhas dele. Dá medo, mas também é cheia de música e de tristeza pelos guerreiros Heike que morreram no mar.
+
+### O que ensina
+
+Hōichi toca tão bem que até os mortos vêm ouvir, e sua coragem calma salva a vida dele. A história costuma ser usada para mostrar como um pequeno descuido pode fazer diferença, já que o monge-chefe esqueceu só as orelhas. Ela também lembra quem ouve de recordar e respeitar as pessoas do passado.
+
+### Você sabia?
+
+- O clã Heike perdeu a batalha naval de Dan-no-ura, perto de Shimonoseki, em 1185. O imperador menino Antoku morreu nessa batalha.
+- O templo Amida-ji virou o santuário Akama (赤間[あかま]神宮[じんぐう]) na era Meiji. No terreno fica o *Hōichi-dō*, um pequeno salão construído em 1957 com uma estátua de madeira de Hōichi, ao lado de um túmulo memorial dos Heike.
+- Todo 15 de julho o santuário faz um festival de Mimi-nashi Hōichi, com música de biwa.
+- Hearn se baseou num livro japonês de 1782, o *Gaiyū kidan*. Histórias de um músico cego "sem orelhas" são ainda mais antigas, do século XVII.
+{{< /about >}}

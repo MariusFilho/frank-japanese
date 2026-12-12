@@ -51,3 +51,20 @@ O velhinho e a velhinha viveram felizes.
 {{< /scene >}}
 
 Leia o conto completo (em inglês) em [Highlighting Japan](https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201502/201502_09_en.html).
+
+{{< about >}}
+### Por que é tão querida
+
+As crianças adoram o som desta história. O bolinho de arroz sai rolando, uma musiquinha sobe do buraco, 「おむすびころりん すっとんとん」, e o velhinho joga mais um só para ouvir de novo. É um dos primeiros contos que muitas crianças japonesas encontram na escola, e os alunos do primeiro ano adoram ler juntos, em voz alta, a canção dos ratinhos.
+
+### O que ensina
+
+Os pais usam a história para falar de gentileza e de boas maneiras. O velhinho divide a comida com alegria, entra na festa dos ratinhos e volta para casa só com o pequeno presente que recebe. Quem compartilha recebe coisas boas de volta.
+
+### Você sabia?
+
+- Muitas versões tradicionais têm um vizinho ganancioso que joga bolinhos no buraco de propósito e depois mia como um gato para assustar os ratinhos e pegar todo o tesouro. Os ratinhos o mordem, e ele volta sem nada. Os livros escolares costumam deixá-lo de fora, como esta versão.
+- O conto também tem outros nomes, como 「ねずみ浄土[じょうど]」 ("o paraíso dos ratinhos") e 「ねずみのもちつき」 ("os ratinhos fazem bolinhos de arroz").
+- Histórias sobre um mundo secreto de ratinhos debaixo da terra são muito antigas: contos ilustrados do período Muromachi, de mais de 500 anos atrás, já falam dele.
+- Em algumas versões, o presente dos ratinhos é um martelinho mágico (打[う]ち出[で]の小槌[こづち]) em vez de uma caixinha.
+{{< /about >}}

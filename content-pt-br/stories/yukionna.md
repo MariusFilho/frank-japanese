@@ -70,3 +70,19 @@ Depois disso, O-Yuki nunca mais voltou.
 {{< /scene >}}
 
 Saiba mais sobre o conto, registrado em inglês por Lafcadio Hearn em *Kwaidan* (1904): [Yuki-onna](https://en.wikipedia.org/wiki/Yuki-onna).
+
+{{< about >}}
+### Por que é tão querida
+
+Histórias de mulheres da neve eram contadas em muitas regiões nevadas do Japão, mas a versão que quase todo mundo conhece hoje vem de Lafcadio Hearn, um escritor nascido na Grécia que foi morar no Japão e adotou o nome Koizumi Yakumo (小泉[こいずみ]八雲[やくも]). Ele a publicou no livro *Kwaidan*, em 1904. As pessoas continuam contando essa história porque ela é mais triste do que assustadora: um espírito da neve que vira esposa e mãe amorosa, e um marido que a perde por contar um único segredo.
+
+### O que ensina
+
+No fundo, é uma história sobre cumprir promessas. Minokichi é poupado, vive feliz por anos e perde tudo com algumas palavras descuidadas numa noite aconchegante de inverno. Os pais usam o conto para falar de confiança e de segredos. Ele também mostra que o amor de O-Yuki pelos filhos é mais forte que a raiva dela.
+
+### Você sabia?
+
+- No prefácio, Hearn conta que ouviu a história de um lavrador da aldeia de Chōfu, na província de Musashi, a oeste de Tóquio. Desde 2002, um monumento junto à ponte Chōfu, sobre o rio Tama, em Ōme, marca o lugar.
+- Um livro de contos de viagem bem mais antigo, atribuído ao poeta Sōgi, fala de um monge que viu uma yuki-onna em Echigo, a atual Niigata.
+- O diretor Kobayashi Masaki transformou o conto num dos quatro episódios do filme *Kwaidan* (1964), que ganhou o Prêmio Especial do Júri no Festival de Cannes.
+{{< /about >}}

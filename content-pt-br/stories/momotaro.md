@@ -49,3 +49,19 @@ E todos viveram felizes para sempre.
 {{< /scene >}}
 
 Leia o conto completo (em inglês) em [Highlighting Japan](https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201406/201406_09_en.html).
+
+{{< about >}}
+### Por que é tão querida
+
+Momotarō é provavelmente o conto popular mais conhecido do Japão, um dos "cinco grandes contos" (五大[ごだい]昔話[むかしばなし]). Quase toda criança conhece a canção que começa com 「桃[もも]太郎[たろう]さん、桃[もも]太郎[たろう]さん」, uma música escolar de 1911. As crianças adoram o pêssego gigante descendo o rio e os três amigos animais que entram no grupo em troca de um bolinho cada.
+
+### O que ensina
+
+Os pais usam a história para falar de coragem, de cumprir promessas e de trabalhar em equipe: o cachorro, o macaco e o faisão ajudam cada um do seu jeito. Momotarō também divide a comida antes de pedir ajuda, uma pequena lição de generosidade.
+
+### Você sabia?
+
+- Versões mais antigas contavam diferente: o casal de velhinhos comia o pêssego, rejuvenescia e então tinha um bebê. A versão em que o menino sai de dentro do pêssego virou a oficial nos livros escolares no fim do século XIX.
+- A província de Okayama se considera a terra de Momotarō. Há uma estátua dele em frente à estação de Okayama, e os *kibi dango*, os bolinhos da história, são vendidos lá como doce típico.
+- Uma explicação popular para os três animais: a direção dos oni corresponde ao boi e ao tigre do zodíaco chinês, então o herói leva animais do lado oposto do círculo do zodíaco: o cachorro, o macaco e o galo (aqui, um faisão).
+{{< /about >}}

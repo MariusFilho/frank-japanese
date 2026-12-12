@@ -1,4 +1,4 @@
-baseURL = 'https://akitaonrails.github.io/frank-japanese/'
+baseURL = 'https://japanese.akitaonrails.com/'
 locale = 'en'
 defaultContentLanguage = "en"
 title = 'Frank Japanese'

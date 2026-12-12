@@ -61,3 +61,20 @@ Benkei continuou protegendo Yoshitsune a vida inteira.
 {{< /scene >}}
 
 Saiba mais sobre a lenda: [Benkei](https://en.wikipedia.org/wiki/Benkei).
+
+{{< about >}}
+### Por que é tão querida
+
+As crianças japonesas conhecem a cena: um monge gigante com uma naginata comprida e um menino magrinho pulando leve para o corrimão da ponte. Uma canção escolar que começa com 「京[きょう]の五条[ごじょう]の橋[はし]の上[うえ]」, "Sobre a ponte de Gojō, em Kyoto", publicada num livro de músicas de 1911, deixou o duelo famoso. A graça está em ver o lutador mais forte de Kyoto perder para alguém com metade do tamanho dele, e os dois virarem parceiros pela vida toda.
+
+### O que ensina
+
+A história mostra a habilidade vencendo a força, e ensina a perder com dignidade. Benkei não faz birra quando perde: reconhece a derrota, faz uma reverência e pede para servir o menino. Os pais usam o conto para falar de humildade e lealdade, porque Benkei fica ao lado de Yoshitsune até o fim da vida.
+
+### Você sabia?
+
+- Na antiga narrativa de guerra *Gikeiki* (義経記[ぎけいき]), o duelo não acontece na ponte de Gojō, e sim perto do templo Kiyomizu. A versão da ponte se espalhou nos livros infantis da era Meiji.
+- Benkei é lembrado pelo seu fim leal: diz a lenda que ele defendeu Yoshitsune em Koromogawa e morreu de pé, atingido por inúmeras flechas. Isso é chamado de *Benkei no tachi-ōjō*, "a morte em pé de Benkei".
+- A canela é apelidada de *Benkei no nakidokoro*, "o ponto em que Benkei chora", porque um chute ali faria até Benkei chorar.
+- Benkei também é o herói de *Kanjinchō*, uma das peças de kabuki mais famosas, em que ele engana os guardas de uma barreira para salvar Yoshitsune.
+{{< /about >}}

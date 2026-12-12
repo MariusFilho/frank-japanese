@@ -57,3 +57,20 @@ The crane flew away into the sky and never came back.
 {{< /scene >}}
 
 [Read more about Tsuru no Ongaeshi, the crane’s gift](https://en.wikipedia.org/wiki/Tsuru_no_Ongaeshi).
+
+{{< about >}}
+### Why it's loved
+
+Tsuru no Ongaeshi is one of Japan's gentlest and saddest folktales. Children love the snowy setting, the mystery of the young woman who weaves all night behind a closed screen, and the moment when the secret comes out. The title says what the story is about: 恩返[おんがえ]し, "repaying a kindness."
+
+### What it teaches
+
+Parents use it to talk about gratitude: the crane never forgets the man who saved her, and works hard to repay him. It is also about trust and keeping a promise. She asks for only one thing, "please never look," and when he breaks that promise, even out of worry, he loses her.
+
+### Did you know?
+
+- There are two main versions. In one, an old man saves the crane and a young woman comes to help his household. In the other, often called 鶴[つる]女房[にょうぼう], "the crane wife," the crane marries the man who saved her, as in our story.
+- "Don't look" is a story pattern found all over the world. In Japanese it has a name: 見[み]るなのタブー, "the don't-look taboo."
+- The playwright Kinoshita Junji turned a crane-wife tale from Sado Island into the 1949 play *Yūzuru*, "Evening Crane," about Tsū and Yohyō. The actress Yamamoto Yasue played Tsū more than 1,000 times.
+- The composer Dan Ikuma made the play into an opera, first performed in Osaka in 1952.
+{{< /about >}}

@@ -68,3 +68,20 @@ People called him “Hōichi the Earless” and came from far away to hear his b
 {{< /scene >}}
 
 Read more about the tale, retold by Lafcadio Hearn in *Kwaidan* (1904): [Hōichi the Earless](https://en.wikipedia.org/wiki/Hoichi_the_Earless).
+
+{{< about >}}
+### Why it's loved
+
+This is one of the best-known ghost stories in Japan, retold in English by Lafcadio Hearn in *Kwaidan* (1904). People keep telling it because of one unforgettable picture: a blind musician covered head to toe in holy writing, sitting perfectly still while a ghost samurai finds only his two ears. It is scary, but it is also full of music, and of sadness for the Heike warriors who died at sea.
+
+### What it teaches
+
+Hōichi plays so beautifully that even the dead come to listen, and his calm courage saves his life. The story is often used to show how one small slip can matter, since the priest forgot only the ears. It also reminds listeners to remember and respect the people of the past.
+
+### Did you know?
+
+- The Heike clan lost the sea battle of Dan-no-ura near Shimonoseki in 1185. The child emperor Antoku died in that battle.
+- Amida-ji temple became Akama Shrine (赤間[あかま]神宮[じんぐう]) in the Meiji era. In its grounds stands *Hōichi-dō*, a small hall built in 1957 with a wooden statue of Hōichi, next to a memorial mound for the Heike.
+- Every July 15 the shrine holds a Mimi-nashi Hōichi festival, with biwa music.
+- Hearn based his version on a Japanese book from 1782, *Gaiyū kidan*. Stories of an "earless" blind musician go back even further, to the 1600s.
+{{< /about >}}

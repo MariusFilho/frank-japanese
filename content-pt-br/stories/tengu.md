@@ -59,3 +59,20 @@ Todos descobriram o menino, e ele levou uma bela bronca.
 {{< /scene >}}
 
 Saiba mais sobre o conto: [A capa de invisibilidade do tengu (天狗の隠れ蓑)](https://www.pref.tottori.lg.jp/272554.htm).
+
+{{< about >}}
+### Por que é tão querida
+
+É um conto divertido de esperteza: um menino sabido engana um poderoso tengu da montanha usando só um tubo oco de bambu. As crianças adoram a capa mágica de palha que deixa a pessoa invisível, os bolinhos que parecem voar sozinhos e o dia quente em que um pouco de suor estraga a brincadeira toda.
+
+### O que ensina
+
+Os pais usam a história para falar de honestidade e de travessuras que se voltam contra a gente. A mentirinha esperta do menino lhe rende a capa, mas ele a usa para aprontar, e no fim é descoberto e leva uma bronca. É um jeito leve de dizer que ninguém ver não torna certo o que é errado.
+
+### Você sabia?
+
+- Os tengu são espíritos da montanha, geralmente mostrados com rosto vermelho e nariz comprido, vestidos como os *yamabushi*, monges das montanhas, com um leque de penas na mão.
+- Uma lenda famosa diz que um tengu do monte Kurama, perto de Quioto, ensinou o jovem samurai Minamoto no Yoshitsune a lutar com espada.
+- O conto é contado em muitos lugares. Numa versão gravada em 1979 em Chizu, na província de Tottori, o espertalhão é um jogador que finge ver cidades distantes nos seus dados, e o tengu lhe troca também um chapéu mágico, além da capa.
+- A capa, かくれみの, ainda é uma palavra comum em japonês para qualquer coisa usada para esconder quem está de verdade por trás de algo.
+{{< /about >}}

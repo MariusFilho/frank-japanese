@@ -57,3 +57,20 @@ Now the mean old man had two lumps.
 {{< /scene >}}
 
 Read more about the tale at [Wikipedia](https://en.wikipedia.org/wiki/Kobutori_Jiisan).
+
+{{< about >}}
+### Why it's loved
+
+The ogres in this story are not scary at all: they just love a good party. Children enjoy the merry dance around the bonfire, the surprise when the lump pops off without hurting, and the funny twist at the end, when the grumpy neighbor goes home with a lump on each cheek.
+
+### What it teaches
+
+Parents use it to talk about doing things with joy, and about envy. The first old man dances because he loves dancing, not to win anything. The neighbor only copies him to get something for himself. The oldest written version ends with a plain lesson: 「ものうらやみはせまじきことなり」, "one should not envy others".
+
+### Did you know?
+
+- The oldest known written version is about 800 years old. It is in the 宇治[うじ]拾遺[しゅうい]物語[ものがたり] (*Uji Shūi Monogatari*), a collection of tales from the early 1200s.
+- In the usual telling, the kind old man's lump is on his right cheek and the neighbor's is on his left, which is why the neighbor ends up with one on each side.
+- Similar stories are told in many countries, including Korea, China, Greece and Ireland. In Western versions, the fairies usually take away a lump on a person's back instead.
+- The novelist 太宰[だざい]治[おさむ] (Dazai Osamu) wrote his own playful retelling of this tale in his 1945 book 『お伽[とぎ]草紙[ぞうし]』.
+{{< /about >}}

@@ -8,7 +8,7 @@ import tomllib
 import unittest
 
 PUBLIC = Path("public")
-BASE = "/frank-japanese/"
+BASE = "/"
 JAPANESE = re.compile(r"[぀-ヿ㐀-䶿一-鿿々]")
 HAN = re.compile(r"[㐀-䶿一-鿿々]")
 READING = re.compile(r"([々〆ヶ一-鿿㐀-䶿0-9０-９]+)\[([^\]]+)\]")
@@ -175,7 +175,7 @@ class PublishedSite(unittest.TestCase):
                     self.assertTrue(target.is_file() or (target / "index.html").is_file())
 
     def test_all_external_references_preview_in_the_same_page(self):
-        site_host = "akitaonrails.github.io"
+        site_host = "japanese.akitaonrails.com"
         reference_count = 0
         for path in reader_pages():
             page = Page(path)
@@ -449,6 +449,25 @@ class PublishedSite(unittest.TestCase):
                 if english.words:
                     glosses = [w["data-gloss"] for w in portuguese.words]
                     self.assertNotEqual(glosses, [w["data-gloss"] for w in english.words])
+
+    def test_every_story_ends_with_an_about_card_with_readings(self):
+        for language in (PUBLIC, PUBLIC / "pt-br"):
+            for path in sorted((language / "stories").glob("*/index.html")):
+                html = path.read_text(encoding="utf-8")
+                cards = re.findall(r"<aside class=\"?story-about.*?</aside>", html, re.S)
+                with self.subTest(page=path):
+                    self.assertEqual(len(cards), 1)
+                    self.assertEqual(len(re.findall(r"<h3", cards[0])), 3)
+                    bare = re.sub(r"<[^>]*>", "", re.sub(r"<ruby>.*?</ruby>", "", cards[0], flags=re.S))
+                    self.assertGreater(len(bare), 600)
+                    self.assertIsNone(re.search(r"[\u3400-\u9fff]", bare), "Every kanji in the card needs a [reading]")
+
+    def test_home_page_has_a_story_card_for_every_story_with_one_shown(self):
+        for locale in ("", "pt-br/"):
+            cards = [s for s in Page(PUBLIC / locale / "index.html").select("section") if "data-home-story" in s]
+            stories = sorted(p.parent.name for p in (PUBLIC / locale / "stories").glob("*/index.html"))
+            self.assertEqual(sorted(c["data-home-story"] for c in cards), stories)
+            self.assertEqual([c["data-home-story"] for c in cards if "hidden" not in c], ["momotaro"])
 
     def test_no_page_shows_raw_furigana_markup(self):
         raw = re.compile(r"[\u3400-\u9fff々]\[[\u3040-\u30ff]+\]")

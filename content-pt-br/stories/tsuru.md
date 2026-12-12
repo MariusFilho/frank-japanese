@@ -57,3 +57,20 @@ A garça voou para o céu e nunca mais voltou.
 {{< /scene >}}
 
 [Leia mais sobre Tsuru no Ongaeshi, o presente da garça](https://en.wikipedia.org/wiki/Tsuru_no_Ongaeshi).
+
+{{< about >}}
+### Por que é tão querida
+
+Tsuru no Ongaeshi é um dos contos japoneses mais delicados e mais tristes. As crianças adoram a paisagem de neve, o mistério da moça que tece a noite inteira atrás de um biombo fechado e o momento em que o segredo é descoberto. O título já diz do que se trata: 恩返[おんがえ]し, "retribuir um favor".
+
+### O que ensina
+
+Os pais usam a história para falar de gratidão: a garça nunca esquece o rapaz que a salvou e trabalha muito para retribuir. Ela também fala de confiança e de cumprir promessas. A moça pede uma única coisa, "nunca olhe aqui dentro", e quando ele quebra a promessa, mesmo por preocupação, ele a perde.
+
+### Você sabia?
+
+- Existem duas versões principais. Numa, um velhinho salva a garça e uma moça aparece para ajudar na casa dele. Na outra, muitas vezes chamada de 鶴[つる]女房[にょうぼう], "a esposa garça", a garça se casa com quem a salvou, como na nossa história.
+- "Não olhe" é um tipo de história encontrado no mundo inteiro. Em japonês ele tem até nome: 見[み]るなのタブー, "o tabu de não olhar".
+- O dramaturgo Kinoshita Junji transformou um conto da esposa garça da ilha de Sado na peça *Yūzuru* ("Garça do entardecer"), de 1949, sobre Tsū e Yohyō. A atriz Yamamoto Yasue interpretou Tsū mais de mil vezes.
+- O compositor Dan Ikuma transformou a peça numa ópera, apresentada pela primeira vez em Osaka, em 1952.
+{{< /about >}}

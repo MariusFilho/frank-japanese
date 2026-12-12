@@ -65,3 +65,20 @@ Now a fine young man, Issun-bōshi married the princess, and they lived happily.
 {{< /scene >}}
 
 Read more about the tale: [Issun-bōshi](https://en.wikipedia.org/wiki/Issun-b%C5%8Dshi).
+
+{{< about >}}
+### Why it's loved
+
+Issun-bōshi is the smallest hero in Japanese folklore, only one *sun* tall, about three centimeters. Children love the details that turn a kitchen into an adventure: a wooden bowl for a boat, a chopstick for an oar and a sewing needle for a sword. And the tiniest person in the story beats the biggest one, from the inside.
+
+### What it teaches
+
+Parents and teachers use it to show that courage does not depend on size. Issun-bōshi cannot grow by wishing, so he uses what he has: quick thinking, a sharp needle and a brave heart. It is also about leaving home to follow a dream, and about how the people we protect can help us in return.
+
+### Did you know?
+
+- The tale was already known by the end of the Muromachi period (1500s), in the illustrated story collection *Otogizōshi* (御伽草子[おとぎぞうし]). In that older version Issun-bōshi is much sneakier: he plays a trick with grains of rice to win the girl he loves.
+- The magic mallet is the *uchide no kozuchi* (打[う]ち出[で]の小槌[こづち]). In the old text it also brings out food and treasure, and makes him grow to about 1.8 meters.
+- His parents prayed to the gods of Sumiyoshi, and he set off from Naniwa, today's Osaka. The river he rowed down is often said to be the Dōtonbori canal.
+- A school song about him was printed in 1905, with words by Iwaya Sazanami.
+{{< /about >}}

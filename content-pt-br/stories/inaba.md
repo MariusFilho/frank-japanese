@@ -60,3 +60,20 @@ Como a lebre tinha dito, a princesa Yakami escolheu Ōkuninushi.
 {{< /scene >}}
 
 Saiba mais sobre o conto: [A lebre branca de Inaba](https://en.wikipedia.org/wiki/White_Hare_of_Inaba).
+
+{{< about >}}
+### Por que é tão querida
+
+A lebre branca de Inaba é uma das histórias mais antigas do Japão, e as crianças adoram a lebre atrevida pulando sobre uma longa fila de criaturas do mar, contando "um, dois, três" pelo caminho.
+
+### O que ensina
+
+Os professores usam a história para falar de honestidade e de se gabar: a lebre quase consegue atravessar, mas não resiste e conta vantagem. Ela também mostra a diferença entre quem piora as coisas e quem ajuda. Os irmãos dão um conselho cruel, enquanto Ōkuninushi, o que carrega a sacola de todos, para e cuida de uma estranha. O pólen de taboa era mesmo usado como remédio antigo, e por isso ele também é honrado como deus da cura.
+
+### Você sabia?
+
+- A história vem do *Kojiki*, a crônica mais antiga que restou do Japão, concluída em 712.
+- Os *wani* costumam ser desenhados como crocodilos, mas nessa região do Japão a palavra é entendida como tubarão.
+- Com o tempo, Ōkuninushi passou a ser associado a Daikoku, o deus da sorte que leva um grande saco nas costas. Esse saco é muitas vezes ligado à sacola dos irmãos que ele carrega nesta história.
+- O santuário Hakuto, na cidade de Tottori, honra a lebre como uma divindade. O seu lago, onde dizem que a lebre se lavou, nunca sobe nem desce, segundo a tradição, e em 2010 o lugar foi declarado "Lugar Sagrado dos Namorados" por causa do que é chamado de a primeira história de amor do Japão.
+{{< /about >}}

@@ -57,3 +57,20 @@ Agora o velhinho malvado tinha dois caroços.
 {{< /scene >}}
 
 Leia mais sobre o conto (em inglês) na [Wikipédia](https://en.wikipedia.org/wiki/Kobutori_Jiisan).
+
+{{< about >}}
+### Por que é tão querida
+
+Os ogros desta história não dão medo nenhum: eles só adoram uma boa festa. As crianças se divertem com a dança alegre em volta da fogueira, com a surpresa do caroço saindo sem doer e com a reviravolta engraçada do final, quando o vizinho rabugento volta para casa com um caroço em cada bochecha.
+
+### O que ensina
+
+Os pais usam a história para falar de fazer as coisas com alegria, e de inveja. O primeiro velhinho dança porque adora dançar, não para ganhar nada. O vizinho só o imita para conseguir algo para si. A versão escrita mais antiga termina com uma lição simples: 「ものうらやみはせまじきことなり」, "não se deve invejar os outros".
+
+### Você sabia?
+
+- A versão escrita mais antiga que se conhece tem cerca de 800 anos. Ela está no 宇治[うじ]拾遺[しゅうい]物語[ものがたり] (*Uji Shūi Monogatari*), uma coleção de histórias do começo do século XIII.
+- Na versão mais comum, o caroço do velhinho bondoso fica na bochecha direita e o do vizinho na esquerda, e é por isso que o vizinho termina com um de cada lado.
+- Histórias parecidas são contadas em muitos países, como Coreia, China, Grécia e Irlanda. Nas versões ocidentais, as fadas costumam tirar um caroço das costas da pessoa.
+- O escritor 太宰[だざい]治[おさむ] (Dazai Osamu) fez a sua própria releitura divertida do conto no livro 『お伽[とぎ]草紙[ぞうし]』, de 1945.
+{{< /about >}}

@@ -63,3 +63,20 @@ The old man and the old woman stood gazing up at the moon for a long, long time.
 {{< /scene >}}
 
 Read more about the tale: [The Tale of the Bamboo Cutter](https://en.wikipedia.org/wiki/The_Tale_of_the_Bamboo_Cutter).
+
+{{< about >}}
+### Why it's loved
+
+*Taketori Monogatari* (竹取[たけとり]物語[ものがたり]), "The Tale of the Bamboo Cutter," is often called Japan's oldest surviving story. It was written more than a thousand years ago, in the late 800s or early 900s, by an author nobody knows. People love its images: a stalk of bamboo glowing in the dark, a tiny girl inside, and a princess who must go home to the moon.
+
+### What it teaches
+
+It is a story about love and letting go. The old couple raise Kaguya-hime with great care, but she was never theirs to keep. Teachers use it to talk about family and saying goodbye, and about how gold, power and even the emperor's soldiers cannot stop what matters most.
+
+### Did you know?
+
+- *The Tale of Genji*, written in the early 1000s, calls it "the ancestor of all tales."
+- In the full story, five noblemen ask to marry her. She gives each an impossible task, such as a robe made from the fur of a fire rat, and every one of them fails.
+- Before she leaves, she sends the emperor an elixir of immortality. He has it burned on the highest mountain in the land. One old explanation for the name Fuji is 不死[ふし], "no death."
+- Japan's 2007 moon orbiter was nicknamed *Kaguya*, a name chosen by the public. Studio Ghibli's 2013 film *The Tale of the Princess Kaguya* retells the story.
+{{< /about >}}

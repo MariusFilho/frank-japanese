@@ -55,3 +55,20 @@ Algum tempo depois, Urikohime se casou com um rapaz bondoso e viveu feliz.
 {{< /scene >}}
 
 Saiba mais sobre o conto: [Uriko-hime](https://en.wikipedia.org/wiki/Uriko-hime).
+
+{{< about >}}
+### Por que é tão querida
+
+Urikohime é a "princesa do melão" do Japão, uma menina que chega boiando no riacho dentro de um melão, um pouco como Momotarō no seu pêssego. As crianças adoram o amanojaku sorrateiro na janela, o suspense do "não abra a porta" e o passarinho corajoso que canta a verdade.
+
+### O que ensina
+
+Os pais usam a história para falar de segurança em casa e de não abrir a porta para estranhos, mesmo quando eles pedem com jeitinho. Ela também mostra que a verdade aparece no fim: o passarinho não fica calado, e a família o escuta. E o talento de Urikohime no tear lembra que o trabalho paciente cria coisas bonitas.
+
+### Você sabia?
+
+- O conto é contado no Japão inteiro. A estudiosa de contos populares Hiroko Ikeda registrou 102 versões no seu índice.
+- O final muda de região para região. As versões do leste do Japão muitas vezes terminam de forma triste para a princesa, enquanto as do oeste costumam ter um resgate, como o final suave contado aqui.
+- O amanojaku é um diabinho do contra, e hoje あまのじゃく é uma palavra comum para quem sempre diz o contrário só para implicar.
+- Algumas versões terminam com uma pequena explicação: dizem que o amanojaku é o motivo de os caules do trigo-sarraceno e do painço serem vermelhos.
+{{< /about >}}

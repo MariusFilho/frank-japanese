@@ -55,3 +55,20 @@ They hang the strips on bamboo.
 {{< /scene >}}
 
 Read more about the festival and its legend at [Wikipedia](https://en.wikipedia.org/wiki/Tanabata).
+
+{{< about >}}
+### Why it's loved
+
+It is a love story written in the stars, and children get to take part in it. Every year around July 7, they write wishes on paper strips and hang them on bamboo, and they sing 「たなばたさま」, which begins 「ささの葉[は]さらさら」 ("the bamboo leaves rustle"). The song was written for a second-grade school songbook in 1941.
+
+### What it teaches
+
+Parents use it to talk about balance: Orihime and Hikoboshi are not punished for loving each other, but for forgetting their work. When they work hard again, they are allowed to meet. It is also a story about patience and about hoping for something you really want.
+
+### Did you know?
+
+- Orihime and Hikoboshi are real stars: Vega and Altair, which shine on either side of the Milky Way in the summer sky.
+- The legend of the weaver girl and the cowherd came from China. In Japan it mixed with an older tale of a young woman weaving cloth for the gods on a loom called a 棚機[たなばた], and that is one explanation for why 七夕[たなばた] ("the seventh evening") is read *tanabata*.
+- Rain on Tanabata has its own name, 催涙雨[さいるいう], "rain of tears". People say the river of stars rises and the couple cannot meet, so the rain is their tears.
+- Sendai holds one of Japan's most famous Tanabata festivals a month later, on August 6–8, with huge, colorful paper streamers.
+{{< /about >}}

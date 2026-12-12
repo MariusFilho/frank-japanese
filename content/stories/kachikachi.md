@@ -66,3 +66,19 @@ The tanuki said sorry to the old woman and promised never to do bad things again
 {{< /scene >}}
 
 Read more about the tale: [Kachi-kachi Yama](https://en.wikipedia.org/wiki/Kachi-kachi_Yama).
+
+{{< about >}}
+### Why it's loved
+
+Kachi-kachi Yama has one of the best sounds in any folktale: the "click-click" of the rabbit's fire stones, which the rabbit cheekily explains as the bird of Kachi-kachi Mountain. Children love the quick-thinking rabbit who stands up for a friend, and the silly mud boat that melts away in the lake.
+
+### What it teaches
+
+Parents use it to talk about trust and promises: the old woman is kind to the tanuki, and he breaks his word. In our gentler version the story ends with an apology, a good moment to talk about owning up to what we did wrong and trying to make it right.
+
+### Did you know?
+
+- The tale is thought to have reached its present shape by the late Muromachi period, around the 1500s. In the Edo period it was also called 兎[うさぎ]の大手柄[おおてがら], "The Rabbit's Great Feat."
+- The traditional story is much darker, and the old woman does not survive. Over the years many retellers and picture books have softened it, letting her get better or having the tanuki say sorry, as ours does.
+- The writer Dazai Osamu retold it in his 1945 book *Otogizōshi* and set it on Mount Tenjō, beside Lake Kawaguchi near Mount Fuji. Today the ropeway and park on that mountain are themed on the story, with rabbit and tanuki figures to greet visitors.
+{{< /about >}}

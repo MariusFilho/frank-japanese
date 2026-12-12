@@ -1,0 +1,9 @@
+{{- /* The closing card of a story: why it is loved, what it teaches, and curiosities.
+       Write Markdown inside with ### headings. Japanese takes readings as elsewhere: 桃[もも]太郎[たろう].
+       Readings must be kana, so Markdown links like [text](url) are left alone. */ -}}
+{{- $html := .Inner | .Page.RenderString -}}
+{{- $html = replaceRE `([\p{Han}々〆ヶ]+)\[([\p{Hiragana}\p{Katakana}ー]+)\]` `<ruby>$1<rt>$2</rt></ruby>` $html -}}
+<aside class="story-about" aria-labelledby="story-about-title">
+  <p class="eyebrow" id="story-about-title">{{ T "frank-about-story" }}</p>
+  {{ $html | safeHTML }}
+</aside>

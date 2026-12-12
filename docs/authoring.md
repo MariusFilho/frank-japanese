@@ -76,6 +76,7 @@ surface~dictionary form~gloss
 | Shortcode | Use |
 | --- | --- |
 | `{{< w "桃[もも]" "peach" >}}` | One tappable word. Third argument: dictionary form. Add `{kana}` after the word to fix its sound (`は{は}` for the letter, not the particle). |
+| `{{< about >}}…{{< /about >}}` | The closing card of every story, after the reference link. Markdown with exactly three `###` sections (EN: *Why it's loved*, *What it teaches*, *Did you know?*; PT: *Por que é tão querida*, *O que ensina*, *Você sabia?*). Write Japanese with readings, as in `桃[もも]`. |
 | `{{< ja "桃[もも]太郎[たろう]" >}}` | Japanese with furigana that is not a word button (headings, notes). |
 | `{{< example "tokens" "translation" >}}` | One sentence with a translation, phrase hint and audio. |
 | `{{< recall "prompt" "答[こた]え" "note" >}}` | A card learners answer aloud. The answer is Japanese with readings; the note is optional. |

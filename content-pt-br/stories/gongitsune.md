@@ -72,3 +72,19 @@ A espingarda escorregou das mãos de Hyōjū e caiu no chão.
 {{< /scene >}}
 
 Saiba mais sobre a história de Niimi Nankichi: [Gon, a raposinha](https://en.wikipedia.org/wiki/Gon,_the_Little_Fox).
+
+{{< about >}}
+### Por que é tão querida
+
+*Gon-gitsune* não é um conto popular antigo, e sim uma história moderna de Niimi Nankichi, escrita quando ele ainda era adolescente. Ela saiu na revista infantil *Akai Tori* (赤[あか]い鳥[とり]) em 1932. Está nos livros escolares japoneses desde 1956, e hoje quase toda criança no Japão a lê no quarto ano. Muitos adultos ainda se lembram do momento final, quando a espingarda escorrega das mãos de Hyōjū.
+
+### O que ensina
+
+A história fala de solidão, arrependimento e de tentar reparar um erro. Gon se arrepende do mal que fez e tenta compensar em segredo, mas nunca consegue se explicar. Os professores usam o conto para falar de como é difícil entender o que o outro sente, e de como é triste quando uma bondade passa despercebida.
+
+### Você sabia?
+
+- Niimi perdeu a mãe aos quatro anos e ambientou a história perto da sua cidade natal, Handa, na província de Aichi. O texto original começa com o narrador contando que ouviu a história, quando criança, de um velhinho da aldeia.
+- O editor da revista, Suzuki Miekichi, mudou mais de trinta trechos do manuscrito de Niimi, e é essa versão editada que as crianças leem hoje.
+- Desde 1990, moradores plantam lírios-aranha vermelhos às margens do rio Yakachi, em Handa, um lugar ligado à história. Cerca de três milhões florescem ali no fim de setembro.
+{{< /about >}}

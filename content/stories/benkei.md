@@ -61,3 +61,20 @@ All his life, Benkei kept protecting Yoshitsune.
 {{< /scene >}}
 
 Read more about the legend: [Benkei](https://en.wikipedia.org/wiki/Benkei).
+
+{{< about >}}
+### Why it's loved
+
+Children in Japan know the picture of a huge monk with a long naginata and a slim boy jumping lightly onto a bridge rail. A school song that begins 「京[きょう]の五条[ごじょう]の橋[はし]の上[うえ]」, "On the Gojō bridge in Kyoto," printed in a 1911 songbook, made the scene famous. It is fun because the strongest fighter in Kyoto loses to someone half his size, and then the two become partners for life.
+
+### What it teaches
+
+The story is about skill beating strength, and about losing well. Benkei does not sulk when he is beaten: he admits it, bows, and asks to serve the boy. Parents use it to talk about humility and loyalty, because Benkei stays at Yoshitsune's side for the rest of his life.
+
+### Did you know?
+
+- In the old war tale *Gikeiki* (義経記[ぎけいき]), the duel does not happen on Gojō bridge but around Kiyomizu temple. The bridge version spread in Meiji-era children's books.
+- Benkei is remembered for his loyal end: legend says he guarded Yoshitsune at Koromogawa and died on his feet, struck by countless arrows. People call it *Benkei no tachi-ōjō*, "Benkei's standing death."
+- The shin is nicknamed *Benkei no nakidokoro*, "Benkei's crying spot," because a kick there would make even Benkei cry.
+- Benkei is also the hero of *Kanjinchō*, one of the most famous kabuki plays, where he outwits the guards at a barrier to save Yoshitsune.
+{{< /about >}}

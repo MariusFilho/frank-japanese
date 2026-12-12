@@ -60,3 +60,20 @@ Just as the hare had said, Princess Yakami chose Ōkuninushi.
 {{< /scene >}}
 
 Read more about the tale: [The White Hare of Inaba](https://en.wikipedia.org/wiki/White_Hare_of_Inaba).
+
+{{< about >}}
+### Why it's loved
+
+The White Hare of Inaba is one of the oldest stories in Japan. Children love the cheeky hare hopping across a long line of sea creatures, counting "one, two, three" as it goes.
+
+### What it teaches
+
+Teachers use it to talk about honesty and boasting: the hare almost makes it across, then cannot resist bragging. It also shows the difference between people who make things worse and people who help. The brothers give cruel advice, while Ōkuninushi, the one carrying everyone's bag, stops to care for a stranger. Cattail pollen was really used as an old medicine, so he is also honored as a god of healing.
+
+### Did you know?
+
+- The story comes from the *Kojiki*, Japan's oldest surviving chronicle, finished in 712.
+- The *wani* are often drawn as crocodiles, but in this part of Japan the word is understood to mean sharks.
+- Ōkuninushi later came to be linked with Daikoku, the lucky god with a big sack on his back. That sack is often connected to the brothers' bag he carries in this story.
+- Hakuto Shrine in Tottori City honors the hare as a god. Its pond, where the hare is said to have washed, is said never to rise or fall, and in 2010 the area was named a "Lovers' Sacred Place" for what is called Japan's first love story.
+{{< /about >}}

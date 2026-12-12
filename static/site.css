@@ -482,6 +482,13 @@ h3 {
   background: var(--light);
   border-radius: 0.85rem;
 }
+.home-story[hidden] {
+  display: none;
+}
+.home-story .home-story-japanese {
+  margin: 0.2rem 0 0;
+  font: 500 1.2rem/1.9 var(--japanese);
+}
 .home-story img {
   border-radius: 0.5rem;
   aspect-ratio: 16/9;
@@ -1365,4 +1372,34 @@ html[data-line-hints="on"] .line-hint {
 .word-dialog h2 ruby rt,
 .word-example-japanese ruby rt {
   font-size: 0.5em;
+}
+
+/* The "About this story" card at the end of each story. */
+.story-about {
+  margin: 2.5rem 0 1rem;
+  padding: 1.4rem 1.6rem 0.6rem;
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 0.6rem;
+  background: var(--white);
+}
+.story-about .eyebrow {
+  margin: 0 0 0.4rem;
+}
+.story-about h3 {
+  margin: 1.1rem 0 0.35rem;
+  font-size: 1.15rem;
+}
+.story-about h3:first-of-type {
+  margin-top: 0.2rem;
+}
+.story-about p,
+.story-about li {
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+@media (max-width: 640px) {
+  .story-about {
+    padding: 1.1rem 1.1rem 0.4rem;
+  }
 }

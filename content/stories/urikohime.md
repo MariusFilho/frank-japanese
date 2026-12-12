@@ -55,3 +55,20 @@ Before long, Urikohime married a kind young man and lived happily.
 {{< /scene >}}
 
 Read more about the tale: [Uriko-hime](https://en.wikipedia.org/wiki/Uriko-hime).
+
+{{< about >}}
+### Why it's loved
+
+Urikohime is Japan's "melon princess," a girl who comes floating down the stream inside a melon, a little like Momotarō in his peach. Children love the sneaky amanojaku at the window, the suspense of "don't open the door," and the brave little bird who sings out the truth.
+
+### What it teaches
+
+Parents use it to talk about staying safe at home and not opening the door to strangers, even when they ask sweetly. It also shows that the truth comes out in the end: the little bird will not stay quiet, and the family listens to it. And Urikohime's skill at the loom is a reminder that patient work makes beautiful things.
+
+### Did you know?
+
+- The tale is told all over Japan. The folktale scholar Hiroko Ikeda listed 102 versions in her index.
+- Endings change from region to region. Versions from eastern Japan often end sadly for the princess, while western versions more often have her rescued, like the gentle ending told here.
+- The amanojaku is a contrary imp, and today あまのじゃく is an everyday word for a person who always says the opposite just to be difficult.
+- Some tellings end with a small "why" story: the amanojaku is said to be the reason buckwheat and millet stems are red.
+{{< /about >}}

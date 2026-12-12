@@ -49,3 +49,20 @@ O velhinho e a velhinha tiveram um feliz Ano-Novo.
 {{< /scene >}}
 
 Leia o conto completo (em inglês) em [Highlighting Japan](https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201412/201412_09_en.html).
+
+{{< about >}}
+### Por que é tão querida
+
+É uma história de inverno calma e delicada. A neve cai, o velhinho não vendeu nada e, mesmo assim, para e aquece as estátuas de pedra. Depois vem a surpresa: à noite, os Jizō vão até a casa dele cantando, puxando um trenó cheio de arroz e bolinhos de arroz. Uma versão chamada 「かさこじぞう」, da escritora 岩崎[いわさき]京子[きょうこ], é há muito tempo uma das histórias mais queridas dos livros escolares do segundo ano.
+
+### O que ensina
+
+Os pais usam a história para falar de bondade sem esperar nada em troca. O velhinho tem muito pouco, mas dá o que tem, até a toalha da própria cabeça. A esposa também não briga com ele: os dois vivem contentes juntos, e a bondade deles é recompensada.
+
+### Você sabia?
+
+- Jizō (お地蔵[じぞう]さま) é uma figura budista que protege as crianças e os viajantes. Por isso há pequenos Jizō de pedra à beira das estradas por todo o Japão, muitas vezes vestidos pelos moradores com babadores e gorros vermelhos.
+- O número de estátuas muda de região para região, mas seis é o mais comum. Em geral o velhinho só tem cinco chapéus, então o último Jizō ganha o chapéu ou a toalha dele.
+- Todas as versões se passam na véspera de Ano-Novo (大晦日[おおみそか]), quando as famílias querem bolinhos de arroz prontos para o Ano-Novo.
+- O conto é contado em todo o Japão, menos em Okinawa, onde não há a tradição de culto aos Jizō.
+{{< /about >}}

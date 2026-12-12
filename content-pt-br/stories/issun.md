@@ -65,3 +65,20 @@ Já um belo rapaz, Issun-bōshi se casou com a princesa, e os dois viveram feliz
 {{< /scene >}}
 
 Saiba mais sobre o conto: [Issun-bōshi](https://en.wikipedia.org/wiki/Issun-b%C5%8Dshi).
+
+{{< about >}}
+### Por que é tão querida
+
+Issun-bōshi é o menor herói do folclore japonês: só um *sun* de altura, uns três centímetros. As crianças adoram os detalhes que transformam a cozinha numa aventura: uma tigela de madeira vira barco, um hashi vira remo e uma agulha de costura vira espada. E o menor personagem da história vence o maior, por dentro da barriga dele.
+
+### O que ensina
+
+Pais e professores usam a história para mostrar que coragem não depende de tamanho. Issun-bōshi não consegue crescer só desejando, então usa o que tem: esperteza, uma agulha afiada e um coração valente. Fala também de sair de casa atrás de um sonho, e de como as pessoas que protegemos podem nos ajudar de volta.
+
+### Você sabia?
+
+- O conto já existia no fim do período Muromachi (século XVI), na coletânea ilustrada *Otogizōshi* (御伽草子[おとぎぞうし]). Nessa versão antiga, Issun-bōshi é bem mais malandro: ele arma um truque com grãos de arroz para conquistar a moça de quem gosta.
+- O martelinho mágico se chama *uchide no kozuchi* (打[う]ち出[で]の小槌[こづち]). No texto antigo ele também faz surgir comida e tesouros, e faz o herói crescer até cerca de 1,80 metro.
+- Os pais dele rezaram aos deuses de Sumiyoshi, e ele partiu de Naniwa, a atual Osaka. Muita gente diz que o rio por onde ele remou é o canal de Dōtonbori.
+- Uma canção escolar sobre ele foi publicada em 1905, com letra de Iwaya Sazanami.
+{{< /about >}}

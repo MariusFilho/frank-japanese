@@ -66,3 +66,19 @@ O tanuki pediu desculpas à velhinha e prometeu nunca mais fazer coisas más.
 {{< /scene >}}
 
 Saiba mais sobre o conto: [Kachi-kachi Yama](https://en.wikipedia.org/wiki/Kachi-kachi_Yama).
+
+{{< about >}}
+### Por que é tão querida
+
+Kachi-kachi Yama tem um dos sons mais divertidos dos contos populares: o "clique-clique" das pedras de fogo do coelho, que ele explica, todo esperto, como o canto do pássaro da Montanha Kachi-kachi. As crianças adoram o coelho rápido no pensamento que defende os amigos, e o barco de barro bobo que se desmancha no lago.
+
+### O que ensina
+
+Os pais usam a história para falar de confiança e de promessas: a velhinha é boa com o tanuki, e ele quebra a palavra. Na nossa versão, mais suave, a história termina com um pedido de desculpas, um bom momento para conversar sobre assumir o que fizemos de errado e tentar consertar.
+
+### Você sabia?
+
+- Acredita-se que o conto chegou à forma atual no fim do período Muromachi, por volta do século XVI. No período Edo ele também era chamado de 兎[うさぎ]の大手柄[おおてがら], "A grande façanha do coelho".
+- A história tradicional é bem mais sombria, e a velhinha não sobrevive. Com o tempo, muitos contadores e livros ilustrados a suavizaram, deixando que ela se recupere ou que o tanuki peça desculpas, como na nossa.
+- O escritor Dazai Osamu recontou o conto no livro *Otogizōshi*, de 1945, e o situou no monte Tenjō, à beira do lago Kawaguchi, perto do monte Fuji. Hoje o teleférico e o parque dessa montanha são decorados com o tema da história, com figuras do coelho e do tanuki recebendo os visitantes.
+{{< /about >}}

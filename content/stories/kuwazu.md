@@ -74,3 +74,20 @@ Since then, they say, people hang irises and mugwort under the eaves of their ho
 {{< /scene >}}
 
 Hear the tale as it was told in Tottori, in Japanese: [Kuwazu nyōbō](https://www.pref.tottori.lg.jp/287373.htm).
+
+{{< about >}}
+### Why it's loved
+
+"I want a wife who eats nothing!" Children laugh at the silly, stingy husband, and then shiver when the wife lets down her hair. The tale is told almost everywhere in Japan, and the hidden mouth on top of her head is one of the most unforgettable pictures in Japanese folklore. It ends with a festival custom that families still know.
+
+### What it teaches
+
+The story pokes fun at greed. The man wants a wife who works hard and costs nothing, and he gets exactly what he asked for, with a terrible catch. Parents use it to say that wanting something for nothing usually goes wrong.
+
+### Did you know?
+
+- The story explains a custom of *Tango no sekku* (端午[たんご]の節句[せっく]), the festival on May 5 that is now Children's Day: hanging the leaves under the eaves to keep evil away. Many families also take a *shōbu-yu*, a bath with the leaves, that day.
+- The *shōbu* of this custom is sweet flag. It looks like an iris, but it is a completely different plant from the garden iris.
+- In some versions the wife is a giant spider instead of a mountain witch. Those are told mostly in western Japan.
+- In some versions the husband makes tubs and barrels for a living, which is why she carries him off in a tub.
+{{< /about >}}

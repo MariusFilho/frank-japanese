@@ -57,3 +57,20 @@ Bunbuku Chagama descansou em paz no templo.
 {{< /scene >}}
 
 Leia mais sobre o conto (em inglês) na [Wikipédia](https://en.wikipedia.org/wiki/Bunbuku_Chagama).
+
+{{< about >}}
+### Por que é tão querida
+
+O que pode ser mais engraçado do que uma chaleira que ganha cabeça, rabo e perninhas e grita "Que quente, que quente!" quando vai ao fogo? Nos contos japoneses, os tanuki são bichos brincalhões que mudam de forma, e este vira uma estrela, andando na corda bamba enquanto o público aplaude.
+
+### O que ensina
+
+Os pais usam a história para falar de gentileza e gratidão. O sucateiro trata bem o tanuki, e o tanuki retribui com o seu talento. Quando o sucateiro fica rico, ele não guarda a chaleira para si: devolve-a ao templo. Boa sorte é para ser compartilhada.
+
+### Você sabia?
+
+- O Morin-ji (茂林寺[もりんじ]), um templo em Tatebayashi, na província de Gunma, fundado em 1426, seria o lugar onde a história começou. Ele ainda guarda a famosa chaleira, que os visitantes podem ver, e 21 estátuas de tanuki recebem as pessoas pelo caminho.
+- A lenda do próprio templo é um pouco diferente: um velho monge tinha uma chaleira cuja água quente nunca acabava, mesmo quando tiravam água dela o dia inteiro e a noite inteira. Depois se descobriu que o monge era um tanuki disfarçado.
+- Ninguém sabe ao certo de onde vem o nome. Uma explicação popular é 分福[ぶんぶく], "dividir a boa sorte"; outra diz que *bunbuku* é o som da água fervendo.
+- O escritor 巌谷[いわや]小波[さざなみ] ajudou a tornar famosa a versão de conto de fadas na sua coleção de contos japoneses para crianças, da era Meiji.
+{{< /about >}}

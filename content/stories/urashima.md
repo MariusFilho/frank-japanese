@@ -53,3 +53,20 @@ Tarō’s hair turned pure white, and he became an old man.
 {{< /scene >}}
 
 [Read more about the legend of Urashima Tarō](https://en.wikipedia.org/wiki/Urashima_Tar%C5%8D).
+
+{{< about >}}
+### Why it's loved
+
+Urashima Tarō is one of the oldest stories in Japan, and one of the most haunting. Children are enchanted by the ride on a turtle's back to a palace under the sea, and then they hold their breath at the end: will he open the box?
+
+### What it teaches
+
+Parents use it to talk about keeping promises, and about how time goes on at home even while we are far away having fun. It also begins with kindness: Tarō protects a turtle from bullies.
+
+### Did you know?
+
+- The legend is more than 1,300 years old. The *Nihon Shoki*, finished in 720, records it under the year 478, and a long poem in the *Man'yōshū* tells of a fisherman who opens a forbidden box and grows old.
+- In the oldest versions the hero is called *Urashimako*. He catches a five-colored turtle while fishing, and it turns into a woman; rescuing the turtle came much later. In the *Tango fudoki*, 300 years pass while he is away.
+- Urashima Shrine in Ine, Kyoto Prefecture, honors Urashimako. By tradition it was founded in 825, and it keeps a lacquered box from the Muromachi period known as his tamatebako.
+- In one medieval version, Urashima turns into a crane and flies away, and Otohime becomes a turtle. Today scientists even say "Urashima effect" for the way time can pass at different speeds.
+{{< /about >}}

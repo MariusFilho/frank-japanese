@@ -55,3 +55,19 @@ Naquele outono, a aldeia colheu muito arroz.
 {{< /scene >}}
 
 Saiba mais sobre o conto: [Sannen Netarō (三年寝太郎)](https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B9%B4%E5%AF%9D%E5%A4%AA%E9%83%8E).
+
+{{< about >}}
+### Por que é tão querida
+
+Sannen Netarō é a história do dorminhoco da aldeia que acaba virando o herói. As crianças adoram a surpresa: durante três anos todo mundo suspira por causa do rapaz que só sabe dormir, e então, numa manhã, ele se levanta, empurra uma pedra enorme montanha abaixo e manda o rio para todos os campos secos.
+
+### O que ensina
+
+Os pais usam a história para mostrar que nem sempre dá para saber o que alguém está pensando só de olhar. É também uma história sobre pensar nos outros: o plano de Netarō ajuda a aldeia inteira, não só ele.
+
+### Você sabia?
+
+- O distrito de Asa, em Sanyō-Onoda, na província de Yamaguchi, se considera a terra de Netarō. Um registro local de 1841 conta que Netarō construiu uma represa no rio Asa e transformou terras abandonadas em arrozais, mas nenhum documento mostra quem fez a obra de verdade, nem quando.
+- Em 1750, os agricultores de lá construíram um pequeno santuário para agradecer a Netarō. Todo ano, em 29 de abril, a cidade faz uma festa de Netarō com danças, tambores e um carro alegórico em forma de barco do tesouro, e uma estátua dele fica em frente à estação de Asa.
+- Na versão de Asa, Netarō não empurra pedra nenhuma. Ele navega até a ilha de Sado com um barco cheio de sandálias de palha novas, troca-as pelas sandálias gastas dos mineiros de ouro e lava o pó de ouro preso nelas para pagar os canais de irrigação.
+{{< /about >}}

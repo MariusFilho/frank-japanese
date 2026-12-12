@@ -55,3 +55,19 @@ That autumn, the village harvested plenty of rice.
 {{< /scene >}}
 
 Read more about the tale: [Sannen Netarō (三年寝太郎)](https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B9%B4%E5%AF%9D%E5%A4%AA%E9%83%8E).
+
+{{< about >}}
+### Why it's loved
+
+Sannen Netarō is the story of the village sleepyhead who turns out to be the hero. Children love the surprise: for three years everyone sighs about the young man who does nothing but sleep, and then one morning he gets up, pushes a boulder down the mountain, and sends the river into every dry field.
+
+### What it teaches
+
+Parents use it to say that you cannot always tell what someone is thinking just by looking at them. It is also a story about thinking of others: Netarō's plan helps the whole village, not only himself.
+
+### Did you know?
+
+- The Asa district of Sanyō-Onoda, in Yamaguchi Prefecture, calls itself Netarō's home. A local record from 1841 says Netarō built a weir on the Asa River and turned wild land into rice fields, though no record shows who really did the work, or when.
+- In 1750, farmers there built a small shrine to thank Netarō. Every year on April 29 the town holds a Netarō festival with dances, drums and a treasure-ship float, and a statue of him stands in front of Asa Station.
+- In the Asa version, Netarō does not push a boulder. He sails to Sado Island with a boat full of new straw sandals, trades them for the gold miners' worn ones, and washes out the gold dust stuck in them to pay for the water channels.
+{{< /about >}}

@@ -53,3 +53,20 @@ E viveram felizes para sempre.
 {{< /scene >}}
 
 Leia uma antiga versão do conto (em inglês) em [Japanese Fairy Tales](https://www.gutenberg.org/cache/epub/35853/pg35853-images.html#RATS_DAUGHTER).
+
+{{< about >}}
+### Por que é tão querida
+
+É uma história em que as crianças participam. Cada ser poderoso recusa com educação e indica alguém mais forte, e quem ouve adora adivinhar quem vem depois: o sol, a nuvem, o vento, o muro… e então, surpresa, um ratinho! No fim há um alegre cortejo de casamento à luz de lanternas, uma das imagens favoritas dos livros infantis japoneses.
+
+### O que ensina
+
+Os pais usam a história para explicar que todo mundo é forte em alguma coisa e fraco em outra. Ninguém é o mais forte em tudo, nem mesmo o sol. Ela também ensina que a resposta certa muitas vezes está perto de casa, e que nunca se deve desprezar os pequenos.
+
+### Você sabia?
+
+- A história é muito antiga e viajou muito. Um conto parecido aparece no *Panchatantra*, uma coleção de fábulas da Índia antiga: uma ratinha transformada em menina recusa o sol, a nuvem, o vento e uma montanha, e escolhe um rato.
+- No Japão, ela já estava escrita no 沙石集[しゃせきしゅう] (*Shasekishū*), um livro de histórias budistas do fim do século XIII.
+- O poeta francês La Fontaine contou uma história parecida em suas fábulas, no século XVII.
+- O estúdio Toei Animation fez um curta animado do conto, 「ねずみのよめいり」, em 1961.
+{{< /about >}}

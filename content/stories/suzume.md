@@ -58,3 +58,20 @@ The old woman was so startled that she promised never to be greedy again.
 {{< /scene >}}
 
 [Read more about Shita-kiri Suzume, the tongue-cut sparrow](https://en.wikipedia.org/wiki/Shita-kiri_Suzume).
+
+{{< about >}}
+### Why it's loved
+
+Shita-kiri Suzume is a favorite in Japanese picture books, with its secret inn hidden in a bamboo grove, where little sparrows in kimono dance and serve a feast. The best part is the choice at the end: the big basket or the small one?
+
+### What it teaches
+
+Teachers use it to talk about greed and gratitude. The old man takes the small basket because he does not want more than he needs, and he finds treasure. The old woman grabs the big one and finds monsters. It is also a story about kindness to animals: the sparrow remembers who cared for it, and the old woman's lesson ends with a promise to do better.
+
+### Did you know?
+
+- The tale reached English readers early: A. B. Mitford translated it in *Tales of Old Japan* in 1871, and Andrew Lang later put it in *The Pink Fairy Book*.
+- Folklorists group it with stories from all over the world in which a kind person and an unkind person receive opposite rewards, like the German tale of Mother Holle.
+- In many longer tellings, people along the road ask the old man to wash their horses or their cows before they will show him the way to the sparrow inn.
+- Older versions are harsher on the greedy old woman. Our retelling lets her get a fright and learn her lesson instead.
+{{< /about >}}

@@ -59,3 +59,20 @@ Everyone found the boy out, and he got a big scolding.
 {{< /scene >}}
 
 Read more about the tale: [The tengu’s cloak of invisibility (天狗の隠れ蓑)](https://www.pref.tottori.lg.jp/272554.htm).
+
+{{< about >}}
+### Why it's loved
+
+This is a funny trickster tale: a clever boy fools a mighty mountain tengu with nothing but a hollow bamboo tube. Children love the magic straw cloak that makes you invisible, the buns that seem to fly through the air, and the hot day when a little sweat gives the whole game away.
+
+### What it teaches
+
+Parents use it to talk about honesty and about tricks that come back to you. The boy's clever fib wins him the cloak, but he uses it for mischief, and in the end he is caught and scolded. It is a light way to say that not being seen does not make a wrong thing right.
+
+### Did you know?
+
+- Tengu are mountain spirits, usually shown with a red face and a long nose, dressed like *yamabushi* mountain monks and carrying a feather fan.
+- A famous legend says a tengu of Mount Kurama, near Kyoto, taught the young samurai Minamoto no Yoshitsune to fight with a sword.
+- The tale is told in many places. In a version recorded in 1979 in Chizu, Tottori Prefecture, the trickster is a gambler who pretends he can see faraway cities in his dice, and the tengu trades him a magic hat as well as the cloak.
+- The cloak, かくれみの, is still an everyday Japanese word for anything used to hide who is really behind something.
+{{< /about >}}

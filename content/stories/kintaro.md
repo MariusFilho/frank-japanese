@@ -59,3 +59,20 @@ In the capital, Kintarō became a fine samurai.
 {{< /scene >}}
 
 Read more about the legend at [Wikipedia](https://en.wikipedia.org/wiki/Kintar%C5%8D).
+
+{{< about >}}
+### Why it's loved
+
+Kintarō is the little boy every child would like to be: strong enough to beat a bear at sumo, and best friends with all the animals of the mountain. Japanese children know him by his red bib with the character 金[きん] on it, and by the school song from 1900 that begins 「まさかり かついで きんたろう」 ("an axe on his shoulder, Kintarō").
+
+### What it teaches
+
+Parents use it to talk about growing up healthy and strong, and about using your strength to help. Kintarō plays fairly with the animals, and when his friends cannot cross the river, he builds them a bridge.
+
+### Did you know?
+
+- Kintarō is said to be the childhood name of Sakata no Kintoki (坂田[さかた]金時[きんとき]), a warrior who served the famous samurai Minamoto no Yorimitsu (源[みなもとの]頼光[よりみつ]) as one of his "four guardian kings". Historians are not sure he really existed.
+- Mount Ashigara lies on the border of Kanagawa and Shizuoka, and both sides claim him. In Minamiashigara you can visit Yūhi Falls (夕日[ゆうひ]の滝[たき]), where baby Kintarō is said to have had his first bath, and nearby rises Mount Kintoki (金時山[きんときやま]).
+- On Children's Day, May 5, many families set out dolls of Kintarō riding a bear, hoping their children grow up as strong as he did.
+- In many parts of Japan, the diamond-shaped bib that babies once wore was simply called a "kintarō".
+{{< /about >}}

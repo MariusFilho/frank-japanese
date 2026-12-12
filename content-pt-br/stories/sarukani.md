@@ -55,3 +55,19 @@ Depois disso, todos comeram caquis juntos, como bons amigos.
 {{< /scene >}}
 
 Leia mais sobre este conto (em inglês) na [Wikipedia](https://en.wikipedia.org/wiki/The_Crab_and_the_Monkey).
+
+{{< about >}}
+### Por que é tão querida
+
+*Saru kani gassen*, "a batalha do macaco e do caranguejo", é um dos "cinco grandes contos" (五大[ごだい]昔話[むかしばなし]). As crianças adoram o time improvável que vem ajudar: uma castanha que estoura no fogareiro, uma abelha escondida perto do balde de água e um pesado pilão de arroz esperando lá no alto. Cada amigo usa o seu truque especial.
+
+### O que ensina
+
+Os pais usam a história para falar de justiça: o macaco faz uma troca espertinha e depois fica com todas as frutas só para ele. Ela também mostra que amigos pequenos, juntos, conseguem fazer coisas grandes. Nesta versão mais suave, a história termina com um pedido de desculpas e perdão, e vira uma lição sobre pedir desculpas e fazer as pazes.
+
+### Você sabia?
+
+- As versões antigas eram bem mais duras, e o macaco não sobrevivia. Desde o fim da era Shōwa, muitos livros ilustrados deixam o macaco pedir desculpas e ficar amigo dos caranguejos, como nesta versão.
+- O time tradicional tem mais um integrante: um monte de esterco de vaca (牛[うし]のふん) no chão, que faz o macaco escorregar. Algumas regiões usam outros ajudantes, como um pedaço escorregadio de alga.
+- O caranguejo canta para a semente: 「早[はや]く芽[め]を出[だ]せ柿[かき]の種[たね]」 ("brota logo, sementinha de caqui"). Na cantiga antiga, ele avisa de brincadeira que, se ela não brotar, vai levar um corte das suas pinças, e depois canta o mesmo para a árvore até ela crescer e dar frutos.
+{{< /about >}}

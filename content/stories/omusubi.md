@@ -51,3 +51,20 @@ The old man and the old woman lived happily.
 {{< /scene >}}
 
 Read the whole tale in English at [Highlighting Japan](https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201502/201502_09_en.html).
+
+{{< about >}}
+### Why it's loved
+
+Children love the sound of this story. The rice ball rolls away, a little song comes up out of the hole, 「おむすびころりん すっとんとん」, and the old man rolls another one just to hear it again. It is one of the first folktales many Japanese children meet at school, and first graders enjoy reading the mice's song aloud together.
+
+### What it teaches
+
+Parents use it to talk about kindness and good manners. The old man gives his food away happily, he joins the mice's party, and he goes home with only the small gift he is offered. Good things come back to people who share.
+
+### Did you know?
+
+- Many traditional versions have a greedy neighbor who pushes rice balls into the hole on purpose, then meows like a cat to scare the mice and grab all their treasure. The mice bite him and he goes home with nothing. School books usually leave him out, as this version does.
+- The tale has other names too, such as 「ねずみ浄土[じょうど]」 ("the mice's paradise") and 「ねずみのもちつき」 ("the mice pound rice cakes").
+- Stories about a hidden mouse world under the ground are very old: picture tales from the Muromachi period, more than 500 years ago, already describe it.
+- In some versions the mice's gift is a magic mallet (打[う]ち出[で]の小槌[こづち]) instead of a box.
+{{< /about >}}

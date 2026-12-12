@@ -69,3 +69,20 @@ The head priest tucked that bean into a rice cake and ate it all up in one gulp.
 {{< /scene >}}
 
 Hear the tale as it was told in Tottori, in Japanese: [Sanmai no ofuda](https://www.pref.tottori.lg.jp/265923.htm).
+
+{{< about >}}
+### Why it's loved
+
+This is one of Japan's favorite scary stories for children, told in almost every part of the country, and even among the Ainu of the far north. It has a kind old woman who is really a mountain witch, a clever escape from the toilet, and three charms that put a mountain and a river behind the running boy. The funny ending, where the priest eats the witch like a bean on a rice cake, lets everyone laugh after the fright.
+
+### What it teaches
+
+The young monk still goes to the mountain, but he listens to his teacher enough to carry the charms. Parents use the story to talk about being careful with strangers, staying calm when you are scared, and trusting the grown-ups who look after you. And the priest wins with a trick, not a fight.
+
+### Did you know?
+
+- Folklorists call this a "magic flight" story: the hero escapes by throwing things behind him that turn into obstacles. Tales like it are told all over the world.
+- Japan's oldest myths have a similar scene, where the god Izanagi throws magic objects behind him to escape from danger.
+- What the charms make changes from place to place: most often a mountain, a river or a fire.
+- In some versions it is the god of the toilet, not a charm, who answers "not yet!" for the boy.
+{{< /about >}}

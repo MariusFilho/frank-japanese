@@ -70,3 +70,19 @@ Susanoo transformou o pente de volta na princesa, e os dois viveram felizes em I
 {{< /scene >}}
 
 Saiba mais sobre o mito: [Yamata no Orochi](https://en.wikipedia.org/wiki/Yamata_no_Orochi).
+
+{{< about >}}
+### Por que é tão querida
+
+É uma das histórias mais antigas do Japão, registrada no *Kojiki* (古事記[こじき], 712) e no *Nihon Shoki* (日本書紀[にほんしょき], 720), os livros de mitos e história mais antigos do país que chegaram até nós. Tem um deus das tempestades meio selvagem, um monstro de oito cabeças e oito caudas e um plano esperto com oito barris de saquê forte. Na província de Shimane, a antiga terra de Izumo, ela ainda é encenada hoje como uma dança-teatro barulhenta e cheia de cor.
+
+### O que ensina
+
+Susanoo foi expulso do céu por causar confusão, mas aqui usa sua força para proteger uma família assustada. A história mostra a inteligência vencendo a força bruta: ele ganha planejando, e não partindo para cima. Também é contada como uma história de segunda chance, em que alguém impulsivo descobre um bom uso para o próprio poder.
+
+### Você sabia?
+
+- A espada que saiu da cauda da serpente, *Kusanagi no Tsurugi* (草薙[くさなぎ]の剣[つるぎ]), é um dos três Tesouros Imperiais do Japão, junto com um espelho e uma joia. Ela fica guardada no santuário de Atsuta, em Nagoya, e ninguém pode vê-la.
+- No *Iwami kagura*, o teatro popular do oeste de Shimane, a peça de Orochi é a mais querida e a mais encenada de todas.
+- Alguns estudiosos acham que a serpente representa as cheias do rio Hii, em Izumo. Outros ligam a história à antiga produção de ferro da região.
+{{< /about >}}

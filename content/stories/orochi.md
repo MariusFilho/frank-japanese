@@ -70,3 +70,19 @@ Susanoo turned the comb back into the princess, and they lived happily in Izumo.
 {{< /scene >}}
 
 Read more about the myth: [Yamata no Orochi](https://en.wikipedia.org/wiki/Yamata_no_Orochi).
+
+{{< about >}}
+### Why it's loved
+
+This is one of the oldest stories in Japan, recorded in the *Kojiki* (古事記[こじき], 712) and the *Nihon Shoki* (日本書紀[にほんしょき], 720), Japan's oldest surviving books of myth and history. It has a wild storm god, a monster with eight heads and eight tails, and a clever plan with eight barrels of strong sake. In Shimane Prefecture, the old land of Izumo, it is still performed today as a loud, colorful dance-drama.
+
+### What it teaches
+
+Susanoo was thrown out of heaven for causing trouble, but here he uses his strength to protect a frightened family. The story shows brains beating brute force: he wins by planning, not by charging in. People also tell it as a story of a second chance, where someone wild finds a good use for his power.
+
+### Did you know?
+
+- The sword from the serpent's tail, *Kusanagi no Tsurugi* (草薙[くさなぎ]の剣[つるぎ]), is one of Japan's three Imperial Regalia, together with a mirror and a jewel. It is kept at Atsuta Shrine in Nagoya, and no one is allowed to see it.
+- In *Iwami kagura*, the folk theater of western Shimane, the Orochi play is the most popular and most often performed of all.
+- Some scholars think the serpent stands for the flooding Hii River of Izumo. Others link the story to Izumo's ancient iron-making.
+{{< /about >}}

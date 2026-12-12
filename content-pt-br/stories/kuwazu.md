@@ -74,3 +74,20 @@ Desde então, dizem, na festa de maio as pessoas penduram íris e artemísia no 
 {{< /scene >}}
 
 Ouça o conto como era contado em Tottori, em japonês: [Kuwazu nyōbō](https://www.pref.tottori.lg.jp/287373.htm).
+
+{{< about >}}
+### Por que é tão querida
+
+"Quero uma esposa que não coma nada!" As crianças riem do marido bobo e pão-duro, e depois sentem um arrepio quando a esposa solta o cabelo. O conto é contado em quase todo o Japão, e a boca escondida no alto da cabeça dela é uma das imagens mais inesquecíveis do folclore japonês. E termina com um costume de festa que as famílias conhecem até hoje.
+
+### O que ensina
+
+A história tira sarro da ganância. O homem quer uma esposa que trabalhe muito e não custe nada, e recebe exatamente o que pediu, só que com uma pegadinha terrível. Os pais usam o conto para dizer que querer tudo de graça costuma dar errado.
+
+### Você sabia?
+
+- A história explica um costume do *Tango no sekku* (端午[たんご]の節句[せっく]), a festa de 5 de maio que hoje é o Dia das Crianças no Japão: pendurar as folhas sob o beiral da casa para afastar o mal. Muitas famílias também tomam um *shōbu-yu*, um banho com essas folhas, nesse dia.
+- O *shōbu* desse costume é o cálamo. Parece um íris, mas é uma planta totalmente diferente do íris de jardim.
+- Em algumas versões, a esposa é uma aranha gigante em vez de uma bruxa da montanha. Essas são contadas principalmente no oeste do Japão.
+- Em outras versões, o marido ganha a vida fazendo tinas e barris, e por isso ela o carrega numa tina.
+{{< /about >}}

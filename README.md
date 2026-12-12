@@ -1,18 +1,18 @@
 # Frank Japanese
 
-[Open Frank Japanese](https://akitaonrails.github.io/frank-japanese/) · [Português (Brasil)](https://akitaonrails.github.io/frank-japanese/pt-br/)
+[Open Frank Japanese](https://japanese.akitaonrails.com/) · [Português (Brasil)](https://japanese.akitaonrails.com/pt-br/)
 
 This is a sister site to [Frank Korean](https://github.com/akitaonrails/frank-korean). It's for the point where you can sound out kana slowly and still need a dictionary for every other word. The aim is to learn enough Japanese to read a short folktale, then come back for another one.
 
 ## Where to start
 
-- [Hiragana](https://akitaonrails.github.io/frank-japanese/lessons/kana/hiragana/) teaches the whole chart row by row. Each letter has audio, and the lesson explains the beat of Japanese: small **っ**, long vowels and **ん**. Katakana, the first kanji, and particles such as **は** (said *wa*) come next.
-- [First words](https://akitaonrails.github.io/frank-japanese/lessons/everyday/first-words/) gives you words you'll meet again in the stories. Tap **桃** to see "peach", the reading **[もも]**, the beat hint **mo-mo**, its kanji card, and short examples with audio.
-- [Momotarō, the Peach Boy](https://akitaonrails.github.io/frank-japanese/stories/momotaro/) is the first of 27 illustrated tales, nine for each reading level. Read a passage, play the Japanese at a study pace, and open the English when you get stuck. Press **Pronunciation** beside the audio to show an ear-first hint under every line, such as **mu-ka-shi-mu-ka-shi**. The choice carries over to every story. They run from the easiest, like the mouse's wedding, to longer tales such as Kaguya-hime, Gon-gitsune and Hōichi.
+- [Hiragana](https://japanese.akitaonrails.com/lessons/kana/hiragana/) teaches the whole chart row by row. Each letter has audio, and the lesson explains the beat of Japanese: small **っ**, long vowels and **ん**. Katakana, the first kanji, and particles such as **は** (said *wa*) come next.
+- [First words](https://japanese.akitaonrails.com/lessons/everyday/first-words/) gives you words you'll meet again in the stories. Tap **桃** to see "peach", the reading **[もも]**, the beat hint **mo-mo**, its kanji card, and short examples with audio.
+- [Momotarō, the Peach Boy](https://japanese.akitaonrails.com/stories/momotaro/) is the first of 27 illustrated tales, nine for each reading level. Read a passage, play the Japanese at a study pace, and open the English when you get stuck. Press **Pronunciation** beside the audio to show an ear-first hint under every line, such as **mu-ka-shi-mu-ka-shi**. The choice carries over to every story. They run from the easiest, like the mouse's wedding, to longer tales such as Kaguya-hime, Gon-gitsune and Hōichi.
 
 Kanji are shown with furigana. Use the **あ** button at the top to hide them once you're ready, and turn them back on whenever you need to. A word popup always shows the full reading, so you never lose it. The popup also lists each kanji's meaning, radical, parts and on/kun readings.
 
-Save a word from its popup and it's highlighted wherever it comes up again, including forms like **桃が**. [My words](https://akitaonrails.github.io/frank-japanese/vocabulary/) lets you look a word up, or recall its meaning before revealing it. Each lesson group ends with a practice page of recall cards you answer aloud. English and Brazilian Portuguese share the same word list in this browser, and the **EN / PT** link at the top switches language on any page.
+Save a word from its popup and it's highlighted wherever it comes up again, including forms like **桃が**. [My words](https://japanese.akitaonrails.com/vocabulary/) lets you look a word up, or recall its meaning before revealing it. Each lesson group ends with a practice page of recall cards you answer aloud. English and Brazilian Portuguese share the same word list in this browser, and the **EN / PT** link at the top switches language on any page.
 
 ## Run it locally
 

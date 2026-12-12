@@ -17,13 +17,27 @@
       {{ end }}
     </div>
   </section>
+  {{- /* One story card per story; the script below shows one at random. Without JavaScript, the first story shows. */}}
   {{ with site.GetPage "/stories" }}
-  {{ with index .RegularPages.ByWeight 0 }}
-  <section class="home-story">
+  {{ range $i, $story := .RegularPages.ByWeight }}
+  <section class="home-story" data-home-story="{{ .File.ContentBaseName }}"{{ if $i }} hidden{{ end }}>
     <a href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ partial "fingerprinted.html" .Params.image }}" alt="" loading="lazy"></a>
-    <div><p class="eyebrow">{{ T "frank-first-story" }} · {{ .Params.age }}</p><h2>{{ .Title }}</h2><p>{{ .Description }}</p><a class="text-link" href="{{ .RelPermalink }}">{{ T "frank-read-story" }} →</a></div>
+    <div><p class="eyebrow">{{ T (printf "frank-level-%s" (.Params.level | urlize)) }} · {{ .Params.age }}</p><h2>{{ .Title }}</h2>{{ with .Params.japanese }}<p class="home-story-japanese" lang="ja">{{ (partial "ruby-parse.html" .).html }}</p>{{ end }}<p>{{ .Description }}</p><a class="text-link" href="{{ .RelPermalink }}">{{ T "frank-read-story" }} →</a></div>
   </section>
   {{ end }}
   {{ end }}
+  <script>
+    // Feature a different story on each visit, avoiding the one shown last time.
+    (function () {
+      var cards = document.querySelectorAll('[data-home-story]');
+      var last = null;
+      try { last = localStorage.getItem('frank-japanese.home-story'); } catch (e) {}
+      var choices = Array.prototype.filter.call(cards, function (card) { return card.dataset.homeStory !== last; });
+      var pick = choices[Math.floor(Math.random() * choices.length)];
+      if (!pick) return;
+      Array.prototype.forEach.call(cards, function (card) { card.hidden = card !== pick; });
+      try { localStorage.setItem('frank-japanese.home-story', pick.dataset.homeStory); } catch (e) {}
+    })();
+  </script>
 </main>
 {{ end }}

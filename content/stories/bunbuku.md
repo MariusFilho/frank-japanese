@@ -57,3 +57,20 @@ Bunbuku Chagama rested at the temple in peace.
 {{< /scene >}}
 
 Read more about the tale at [Wikipedia](https://en.wikipedia.org/wiki/Bunbuku_Chagama).
+
+{{< about >}}
+### Why it's loved
+
+What could be funnier than a teakettle that grows a head, a tail and little legs and shouts "Hot, hot!" when it is put on the fire? Tanuki in Japanese folktales are playful shape-shifters, and this one becomes a star, walking the tightrope while the crowd cheers.
+
+### What it teaches
+
+Parents use it to talk about kindness and gratitude. The junk dealer treats the tanuki well, and the tanuki pays him back with its talent. When the dealer becomes rich, he does not keep the kettle for himself but returns it to the temple. Good fortune is something to share.
+
+### Did you know?
+
+- Morin-ji (茂林寺[もりんじ]), a temple in Tatebayashi, Gunma Prefecture, founded in 1426, is said to be where the story began. It still keeps the famous kettle, which visitors can see, and 21 tanuki statues greet them along the path.
+- The temple's own legend is a little different: an old monk had a kettle that never ran out of hot water, even when people drew from it all day and all night. Later the monk turned out to be a tanuki in disguise.
+- Nobody is sure where the name comes from. One popular explanation is 分福[ぶんぶく], "sharing good fortune"; another is that *bunbuku* is the sound of bubbling water.
+- The writer 巌谷[いわや]小波[さざなみ] helped make the fairy-tale version famous in his Meiji-era series of Japanese folktales for children.
+{{< /about >}}

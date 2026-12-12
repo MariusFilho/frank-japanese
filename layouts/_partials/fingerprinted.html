@@ -1,4 +1,4 @@
-{{- /* The fingerprinted URL of a file in static/, e.g. "art/hero.webp" -> /frank-japanese/art/hero.<hash>.webp.
+{{- /* The fingerprinted URL of a file in static/, e.g. "art/hero.webp" -> /art/hero.<hash>.webp.
        Fingerprinted names let browsers cache art and fonts for good and never show a stale copy. */ -}}
 {{- $path := strings.TrimPrefix "/" . -}}
 {{- with resources.Get (printf "frank-japanese/%s" $path) -}}

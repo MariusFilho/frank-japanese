@@ -53,3 +53,20 @@ And they lived happily ever after.
 {{< /scene >}}
 
 Read an old English telling of the tale in [Japanese Fairy Tales](https://www.gutenberg.org/cache/epub/35853/pg35853-images.html#RATS_DAUGHTER).
+
+{{< about >}}
+### Why it's loved
+
+This is a story children can join in with. Each mighty thing politely says no and names someone stronger, and listeners love guessing who comes next: the sun, the cloud, the wind, the wall… and then, surprise, a mouse! It ends with a happy wedding procession by lantern light, a favorite picture in Japanese storybooks.
+
+### What it teaches
+
+Parents use it to explain that everyone is strong at something and weak at something else. Nobody is the strongest at everything, not even the sun. It also teaches that the right answer is often close to home, and that small creatures should never be looked down on.
+
+### Did you know?
+
+- The story is very old and very well traveled. A similar tale appears in the *Panchatantra*, a collection of fables from ancient India: a mouse turned into a girl turns down the sun, the cloud, the wind and a mountain, and chooses a mouse.
+- In Japan it was already written down in the 沙石集[しゃせきしゅう] (*Shasekishū*), a book of Buddhist tales from the late 1200s.
+- The French poet La Fontaine told a similar story in his fables in the 1600s.
+- Toei Animation made a short animated film of the tale, 「ねずみのよめいり」, in 1961.
+{{< /about >}}

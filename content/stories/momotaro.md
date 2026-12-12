@@ -49,3 +49,19 @@ And they lived happily ever after.
 {{< /scene >}}
 
 Read the whole tale in English at [Highlighting Japan](https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201406/201406_09_en.html).
+
+{{< about >}}
+### Why it's loved
+
+Momotarō is probably the best-known folktale in Japan, and one of the "five great folktales" (五大[ごだい]昔話[むかしばなし]). Almost every child knows the song that begins 「桃[もも]太郎[たろう]さん、桃[もも]太郎[たろう]さん」, a school song from 1911. Children love the giant peach floating down the river and the three animal friends who join for one dumpling each.
+
+### What it teaches
+
+Parents use it to talk about courage, about keeping your promises, and about working together: the dog, the monkey and the pheasant each help in their own way. Momotarō also shares his food before he asks for help, a small lesson in kindness.
+
+### Did you know?
+
+- Older versions told it differently: the old couple ate the peach, became young again, and then had a baby. The version where the boy comes out of the peach became the standard one in school books in the late 1800s.
+- Okayama Prefecture calls itself the home of Momotarō. There is a statue of him outside Okayama Station, and *kibi dango*, the dumplings in the story, are sold there as a local sweet.
+- One popular explanation for the three animals: the direction of the oni is the ox and the tiger in the Chinese zodiac, so the hero brings animals from the opposite side of the zodiac circle, the dog, the monkey and the rooster (here a pheasant).
+{{< /about >}}
