@@ -4,7 +4,7 @@ japanese: "さるかに合戦[がっせん]"
 description: "A greedy monkey plays a mean trick on a crab, and the crab’s friends teach him to say sorry."
 age: "Ages 6–7"
 level: "First stories"
-weight: 6
+weight: 10
 image: art/sarukani-1.webp
 ---
 

@@ -4,7 +4,7 @@ japanese: "天狗[てんぐ]のかくれみの"
 description: "Um menino esperto troca um simples tubo de bambu pela capa mágica de palha de um tengu, e descobre que a invisibilidade não dura."
 age: "8 a 9 anos"
 level: "Growing readers"
-weight: 17
+weight: 30
 image: art/tengu-1.webp
 ---
 

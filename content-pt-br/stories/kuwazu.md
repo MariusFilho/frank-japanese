@@ -4,7 +4,7 @@ japanese: "食[く]わず女房[にょうぼう]"
 description: "Um homem pão-duro se casa com uma bela mulher que nunca come, até começar a se perguntar por que o arroz da casa some."
 age: "11 a 12 anos"
 level: "Longer tales"
-weight: 26
+weight: 45
 image: art/kuwazu-1.webp
 content_note: "Neste conto sinistro, a esposa é na verdade uma bruxa da montanha com uma segunda boca escondida, e ela carrega o homem numa tina antes que ele consiga escapar. Nada é descrito de forma explícita."
 ---

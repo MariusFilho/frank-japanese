@@ -4,7 +4,7 @@ japanese: "ぶんぶくちゃがま"
 description: "A temple teakettle grows a head, a tail and legs on the fire, and walks a tightrope to make a poor junk dealer rich."
 age: "Ages 6–7"
 level: "First stories"
-weight: 7
+weight: 12
 image: art/bunbuku-1.webp
 ---
 

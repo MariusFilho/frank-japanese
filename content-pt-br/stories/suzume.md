@@ -4,7 +4,7 @@ japanese: "舌[した]切[き]りすずめ"
 description: "Um velhinho bondoso visita uma pousada escondida de pardais, e uma velhinha gananciosa descobre o que há em um cesto pesado."
 age: "7 a 8 anos"
 level: "Growing readers"
-weight: 11
+weight: 18
 image: art/suzume-1.webp
 content_note: "Uma velhinha zangada corta a língua de um pardal (contado em uma linha curta), e monstros saltam de um cesto."
 ---

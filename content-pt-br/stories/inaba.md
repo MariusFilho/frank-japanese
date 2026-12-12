@@ -4,7 +4,7 @@ japanese: "因幡[いなば]の白[しろ]うさぎ"
 description: "Uma lebre convencida engana as criaturas do mar para atravessar sobre elas, perde o pelo e é curada por um jovem deus bondoso."
 age: "8 a 9 anos"
 level: "Growing readers"
-weight: 16
+weight: 28
 image: art/inaba-1.webp
 content_note: "Criaturas do mar zangadas arrancam o pelo da lebre, e um mau conselho faz a pele dela arder (contado de forma breve, sem imagens)."
 ---

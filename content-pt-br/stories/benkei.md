@@ -4,7 +4,7 @@ japanese: "牛若丸[うしわかまる]と弁慶[べんけい]"
 description: "Um monge guerreiro gigante jura tomar mil espadas na ponte Gojō, em Quioto, até que numa noite de lua um menino franzino com uma flauta escapa de todos os golpes."
 age: "9 a 10 anos"
 level: "Longer tales"
-weight: 20
+weight: 36
 image: art/benkei-1.webp
 ---
 

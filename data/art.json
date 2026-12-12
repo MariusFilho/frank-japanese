@@ -289,12 +289,223 @@
   "kuwazu-2": {
    "prompt": "In a field of tall irises, a frightened man hides in the leaves while a wild-haired mountain woman carrying a big tub searches past him, unable to come near the irises. Eerie, not gory.",
    "era": "folk"
+  },
+  "juunishi-1": {
+   "prompt": "A lively race of the twelve zodiac animals (rat, ox, tiger, rabbit, dragon, snake, horse, sheep, monkey, rooster, dog, boar) running toward a gate at dawn; a tiny rat rides on the ox's head.",
+   "era": "folk"
+  },
+  "juunishi-2": {
+   "prompt": "A cat, wet and sulky, arrives at a gate too late while the twelve zodiac animals sit in a happy row in front of a kindly old god; the little rat looks away guiltily.",
+   "era": "folk"
+  },
+  "itoguruma-1": {
+   "prompt": "Moonlit night: through a torn paper sliding window a little tanuki watches an old woman spinning thread at a wooden spinning wheel, and copies her movements with its paws.",
+   "era": "folk"
+  },
+  "itoguruma-2": {
+   "prompt": "Winter morning in the same hut: piles of white spun thread are neatly stacked by the spinning wheel; the little tanuki, caught, bows politely and then runs off happily into the snowy woods.",
+   "era": "folk"
+  },
+  "sumo-1": {
+   "prompt": "In a forest clearing, two mice wrestle in a tiny sumo ring drawn on the ground: a plump well-fed mouse and a skinny mouse; an old man hides behind a tree, watching kindly.",
+   "era": "folk"
+  },
+  "sumo-2": {
+   "prompt": "An old couple's kitchen: the old woman pounds mochi rice cakes and sews a tiny red mawashi belt; on the floor two mice now wrestle evenly, both strong and smiling.",
+   "era": "folk"
+  },
+  "maneki-1": {
+   "prompt": "A rainy afternoon at a small poor temple gate: a white cat sitting under the eaves raises one paw as if beckoning; a lord in hunting clothes and his retainers stop under a big tree to look.",
+   "era": "folk"
+  },
+  "maneki-2": {
+   "prompt": "A bright clap of lightning strikes the big tree outside the temple, where the lord had been standing; the lord, now safe under the temple roof with the monk, looks in wonder at the white cat raising its paw.",
+   "era": "folk"
+  },
+  "gonbe-1": {
+   "prompt": "Early morning on a frozen pond: a greedy young hunter in straw clothes has tied many sleeping ducks to a long rope, grinning, while snow-covered mountains glow pink behind.",
+   "era": "folk"
+  },
+  "gonbe-2": {
+   "prompt": "A long line of ducks flies up into the sky carrying the surprised hunter dangling from a rope over fields and villages; comical, not frightening.",
+   "era": "folk"
+  },
+  "kurage-1": {
+   "prompt": "In the undersea Dragon Palace, a jellyfish with a full skeleton and legs (in the old story) swims beside a sea turtle; the jellyfish talks a monkey on a seaside tree into riding on its back.",
+   "era": "folk"
+  },
+  "kurage-2": {
+   "prompt": "A clever monkey sits safely up in a tree on the shore, laughing, while below on the beach angry sea creatures scold a soft, boneless, floppy jellyfish. Humorous.",
+   "era": "folk"
+  },
+  "kappa-1": {
+   "prompt": "By a river, a green kappa with a water-filled dish on its head and a turtle shell tries to pull a horse into the water; a farmer runs over shouting.",
+   "era": "folk"
+  },
+  "kappa-2": {
+   "prompt": "Night at a farmhouse door: the kappa bows deeply, handing the farmer a small wooden box of medicine, and the farmer gives back the kappa's arm; a cucumber lies on the step.",
+   "era": "folk"
+  },
+  "warashibe-1": {
+   "prompt": "A poor young man trips at a temple gate holding a single piece of rice straw with a buzzing horsefly tied to it; a small child in a passing cart reaches for it happily.",
+   "era": "folk"
+  },
+  "warashibe-2": {
+   "prompt": "The same young man, now in good clothes, stands in front of a large house with a rice field, holding the reins of a fine horse; a rich family welcomes him. In the background, a chain of small vignettes: straw, oranges, cloth, horse.",
+   "era": "folk"
+  },
+  "ikkyu-1": {
+   "prompt": "A small clever boy monk with a shaved head strolls confidently across the very middle of a wooden bridge, ignoring a blank wooden sign board on the bridge post (no writing), while a lord and servants watch in surprise.",
+   "era": "folk"
+  },
+  "ikkyu-2": {
+   "prompt": "In a grand room, the small boy monk holds a rope ready and asks a puzzled lord to chase a tiger out of a painted folding screen; the painted tiger looks out from the screen. No writing.",
+   "era": "folk"
+  },
+  "tebukuro-1": {
+   "prompt": "Snowy evening at the edge of a town: a little fox cub, one paw magically turned into a child's hand, holds a copper coin and looks toward the warm lit windows of a hat shop; his mother fox waits worriedly in the woods.",
+   "era": "folk"
+  },
+  "tebukuro-2": {
+   "prompt": "At the hat shop's small sliding door, the fox cub mistakenly pushes out his real fox paw holding a coin; the kind shopkeeper notices but smiles and hands over a pair of small wool mittens.",
+   "era": "folk"
+  },
+  "zashiki-1": {
+   "prompt": "Inside an old farmhouse at night, a little child spirit with a bobbed haircut in a red kimono plays quietly in a tatami room among sleeping family members; a soft glow around her.",
+   "era": "folk"
+  },
+  "zashiki-2": {
+   "prompt": "Two little spirit children in red kimono walk away from a big old house along a country path at dusk, looking back; behind them the house looks suddenly faded and sad.",
+   "era": "folk"
+  },
+  "kikimimi-1": {
+   "prompt": "An honest old man sitting under a pine tree puts on an old red hood, and suddenly understands the birds chattering on the branches above; a little fox watches from the grass.",
+   "era": "folk"
+  },
+  "kikimimi-2": {
+   "prompt": "The old man, wearing the red hood, stands by a rich man's garden storehouse listening to a camphor tree and a pine tree talking; inside the house, a sick daughter lies in bed.",
+   "era": "folk"
+  },
+  "hagoromo-1": {
+   "prompt": "At Miho no Matsubara, a pine-lined beach with Mount Fuji beyond, a fisherman finds a shimmering feather robe hanging on a pine branch; the sea sparkles.",
+   "era": "folk"
+  },
+  "hagoromo-2": {
+   "prompt": "A heavenly maiden wearing the shining feather robe dances in the air above the pine beach and rises toward the sky, while the fisherman watches in awe with Mount Fuji behind.",
+   "era": "folk"
+  },
+  "hikoichi-1": {
+   "prompt": "A clever village boy peers through a simple bamboo tube toward the sky, pretending to see far away, while a curious red-faced tengu leans in, eager to trade its straw cloak.",
+   "era": "folk"
+  },
+  "hikoichi-2": {
+   "prompt": "At night by a pond, the clever boy fishes, while a tanuki disguised as a hovering bright lantern tries to fool him; the boy smiles knowingly. Humorous.",
+   "era": "folk"
+  },
+  "iwato-1": {
+   "prompt": "The sun goddess Amaterasu, glowing, steps into a great rock cave and seals it with a huge boulder; the world outside turns dark and the gods in ancient robes look worried, holding torches.",
+   "era": "myth"
+  },
+  "iwato-2": {
+   "prompt": "Outside the rock cave, a goddess dances joyfully on an overturned tub while the gods laugh and roosters crow; a mirror hangs on a sakaki tree; the boulder opens a crack and golden light spills out.",
+   "era": "myth"
+  },
+  "umisachi-1": {
+   "prompt": "One single picture, not a comic or panels: on a rocky seashore at sunset, a young ancient hunter in white robes with a bow on his back kneels sadly by a small wooden boat, holding an empty fishing line; his older brother, a fisherman, stands behind him with arms crossed, upset.",
+   "era": "myth"
+  },
+  "umisachi-2": {
+   "prompt": "Deep under the sea in a shining palace, the young hunter meets a beautiful sea princess beside a well under a laurel tree, while fish gather around a fish that has a hook caught in its throat. Not gory.",
+   "era": "myth"
+  },
+  "kumo-1": {
+   "prompt": "In paradise, the Buddha walks beside a lotus pond with white lotus flowers, looking down through the clear water into a dim world far below; he lifts a single silver spider thread.",
+   "era": "legend"
+  },
+  "kumo-2": {
+   "prompt": "A single shining spider thread hangs down into a dark, cloudy pit; a man climbs it eagerly while many small shadowy figures far below start to climb after him; the man looks down in alarm. Not frightening, no flames or gore.",
+   "era": "legend"
+  },
+  "chumon-1": {
+   "prompt": "Two young city hunters in tweed jackets with rifles, tired and lost in a misty mountain forest, discover a fancy Western-style restaurant building; a blank sign board over the door (no writing).",
+   "era": "taisho"
+  },
+  "chumon-2": {
+   "prompt": "Inside a corridor of many doors, the two hunters, startled, rub cream on their faces and look at each other in sudden worry; through a keyhole, two large glowing cat eyes peek. Funny and eerie, not violent.",
+   "era": "taisho"
+  },
+  "mujina-1": {
+   "prompt": "Night on a lonely slope by a moat in old Edo, lit by a paper lantern: a merchant bends kindly toward a young woman crouching and crying with her sleeve over her face.",
+   "era": "folk"
+  },
+  "mujina-2": {
+   "prompt": "At a small noodle-stall cart with a glowing lantern, the frightened merchant points back down the road; the stall keeper turns around, and his face is a smooth blank egg-like face (no features), not gory.",
+   "era": "folk"
+  },
+  "yodaka-1": {
+   "prompt": "At dusk, a plain little brown nighthawk with a wide flat beak sits alone on a branch while a proud hawk glares at it from a nearby tree; other birds whisper.",
+   "era": "folk"
+  },
+  "yodaka-2": {
+   "prompt": "The little nighthawk flies straight up into the deep blue night sky toward the stars, and its body begins to glow with a soft blue light like a new star.",
+   "era": "folk"
+  },
+  "melos-1": {
+   "prompt": "A determined young shepherd in a Greek tunic stands before a stern king on a stone throne in a city square; his best friend steps forward calmly to be held as a hostage.",
+   "era": "greek"
+  },
+  "melos-2": {
+   "prompt": "At sunset, the exhausted young man runs across a crowded stone city square toward his friend, as the crowd cheers and the king watches, moved.",
+   "era": "greek"
+  },
+  "shuten-1": {
+   "prompt": "Raikō and five warriors disguised as mountain monks with straw hats and backpacks climb a steep misty mountain path toward a large gloomy mansion; an old man guides them.",
+   "era": "heian"
+  },
+  "shuten-2": {
+   "prompt": "In a lantern-lit hall the giant red oni king and his oni followers drink sake and fall asleep, while the disguised warriors quietly reach for hidden armor. Not gory, no blood.",
+   "era": "heian"
+  },
+  "rokurokubi-1": {
+   "prompt": "A traveling monk carrying a small pack is welcomed at night into a woodcutter's hut deep in the mountains by kindly-looking woodcutters around a hearth.",
+   "era": "folk"
+  },
+  "rokurokubi-2": {
+   "prompt": "Moonlit garden: several floating heads with long stretching necks chatter among the trees catching bugs, while the brave monk hides behind a bush with a stout staff. Eerie but comical, not gory.",
+   "era": "folk"
+  },
+  "ubasute-1": {
+   "prompt": "A sad young farmer carries his elderly mother on his back up a steep mountain path through autumn trees; she quietly snaps small twigs along the way.",
+   "era": "folk"
+  },
+  "ubasute-2": {
+   "prompt": "In a farmhouse, the old mother smiles and shows her son how to make a rope of ashes and how to thread a twisted shell using an ant; a lord's messenger waits at the door.",
+   "era": "folk"
+  },
+  "ningyo-1": {
+   "prompt": "On a cold night by the sea, an old couple who make candles find a baby girl with a mermaid's tail on the steps of a seaside shrine on a hill.",
+   "era": "folk"
+  },
+  "ningyo-2": {
+   "prompt": "A young mermaid girl paints beautiful red pictures on white candles by lamplight in a candle shop, while the old couple watches; outside, a stranger with a cart waits in the dark.",
+   "era": "folk"
+  },
+  "anju-1": {
+   "prompt": "A mother and her two children, a young girl and a younger boy, travel with a servant along a coastal road; a smiling man points them toward boats. Quiet, uneasy mood.",
+   "era": "heian"
+  },
+  "anju-2": {
+   "prompt": "On a hillside at dawn, an older sister gently sends her little brother off down a mountain path toward a temple, holding his hands and giving him a small protective statue.",
+   "era": "heian"
   }
  },
  "era": {
   "folk": "Set in rural Japan of the Edo period, people in simple kimono.",
   "modern": "Set in present-day Japan in the 2020s: people in ordinary modern clothes (no kimono), modern devices, vehicles and architecture.",
   "myth": "Set in ancient mythic Japan of the Yayoi and Kofun period: people in simple white ancient robes with magatama bead necklaces and hair tied in loops at the ears; no Edo-period kimono, no buildings beyond simple shrines and thatched huts.",
-  "heian": "Set in late Heian-period Kyoto around the 1180s: warrior monks in white head cowls, nobles in layered court robes, a wooden arched bridge over a river at night."
+  "heian": "Set in late Heian-period Japan, around the 1100s: warriors in armor or white monk cowls, nobles in layered court robes, wooden temples and bridges.",
+  "taisho": "Set in early 20th-century Japan (Taishō era): city gentlemen dressed as hunters in Western-style tweed jackets, caps and boots with hunting rifles, a Western-style wooden building in the mountains.",
+  "greek": "Set in ancient Sicily in the Greek city of Syracuse: people in simple Greek tunics and sandals, stone city walls, olive trees, dusty roads under a hot sun. No Japanese elements.",
+  "legend": "A timeless Buddhist legend world drawn in the same picture-book style; no modern or Edo-period details."
  }
 }

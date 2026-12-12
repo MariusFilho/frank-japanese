@@ -4,7 +4,7 @@ japanese: "花[はな]さかじいさん"
 description: "A kind old man, a faithful white dog, and a handful of ash that wakes bare trees into blossom."
 age: "Ages 7–8"
 level: "Growing readers"
-weight: 10
+weight: 17
 image: art/hanasaka-1.webp
 ---
 

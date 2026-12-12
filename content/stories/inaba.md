@@ -4,7 +4,7 @@ japanese: "因幡[いなば]の白[しろ]うさぎ"
 description: "A boastful hare tricks the sea creatures into making a bridge, loses its fur, and is healed by a kind young god."
 age: "Ages 8–9"
 level: "Growing readers"
-weight: 16
+weight: 28
 image: art/inaba-1.webp
 content_note: "Angry sea creatures pull out the hare’s fur, and bad advice makes its skin sting (told briefly, not shown)."
 ---

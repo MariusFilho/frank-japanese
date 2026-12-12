@@ -1,0 +1,2464 @@
+{
+ "words": {
+  "ぜんぶ": [
+   [
+    "ケーキをぜんぶ食[た]べました。",
+    "I ate all the cake.",
+    "Eu comi o bolo todo.",
+    "ぜんぶ"
+   ],
+   [
+    "ぜんぶでいくらですか？",
+    "How much is it all together?",
+    "Quanto fica tudo junto?",
+    "ぜんぶ"
+   ],
+   [
+    "宿題[しゅくだい]はぜんぶ終[お]わりました。",
+    "I finished all my homework.",
+    "Terminei toda a lição de casa.",
+    "ぜんぶ"
+   ]
+  ],
+  "そうする": [
+   [
+    "そうすると、ドアが開[ひら]きました。",
+    "When I did that, the door opened.",
+    "Quando fiz isso, a porta se abriu.",
+    "そうすると"
+   ],
+   [
+    "では、そうします。",
+    "All right, I'll do that.",
+    "Então, vou fazer isso.",
+    "そうします"
+   ],
+   [
+    "そうすれば、間[ま]に合[あ]いますよ。",
+    "If you do that, you'll make it in time.",
+    "Se fizer isso, você chega a tempo.",
+    "そうすれば"
+   ]
+  ],
+  "そで": [
+   [
+    "シャツのそでが長[なが]いです。",
+    "The shirt sleeves are long.",
+    "As mangas da camisa são compridas.",
+    "そで"
+   ],
+   [
+    "そでで涙[なみだ]をふきました。",
+    "She wiped her tears with her sleeve.",
+    "Ela enxugou as lágrimas com a manga.",
+    "そでで"
+   ],
+   [
+    "そでをまくってください。",
+    "Please roll up your sleeves.",
+    "Arregace as mangas, por favor.",
+    "そで"
+   ]
+  ],
+  "そのうえ": [
+   [
+    "この店[みせ]は安[やす]くて、そのうえおいしいです。",
+    "This shop is cheap, and on top of that it's tasty.",
+    "Esta loja é barata e, além disso, a comida é gostosa.",
+    "そのうえ"
+   ],
+   [
+    "雨[あめ]が降[ふ]って、そのうえ風[かぜ]も強[つよ]かった。",
+    "It rained, and on top of that the wind was strong.",
+    "Choveu e, além disso, o vento estava forte.",
+    "そのうえ"
+   ]
+  ],
+  "そば屋": [
+   [
+    "そば屋[や]さんは夜[よる]も店[みせ]を出[だ]しています。",
+    "The soba seller keeps his stall open at night too.",
+    "O vendedor de soba também abre a barraca à noite.",
+    "そば屋"
+   ],
+   [
+    "駅[えき]の前[まえ]にそば屋[や]があります。",
+    "There's a soba shop in front of the station.",
+    "Tem uma casa de soba em frente à estação.",
+    "そば屋"
+   ],
+   [
+    "そば屋[や]でお昼[ひる]を食[た]べました。",
+    "I had lunch at a soba shop.",
+    "Almocei numa casa de soba.",
+    "そば屋"
+   ]
+  ],
+  "それでも": [
+   [
+    "雨[あめ]でした。それでも、山[やま]に登[のぼ]りました。",
+    "It was raining. Even so, we climbed the mountain.",
+    "Estava chovendo. Mesmo assim, subimos a montanha.",
+    "それでも"
+   ],
+   [
+    "何度[なんど]も負[ま]けた。それでもあきらめない。",
+    "I lost many times. Even so, I won't give up.",
+    "Perdi muitas vezes. Mesmo assim, não desisto.",
+    "それでも"
+   ]
+  ],
+  "そんな": [
+   [
+    "そんなことはありません。",
+    "That's not so.",
+    "Não é nada disso.",
+    "そんな"
+   ],
+   [
+    "そんな人[ひと]にも、やさしい心[こころ]があります。",
+    "Even such a person has a kind heart.",
+    "Até uma pessoa assim tem um coração bondoso.",
+    "そんな"
+   ],
+   [
+    "そんなに急[いそ]がないで。",
+    "Don't hurry so much.",
+    "Não tenha tanta pressa.",
+    "そんなに"
+   ]
+  ],
+  "たい": [
+   [
+    "海[うみ]で大[おお]きなたいがつれました。",
+    "I caught a big sea bream in the sea.",
+    "Pesquei um pargo grande no mar.",
+    "たい"
+   ],
+   [
+    "おいわいにたいを食[た]べます。",
+    "We eat sea bream for celebrations.",
+    "A gente come pargo nas comemorações.",
+    "たい"
+   ]
+  ],
+  "たいまつ": [
+   [
+    "たいまつに火[ひ]をつけました。",
+    "They lit the torches.",
+    "Eles acenderam as tochas.",
+    "たいまつ"
+   ],
+   [
+    "たいまつを持[も]って、夜道[よみち]を歩[ある]きます。",
+    "We walk the road at night holding torches.",
+    "Andamos pela estrada à noite segurando tochas.",
+    "たいまつ"
+   ]
+  ],
+  "たおれこむ": [
+   [
+    "家[いえ]に着[つ]くと、ベッドにたおれこみました。",
+    "When I got home, I collapsed onto the bed.",
+    "Quando cheguei em casa, desabei na cama.",
+    "たおれこみました"
+   ],
+   [
+    "走[はし]り終[お]わって、草[くさ]の上[うえ]にたおれこんだ。",
+    "After the run, he collapsed onto the grass.",
+    "Depois da corrida, ele desabou na grama.",
+    "たおれこんだ"
+   ]
+  ],
+  "たこ": [
+   [
+    "たこは足[あし]が八本[はっぽん]あります。",
+    "An octopus has eight arms.",
+    "O polvo tem oito tentáculos.",
+    "たこ"
+   ],
+   [
+    "海[うみ]の底[そこ]にたこがいました。",
+    "There was an octopus on the sea floor.",
+    "Havia um polvo no fundo do mar.",
+    "たこ"
+   ]
+  ],
+  "ただ": [
+   [
+    "ただ、少[すこ]し時間[じかん]がほしいだけです。",
+    "I just want a little time, that's all.",
+    "Eu só quero um pouco de tempo.",
+    "ただ"
+   ],
+   [
+    "ただ見[み]ているだけでした。",
+    "I was only watching.",
+    "Eu só estava olhando.",
+    "ただ"
+   ]
+  ],
+  "たのむ": [
+   [
+    "友[とも]だちに手伝[てつだ]いをたのみました。",
+    "I asked a friend for help.",
+    "Pedi ajuda a um amigo.",
+    "たのみました"
+   ],
+   [
+    "「お願[ねが]い」と何度[なんど]もたのんだ。",
+    "He begged \"please\" again and again.",
+    "Ele pediu \"por favor\" várias vezes.",
+    "たのんだ"
+   ],
+   [
+    "先生[せんせい]にたのんでみます。",
+    "I'll try asking the teacher.",
+    "Vou tentar pedir ao professor.",
+    "たのんで"
+   ]
+  ],
+  "たまご": [
+   [
+    "白[しろ]くて、たまごのような顔[かお]だった。",
+    "Her face was white, like an egg.",
+    "O rosto era branco, como um ovo.",
+    "たまご"
+   ],
+   [
+    "朝[あさ]ごはんにたまごを食[た]べます。",
+    "I eat an egg for breakfast.",
+    "Eu como um ovo no café da manhã.",
+    "たまご"
+   ],
+   [
+    "にわとりがたまごをうみました。",
+    "The hen laid an egg.",
+    "A galinha botou um ovo.",
+    "たまご"
+   ]
+  ],
+  "たまらない": [
+   [
+    "暑[あつ]くてたまらない。",
+    "It's so hot I can't bear it.",
+    "Está tão quente que não aguento.",
+    "たまらない"
+   ],
+   [
+    "会[あ]いたくてたまりません。",
+    "I miss you so much I can't bear it.",
+    "Estou com tanta saudade que não aguento.",
+    "たまりません"
+   ],
+   [
+    "痛[いた]くてたまらなかった。",
+    "It hurt so much he could not bear it.",
+    "Doía tanto que ele não aguentava.",
+    "たまらなかった"
+   ]
+  ],
+  "ためす": [
+   [
+    "新[あたら]しいくつをためしてみます。",
+    "I'll try out the new shoes.",
+    "Vou experimentar os sapatos novos.",
+    "ためして"
+   ],
+   [
+    "力[ちから]をためしてみよう。",
+    "Let's test our strength.",
+    "Vamos testar a nossa força.",
+    "ためして"
+   ]
+  ],
+  "ため息": [
+   [
+    "母[はは]は大[おお]きなため息[いき]をつきました。",
+    "Mother let out a big sigh.",
+    "A mamãe deu um grande suspiro.",
+    "ため息"
+   ],
+   [
+    "ため息[いき]ばかりついていますね。",
+    "You keep sighing, don't you.",
+    "Você não para de suspirar, hein.",
+    "ため息"
+   ]
+  ],
+  "だから": [
+   [
+    "雨[あめ]です。だから、家[いえ]にいます。",
+    "It's raining. That's why I'm staying home.",
+    "Está chovendo. Por isso, fico em casa.",
+    "だから"
+   ],
+   [
+    "だから言[い]ったでしょう。",
+    "That's why I told you!",
+    "É por isso que eu te avisei!",
+    "だから"
+   ],
+   [
+    "好[す]きだから、毎日[まいにち]練習[れんしゅう]します。",
+    "I love it, so I practice every day.",
+    "Eu gosto, por isso pratico todo dia.",
+    "だから"
+   ]
+  ],
+  "だき合う": [
+   [
+    "二人[ふたり]はうれしくてだき合[あ]いました。",
+    "The two embraced with joy.",
+    "Os dois se abraçaram de alegria.",
+    "だき合いました"
+   ],
+   [
+    "母[はは]と子[こ]はかたくだき合[あ]った。",
+    "Mother and child held each other tight.",
+    "Mãe e filho se abraçaram com força.",
+    "だき合った"
+   ]
+  ],
+  "だめ": [
+   [
+    "これではだめです。",
+    "This won't do.",
+    "Assim não serve.",
+    "だめ"
+   ],
+   [
+    "だめ、さわらないで！",
+    "No, don't touch it!",
+    "Não, não toque!",
+    "だめ"
+   ],
+   [
+    "一人[ひとり]ではだめだ。",
+    "Doing it alone won't do.",
+    "Sozinho não dá.",
+    "だめ"
+   ]
+  ],
+  "ちえ": [
+   [
+    "おばあさんのちえはすばらしい。",
+    "Grandma's wisdom is wonderful.",
+    "A sabedoria da vovó é maravilhosa.",
+    "ちえ"
+   ],
+   [
+    "みんなでちえを出[だ]し合[あ]おう。",
+    "Let's all put our heads together.",
+    "Vamos todos juntar as nossas ideias.",
+    "ちえ"
+   ],
+   [
+    "年寄[としよ]りのちえは大切[たいせつ]です。",
+    "The wisdom of old people is precious.",
+    "A sabedoria dos idosos é preciosa.",
+    "ちえ"
+   ]
+  ],
+  "ちぢめる": [
+   [
+    "かめは首[くび]をちぢめました。",
+    "The turtle pulled in its neck.",
+    "A tartaruga encolheu o pescoço.",
+    "ちぢめました"
+   ],
+   [
+    "寒[さむ]くて体[からだ]をちぢめた。",
+    "It was cold, so I hunched up.",
+    "Estava frio, então encolhi o corpo.",
+    "ちぢめた"
+   ]
+  ],
+  "ちらつく": [
+   [
+    "雪[ゆき]がちらついてきました。",
+    "Snow began to flurry.",
+    "Começou a cair neve de leve.",
+    "ちらついて"
+   ],
+   [
+    "朝[あさ]から雪[ゆき]がちらついています。",
+    "Snow has been flurrying since morning.",
+    "Desde cedo está caindo neve de leve.",
+    "ちらついて"
+   ]
+  ],
+  "つえ": [
+   [
+    "おじいさんはつえをついて歩[ある]きます。",
+    "The old man walks with a cane.",
+    "O vovô anda de bengala.",
+    "つえ"
+   ],
+   [
+    "お坊[ぼう]さんはつえを持[も]って旅[たび]をした。",
+    "The monk traveled with his staff.",
+    "O monge viajou com seu cajado.",
+    "つえ"
+   ]
+  ],
+  "つかれる": [
+   [
+    "今日[きょう]はとてもつかれました。",
+    "I'm very tired today.",
+    "Hoje estou muito cansado.",
+    "つかれました"
+   ],
+   [
+    "つかれたら、少[すこ]し休[やす]みましょう。",
+    "If you get tired, let's rest a bit.",
+    "Se cansar, vamos descansar um pouco.",
+    "つかれたら"
+   ]
+  ],
+  "つぎつぎ": [
+   [
+    "鳥[とり]がつぎつぎに飛[と]んできました。",
+    "Birds came flying one after another.",
+    "Os pássaros vieram voando um atrás do outro.",
+    "つぎつぎ"
+   ],
+   [
+    "お客[きゃく]さんがつぎつぎと来[き]ます。",
+    "Customers come one after another.",
+    "Os clientes chegam um atrás do outro.",
+    "つぎつぎ"
+   ]
+  ],
+  "つづける": [
+   [
+    "雨[あめ]の中[なか]を歩[ある]きつづけました。",
+    "I kept walking in the rain.",
+    "Continuei andando na chuva.",
+    "つづけました"
+   ],
+   [
+    "日本語[にほんご]の勉強[べんきょう]をつづけます。",
+    "I'll continue studying Japanese.",
+    "Vou continuar estudando japonês.",
+    "つづけます"
+   ]
+  ],
+  "つばき": [
+   [
+    "庭[にわ]につばきの花[はな]がさいています。",
+    "Camellias are blooming in the garden.",
+    "As camélias estão florindo no jardim.",
+    "つばき"
+   ],
+   [
+    "赤[あか]いつばきが好[す]きです。",
+    "I like red camellias.",
+    "Eu gosto de camélias vermelhas.",
+    "つばき"
+   ]
+  ],
+  "つむ": [
+   [
+    "机[つくえ]の上[うえ]に本[ほん]がつんであります。",
+    "Books are piled up on the desk.",
+    "Há livros empilhados na mesa.",
+    "つんで"
+   ],
+   [
+    "石[いし]を一[ひと]つずつつみました。",
+    "I piled up the stones one by one.",
+    "Empilhei as pedras uma por uma.",
+    "つみました"
+   ]
+  ],
+  "つり": [
+   [
+    "父[ちち]とつりに行[い]きます。",
+    "I go fishing with my father.",
+    "Vou pescar com meu pai.",
+    "つり"
+   ],
+   [
+    "つりが好[す]きです。",
+    "I like fishing.",
+    "Eu gosto de pescaria.",
+    "つり"
+   ]
+  ],
+  "つりざお": [
+   [
+    "つりざおを持[も]って川[かわ]へ行[い]きました。",
+    "I went to the river with a fishing pole.",
+    "Fui ao rio com uma vara de pescar.",
+    "つりざお"
+   ],
+   [
+    "つりざおの先[さき]がぴくっと動[うご]いた。",
+    "The tip of the fishing pole twitched.",
+    "A ponta da vara de pescar mexeu.",
+    "つりざお"
+   ]
+  ],
+  "つり糸": [
+   [
+    "つり糸[いと]が切[き]れてしまいました。",
+    "The fishing line broke.",
+    "A linha de pesca arrebentou.",
+    "つり糸"
+   ],
+   [
+    "つり糸[いと]を海[うみ]にたらします。",
+    "I drop the fishing line into the sea.",
+    "Eu solto a linha de pesca no mar.",
+    "つり糸"
+   ]
+  ],
+  "つり針": [
+   [
+    "つり針[ばり]にえさをつけます。",
+    "I put bait on the fishhook.",
+    "Eu coloco a isca no anzol.",
+    "つり針"
+   ],
+   [
+    "兄[あに]のつり針[ばり]をなくしてしまった。",
+    "I lost my older brother's fishhook.",
+    "Perdi o anzol do meu irmão mais velho.",
+    "つり針"
+   ]
+  ],
+  "つるす": [
+   [
+    "軒下[のきした]に風鈴[ふうりん]をつるしました。",
+    "I hung a wind chime under the eaves.",
+    "Pendurei um sininho de vento no beiral.",
+    "つるしました"
+   ],
+   [
+    "かさをくぎにつるしておきます。",
+    "I'll hang the umbrella on a nail.",
+    "Vou pendurar o guarda-chuva num prego.",
+    "つるして"
+   ]
+  ],
+  "つるりとする": [
+   [
+    "つるりとした顔[かお]には、目[め]も鼻[はな]もなかった。",
+    "The smooth face had no eyes and no nose.",
+    "O rosto liso não tinha olhos nem nariz.",
+    "つるりとした"
+   ],
+   [
+    "この石[いし]はつるりとしています。",
+    "This stone is smooth.",
+    "Esta pedra é lisa.",
+    "つるりとして"
+   ]
+  ],
+  "ですから": [
+   [
+    "今日[きょう]は休[やす]みです。ですから、店[みせ]は閉[し]まっています。",
+    "Today is a holiday. So the shop is closed.",
+    "Hoje é feriado. Por isso, a loja está fechada.",
+    "ですから"
+   ],
+   [
+    "子[こ]どもです。ですから、まだ読[よ]めません。",
+    "He's a child. So he can't read yet.",
+    "Ele é criança. Por isso, ainda não sabe ler.",
+    "ですから"
+   ]
+  ],
+  "でんかしょ": [
+   [
+    "「でんかしょ、でんかしょ」とねずみがすもうをとります。",
+    "\"Heave-ho, heave-ho!\" The mice wrestle sumo.",
+    "\"Upa, upa!\" Os ratinhos lutam sumô.",
+    "でんかしょ"
+   ],
+   [
+    "みんなで「でんかしょ！」と声[こえ]を出[だ]した。",
+    "Everyone shouted \"Heave-ho!\"",
+    "Todos gritaram \"Upa!\"",
+    "でんかしょ"
+   ]
+  ],
+  "とかす": [
+   [
+    "毎朝[まいあさ]かみをとかします。",
+    "I comb my hair every morning.",
+    "Eu penteio o cabelo toda manhã.",
+    "とかします"
+   ],
+   [
+    "くしでかみをとかしてください。",
+    "Please comb your hair.",
+    "Penteie o cabelo, por favor.",
+    "とかして"
+   ]
+  ],
+  "ときどき": [
+   [
+    "ときどき公園[こうえん]を散歩[さんぽ]します。",
+    "Now and then I take a walk in the park.",
+    "De vez em quando eu passeio no parque.",
+    "ときどき"
+   ],
+   [
+    "ときどき雨[あめ]が降[ふ]ります。",
+    "It rains now and then.",
+    "De vez em quando chove.",
+    "ときどき"
+   ]
+  ],
+  "とくい": [
+   [
+    "姉[あね]は料理[りょうり]がとくいです。",
+    "My older sister is good at cooking.",
+    "Minha irmã mais velha é boa de cozinha.",
+    "とくい"
+   ],
+   [
+    "何[なに]がとくいですか？",
+    "What are you good at?",
+    "Em que você é bom?",
+    "とくい"
+   ]
+  ],
+  "とたん": [
+   [
+    "家[いえ]を出[で]たとたん、雨[あめ]が降[ふ]りだした。",
+    "The very moment I left home, it started to rain.",
+    "No exato instante em que saí de casa, começou a chover.",
+    "とたん"
+   ],
+   [
+    "立[た]ち上[あ]がったとたんに、いすがたおれた。",
+    "The moment I stood up, the chair fell over.",
+    "No instante em que me levantei, a cadeira caiu.",
+    "とたん"
+   ]
+  ],
+  "とどける": [
+   [
+    "忘[わす]れ物[もの]を友[とも]だちにとどけました。",
+    "I took my friend the thing they forgot.",
+    "Levei para o meu amigo a coisa que ele esqueceu.",
+    "とどけました"
+   ],
+   [
+    "手紙[てがみ]をとどけてください。",
+    "Please deliver the letter.",
+    "Entregue a carta, por favor.",
+    "とどけて"
+   ]
+  ],
+  "とびおりる": [
+   [
+    "ねこが屋根[やね]からとびおりました。",
+    "The cat jumped down from the roof.",
+    "O gato pulou do telhado.",
+    "とびおりました"
+   ],
+   [
+    "牛[うし]の背中[せなか]からとびおりた。",
+    "It jumped down from the ox's back.",
+    "Ele pulou das costas do boi.",
+    "とびおりた"
+   ]
+  ],
+  "とびたつ": [
+   [
+    "鳥[とり]がいっせいにとびたちました。",
+    "The birds took off all at once.",
+    "Os pássaros levantaram voo todos de uma vez.",
+    "とびたちました"
+   ],
+   [
+    "飛行機[ひこうき]がとびたった。",
+    "The plane took off.",
+    "O avião decolou.",
+    "とびたった"
+   ]
+  ],
+  "ともす": [
+   [
+    "ろうそくに火[ひ]をともしました。",
+    "I lit a candle.",
+    "Acendi uma vela.",
+    "ともしました"
+   ],
+   [
+    "夜[よる]になると、あかりをともします。",
+    "When night comes, we light the lamps.",
+    "Quando anoitece, acendemos as luzes.",
+    "ともします"
+   ]
+  ],
+  "ともる": [
+   [
+    "窓[まど]にあかりがともっています。",
+    "A light is lit in the window.",
+    "Há uma luz acesa na janela.",
+    "ともって"
+   ],
+   [
+    "町[まち]にあかりがともりはじめた。",
+    "Lights began to come on in the town.",
+    "As luzes começaram a se acender na cidade.",
+    "ともり"
+   ]
+  ],
+  "とら": [
+   [
+    "とらは強[つよ]い動物[どうぶつ]です。",
+    "The tiger is a strong animal.",
+    "O tigre é um animal forte.",
+    "とら"
+   ],
+   [
+    "とらが森[もり]を走[はし]っています。",
+    "A tiger is running through the forest.",
+    "Um tigre está correndo pela floresta.",
+    "とら"
+   ]
+  ],
+  "とんち": [
+   [
+    "一休[いっきゅう]さんはとんちが上手[じょうず]です。",
+    "Ikkyū has a quick wit.",
+    "Ikkyū tem muita presença de espírito.",
+    "とんち"
+   ],
+   [
+    "とんちで問題[もんだい]をときました。",
+    "He solved the problem with quick wit.",
+    "Ele resolveu o problema com esperteza.",
+    "とんち"
+   ]
+  ],
+  "どう": [
+   [
+    "これはどうですか？",
+    "How about this one?",
+    "Que tal este?",
+    "どう"
+   ],
+   [
+    "どうしたの？",
+    "What's wrong?",
+    "O que aconteceu?",
+    "どう"
+   ],
+   [
+    "どうしたらいいですか？",
+    "What should I do?",
+    "O que eu faço?",
+    "どう"
+   ]
+  ],
+  "どうせ": [
+   [
+    "どうせ間[ま]に合[あ]わない。",
+    "I won't make it anyway.",
+    "De qualquer jeito, não vou chegar a tempo.",
+    "どうせ"
+   ],
+   [
+    "どうせやるなら、楽[たの]しくやろう。",
+    "If we're doing it anyway, let's have fun.",
+    "Já que vamos fazer de qualquer jeito, vamos nos divertir.",
+    "どうせ"
+   ]
+  ],
+  "どうでも": [
+   [
+    "そんなことはどうでもいい。",
+    "That doesn't matter at all.",
+    "Isso tanto faz.",
+    "どうでも"
+   ],
+   [
+    "もうどうでもよくなった。",
+    "I stopped caring about anything.",
+    "Agora tanto faz para mim.",
+    "どうでも"
+   ]
+  ],
+  "どうぶつたち": [
+   [
+    "どうぶつたちが森[もり]に集[あつ]まりました。",
+    "The animals gathered in the forest.",
+    "Os bichos se reuniram na floresta.",
+    "どうぶつたち"
+   ],
+   [
+    "神[かみ]さまはどうぶつたちに手紙[てがみ]を出[だ]した。",
+    "God sent a letter to the animals.",
+    "Deus mandou uma carta aos bichos.",
+    "どうぶつたち"
+   ]
+  ],
+  "どこまでも": [
+   [
+    "道[みち]はどこまでもつづいています。",
+    "The road goes on endlessly.",
+    "A estrada continua sem fim.",
+    "どこまでも"
+   ],
+   [
+    "鳥[とり]はどこまでも高[たか]く飛[と]んでいった。",
+    "The bird flew up and up, endlessly.",
+    "O pássaro subiu cada vez mais alto, sem parar.",
+    "どこまでも"
+   ]
+  ],
+  "どの": [
+   [
+    "どの子[こ]もみんな元気[げんき]です。",
+    "Every child is doing well.",
+    "Todas as crianças estão bem.",
+    "どの"
+   ],
+   [
+    "どの店[みせ]も閉[し]まっていた。",
+    "Every shop was closed.",
+    "Todas as lojas estavam fechadas.",
+    "どの"
+   ]
+  ],
+  "なくす": [
+   [
+    "かぎをなくしてしまいました。",
+    "I lost my key.",
+    "Perdi a chave.",
+    "なくして"
+   ],
+   [
+    "なくした指輪[ゆびわ]が見[み]つかった。",
+    "The ring I'd lost turned up.",
+    "O anel perdido apareceu.",
+    "なくした"
+   ]
+  ],
+  "なくなる": [
+   [
+    "古[ふる]いきまりがなくなりました。",
+    "The old rule was done away with.",
+    "A regra antiga acabou.",
+    "なくなりました"
+   ],
+   [
+    "お金[かね]がなくなった。",
+    "The money ran out.",
+    "O dinheiro acabou.",
+    "なくなった"
+   ]
+  ],
+  "なぞ": [
+   [
+    "このなぞがとけますか？",
+    "Can you solve this riddle?",
+    "Você consegue resolver este enigma?",
+    "なぞ"
+   ],
+   [
+    "殿[との]さまはむずかしいなぞを出[だ]しました。",
+    "The lord set a difficult riddle.",
+    "O senhor propôs um enigma difícil.",
+    "なぞ"
+   ]
+  ],
+  "なつかしい": [
+   [
+    "なつかしいふるさとに帰[かえ]りました。",
+    "I went back to my beloved hometown.",
+    "Voltei para a minha querida terra natal.",
+    "なつかしい"
+   ],
+   [
+    "子[こ]どものころの写真[しゃしん]はなつかしい。",
+    "Childhood photos bring back fond memories.",
+    "As fotos de infância trazem saudade.",
+    "なつかしい"
+   ]
+  ],
+  "なんとか": [
+   [
+    "なんとか間[ま]に合[あ]いました。",
+    "Somehow I made it in time.",
+    "De algum jeito, cheguei a tempo.",
+    "なんとか"
+   ],
+   [
+    "なんとかしてください。",
+    "Please do something about it somehow.",
+    "Dê um jeito, por favor.",
+    "なんとか"
+   ]
+  ],
+  "にぎやか": [
+   [
+    "お祭[まつ]りはとてもにぎやかでした。",
+    "The festival was very lively.",
+    "A festa era muito animada.",
+    "にぎやか"
+   ],
+   [
+    "にぎやかな町[まち]に住[す]んでいます。",
+    "I live in a lively town.",
+    "Eu moro numa cidade animada.",
+    "にぎやか"
+   ]
+  ],
+  "にぎらせる": [
+   [
+    "母[はは]は子[こ]どもにお金[かね]をにぎらせました。",
+    "Mother pressed money into the child's hand.",
+    "A mãe pôs o dinheiro na mão da criança.",
+    "にぎらせました"
+   ],
+   [
+    "赤[あか]ちゃんに指[ゆび]をにぎらせた。",
+    "I let the baby hold my finger.",
+    "Deixei o bebê segurar meu dedo.",
+    "にぎらせた"
+   ]
+  ],
+  "にぎる": [
+   [
+    "子[こ]どもの手[て]をにぎりました。",
+    "I held the child's hand.",
+    "Segurei a mão da criança.",
+    "にぎりました"
+   ],
+   [
+    "つなをしっかりにぎってください。",
+    "Grip the rope firmly.",
+    "Agarre a corda com firmeza.",
+    "にぎって"
+   ]
+  ],
+  "にげきる": [
+   [
+    "どろぼうはにげきりました。",
+    "The thief got away.",
+    "O ladrão escapou.",
+    "にげきりました"
+   ],
+   [
+    "犬[いぬ]から最後[さいご]までにげきった。",
+    "I got all the way away from the dog.",
+    "Consegui escapar do cachorro até o fim.",
+    "にげきった"
+   ]
+  ],
+  "にこにこする": [
+   [
+    "おばあさんはいつもにこにこしています。",
+    "Grandma is always smiling.",
+    "A vovó está sempre sorridente.",
+    "にこにこして"
+   ],
+   [
+    "にこにこした顔[かお]で話[はな]します。",
+    "She talks with a smiling face.",
+    "Ela fala com um rosto sorridente.",
+    "にこにこした"
+   ]
+  ],
+  "にごる": [
+   [
+    "雨[あめ]で川[かわ]の水[みず]がにごっています。",
+    "The river water is muddy from the rain.",
+    "A água do rio está barrenta por causa da chuva.",
+    "にごって"
+   ],
+   [
+    "にごった水[みず]は飲[の]めません。",
+    "You can't drink muddy water.",
+    "Não dá para beber água barrenta.",
+    "にごった"
+   ]
+  ],
+  "にっこり": [
+   [
+    "女[おんな]の子[こ]はにっこり笑[わら]いました。",
+    "The girl smiled brightly.",
+    "A menina sorriu.",
+    "にっこり"
+   ],
+   [
+    "先生[せんせい]はにっこりして、うなずいた。",
+    "The teacher smiled and nodded.",
+    "O professor sorriu e fez que sim com a cabeça.",
+    "にっこり"
+   ]
+  ],
+  "にやりと": [
+   [
+    "男[おとこ]はにやりと笑[わら]った。",
+    "The man smirked.",
+    "O homem deu um sorriso maldoso.",
+    "にやりと"
+   ],
+   [
+    "兄[あに]はにやりとして、何[なに]も言[い]わなかった。",
+    "My brother smirked and said nothing.",
+    "Meu irmão deu um sorrisinho e não disse nada.",
+    "にやりと"
+   ]
+  ],
+  "にらみつける": [
+   [
+    "ねこが犬[いぬ]をにらみつけました。",
+    "The cat glared at the dog.",
+    "O gato encarou o cachorro com raiva.",
+    "にらみつけました"
+   ],
+   [
+    "王[おう]さまは家来[けらい]をにらみつけた。",
+    "The king glared at his servant.",
+    "O rei encarou o servo com raiva.",
+    "にらみつけた"
+   ]
+  ],
+  "にわとり": [
+   [
+    "朝[あさ]、にわとりが鳴[な]きます。",
+    "The rooster crows in the morning.",
+    "De manhã, o galo canta.",
+    "にわとり"
+   ],
+   [
+    "庭[にわ]でにわとりを飼[か]っています。",
+    "We keep chickens in the yard.",
+    "Criamos galinhas no quintal.",
+    "にわとり"
+   ]
+  ],
+  "ぬう": [
+   [
+    "母[はは]はゆかたをぬいました。",
+    "Mother sewed a yukata.",
+    "A mamãe costurou um yukata.",
+    "ぬいました"
+   ],
+   [
+    "ボタンをぬってください。",
+    "Please sew on the button.",
+    "Costure o botão, por favor.",
+    "ぬって"
+   ]
+  ],
+  "ぬける": [
+   [
+    "歯[は]がぬけました。",
+    "My tooth came out.",
+    "Meu dente caiu.",
+    "ぬけました"
+   ],
+   [
+    "くぎがぬけてしまった。",
+    "The nail came loose.",
+    "O prego se soltou.",
+    "ぬけて"
+   ]
+  ],
+  "ぬれる": [
+   [
+    "雨[あめ]でくつがぬれました。",
+    "My shoes got wet in the rain.",
+    "Meus sapatos molharam na chuva.",
+    "ぬれました"
+   ],
+   [
+    "ぬれたかみをかわかします。",
+    "I dry my wet hair.",
+    "Eu seco o cabelo molhado.",
+    "ぬれた"
+   ]
+  ],
+  "ねころぶ": [
+   [
+    "草[くさ]の上[うえ]にねころびました。",
+    "I lay down on the grass.",
+    "Eu me deitei na grama.",
+    "ねころびました"
+   ],
+   [
+    "ねころんでテレビを見[み]ています。",
+    "I'm lying down watching TV.",
+    "Estou vendo TV deitado.",
+    "ねころんで"
+   ]
+  ],
+  "のど": [
+   [
+    "のどがかわきました。",
+    "My throat is dry; I'm thirsty.",
+    "Estou com a garganta seca, com sede.",
+    "のど"
+   ],
+   [
+    "かぜでのどが痛[いた]いです。",
+    "I have a sore throat from a cold.",
+    "Estou com dor de garganta por causa do resfriado.",
+    "のど"
+   ]
+  ],
+  "のばす": [
+   [
+    "手[て]をのばして、りんごを取[と]りました。",
+    "I reached out and took an apple.",
+    "Estendi a mão e peguei uma maçã.",
+    "のばして"
+   ],
+   [
+    "ねこが足[あし]をのばしています。",
+    "The cat is stretching out its legs.",
+    "O gato está esticando as patas.",
+    "のばして"
+   ]
+  ],
+  "のびる": [
+   [
+    "首[くび]が長[なが]くのびました。",
+    "The neck stretched out long.",
+    "O pescoço se esticou bem comprido.",
+    "のびました"
+   ],
+   [
+    "ゴムがのびてしまった。",
+    "The rubber band got stretched out.",
+    "O elástico esticou.",
+    "のびて"
+   ]
+  ],
+  "のぼり始める": [
+   [
+    "子[こ]どもたちは山[やま]をのぼり始[はじ]めました。",
+    "The children began to climb the mountain.",
+    "As crianças começaram a subir a montanha.",
+    "のぼり始めました"
+   ],
+   [
+    "さるが木[き]をのぼり始[はじ]めた。",
+    "The monkey began to climb the tree.",
+    "O macaco começou a subir na árvore.",
+    "のぼり始めた"
+   ]
+  ],
+  "のませる": [
+   [
+    "子[こ]どもに薬[くすり]をのませました。",
+    "I gave the child medicine.",
+    "Dei remédio para a criança.",
+    "のませました"
+   ],
+   [
+    "馬[うま]に水[みず]をのませます。",
+    "I give the horse water to drink.",
+    "Eu dou água para o cavalo beber.",
+    "のませます"
+   ]
+  ],
+  "はぐれる": [
+   [
+    "人[ひと]ごみで母[はは]とはぐれました。",
+    "I got separated from my mother in the crowd.",
+    "Eu me perdi da mamãe na multidão.",
+    "はぐれました"
+   ],
+   [
+    "はぐれないように、手[て]をつなごう。",
+    "Let's hold hands so we don't get separated.",
+    "Vamos dar as mãos para não nos perdermos.",
+    "はぐれない"
+   ]
+  ],
+  "はし": [
+   [
+    "はしでごはんを食[た]べます。",
+    "I eat rice with chopsticks.",
+    "Eu como arroz de hashi.",
+    "はし"
+   ],
+   [
+    "はしをわたって、町[まち]へ行[い]きました。",
+    "I crossed the bridge and went to town.",
+    "Atravessei a ponte e fui à cidade.",
+    "はし"
+   ],
+   [
+    "「はし」には、いろいろな意味[いみ]があります。",
+    "\"Hashi\" has several meanings.",
+    "\"Hashi\" tem vários significados.",
+    "はし"
+   ]
+  ],
+  "はじまる": [
+   [
+    "学校[がっこう]は八時[はちじ]にはじまります。",
+    "School starts at eight.",
+    "A escola começa às oito.",
+    "はじまります"
+   ],
+   [
+    "新[あたら]しい一日[いちにち]がはじまる。",
+    "A new day is starting.",
+    "Um novo dia está começando.",
+    "はじまる"
+   ]
+  ],
+  "はじめ": [
+   [
+    "はじめはこわかったです。",
+    "At first I was scared.",
+    "No começo eu estava com medo.",
+    "はじめ"
+   ],
+   [
+    "はじめは日本語[にほんご]がわからなかった。",
+    "At first I didn't understand Japanese.",
+    "No começo eu não entendia japonês.",
+    "はじめ"
+   ]
+  ],
+  "はず": [
+   [
+    "母[はは]はもう家[いえ]にいるはずです。",
+    "Mother should be home by now.",
+    "A mamãe já deve estar em casa.",
+    "はず"
+   ],
+   [
+    "手紙[てがみ]は昨日[きのう]着[つ]いたはずだ。",
+    "The letter was supposed to have arrived yesterday.",
+    "A carta devia ter chegado ontem.",
+    "はず"
+   ]
+  ],
+  "はずかしい": [
+   [
+    "人前[ひとまえ]で歌[うた]うのははずかしい。",
+    "I'm embarrassed to sing in front of people.",
+    "Tenho vergonha de cantar na frente dos outros.",
+    "はずかしい"
+   ],
+   [
+    "まちがえて、はずかしかったです。",
+    "I made a mistake and felt ashamed.",
+    "Errei e fiquei envergonhado.",
+    "はずかしかった"
+   ]
+  ],
+  "はちすずめ": [
+   [
+    "はちすずめは花[はな]のみつをすいます。",
+    "The hummingbird sips nectar from flowers.",
+    "O beija-flor suga o néctar das flores.",
+    "はちすずめ"
+   ],
+   [
+    "はちすずめはとても小[ちい]さな鳥[とり]です。",
+    "The hummingbird is a very small bird.",
+    "O beija-flor é um pássaro bem pequeno.",
+    "はちすずめ"
+   ]
+  ],
+  "はっと": [
+   [
+    "はっと目[め]がさめました。",
+    "I woke up with a start.",
+    "Acordei de repente, assustado.",
+    "はっと"
+   ],
+   [
+    "名前[なまえ]を呼[よ]ばれて、はっとした。",
+    "I gave a start when my name was called.",
+    "Levei um susto quando chamaram meu nome.",
+    "はっと"
+   ]
+  ],
+  "はやい": [
+   [
+    "はやく来[き]てください。",
+    "Please come quickly.",
+    "Venha depressa, por favor.",
+    "はやく"
+   ],
+   [
+    "朝[あさ]はやく起[お]きました。",
+    "I got up early in the morning.",
+    "Acordei cedo de manhã.",
+    "はやく"
+   ],
+   [
+    "いちばんはやく着[つ]いた人[ひと]が勝[か]ちです。",
+    "Whoever arrives first wins.",
+    "Quem chegar primeiro ganha.",
+    "はやく"
+   ]
+  ],
+  "はやる": [
+   [
+    "今[いま]、このゲームがはやっています。",
+    "This game is popular right now.",
+    "Este jogo está na moda agora.",
+    "はやって"
+   ],
+   [
+    "はやっている店[みせ]はいつも人[ひと]がいっぱいだ。",
+    "A popular shop is always full of people.",
+    "Uma loja da moda está sempre cheia de gente.",
+    "はやって"
+   ]
+  ],
+  "はらう": [
+   [
+    "レジでお金[かね]をはらいました。",
+    "I paid at the register.",
+    "Paguei no caixa.",
+    "はらいました"
+   ],
+   [
+    "私[わたし]がはらいますから、どうぞ。",
+    "I'll pay, so go ahead.",
+    "Eu pago, então fique à vontade.",
+    "はらいます"
+   ]
+  ],
+  "はるか": [
+   [
+    "はるか遠[とお]くに山[やま]が見[み]えます。",
+    "I can see mountains far in the distance.",
+    "Dá para ver montanhas bem ao longe.",
+    "はるか"
+   ],
+   [
+    "鳥[とり]ははるか上[うえ]を飛[と]んでいた。",
+    "The bird was flying far above.",
+    "O pássaro voava bem lá no alto.",
+    "はるか"
+   ]
+  ],
+  "ばける": [
+   [
+    "きつねは女[おんな]の人[ひと]にばけました。",
+    "The fox changed itself into a woman.",
+    "A raposa se transformou numa mulher.",
+    "ばけました"
+   ],
+   [
+    "たぬきはよく人[ひと]にばける。",
+    "Tanuki often change themselves into people.",
+    "Os tanukis muitas vezes se transformam em gente.",
+    "ばける"
+   ]
+  ],
+  "ひかれる": [
+   [
+    "いいにおいにひかれて、店[みせ]に入[はい]りました。",
+    "Drawn by a nice smell, I went into the shop.",
+    "Atraído por um cheiro bom, entrei na loja.",
+    "ひかれて"
+   ],
+   [
+    "美[うつく]しい歌[うた]にひかれて、近[ちか]づいた。",
+    "Drawn by a beautiful song, he came closer.",
+    "Atraído por uma canção linda, ele se aproximou.",
+    "ひかれて"
+   ]
+  ],
+  "ひそひそ": [
+   [
+    "二人[ふたり]はひそひそ話[はな]しています。",
+    "The two are talking in whispers.",
+    "Os dois estão cochichando.",
+    "ひそひそ"
+   ],
+   [
+    "後[うし]ろでひそひそと声[こえ]がした。",
+    "Someone was whispering behind me.",
+    "Alguém estava cochichando atrás de mim.",
+    "ひそひそ"
+   ]
+  ],
+  "ひたい": [
+   [
+    "ひたいにあせをかいています。",
+    "He has sweat on his forehead.",
+    "Ele está com suor na testa.",
+    "ひたい"
+   ],
+   [
+    "母[はは]は私[わたし]のひたいに手[て]を当[あ]てた。",
+    "Mother put her hand to my forehead.",
+    "A mamãe pôs a mão na minha testa.",
+    "ひたい"
+   ]
+  ],
+  "ひっかかる": [
+   [
+    "風船[ふうせん]が木[き]にひっかかりました。",
+    "The balloon got caught in a tree.",
+    "O balão ficou preso na árvore.",
+    "ひっかかりました"
+   ],
+   [
+    "つり針[ばり]が岩[いわ]にひっかかった。",
+    "The fishhook got caught on a rock.",
+    "O anzol ficou preso numa pedra.",
+    "ひっかかった"
+   ]
+  ],
+  "ひっぱりかえす": [
+   [
+    "つなをひっぱりかえしました。",
+    "He pulled the rope back.",
+    "Ele puxou a corda de volta.",
+    "ひっぱりかえしました"
+   ],
+   [
+    "負[ま]けずに、力[ちから]いっぱいひっぱりかえした。",
+    "Not giving in, he pulled back with all his strength.",
+    "Sem se entregar, ele puxou de volta com toda a força.",
+    "ひっぱりかえした"
+   ]
+  ],
+  "ひっぱる": [
+   [
+    "弟[おとうと]が私[わたし]のそでをひっぱりました。",
+    "My little brother tugged at my sleeve.",
+    "Meu irmãozinho puxou a minha manga.",
+    "ひっぱりました"
+   ],
+   [
+    "つなを強[つよ]くひっぱってください。",
+    "Pull the rope hard.",
+    "Puxe a corda com força.",
+    "ひっぱって"
+   ]
+  ],
+  "ひつじ": [
+   [
+    "牧場[ぼくじょう]にひつじがたくさんいます。",
+    "There are lots of sheep on the farm.",
+    "Tem muitas ovelhas na fazenda.",
+    "ひつじ"
+   ],
+   [
+    "ひつじは白[しろ]くてやわらかい。",
+    "Sheep are white and soft.",
+    "As ovelhas são brancas e macias.",
+    "ひつじ"
+   ]
+  ],
+  "ひと休みする": [
+   [
+    "ここでひと休[やす]みしましょう。",
+    "Let's take a short rest here.",
+    "Vamos descansar um pouco aqui.",
+    "ひと休みしましょう"
+   ],
+   [
+    "木[き]の下[した]でひと休[やす]みした。",
+    "I rested a moment under the tree.",
+    "Descansei um pouco embaixo da árvore.",
+    "ひと休みした"
+   ]
+  ],
+  "ひびく": [
+   [
+    "歌声[うたごえ]が山[やま]にひびきました。",
+    "The singing echoed through the mountains.",
+    "O canto ecoou pelas montanhas.",
+    "ひびきました"
+   ],
+   [
+    "お寺[てら]のかねの音[おと]がひびく。",
+    "The sound of the temple bell echoes.",
+    "O som do sino do templo ecoa.",
+    "ひびく"
+   ]
+  ],
+  "ひらひらと": [
+   [
+    "さくらの花[はな]びらがひらひらとまっています。",
+    "Cherry petals are fluttering down.",
+    "As pétalas de cerejeira estão esvoaçando.",
+    "ひらひらと"
+   ],
+   [
+    "ちょうがひらひらと飛[と]んでいった。",
+    "A butterfly fluttered away.",
+    "Uma borboleta saiu esvoaçando.",
+    "ひらひらと"
+   ]
+  ],
+  "ひれふす": [
+   [
+    "家来[けらい]たちは殿[との]さまの前[まえ]にひれふしました。",
+    "The retainers bowed down before the lord.",
+    "Os servos se prostraram diante do senhor.",
+    "ひれふしました"
+   ],
+   [
+    "男[おとこ]は地面[じめん]にひれふして、あやまった。",
+    "The man bowed down to the ground and apologized.",
+    "O homem se prostrou no chão e pediu desculpas.",
+    "ひれふして"
+   ]
+  ],
+  "びくとも": [
+   [
+    "岩[いわ]はびくともしません。",
+    "The rock won't budge an inch.",
+    "A pedra não se mexe nem um pouco.",
+    "びくとも"
+   ],
+   [
+    "押[お]しても引[ひ]いても、扉[とびら]はびくともしなかった。",
+    "Push or pull, the door did not budge an inch.",
+    "Empurrando ou puxando, a porta não se mexeu nem um pouco.",
+    "びくとも"
+   ]
+  ],
+  "びょうき": [
+   [
+    "母[はは]がびょうきで寝[ね]ています。",
+    "My mother is sick in bed.",
+    "Minha mãe está doente, de cama.",
+    "びょうき"
+   ],
+   [
+    "はやくびょうきがなおりますように。",
+    "I hope your illness gets better soon.",
+    "Tomara que a doença passe logo.",
+    "びょうき"
+   ]
+  ],
+  "びょうぶ": [
+   [
+    "部屋[へや]にきれいなびょうぶがあります。",
+    "There's a beautiful folding screen in the room.",
+    "Há um biombo bonito no quarto.",
+    "びょうぶ"
+   ],
+   [
+    "びょうぶにとらの絵[え]がかいてある。",
+    "A tiger is painted on the folding screen.",
+    "Há um tigre pintado no biombo.",
+    "びょうぶ"
+   ]
+  ],
+  "ふうふ": [
+   [
+    "となりのふうふはとても仲[なか]がいい。",
+    "The couple next door get along very well.",
+    "O casal vizinho se dá muito bem.",
+    "ふうふ"
+   ],
+   [
+    "山[やま]のおくに、木[き]こりのふうふが住[す]んでいました。",
+    "A woodcutter couple lived deep in the mountains.",
+    "Um casal de lenhadores morava no fundo das montanhas.",
+    "ふうふ"
+   ]
+  ],
+  "ふかい": [
+   [
+    "この川[かわ]はふかいです。",
+    "This river is deep.",
+    "Este rio é fundo.",
+    "ふかい"
+   ],
+   [
+    "ふかく頭[あたま]を下[さ]げました。",
+    "He bowed deeply.",
+    "Ele fez uma reverência bem funda.",
+    "ふかく"
+   ]
+  ],
+  "ふさぐ": [
+   [
+    "大[おお]きな石[いし]が道[みち]をふさいでいます。",
+    "A big rock is blocking the road.",
+    "Uma pedra grande está fechando a estrada.",
+    "ふさいで"
+   ],
+   [
+    "手[て]で耳[みみ]をふさぎました。",
+    "I covered my ears with my hands.",
+    "Tapei os ouvidos com as mãos.",
+    "ふさぎました"
+   ]
+  ],
+  "ふせる": [
+   [
+    "コップをふせておきます。",
+    "I'll set the cups upside down.",
+    "Vou deixar os copos de boca para baixo.",
+    "ふせて"
+   ],
+   [
+    "おわんをふせて、テーブルに置[お]いた。",
+    "I turned the bowl upside down and put it on the table.",
+    "Virei a tigela de boca para baixo e pus na mesa.",
+    "ふせて"
+   ]
+  ],
+  "ふだ": [
+   [
+    "門[もん]に「入[はい]るな」というふだがあります。",
+    "There's a sign on the gate saying \"Keep out.\"",
+    "Há uma placa no portão dizendo \"Não entre\".",
+    "ふだ"
+   ],
+   [
+    "ふだに名前[なまえ]を書[か]きました。",
+    "I wrote my name on the tag.",
+    "Escrevi meu nome na plaquinha.",
+    "ふだ"
+   ]
+  ],
+  "ふち": [
+   [
+    "池[いけ]のふちを歩[ある]きます。",
+    "I walk along the edge of the pond.",
+    "Ando pela beira do lago.",
+    "ふち"
+   ],
+   [
+    "コップのふちが欠[か]けている。",
+    "The rim of the cup is chipped.",
+    "A borda do copo está lascada.",
+    "ふち"
+   ]
+  ],
+  "ふっと": [
+   [
+    "ろうそくの火[ひ]がふっと消[き]えました。",
+    "The candle flame suddenly went out.",
+    "A chama da vela se apagou de repente.",
+    "ふっと"
+   ],
+   [
+    "ふっと昔[むかし]のことを思[おも]い出[だ]した。",
+    "Suddenly I remembered the old days.",
+    "De repente lembrei dos velhos tempos.",
+    "ふっと"
+   ]
+  ],
+  "ふと": [
+   [
+    "ふと空[そら]を見[み]上[あ]げました。",
+    "I happened to look up at the sky.",
+    "Por acaso olhei para o céu.",
+    "ふと"
+   ],
+   [
+    "ふといい考[かんが]えがうかんだ。",
+    "Suddenly a good idea came to me.",
+    "De repente me veio uma boa ideia.",
+    "ふと"
+   ]
+  ],
+  "ふとる": [
+   [
+    "食[た]べすぎてふとりました。",
+    "I ate too much and got fat.",
+    "Comi demais e engordei.",
+    "ふとりました"
+   ],
+   [
+    "ふとったねこがねています。",
+    "A fat cat is sleeping.",
+    "Um gato gordo está dormindo.",
+    "ふとった"
+   ]
+  ],
+  "ふにゃふにゃ": [
+   [
+    "このパンはふにゃふにゃです。",
+    "This bread is all soggy.",
+    "Este pão está todo mole.",
+    "ふにゃふにゃ"
+   ],
+   [
+    "くらげの体[からだ]はふにゃふにゃだ。",
+    "A jellyfish's body is all floppy.",
+    "O corpo da água-viva é todo mole.",
+    "ふにゃふにゃ"
+   ]
+  ],
+  "ふみつぶす": [
+   [
+    "ありをふみつぶさないように気[き]をつけて。",
+    "Be careful not to step on the ants.",
+    "Cuidado para não pisar nas formigas.",
+    "ふみつぶさない"
+   ],
+   [
+    "小[ちい]さなくもをふみつぶしそうになった。",
+    "I nearly stepped on a little spider.",
+    "Quase pisei numa aranhazinha.",
+    "ふみつぶし"
+   ]
+  ],
+  "ふみならす": [
+   [
+    "足[あし]をふみならしておどります。",
+    "They dance, stamping their feet.",
+    "Eles dançam batendo os pés.",
+    "ふみならして"
+   ],
+   [
+    "子[こ]どもたちがゆかをふみならした。",
+    "The children stamped on the floor.",
+    "As crianças bateram os pés no chão.",
+    "ふみならした"
+   ]
+  ],
+  "ふりむく": [
+   [
+    "名前[なまえ]を呼[よ]ばれて、ふりむきました。",
+    "My name was called, and I turned around.",
+    "Chamaram meu nome e eu me virei.",
+    "ふりむきました"
+   ],
+   [
+    "ふりむかずに、まっすぐ歩[ある]いた。",
+    "He walked straight on without turning around.",
+    "Ele andou reto, sem se virar.",
+    "ふりむかずに"
+   ]
+  ],
+  "ふり上げる": [
+   [
+    "男[おとこ]はおのをふり上[あ]げました。",
+    "The man raised his axe.",
+    "O homem ergueu o machado.",
+    "ふり上げました"
+   ],
+   [
+    "こぶしをふり上[あ]げて、さけんだ。",
+    "Raising his fist, he shouted.",
+    "Erguendo o punho, ele gritou.",
+    "ふり上げて"
+   ]
+  ],
+  "ふり返る": [
+   [
+    "後[うし]ろをふり返[かえ]ると、だれもいなかった。",
+    "When I looked back, no one was there.",
+    "Quando olhei para trás, não havia ninguém.",
+    "ふり返る"
+   ],
+   [
+    "何度[なんど]もふり返[かえ]りながら、帰[かえ]りました。",
+    "She went home, looking back again and again.",
+    "Ela foi para casa olhando para trás várias vezes.",
+    "ふり返り"
+   ]
+  ],
+  "ふるえ出す": [
+   [
+    "寒[さむ]くて体[からだ]がふるえ出[だ]しました。",
+    "It was so cold my body began to tremble.",
+    "Estava tão frio que meu corpo começou a tremer.",
+    "ふるえ出しました"
+   ],
+   [
+    "こわくて、足[あし]がふるえ出[だ]した。",
+    "I was scared, and my legs began to tremble.",
+    "Fiquei com medo, e minhas pernas começaram a tremer.",
+    "ふるえ出した"
+   ]
+  ],
+  "ぶらさがる": [
+   [
+    "さるが木[き]のえだにぶらさがっています。",
+    "A monkey is dangling from a tree branch.",
+    "Um macaco está pendurado no galho da árvore.",
+    "ぶらさがって"
+   ],
+   [
+    "天井[てんじょう]から電球[でんきゅう]がぶらさがっている。",
+    "A light bulb is dangling from the ceiling.",
+    "Uma lâmpada está pendurada no teto.",
+    "ぶらさがって"
+   ]
+  ],
+  "ぷつりと": [
+   [
+    "糸[いと]がぷつりと切[き]れました。",
+    "The thread broke with a snap.",
+    "O fio arrebentou com um estalo.",
+    "ぷつりと"
+   ],
+   [
+    "ひもがぷつりと切[き]れてしまった。",
+    "The string snapped.",
+    "O barbante arrebentou de repente.",
+    "ぷつりと"
+   ]
+  ],
+  "へび": [
+   [
+    "草[くさ]の中[なか]にへびがいます。",
+    "There's a snake in the grass.",
+    "Tem uma cobra no meio do mato.",
+    "へび"
+   ],
+   [
+    "へびはにょろにょろと進[すす]みます。",
+    "The snake slithers along.",
+    "A cobra vai rastejando.",
+    "へび"
+   ]
+  ],
+  "ぺこぺこ": [
+   [
+    "おなかがぺこぺこです。",
+    "I'm starving.",
+    "Estou morrendo de fome.",
+    "ぺこぺこ"
+   ],
+   [
+    "朝[あさ]から何[なに]も食[た]べていないので、ぺこぺこだ。",
+    "I haven't eaten since morning, so I'm starving.",
+    "Não comi nada desde cedo, então minha barriga está roncando.",
+    "ぺこぺこ"
+   ]
+  ],
+  "ぺこりと": [
+   [
+    "子[こ]どもはぺこりと頭[あたま]を下[さ]げました。",
+    "The child gave a quick little bow.",
+    "A criança abaixou a cabeça rapidinho.",
+    "ぺこりと"
+   ],
+   [
+    "ぺこりとおじぎをして、帰[かえ]っていった。",
+    "With a little bob of a bow, he went home.",
+    "Ele fez uma reverência rapidinha e foi embora.",
+    "ぺこりと"
+   ]
+  ],
+  "ほう": [
+   [
+    "山[やま]のほうから音[おと]が聞[き]こえます。",
+    "A sound comes from the direction of the mountain.",
+    "Vem um som da direção da montanha.",
+    "ほう"
+   ],
+   [
+    "駅[えき]のほうへ歩[ある]きました。",
+    "I walked toward the station.",
+    "Andei na direção da estação.",
+    "ほう"
+   ]
+  ],
+  "ほうやれほ": [
+   [
+    "「ほうやれほ」と歌[うた]いながら、鳥[とり]を追[お]います。",
+    "Singing \"shoo, birds,\" she chases the birds away.",
+    "Cantando \"xô, passarinhos\", ela espanta os pássaros.",
+    "ほうやれほ"
+   ],
+   [
+    "安寿[あんじゅ]恋[こい]しや、ほうやれほ。",
+    "How I miss Anju, shoo, birds.",
+    "Que saudade de Anju, xô, passarinhos.",
+    "ほうやれほ"
+   ]
+  ],
+  "ほか": [
+   [
+    "ほかの人[ひと]にも聞[き]いてみます。",
+    "I'll ask other people too.",
+    "Vou perguntar para outras pessoas também.",
+    "ほか"
+   ],
+   [
+    "ほかに質問[しつもん]はありますか？",
+    "Do you have any other questions?",
+    "Tem mais alguma pergunta?",
+    "ほか"
+   ]
+  ],
+  "ほす": [
+   [
+    "天気[てんき]がいいので、ふとんをほします。",
+    "The weather's nice, so I'll air out the futon.",
+    "Como o tempo está bom, vou pôr o futon para secar.",
+    "ほします"
+   ],
+   [
+    "せんたくものを外[そと]にほしています。",
+    "I'm drying the laundry outside.",
+    "Estou secando a roupa lá fora.",
+    "ほして"
+   ]
+  ],
+  "ほらあな": [
+   [
+    "くまはほらあなでねむります。",
+    "Bears sleep in caves.",
+    "Os ursos dormem em cavernas.",
+    "ほらあな"
+   ],
+   [
+    "山[やま]の中[なか]に大[おお]きなほらあながあった。",
+    "There was a big cave in the mountain.",
+    "Havia uma grande caverna na montanha.",
+    "ほらあな"
+   ]
+  ],
+  "ほら貝": [
+   [
+    "山伏[やまぶし]がほら貝[がい]をふいています。",
+    "A mountain monk is blowing a conch shell.",
+    "Um monge da montanha está tocando uma concha.",
+    "ほら貝"
+   ],
+   [
+    "ほら貝[がい]の音[おと]が山[やま]にひびいた。",
+    "The sound of the conch shell echoed through the mountains.",
+    "O som da concha ecoou pelas montanhas.",
+    "ほら貝"
+   ]
+  ],
+  "ぼうし屋さん": [
+   [
+    "ぼうし屋[や]さんで新[あたら]しいぼうしを買[か]いました。",
+    "I bought a new hat at the hat shop.",
+    "Comprei um chapéu novo na chapelaria.",
+    "ぼうし屋さん"
+   ],
+   [
+    "町[まち]のかどにぼうし屋[や]さんがあります。",
+    "There's a hat shop on the corner in town.",
+    "Tem uma chapelaria na esquina da cidade.",
+    "ぼうし屋さん"
+   ]
+  ],
+  "ぼんやり": [
+   [
+    "遠[とお]くの山[やま]がぼんやり見[み]えます。",
+    "I can faintly see the distant mountains.",
+    "Dá para ver de leve as montanhas ao longe.",
+    "ぼんやり"
+   ],
+   [
+    "窓[まど]のむこうに、ぼんやりあかりが見[み]えた。",
+    "Beyond the window, a light glowed faintly.",
+    "Do outro lado da janela, uma luz brilhava de leve.",
+    "ぼんやり"
+   ]
+  ],
+  "まくら": [
+   [
+    "このまくらはやわらかいです。",
+    "This pillow is soft.",
+    "Este travesseiro é macio.",
+    "まくら"
+   ],
+   [
+    "子[こ]どもたちはまくらを投[な]げて遊[あそ]んだ。",
+    "The children played at throwing pillows.",
+    "As crianças brincaram de jogar travesseiros.",
+    "まくら"
+   ]
+  ],
+  "まける": [
+   [
+    "試合[しあい]にまけてしまいました。",
+    "We lost the match.",
+    "Perdemos a partida.",
+    "まけて"
+   ],
+   [
+    "何度[なんど]まけても、あきらめない。",
+    "No matter how many times I lose, I won't give up.",
+    "Não importa quantas vezes eu perca, não desisto.",
+    "まけて"
+   ]
+  ],
+  "まず": [
+   [
+    "まず手[て]を洗[あら]いましょう。",
+    "First, let's wash our hands.",
+    "Primeiro, vamos lavar as mãos.",
+    "まず"
+   ],
+   [
+    "まず名前[なまえ]を書[か]いてください。",
+    "First, please write your name.",
+    "Primeiro, escreva seu nome, por favor.",
+    "まず"
+   ]
+  ],
+  "まだら": [
+   [
+    "まだらもようの犬[いぬ]がいます。",
+    "There's a dog with blotchy markings.",
+    "Tem um cachorro com manchas pelo corpo.",
+    "まだら"
+   ],
+   [
+    "その鳥[とり]の顔[かお]はまだらだった。",
+    "That bird's face was blotchy.",
+    "O rosto daquele pássaro era todo manchado.",
+    "まだら"
+   ]
+  ],
+  "まちがえる": [
+   [
+    "まちがえて、ほかの人[ひと]のかさを持[も]ってきました。",
+    "I took someone else's umbrella by mistake.",
+    "Peguei o guarda-chuva de outra pessoa por engano.",
+    "まちがえて"
+   ],
+   [
+    "電車[でんしゃ]をまちがえてしまった。",
+    "I got on the wrong train.",
+    "Peguei o trem errado.",
+    "まちがえて"
+   ]
+  ],
+  "まっくら": [
+   [
+    "外[そと]はもうまっくらです。",
+    "It's already pitch-dark outside.",
+    "Lá fora já está escuro como breu.",
+    "まっくら"
+   ],
+   [
+    "電気[でんき]が消[き]えて、部屋[へや]がまっくらになった。",
+    "The lights went out and the room went pitch-dark.",
+    "A luz apagou e o quarto ficou escuríssimo.",
+    "まっくら"
+   ]
+  ],
+  "まね": [
+   [
+    "子[こ]どもは親[おや]のまねをします。",
+    "Children imitate their parents.",
+    "As crianças imitam os pais.",
+    "まね"
+   ],
+   [
+    "犬[いぬ]の鳴[な]き声[ごえ]のまねが上手[じょうず]です。",
+    "He's good at imitating a dog's bark.",
+    "Ele imita muito bem o latido de cachorro.",
+    "まね"
+   ]
+  ],
+  "まもる": [
+   [
+    "約束[やくそく]をまもりました。",
+    "I kept my promise.",
+    "Cumpri a promessa.",
+    "まもりました"
+   ],
+   [
+    "きまりはまもりましょう。",
+    "Let's keep to the rules.",
+    "Vamos cumprir as regras.",
+    "まもりましょう"
+   ]
+  ],
+  "まよう": [
+   [
+    "道[みち]にまよってしまいました。",
+    "I got lost.",
+    "Eu me perdi no caminho.",
+    "まよって"
+   ],
+   [
+    "地図[ちず]があれば、まよいません。",
+    "If you have a map, you won't get lost.",
+    "Com um mapa, você não se perde.",
+    "まよいません"
+   ]
+  ],
+  "まるで": [
+   [
+    "まるで夢[ゆめ]のようです。",
+    "It's just as if it were a dream.",
+    "É como se fosse um sonho.",
+    "まるで"
+   ],
+   [
+    "ねこはまるで人[ひと]のように話[はな]した。",
+    "The cat talked just as if it were a person.",
+    "O gato falava como se fosse gente.",
+    "まるで"
+   ]
+  ],
+  "まわし": [
+   [
+    "力士[りきし]はまわしをしめます。",
+    "The sumo wrestler ties on his sumo belt.",
+    "O lutador amarra a faixa de sumô.",
+    "まわし"
+   ],
+   [
+    "相手[あいて]のまわしをつかんだ。",
+    "He grabbed his opponent's sumo belt.",
+    "Ele agarrou a faixa de sumô do adversário.",
+    "まわし"
+   ]
+  ],
+  "まわす": [
+   [
+    "ハンドルを右[みぎ]にまわしました。",
+    "I turned the steering wheel to the right.",
+    "Girei o volante para a direita.",
+    "まわしました"
+   ],
+   [
+    "おばあさんは糸車[いとぐるま]をまわしていた。",
+    "The old woman was turning her spinning wheel.",
+    "A velhinha girava a roda de fiar.",
+    "まわして"
+   ]
+  ],
+  "まん中": [
+   [
+    "道[みち]のまん中[なか]を歩[ある]かないで。",
+    "Don't walk in the middle of the road.",
+    "Não ande no meio da rua.",
+    "まん中"
+   ],
+   [
+    "テーブルのまん中[なか]に花[はな]を置[お]きます。",
+    "I put flowers in the middle of the table.",
+    "Coloco flores no meio da mesa.",
+    "まん中"
+   ]
+  ],
+  "みかん": [
+   [
+    "冬[ふゆ]はこたつでみかんを食[た]べます。",
+    "In winter we eat mandarin oranges at the kotatsu.",
+    "No inverno, comemos tangerinas no kotatsu.",
+    "みかん"
+   ],
+   [
+    "みかんを三[みっ]つください。",
+    "Three mandarin oranges, please.",
+    "Três tangerinas, por favor.",
+    "みかん"
+   ]
+  ],
+  "みっともない": [
+   [
+    "そんなかっこうはみっともないよ。",
+    "Dressed like that, you look a mess.",
+    "Vestido assim, você fica feio.",
+    "みっともない"
+   ],
+   [
+    "人前[ひとまえ]で泣[な]くのはみっともない。",
+    "Crying in front of people is unbecoming.",
+    "É feio chorar na frente dos outros.",
+    "みっともない"
+   ]
+  ],
+  "みつ": [
+   [
+    "はちはみつを集[あつ]めます。",
+    "Bees collect honey.",
+    "As abelhas juntam mel.",
+    "みつ"
+   ],
+   [
+    "パンにみつをぬって食[た]べた。",
+    "I spread honey on bread and ate it.",
+    "Passei mel no pão e comi.",
+    "みつ"
+   ]
+  ],
+  "むかえ": [
+   [
+    "駅[えき]までむかえに行[い]きます。",
+    "I'll go to the station to pick you up.",
+    "Vou te buscar na estação.",
+    "むかえ"
+   ],
+   [
+    "月[つき]からむかえが来[き]ました。",
+    "People came from the moon to fetch her.",
+    "Vieram da lua para buscá-la.",
+    "むかえ"
+   ]
+  ],
+  "むじな": [
+   [
+    "むじなは人[ひと]を化[ば]かすのがとくいです。",
+    "A mujina is good at fooling people.",
+    "O mujina é bom em enganar as pessoas.",
+    "むじな"
+   ],
+   [
+    "坂[さか]でむじなに会[あ]いました。",
+    "He met a mujina on the slope.",
+    "Ele encontrou um mujina na ladeira.",
+    "むじな"
+   ]
+  ],
+  "むすこ": [
+   [
+    "むすこは学校[がっこう]に行[い]っています。",
+    "My son is at school.",
+    "Meu filho está na escola.",
+    "むすこ"
+   ],
+   [
+    "おかあさんはむすこの帰[かえ]りを待[ま]った。",
+    "The mother waited for her son to come home.",
+    "A mãe esperou a volta do filho.",
+    "むすこ"
+   ]
+  ],
+  "むすめさん": [
+   [
+    "おたくのむすめさんはおいくつですか？",
+    "How old is your daughter?",
+    "Quantos anos tem a sua filha?",
+    "むすめさん"
+   ],
+   [
+    "長者[ちょうじゃ]のむすめさんがびょうきになった。",
+    "The rich man's daughter fell ill.",
+    "A filha do homem rico ficou doente.",
+    "むすめさん"
+   ]
+  ],
+  "むずかしい": [
+   [
+    "この問題[もんだい]はむずかしいです。",
+    "This problem is difficult.",
+    "Este problema é difícil.",
+    "むずかしい"
+   ],
+   [
+    "むずかしいなぞをとくことができた。",
+    "I managed to solve a difficult riddle.",
+    "Consegui resolver um enigma difícil.",
+    "むずかしい"
+   ]
+  ],
+  "めまい": [
+   [
+    "急[きゅう]に立[た]ったら、めまいがしました。",
+    "When I stood up suddenly, I felt dizzy.",
+    "Quando levantei de repente, senti tontura.",
+    "めまい"
+   ],
+   [
+    "暑[あつ]さでめまいがする。",
+    "The heat makes me dizzy.",
+    "O calor me dá tontura.",
+    "めまい"
+   ]
+  ],
+  "もしかして": [
+   [
+    "もしかして、田中[たなか]さんですか？",
+    "Are you Mr. Tanaka, by any chance?",
+    "Por acaso o senhor é o Tanaka?",
+    "もしかして"
+   ],
+   [
+    "もしかして、道[みち]にまよったのですか？",
+    "Did you get lost, by any chance?",
+    "Por acaso você se perdeu?",
+    "もしかして"
+   ]
+  ],
+  "もと": [
+   [
+    "使[つか]ったら、もとの場所[ばしょ]にもどしてください。",
+    "After using it, put it back in its original place.",
+    "Depois de usar, coloque de volta no lugar original.",
+    "もと"
+   ],
+   [
+    "もとは小[ちい]さな村[むら]でした。",
+    "It was originally a small village.",
+    "Antes, era uma pequena aldeia.",
+    "もと"
+   ],
+   [
+    "きつねはもとの姿[すがた]にもどった。",
+    "The fox went back to its original shape.",
+    "A raposa voltou à forma original.",
+    "もと"
+   ]
+  ],
+  "もよう": [
+   [
+    "このきものには花[はな]のもようがあります。",
+    "This kimono has a flower pattern.",
+    "Este quimono tem uma estampa de flores.",
+    "もよう"
+   ],
+   [
+    "ちょうの羽[はね]にきれいなもようがある。",
+    "The butterfly's wings have pretty markings.",
+    "As asas da borboleta têm marcas bonitas.",
+    "もよう"
+   ]
+  ],
+  "やっと": [
+   [
+    "やっと家[いえ]に着[つ]きました。",
+    "At last I got home.",
+    "Finalmente cheguei em casa.",
+    "やっと"
+   ],
+   [
+    "やっとわかりました。",
+    "At last I understand.",
+    "Finalmente entendi.",
+    "やっと"
+   ]
+  ],
+  "やぶれる": [
+   [
+    "ふくろがやぶれてしまいました。",
+    "The bag tore.",
+    "O saco rasgou.",
+    "やぶれて"
+   ],
+   [
+    "しょうじがやぶれている。",
+    "The paper screen is torn.",
+    "O shoji está rasgado.",
+    "やぶれて"
+   ]
+  ],
+  "ゆか": [
+   [
+    "ゆかに本[ほん]が落[お]ちています。",
+    "There's a book on the floor.",
+    "Tem um livro caído no chão.",
+    "ゆか"
+   ],
+   [
+    "ゆかをきれいにふきました。",
+    "I wiped the floor clean.",
+    "Limpei bem o assoalho.",
+    "ゆか"
+   ]
+  ],
+  "ゆらぐ": [
+   [
+    "心[こころ]が少[すこ]しゆらぎました。",
+    "My heart wavered a little.",
+    "Meu coração vacilou um pouco.",
+    "ゆらぎました"
+   ],
+   [
+    "何[なに]を言[い]われても、決心[けっしん]はゆらがない。",
+    "Whatever they say, my resolve won't waver.",
+    "Digam o que disserem, minha decisão não vacila.",
+    "ゆらがない"
+   ]
+  ],
+  "ゆらゆら": [
+   [
+    "風[かぜ]で木[き]の葉[は]がゆらゆらゆれています。",
+    "The leaves are swaying in the wind.",
+    "As folhas estão balançando com o vento.",
+    "ゆらゆら"
+   ],
+   [
+    "船[ふね]がゆらゆらとゆれた。",
+    "The boat swayed to and fro.",
+    "O barco balançou de um lado para o outro.",
+    "ゆらゆら"
+   ]
+  ],
+  "ゆらゆらと": [
+   [
+    "くらげがゆらゆらと泳[およ]いでいます。",
+    "A jellyfish is gently swimming.",
+    "Uma água-viva está nadando suavemente.",
+    "ゆらゆらと"
+   ],
+   [
+    "糸[いと]がゆらゆらと下[お]りてきた。",
+    "The thread came gently drifting down.",
+    "O fio desceu suavemente.",
+    "ゆらゆらと"
+   ]
+  ],
+  "ゆるす": [
+   [
+    "どうか、ゆるしてください。",
+    "Please forgive me.",
+    "Por favor, me perdoe.",
+    "ゆるして"
+   ],
+   [
+    "弟[おとうと]をゆるしてあげました。",
+    "I forgave my little brother.",
+    "Eu perdoei meu irmãozinho.",
+    "ゆるして"
+   ]
+  ]
+ },
+ "senses": {
+  "ただ": [
+   {
+    "match": [
+     "lightly",
+     "barato"
+    ],
+    "examples": [
+     [
+      "そんなことをしたら、ただではおかないぞ。",
+      "Do that, and I won't let you off lightly!",
+      "Se fizer isso, não vai sair barato!",
+      "ただでは"
+     ],
+     [
+      "うそをついたら、ただではすまないよ。",
+      "If you lie, you won't get off lightly.",
+      "Se mentir, não vai sair barato.",
+      "ただでは"
+     ]
+    ]
+   }
+  ],
+  "ぬける": [
+   {
+    "match": [
+     "drains",
+     "embora"
+    ],
+    "examples": [
+     [
+      "安心[あんしん]して、体[からだ]の力[ちから]がぬけた。",
+      "Relieved, the strength drained from my body.",
+      "Aliviado, a força foi embora do meu corpo.",
+      "ぬけた"
+     ],
+     [
+      "力[ちから]がぬけて、すわりこんだ。",
+      "My strength drained away and I sank down.",
+      "A força foi embora e eu caí sentado.",
+      "ぬけて"
+     ]
+    ]
+   }
+  ]
+ }
+}

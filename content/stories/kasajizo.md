@@ -4,7 +4,7 @@ japanese: "かさじぞう"
 description: "On a snowy New Year’s Eve, a poor old man gives his straw hats to the stone Jizō."
 age: "Ages 6–7"
 level: "First stories"
-weight: 5
+weight: 8
 image: art/kasajizo-1.webp
 ---
 

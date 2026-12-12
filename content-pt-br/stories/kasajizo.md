@@ -4,7 +4,7 @@ japanese: "かさじぞう"
 description: "Numa véspera de Ano-Novo cheia de neve, um velhinho pobre dá os seus chapéus de palha aos Jizō de pedra."
 age: "6 a 7 anos"
 level: "First stories"
-weight: 5
+weight: 8
 image: art/kasajizo-1.webp
 ---
 

@@ -4,7 +4,7 @@ japanese: "こぶとりじいさん"
 description: "A cheerful old man dances for the ogres and loses the lump on his cheek; his grumpy neighbor tries the same and comes home with two."
 age: "Ages 6–7"
 level: "First stories"
-weight: 9
+weight: 16
 image: art/kobutori-1.webp
 ---
 

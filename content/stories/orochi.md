@@ -4,7 +4,7 @@ japanese: "八岐[やまた]の大蛇[おろち]"
 description: "Banished from heaven, the storm god Susanoo meets a weeping family in Izumo and outwits an eight-headed serpent with eight barrels of strong sake."
 age: "Ages 10–11"
 level: "Longer tales"
-weight: 24
+weight: 41
 image: art/orochi-1.webp
 content_note: "This myth includes a monster serpent that has eaten a family's daughters and a fight with a sword. Nothing is described graphically."
 ---

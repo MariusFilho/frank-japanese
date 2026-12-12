@@ -4,7 +4,7 @@ japanese: "舌[した]切[き]りすずめ"
 description: "A kind old man visits a hidden sparrow inn, and a greedy old woman learns what a heavy basket holds."
 age: "Ages 7–8"
 level: "Growing readers"
-weight: 11
+weight: 18
 image: art/suzume-1.webp
 content_note: "An angry old woman cuts a sparrow’s tongue (told in one short line), and monsters jump out of a basket."
 ---

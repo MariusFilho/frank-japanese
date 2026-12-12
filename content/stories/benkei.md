@@ -4,7 +4,7 @@ japanese: "牛若丸[うしわかまる]と弁慶[べんけい]"
 description: "A giant warrior monk vows to take a thousand swords on Kyoto's Gojō bridge, until one moonlit night a slender boy with a flute slips past every blow."
 age: "Ages 9–10"
 level: "Longer tales"
-weight: 20
+weight: 36
 image: art/benkei-1.webp
 ---
 

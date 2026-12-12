@@ -4,7 +4,7 @@ japanese: "浦島[うらしま]太郎[たろう]"
 description: "A young fisherman rides a turtle to the palace under the sea and comes home with a box he must never open."
 age: "Ages 8–9"
 level: "Growing readers"
-weight: 14
+weight: 24
 image: art/urashima-1.webp
 ---
 

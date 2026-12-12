@@ -4,7 +4,7 @@ japanese: "かちかち山[やま]"
 description: "A sly tanuki tricks a kind old woman, and a clever rabbit teaches him a lesson with crackling firewood and a boat made of mud."
 age: "Ages 7–8"
 level: "Growing readers"
-weight: 13
+weight: 22
 image: art/kachikachi-1.webp
 content_note: "A gentler retelling: the tanuki knocks the old woman down (she is hurt and gets better), his firewood catches fire on his back, and his mud boat sinks before he is rescued. In the traditional tale the old woman is killed."
 ---

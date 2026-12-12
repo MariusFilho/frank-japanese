@@ -4,7 +4,7 @@ japanese: "八岐[やまた]の大蛇[おろち]"
 description: "Expulso do céu, o deus das tempestades Susanoo encontra uma família chorando em Izumo e engana uma serpente de oito cabeças com oito barris de saquê forte."
 age: "10 a 11 anos"
 level: "Longer tales"
-weight: 24
+weight: 41
 image: art/orochi-1.webp
 content_note: "Este mito inclui uma serpente monstruosa que devorou as filhas de uma família e uma luta com espada. Nada é descrito de forma explícita."
 ---

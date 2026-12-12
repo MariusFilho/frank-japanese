@@ -293,7 +293,7 @@ class PublishedSite(unittest.TestCase):
 
     def test_story_spreads_and_word_glosses(self):
         stories = sorted((PUBLIC / "stories").glob("*/index.html"))
-        self.assertEqual(len(stories), 27)
+        self.assertEqual(len(stories), 53)
         for path in stories:
             with self.subTest(story=path.parent.name):
                 story = Page(path)

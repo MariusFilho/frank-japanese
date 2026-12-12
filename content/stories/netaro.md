@@ -4,7 +4,7 @@ japanese: "三年[さんねん]寝[ね]太郎[たろう]"
 description: "A young man sleeps through three dry years while his village waits for rain, then wakes with a plan to bring the river to the fields."
 age: "Ages 7–8"
 level: "Growing readers"
-weight: 12
+weight: 20
 image: art/netaro-1.webp
 ---
 

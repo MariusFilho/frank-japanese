@@ -4,7 +4,7 @@ japanese: "かちかち山[やま]"
 description: "Um tanuki espertalhão engana uma velhinha bondosa, e um coelho esperto lhe dá uma lição com lenha que estala e um barco de barro."
 age: "7 a 8 anos"
 level: "Growing readers"
-weight: 13
+weight: 22
 image: art/kachikachi-1.webp
 content_note: "Uma versão mais suave: o tanuki derruba a velhinha (ela se machuca e se recupera), a lenha pega fogo nas costas dele e o barco de barro afunda antes que ele seja salvo. No conto tradicional, a velhinha morre."
 ---

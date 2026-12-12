@@ -4,7 +4,7 @@ japanese: "ごん狐[ぎつね]"
 description: "A história de Niimi Nankichi, de 1932, sobre uma raposinha solitária que faz uma travessura cruel, tenta se redimir em segredo e é compreendida tarde demais."
 age: "10 a 11 anos"
 level: "Longer tales"
-weight: 23
+weight: 40
 image: art/gongitsune-1.webp
 content_note: "Esta história tem um final triste: a mãe de um rapaz morre, e depois ele atira na raposinha sem saber que era ela quem lhe trazia presentes. Nada é descrito de forma explícita."
 ---

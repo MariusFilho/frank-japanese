@@ -4,7 +4,7 @@ japanese: "こぶとりじいさん"
 description: "Um velhinho alegre dança para os ogros e perde o caroço da bochecha; o vizinho ranzinza tenta o mesmo e volta para casa com dois."
 age: "6 a 7 anos"
 level: "First stories"
-weight: 9
+weight: 16
 image: art/kobutori-1.webp
 ---
 

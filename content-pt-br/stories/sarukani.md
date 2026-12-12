@@ -4,7 +4,7 @@ japanese: "さるかに合戦[がっせん]"
 description: "Um macaco guloso prega uma peça maldosa num caranguejo, e os amigos do caranguejo ensinam o macaco a pedir desculpas."
 age: "6 a 7 anos"
 level: "First stories"
-weight: 6
+weight: 10
 image: art/sarukani-1.webp
 ---
 

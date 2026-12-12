@@ -4,7 +4,7 @@ japanese: "ごん狐[ぎつね]"
 description: "Niimi Nankichi's 1932 story of a lonely little fox who plays a cruel prank, tries to make up for it in secret, and is understood too late."
 age: "Ages 10–11"
 level: "Longer tales"
-weight: 23
+weight: 40
 image: art/gongitsune-1.webp
 content_note: "This story ends sadly: a young man's mother dies, and later he shoots the little fox without knowing it has been bringing him gifts. Nothing is described graphically."
 ---

@@ -4,7 +4,7 @@ japanese: "七夕[たなばた]"
 description: "A princesa tecelã e o pastor de vacas são separados pela Via Láctea e só podem se encontrar uma vez por ano, numa ponte de pegas."
 age: "6 a 7 anos"
 level: "First stories"
-weight: 8
+weight: 14
 image: art/tanabata-1.webp
 ---
 

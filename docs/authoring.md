@@ -14,7 +14,7 @@ Every page exists at the same path in both trees, for example
   prompts and notes, and the front matter text change.
 - Front matter keys and values that are not prose (`weight`, `sequence`,
   `image`, `age` numbers, `level`) are the same. `level` stays in English in
-  both trees (`First stories`, `Growing readers`, `Longer tales`); the
+  both trees (`First stories`, `Growing readers`, `Longer tales`, `Classic short stories`); the
   templates translate it. Translate `age` (`Ages 5–6` → `5 a 6 anos`).
 - Write natural Brazilian Portuguese (você, not tu), not a word-for-word copy.
 

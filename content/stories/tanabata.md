@@ -4,7 +4,7 @@ japanese: "七夕[たなばた]"
 description: "The weaver princess and the cowherd are parted by the Milky Way and may meet only once a year, on a bridge of magpies."
 age: "Ages 6–7"
 level: "First stories"
-weight: 8
+weight: 14
 image: art/tanabata-1.webp
 ---
 

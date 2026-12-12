@@ -3,6 +3,7 @@ import { kanjiDetails } from './kanji-data.mjs';
 import { pronunciation } from './pronunciation.mjs';
 import { plainText, rubySegments } from './ruby.mjs';
 import { language, ui } from './ui-language.mjs';
+import { particleBreakdown } from './particles.mjs';
 import { examplesFor, loadWordExamples } from './word-examples.mjs';
 import { matches, storageKey, vocabulary, wordKey } from './vocabulary-store.mjs';
 
@@ -343,6 +344,13 @@ if (buttons.length) {
         const lemma = element('span', word);
         lemma.lang = 'ja';
         lemmaLine.replaceChildren(document.createTextNode(ui.dictionaryForm), lemma);
+        for (const { particle, meaning } of particleBreakdown(surface, word, language)) {
+          const mark = element('span', particle);
+          mark.lang = 'ja';
+          const note = element('span', ` (${meaning})`);
+          note.className = 'particle-meaning';
+          lemmaLine.append(' + ', mark, note);
+        }
       }
       writePronunciation(hint, pronunciation(key || surface, spoken), surface);
       audio.status.textContent = '';

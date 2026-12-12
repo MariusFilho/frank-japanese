@@ -4,7 +4,7 @@ japanese: "天狗[てんぐ]のかくれみの"
 description: "A clever boy trades a plain bamboo tube for a tengu’s magic straw cloak, and finds out that being invisible does not last."
 age: "Ages 8–9"
 level: "Growing readers"
-weight: 17
+weight: 30
 image: art/tengu-1.webp
 ---
 

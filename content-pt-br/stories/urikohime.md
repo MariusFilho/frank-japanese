@@ -4,7 +4,7 @@ japanese: "瓜子姫[うりこひめ]"
 description: "Uma menina nascida de um melão cresce tecendo panos lindos, até que um diabinho trapaceiro toma o lugar dela e um passarinho canta a verdade."
 age: "8 a 9 anos"
 level: "Growing readers"
-weight: 18
+weight: 32
 image: art/urikohime-1.webp
 ---
 

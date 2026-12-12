@@ -4,7 +4,7 @@ japanese: "金[きん]太郎[たろう]"
 description: "Um menino da montanha que luta com ursos e brinca com os bichos é tão forte que um samurai o leva para a capital."
 age: "5 a 6 anos"
 level: "First stories"
-weight: 4
+weight: 6
 image: art/kintaro-1.webp
 ---
 

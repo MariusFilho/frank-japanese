@@ -4,7 +4,7 @@ japanese: "瓜子姫[うりこひめ]"
 description: "A girl born from a melon grows up weaving beautiful cloth, until a tricky imp takes her place and a little bird sings the truth."
 age: "Ages 8–9"
 level: "Growing readers"
-weight: 18
+weight: 32
 image: art/urikohime-1.webp
 ---
 

@@ -4,7 +4,7 @@ japanese: "雪女[ゆきおんな]"
 description: "A young woodcutter is spared by a woman of snow, on one condition he must never break."
 age: "Ages 11–12"
 level: "Longer tales"
-weight: 25
+weight: 43
 image: art/yukionna-1.webp
 content_note: "This ghost story includes an old man who dies in the cold and a spirit who threatens a young man. Nothing is described graphically."
 ---

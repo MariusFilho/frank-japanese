@@ -4,7 +4,7 @@ japanese: "三年[さんねん]寝[ね]太郎[たろう]"
 description: "Um rapaz dorme três anos de seca enquanto a aldeia espera pela chuva, e acorda com um plano para levar o rio até os campos."
 age: "7 a 8 anos"
 level: "Growing readers"
-weight: 12
+weight: 20
 image: art/netaro-1.webp
 ---
 

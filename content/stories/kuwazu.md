@@ -4,7 +4,7 @@ japanese: "食[く]わず女房[にょうぼう]"
 description: "A stingy man marries a beautiful woman who never eats, until he wonders why his rice keeps disappearing."
 age: "Ages 11–12"
 level: "Longer tales"
-weight: 26
+weight: 45
 image: art/kuwazu-1.webp
 content_note: "This eerie folktale has a wife who turns out to be a mountain witch with a hidden second mouth, and she carries the man off in a tub before he escapes. Nothing is described graphically."
 ---

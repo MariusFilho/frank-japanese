@@ -482,6 +482,10 @@ h3 {
   background: var(--light);
   border-radius: 0.85rem;
 }
+.word-lemma .particle-meaning {
+  color: var(--muted);
+  font-size: 0.9em;
+}
 .home-story[hidden] {
   display: none;
 }
@@ -901,7 +905,7 @@ summary {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: clamp(1.35rem, 4vw, 3.4rem);
-  align-items: center;
+  align-items: start;
   padding: clamp(1.15rem, 3vw, 2.35rem);
   margin: 0 0 1.5rem;
   border: 1px solid var(--rule);
@@ -913,6 +917,13 @@ summary {
 }
 .spread-art {
   margin: 0;
+}
+@media (min-width: 768px) {
+  /* Long passages scroll past the picture; keep it in view beside the text. */
+  .spread-art {
+    position: sticky;
+    top: 5rem;
+  }
 }
 .spread-art img {
   border-radius: 0.45rem;

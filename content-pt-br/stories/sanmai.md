@@ -4,7 +4,7 @@ japanese: "三枚[さんまい]のお札[ふだ]"
 description: "Um jovem monge que colhia castanhas passa a noite com uma velhinha bondosa que, na verdade, é uma bruxa da montanha, e três amuletos de papel do seu mestre o ajudam a voltar para casa."
 age: "9 a 10 anos"
 level: "Longer tales"
-weight: 21
+weight: 37
 image: art/sanmai-1.webp
 ---
 

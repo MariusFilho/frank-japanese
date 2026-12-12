@@ -4,7 +4,7 @@ japanese: "ぶんぶくちゃがま"
 description: "A chaleira de um templo ganha cabeça, rabo e patas no fogo, e anda na corda bamba para deixar rico um sucateiro pobre."
 age: "6 a 7 anos"
 level: "First stories"
-weight: 7
+weight: 12
 image: art/bunbuku-1.webp
 ---
 

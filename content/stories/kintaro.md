@@ -4,7 +4,7 @@ japanese: "金[きん]太郎[たろう]"
 description: "A mountain boy who wrestles bears and plays with the animals is so strong that a samurai takes him to the capital."
 age: "Ages 5–6"
 level: "First stories"
-weight: 4
+weight: 6
 image: art/kintaro-1.webp
 ---
 

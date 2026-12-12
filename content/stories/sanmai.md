@@ -4,7 +4,7 @@ japanese: "三枚[さんまい]のお札[ふだ]"
 description: "A young monk gathering chestnuts spends the night with a kind old woman who is really a mountain witch, and three paper charms from his priest race him home."
 age: "Ages 9–10"
 level: "Longer tales"
-weight: 21
+weight: 37
 image: art/sanmai-1.webp
 ---
 

@@ -4,7 +4,7 @@ japanese: "一寸[いっすん]法師[ぼうし]"
 description: "Um menino do tamanho de um polegar navega até a capital numa tigela de arroz e enfrenta um ogro com uma agulha."
 age: "9 a 10 anos"
 level: "Longer tales"
-weight: 19
+weight: 35
 image: art/issun-1.webp
 ---
 
