@@ -11,7 +11,7 @@
       {{ if and $story .Params.content_note }}<p class="content-note">{{ .Params.content_note }}</p>{{ end }}
     </header>
     {{ if and (not $story) .Params.image }}
-    <figure class="lesson-banner"><img src="{{ .Params.image | relURL }}" alt="{{ .Params.image_alt }}"></figure>
+    <figure class="lesson-banner"><img src="{{ partial "fingerprinted.html" .Params.image }}" alt="{{ .Params.image_alt }}"></figure>
     {{ end }}
     {{ if and (not $story) (ne .Section "vocabulary") (gt (len (findRE "<li>" .TableOfContents)) 2) }}
     <details class="lesson-toc"><summary>{{ T "frank-in-lesson" }}</summary>{{ .TableOfContents }}</details>

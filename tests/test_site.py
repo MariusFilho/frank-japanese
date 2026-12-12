@@ -15,6 +15,9 @@ READING = re.compile(r"([々〆ヶ一-鿿㐀-䶿0-9０-９]+)\[([^\]]+)\]")
 GROUPS = ("kana", "everyday", "places", "travel")
 
 
+FINGERPRINTED = re.compile(r"\.[0-9a-f]{64}\.\w+$")
+
+
 def generated(name):
     source = (PUBLIC / name).read_text(encoding="utf-8")
     return json.loads(source.partition(" = ")[2].partition(";\n")[0])
@@ -128,8 +131,32 @@ class PublishedSite(unittest.TestCase):
                     ))
                     if name == "vocabulary.mjs":
                         self.assertNotIn(b"from \"./", content)
+                    elif name == "site.css":
+                        fonts = re.findall(rb'url\("([^"]+)"\)', content)
+                        self.assertTrue(fonts)
+                        self.assertTrue(all(FINGERPRINTED.search(url.decode()) for url in fonts), fonts)
                     else:
                         self.assertEqual(content, (PUBLIC / name).read_bytes())
+
+    def test_art_and_fonts_are_published_only_with_fingerprints(self):
+        for folder, suffix in (("art", ".webp"), ("fonts", ".woff2")):
+            files = list((PUBLIC / folder).glob("*" + suffix))
+            self.assertTrue(files, folder)
+            for file in files:
+                self.assertRegex(file.name, FINGERPRINTED, file)
+        for path in reader_pages():
+            for image in Page(path).select("img"):
+                self.assertRegex(image["src"], FINGERPRINTED, path)
+
+    def test_pages_carry_the_build_that_version_txt_names(self):
+        version = PUBLIC / "version.txt"
+        build = version.read_text(encoding="utf-8") if version.exists() else ""
+        if not build:
+            self.skipTest("Built without HUGO_PARAMS_BUILD, as in local previews.")
+        for locale in ("", "pt-br/"):
+            [meta] = [m for m in Page(PUBLIC / locale / "index.html").select("meta") if m.get("name") == "frank-build"]
+            self.assertEqual(meta["content"], build)
+            self.assertEqual(meta["data-version-url"], BASE + "version.txt")
 
     def test_internal_navigation_and_assets_use_the_project_prefix(self):
         for path in PUBLIC.rglob("index.html"):

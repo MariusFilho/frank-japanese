@@ -2,7 +2,11 @@
 {{- /* Apply the saved furigana and story-pronunciation choices before the first paint. */}}
 <script>try{var d=document.documentElement.dataset;if(localStorage.getItem("frank-japanese.furigana")==="off")d.furigana="off";if(localStorage.getItem("frank-japanese.line-hints")==="on")d.lineHints="on"}catch(e){}</script>
 {{- /* Pin the reader bundle and its fetched data to the same build as the HTML. */ -}}
-{{- $css := resources.Get "frank-japanese/site.css" | resources.Copy "site.css" | fingerprint }}
+{{- $styles := (resources.Get "frank-japanese/site.css").Content }}
+{{- range findRE `fonts/[\w-]+\.woff2` $styles }}
+  {{- $styles = replace $styles . (partial "fingerprinted.html" .) }}
+{{- end }}
+{{- $css := resources.FromString "site.css" $styles | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 {{- $scriptOptions := dict "format" "esm" "minify" true "charset" "utf8" }}
 {{- $vocabulary := resources.Get "frank-japanese/vocabulary.mjs" | js.Build (merge $scriptOptions (dict "targetPath" "vocabulary.mjs")) | fingerprint }}
@@ -12,7 +16,11 @@
 <script type="module" id="frank-vocabulary" src="{{ $vocabulary.RelPermalink }}"
   data-audio-index="{{ $audio.RelPermalink }}" data-phrase-audio-index="{{ $phraseAudio.RelPermalink }}"
   data-examples="{{ $examples.RelPermalink }}"></script>
-{{- range slice "references.mjs" "browse.mjs" }}
+{{- with site.Params.build }}
+{{- /* Pages can be cached for 10 minutes; fresh-build.mjs reloads one that is older than the live deploy. */}}
+<meta name="frank-build" content="{{ . }}" data-version-url="{{ (resources.FromString "version.txt" .).RelPermalink }}">
+{{- end }}
+{{- range slice "references.mjs" "browse.mjs" "fresh-build.mjs" }}
   {{- $script := resources.Get (printf "frank-japanese/%s" .) | js.Build (merge $scriptOptions (dict "targetPath" .)) | fingerprint }}
 <script type="module" src="{{ $script.RelPermalink }}"></script>
 {{- end }}

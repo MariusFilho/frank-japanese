@@ -28,6 +28,8 @@ jobs:
           hugo-version: '0.170.1'
           extended: true
       - name: Test and build
+        env:
+          HUGO_PARAMS_BUILD: ${{ github.sha }}
         run: |
           node --test
           hugo --minify --panicOnWarning

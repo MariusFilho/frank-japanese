@@ -16,7 +16,7 @@
   {{- $script := delimit $spoken "\n" -}}
   {{- $audio := printf "audio/passages/%s.mp3" (substr (sha256 $script) 0 20) -}}
   <section class="spread">
-    <figure class="spread-art"><img src="{{ .Get 0 | relURL }}" alt="{{ .Get 1 }}" loading="lazy"></figure>
+    <figure class="spread-art"><img src="{{ partial "fingerprinted.html" (.Get 0) }}" alt="{{ .Get 1 }}" loading="lazy"></figure>
     <div class="spread-text">
       <div class="passage-audio">
         <p>{{ T "frank-listen-passage" }}</p>

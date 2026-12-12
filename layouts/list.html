@@ -13,7 +13,7 @@
         <div class="story-grid">
           {{ range .Pages.ByWeight }}
           <a class="story-card" href="{{ .RelPermalink }}">
-            <img src="{{ .Params.image | relURL }}" alt="" loading="lazy">
+            <img src="{{ partial "fingerprinted.html" .Params.image }}" alt="" loading="lazy">
             <div><p class="eyebrow">{{ .Params.age }}</p><h3>{{ .Title }}</h3><p lang="ja">{{ .Params.japanese }}</p></div>
           </a>
           {{ end }}

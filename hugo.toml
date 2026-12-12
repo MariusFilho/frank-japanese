@@ -11,12 +11,19 @@ enableRobotsTXT = true
   [[module.mounts]]
     source = 'static'
     target = 'assets/frank-japanese'
-    files = ['*.mjs', 'site.css', 'audio/index.json', 'audio/examples/index.json', 'word-examples.json']
+    files = ['*.mjs', 'site.css', 'audio/index.json', 'audio/examples/index.json', 'word-examples.json', 'art/*.webp', 'fonts/*.woff2']
+  # Art and fonts are published only with fingerprinted names (see _partials/fingerprinted.html).
+  [[module.mounts]]
+    source = 'static'
+    target = 'static'
+    files = ['! art/*.webp', '! fonts/*.woff2']
 
 [outputs]
   home = ['HTML']
 
 [params]
+  # Set by CI (HUGO_PARAMS_BUILD) so open pages can tell when a newer deploy is live.
+  build = ''
   description = 'A quiet place to learn hiragana, katakana and kanji, then read Japanese folktales.'
   navbar.displayTitle = false
   search.enable = false
