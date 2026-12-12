@@ -8,7 +8,7 @@ This is a sister site to [Frank Korean](https://github.com/akitaonrails/frank-ko
 
 - [Hiragana](https://akitaonrails.github.io/frank-japanese/lessons/kana/hiragana/) teaches the whole chart row by row. Each letter has audio, and the lesson explains the beat of Japanese: small **っ**, long vowels and **ん**. Katakana, the first kanji, and particles such as **は** (said *wa*) come next.
 - [First words](https://akitaonrails.github.io/frank-japanese/lessons/everyday/first-words/) gives you words you'll meet again in the stories. Tap **桃** to see "peach", the reading **[もも]**, the beat hint **mo-mo**, its kanji card, and short examples with audio.
-- [Momotarō, the Peach Boy](https://akitaonrails.github.io/frank-japanese/stories/momotaro/) is the first of twelve illustrated folktales. Read a passage, play the Japanese at a study pace, and open the English when you get stuck. The stories run from the easiest to longer tales such as Kaguya-hime and Hōichi.
+- [Momotarō, the Peach Boy](https://akitaonrails.github.io/frank-japanese/stories/momotaro/) is the first of twelve illustrated folktales. Read a passage, play the Japanese at a study pace, and open the English when you get stuck. Press **Pronunciation** beside the audio to show an ear-first hint under every line, such as **mu-ka-shi-mu-ka-shi**. The choice carries over to every story. The stories run from the easiest to longer tales such as Kaguya-hime and Hōichi.
 
 Kanji are shown with furigana. Use the **あ** button at the top to hide them once you're ready, and turn them back on whenever you need to. A word popup always shows the full reading, so you never lose it. The popup also lists each kanji's meaning, radical, parts and on/kun readings.
 

@@ -7,29 +7,43 @@ import { examplesFor, loadWordExamples } from './word-examples.mjs';
 import { matches, storageKey, vocabulary, wordKey } from './vocabulary-store.mjs';
 
 const furiganaKey = 'frank-japanese.furigana';
+const lineHintsKey = 'frank-japanese.line-hints';
 
 let storage;
 try { storage = window.localStorage; } catch { /* The vocabulary store can work in memory. */ }
 
 const root = document.documentElement;
-const furiganaButtons = [...document.querySelectorAll('[data-furigana-toggle]')];
-function syncFurigana() {
-  try {
-    if (storage?.getItem(furiganaKey) === 'off') root.dataset.furigana = 'off';
-    else delete root.dataset.furigana;
-  } catch { /* Keep the current page setting. */ }
-  for (const button of furiganaButtons) button.setAttribute('aria-pressed', String(root.dataset.furigana !== 'off'));
+
+// A page-wide switch saved in localStorage as 'on' or 'off'. While it is not
+// at its default, <html> carries the choice, e.g. data-furigana="off", so CSS
+// and the inline script in head-end.html can apply it before the first paint.
+function pageSetting(key, attribute, selector, defaultOn) {
+  const buttons = [...document.querySelectorAll(selector)];
+  const isOn = () => (attribute in root.dataset ? root.dataset[attribute] === 'on' : defaultOn);
+  const apply = on => {
+    if (on === defaultOn) delete root.dataset[attribute];
+    else root.dataset[attribute] = on ? 'on' : 'off';
+    for (const button of buttons) button.setAttribute('aria-pressed', String(on));
+  };
+  const sync = () => {
+    let saved;
+    try { saved = storage?.getItem(key); } catch { saved = undefined; }
+    if (saved === 'on' || saved === 'off') apply(saved === 'on');
+    else if (saved === null) apply(defaultOn); // Nothing saved, or the storage was cleared.
+    else apply(isOn()); // Storage is unavailable: keep this page's setting.
+  };
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      const on = !isOn();
+      apply(on);
+      try { storage?.setItem(key, on ? 'on' : 'off'); } catch { /* Applies to this page only. */ }
+    });
+  }
+  sync();
+  return sync;
 }
-for (const button of furiganaButtons) {
-  button.addEventListener('click', () => {
-    const hide = root.dataset.furigana !== 'off';
-    if (hide) root.dataset.furigana = 'off';
-    else delete root.dataset.furigana;
-    try { storage?.setItem(furiganaKey, hide ? 'off' : 'on'); } catch { /* Applies to this page only. */ }
-    for (const other of furiganaButtons) other.setAttribute('aria-pressed', String(!hide));
-  });
-}
-syncFurigana();
+const syncFurigana = pageSetting(furiganaKey, 'furigana', '[data-furigana-toggle]', true);
+const syncLineHints = pageSetting(lineHintsKey, 'lineHints', '[data-line-hint-toggle]', false);
 
 const store = vocabulary(storage);
 const buttons = [...document.querySelectorAll('button[data-word]')];
@@ -350,10 +364,11 @@ function refresh() {
   syncHighlights();
   renderNotebook();
   syncFurigana();
+  syncLineHints();
   if (dialog?.open) updateSave();
 }
 window.addEventListener('storage', event => {
-  if (event.key === storageKey || event.key === furiganaKey || event.key === null) refresh();
+  if (event.key === storageKey || event.key === furiganaKey || event.key === lineHintsKey || event.key === null) refresh();
 });
 window.addEventListener('pageshow', event => {
   if (event.persisted) refresh();
@@ -365,6 +380,15 @@ renderNotebook();
 for (const hintNode of document.querySelectorAll('[data-phrase-pronunciation]')) {
   const phrase = hintNode.dataset.phrasePronunciation;
   writePronunciation(hintNode, pronunciation(phrase), phrase);
+}
+
+for (const hintNode of document.querySelectorAll('[data-line-pronunciation]')) {
+  // One span per spoken phrase, so a narrow screen wraps between phrases, not inside one.
+  const phrases = pronunciation(hintNode.dataset.linePronunciation).hint.split(' ');
+  phrases.forEach((phrase, index) => {
+    if (index > 0) hintNode.append(' ');
+    hintNode.append(element('span', phrase));
+  });
 }
 
 for (const button of document.querySelectorAll('[data-say]')) {

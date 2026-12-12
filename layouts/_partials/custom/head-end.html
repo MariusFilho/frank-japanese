@@ -1,6 +1,6 @@
 <link rel="icon" href="{{ "mark.svg" | relURL }}" type="image/svg+xml">
-{{- /* Apply the saved furigana choice before the first paint. */}}
-<script>try{if(localStorage.getItem("frank-japanese.furigana")==="off")document.documentElement.dataset.furigana="off"}catch(e){}</script>
+{{- /* Apply the saved furigana and story-pronunciation choices before the first paint. */}}
+<script>try{var d=document.documentElement.dataset;if(localStorage.getItem("frank-japanese.furigana")==="off")d.furigana="off";if(localStorage.getItem("frank-japanese.line-hints")==="on")d.lineHints="on"}catch(e){}</script>
 {{- /* Pin the reader bundle and its fetched data to the same build as the HTML. */ -}}
 {{- $css := resources.Get "frank-japanese/site.css" | resources.Copy "site.css" | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">

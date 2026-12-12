@@ -162,3 +162,6 @@ other = "Language"
 
 [frank-credits]
 other = 'Audio: <span lang="ja">VOICEVOX:冥鳴ひまり</span>. Kanji data: <a rel="license" href="https://www.edrdg.org/edrdg/licence.html">EDRDG KANJIDIC2 and KRADFILE</a>, CC BY-SA 4.0.'
+
+[frank-pronunciation]
+other = "Pronunciation"

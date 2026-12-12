@@ -250,6 +250,20 @@ class PublishedSite(unittest.TestCase):
                 self.assertEqual(clip[1] & 0xE0, 0xE0)
             self.assertEqual(spoken, page.full_lines)
 
+    def test_every_story_line_has_a_pronunciation_hint_behind_a_toggle(self):
+        readings = generated("spoken-japanese.mjs")
+        for language in (PUBLIC, PUBLIC / "pt-br"):
+            for path in (language / "stories").glob("*/index.html"):
+                page = Page(path)
+                hints = [p["data-line-pronunciation"] for p in page.select("p") if "data-line-pronunciation" in p]
+                with self.subTest(page=path):
+                    self.assertEqual(hints, page.full_lines)
+                    for line in hints:
+                        self.assertTrue(readings[line][1], line)
+                    toggles = [b for b in page.select("button") if "data-line-hint-toggle" in b]
+                    self.assertEqual(len(toggles), len(page.select("audio")))
+                    self.assertTrue(all(b["aria-pressed"] == "false" for b in toggles))
+
     def test_story_spreads_and_word_glosses(self):
         stories = sorted((PUBLIC / "stories").glob("*/index.html"))
         self.assertGreaterEqual(len(stories), 12)

@@ -159,7 +159,7 @@ html[data-furigana="off"] ruby rt {
   align-items: center;
   gap: 0.45rem;
 }
-.furigana-toggle {
+:is(.furigana-toggle, .setting-toggle) {
   display: inline-flex;
   align-items: center;
   gap: 0.32rem;
@@ -172,7 +172,7 @@ html[data-furigana="off"] ruby rt {
   font: 620 0.9rem/1 var(--body);
   cursor: pointer;
 }
-.furigana-toggle[aria-pressed="true"] {
+:is(.furigana-toggle, .setting-toggle)[aria-pressed="true"] {
   background: var(--light);
   border-color: var(--accent);
   color: var(--accent);
@@ -927,6 +927,32 @@ summary {
   font-size: clamp(1.45rem, 2.85vw, 2.05rem);
   line-height: 2.3;
   margin-bottom: 0.45rem;
+}
+.passage-audio {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.75rem;
+}
+.passage-audio p {
+  flex-basis: 100%;
+}
+.passage-audio audio {
+  flex: 1 1 16rem;
+}
+.line-hint {
+  display: none;
+  margin: -0.35rem 0 0.75rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+.line-hint span,
+.word-group {
+  white-space: nowrap;
+}
+html[data-line-hints="on"] .line-hint {
+  display: block;
 }
 .spread-text details {
   margin: 0.9rem 0 0;
