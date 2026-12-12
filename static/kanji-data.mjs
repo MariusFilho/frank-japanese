@@ -120,6 +120,32 @@ export const kanjiCatalog = {
 "on": "チュウ",
 "kun": "なか、うち、あた(る)"
 },
+"丸": {
+"en": "round, circle; ending of boys' names (牛若丸)",
+"pt": "redondo, círculo; final de nomes de meninos (牛若丸)",
+"radical": "丶",
+"radical_en": "dot",
+"radical_pt": "ponto",
+"parts": [
+"九",
+"丶"
+],
+"on": "ガン",
+"kun": "まる、まる(める)、まる(い)"
+},
+"主": {
+"en": "master, lord, main",
+"pt": "senhor, dono, principal",
+"radical": "丶",
+"radical_en": "dot",
+"radical_pt": "ponto",
+"parts": [
+"王",
+"丶"
+],
+"on": "シュ、ス、シュウ",
+"kun": "ぬし、おも、あるじ"
+},
 "之": {
 "en": "of (classical); used in names",
 "pt": "de (clássico); usado em nomes",
@@ -377,6 +403,21 @@ export const kanjiCatalog = {
 "on": "ジュウ、ヂュウ、チュウ",
 "kun": "す(む)、す(まう)、ず(まい)"
 },
+"佐": {
+"en": "help, assist; used in names (Susanoo)",
+"pt": "ajudar, auxiliar; usado em nomes (Susanoo)",
+"radical": "人",
+"radical_en": "person",
+"radical_pt": "pessoa",
+"parts": [
+"ノ",
+"一",
+"亻",
+"工"
+],
+"on": "サ",
+"kun": ""
+},
 "体": {
 "en": "body",
 "pt": "corpo",
@@ -581,6 +622,21 @@ export const kanjiCatalog = {
 "on": "リョウ",
 "kun": ""
 },
+"僧": {
+"en": "Buddhist monk",
+"pt": "monge budista",
+"radical": "人",
+"radical_en": "person",
+"radical_pt": "pessoa",
+"parts": [
+"亻",
+"田",
+"日",
+"丷"
+],
+"on": "ソウ",
+"kun": ""
+},
 "元": {
 "en": "origin, source; former",
 "pt": "origem, fonte; antigo",
@@ -593,6 +649,19 @@ export const kanjiCatalog = {
 ],
 "on": "ゲン、ガン",
 "kun": "もと"
+},
+"兄": {
+"en": "older brother",
+"pt": "irmão mais velho",
+"radical": "儿",
+"radical_en": "legs",
+"radical_pt": "pernas",
+"parts": [
+"口",
+"儿"
+],
+"on": "ケイ、キョウ",
+"kun": "あに"
 },
 "充": {
 "en": "fill, charge (battery)",
@@ -835,6 +904,19 @@ export const kanjiCatalog = {
 "on": "セツ、サイ",
 "kun": "き(る)、き(り)、ぎ(り)"
 },
+"列": {
+"en": "row, line, file",
+"pt": "fila, fileira",
+"radical": "刀",
+"radical_en": "knife",
+"radical_pt": "faca",
+"parts": [
+"刂",
+"歹"
+],
+"on": "レツ、レ",
+"kun": ""
+},
 "判": {
 "en": "judge; seal, stamp",
 "pt": "julgar; selo, carimbo",
@@ -930,6 +1012,21 @@ export const kanjiCatalog = {
 ],
 "on": "ゼン",
 "kun": "まえ"
+},
+"剣": {
+"en": "sword, blade",
+"pt": "espada, lâmina",
+"radical": "刀",
+"radical_en": "knife",
+"radical_pt": "faca",
+"parts": [
+"刂",
+"口",
+"人",
+"𠆢"
+],
+"on": "ケン",
+"kun": "つるぎ"
 },
 "割": {
 "en": "divide, discount; proportion",
@@ -1117,6 +1214,20 @@ export const kanjiCatalog = {
 "on": "ラン",
 "kun": "たまご"
 },
+"原": {
+"en": "field, plain; original",
+"pt": "campo, planície; original",
+"radical": "厂",
+"radical_en": "cliff",
+"radical_pt": "penhasco",
+"parts": [
+"小",
+"白",
+"厂"
+],
+"on": "ゲン",
+"kun": "はら"
+},
 "参": {
 "en": "visit (a shrine); join",
 "pt": "visitar (um templo); participar",
@@ -1130,6 +1241,20 @@ export const kanjiCatalog = {
 ],
 "on": "サン、シン",
 "kun": "まい(る)、まい、まじわる"
+},
+"友": {
+"en": "friend",
+"pt": "amigo",
+"radical": "又",
+"radical_en": "again",
+"radical_pt": "de novo",
+"parts": [
+"ノ",
+"一",
+"又"
+],
+"on": "ユウ",
+"kun": "とも"
 },
 "取": {
 "en": "take, get, pick up",
@@ -1169,6 +1294,32 @@ export const kanjiCatalog = {
 ],
 "on": "コウ、ク",
 "kun": "くち"
+},
+"古": {
+"en": "old",
+"pt": "velho",
+"radical": "口",
+"radical_en": "mouth",
+"radical_pt": "boca",
+"parts": [
+"口",
+"十"
+],
+"on": "コ",
+"kun": "ふる(い)、ふる、ふる(す)"
+},
+"句": {
+"en": "phrase, verse",
+"pt": "frase, verso",
+"radical": "口",
+"radical_en": "mouth",
+"radical_pt": "boca",
+"parts": [
+"口",
+"勹"
+],
+"on": "ク",
+"kun": ""
 },
 "台": {
 "en": "stand, platform; counter for machines",
@@ -1279,6 +1430,19 @@ export const kanjiCatalog = {
 "on": "メイ、ミョウ",
 "kun": "な"
 },
+"向": {
+"en": "face, toward; over there (向こう)",
+"pt": "virar-se para, em direção a; lá (向こう)",
+"radical": "口",
+"radical_en": "mouth",
+"radical_pt": "boca",
+"parts": [
+"口",
+"冂"
+],
+"on": "コウ",
+"kun": "む(く)、む(い)、む(き)"
+},
 "吹": {
 "en": "blow (wind, breath)",
 "pt": "soprar (vento, fôlego)",
@@ -1334,6 +1498,23 @@ export const kanjiCatalog = {
 ],
 "on": "ワ、オ、カ",
 "kun": "やわ(らぐ)、やわ(らげる)、なご(む)"
+},
+"咲": {
+"en": "bloom, blossom",
+"pt": "florescer, desabrochar",
+"radical": "口",
+"radical_en": "mouth",
+"radical_pt": "boca",
+"parts": [
+"口",
+"人",
+"大",
+"二",
+"丷",
+"一"
+],
+"on": "ショウ",
+"kun": "さ(く)、ざき"
 },
 "員": {
 "en": "member, staff",
@@ -1393,6 +1574,32 @@ export const kanjiCatalog = {
 "on": "シ",
 "kun": "よ、よ(つ)、よっ(つ)"
 },
+"回": {
+"en": "times (counter), turn around",
+"pt": "vezes (contador), girar",
+"radical": "囗",
+"radical_en": "enclosure",
+"radical_pt": "cercado",
+"parts": [
+"口",
+"囗"
+],
+"on": "カイ、エ",
+"kun": "まわ(る)、まわ(り)、まわ(す)"
+},
+"因": {
+"en": "cause; used in names (Inaba)",
+"pt": "causa; usado em nomes (Inaba)",
+"radical": "囗",
+"radical_en": "enclosure",
+"radical_pt": "cercado",
+"parts": [
+"大",
+"囗"
+],
+"on": "イン",
+"kun": "よ(る)、ちな(む)"
+},
 "団": {
 "en": "group; futon (in 布団)",
 "pt": "grupo; futon (em 布団)",
@@ -1448,6 +1655,16 @@ export const kanjiCatalog = {
 "on": "エン",
 "kun": "その"
 },
+"土": {
+"en": "soil, earth, ground",
+"pt": "solo, terra, chão",
+"radical": "土",
+"radical_en": "earth",
+"radical_pt": "terra",
+"parts": [],
+"on": "ド、ト",
+"kun": "つち"
+},
 "地": {
 "en": "ground, earth, land",
 "pt": "chão, terra, terreno",
@@ -1474,6 +1691,19 @@ export const kanjiCatalog = {
 ],
 "on": "ハン",
 "kun": "さか"
+},
+"坊": {
+"en": "boy; Buddhist monk (お坊さん)",
+"pt": "menino; monge budista (お坊さん)",
+"radical": "土",
+"radical_en": "earth",
+"radical_pt": "terra",
+"parts": [
+"土",
+"方"
+],
+"on": "ボウ、ボッ",
+"kun": ""
 },
 "城": {
 "en": "castle",
@@ -1558,6 +1788,19 @@ export const kanjiCatalog = {
 "on": "バイ",
 "kun": "う(る)、う(れる)"
 },
+"変": {
+"en": "change; strange",
+"pt": "mudar; estranho",
+"radical": "夂",
+"radical_en": "go",
+"radical_pt": "ir",
+"parts": [
+"亠",
+"夂"
+],
+"on": "ヘン",
+"kun": "か(わる)、か(わり)、か(える)"
+},
 "夏": {
 "en": "summer",
 "pt": "verão",
@@ -1622,6 +1865,21 @@ export const kanjiCatalog = {
 "on": "ヤ",
 "kun": "よ、よる"
 },
+"夢": {
+"en": "dream, vision, illusion",
+"pt": "sonho, visão, ilusão",
+"radical": "夕",
+"radical_en": "evening",
+"radical_pt": "entardecer",
+"parts": [
+"罒",
+"夕",
+"冖",
+"艹"
+],
+"on": "ム、ボウ",
+"kun": "ゆめ、ゆめ(みる)、くら(い)"
+},
 "大": {
 "en": "big, large",
 "pt": "grande",
@@ -1660,8 +1918,8 @@ export const kanjiCatalog = {
 "kun": "ふと(い)、ふと(る)"
 },
 "夫": {
-"en": "husband, man",
-"pt": "marido, homem",
+"en": "husband, man; in 大丈夫",
+"pt": "marido, homem; em 大丈夫",
 "radical": "大",
 "radical_en": "big",
 "radical_pt": "grande",
@@ -1712,6 +1970,20 @@ export const kanjiCatalog = {
 "parts": [],
 "on": "ジョ、ニョ、ニョウ",
 "kun": "おんな、め"
+},
+"姥": {
+"en": "old woman, mountain hag (山姥)",
+"pt": "velha, bruxa da montanha (山姥)",
+"radical": "女",
+"radical_en": "woman",
+"radical_pt": "mulher",
+"parts": [
+"女",
+"耂",
+"匕"
+],
+"on": "ボ、モ",
+"kun": "うば"
 },
 "姫": {
 "en": "princess",
@@ -1948,6 +2220,22 @@ export const kanjiCatalog = {
 "on": "カン",
 "kun": "さむ(い)"
 },
+"寝": {
+"en": "sleep, lie down",
+"pt": "dormir, deitar-se",
+"radical": "宀",
+"radical_en": "roof",
+"radical_pt": "telhado",
+"parts": [
+"ヨ",
+"又",
+"冖",
+"宀",
+"爿"
+],
+"on": "シン",
+"kun": "ね(る)、ね(かす)、い(ぬ)"
+},
 "察": {
 "en": "guess; police (in 警察)",
 "pt": "deduzir; polícia (em 警察)",
@@ -2002,6 +2290,20 @@ export const kanjiCatalog = {
 ],
 "on": "ジ",
 "kun": "てら"
+},
+"将": {
+"en": "general, commander",
+"pt": "general, comandante",
+"radical": "寸",
+"radical_en": "inch",
+"radical_pt": "polegada",
+"parts": [
+"寸",
+"爪",
+"爿"
+],
+"on": "ショウ、ソウ",
+"kun": "まさ(に)、はた、まさ"
 },
 "小": {
 "en": "small, little",
@@ -2091,6 +2393,49 @@ export const kanjiCatalog = {
 "parts": [],
 "on": "サン、セン",
 "kun": "やま"
+},
+"岐": {
+"en": "fork, branch off; used in names (Oki, Yamata)",
+"pt": "bifurcar, ramificar; usado em nomes (Oki, Yamata)",
+"radical": "山",
+"radical_en": "mountain",
+"radical_pt": "montanha",
+"parts": [
+"山",
+"支",
+"又",
+"十"
+],
+"on": "キ、ギ",
+"kun": ""
+},
+"岩": {
+"en": "boulder, rock, cliff",
+"pt": "rochedo, rocha, penhedo",
+"radical": "山",
+"radical_en": "mountain",
+"radical_pt": "montanha",
+"parts": [
+"口",
+"山",
+"石"
+],
+"on": "ガン",
+"kun": "いわ"
+},
+"岸": {
+"en": "shore, bank",
+"pt": "margem, costa",
+"radical": "山",
+"radical_en": "mountain",
+"radical_pt": "montanha",
+"parts": [
+"干",
+"山",
+"厂"
+],
+"on": "ガン",
+"kun": "きし"
 },
 "島": {
 "en": "island",
@@ -2260,6 +2605,21 @@ export const kanjiCatalog = {
 ],
 "on": "キ",
 "kun": "かえ(る)、かえ(す)、おく(る)"
+},
+"幡": {
+"en": "flag, banner; used in names (Inaba)",
+"pt": "bandeira, estandarte; usado em nomes (Inaba)",
+"radical": "巾",
+"radical_en": "cloth",
+"radical_pt": "pano",
+"parts": [
+"巾",
+"田",
+"釆",
+"米"
+],
+"on": "マン、ハン、バン",
+"kun": "はた"
 },
 "干": {
 "en": "dry, hang out to dry",
@@ -2442,6 +2802,19 @@ export const kanjiCatalog = {
 "on": "ベン、ヘン",
 "kun": "かんむり、わきま(える)、わ(ける)"
 },
+"式": {
+"en": "ceremony, style",
+"pt": "cerimônia, estilo",
+"radical": "弋",
+"radical_en": "shoot",
+"radical_pt": "disparar",
+"parts": [
+"工",
+"弋"
+],
+"on": "シキ",
+"kun": ""
+},
 "引": {
 "en": "pull, draw",
 "pt": "puxar",
@@ -2498,6 +2871,22 @@ export const kanjiCatalog = {
 "on": "トウ",
 "kun": "あ(たる)、あ(たり)、あ(てる)"
 },
+"影": {
+"en": "shadow, silhouette, phantom",
+"pt": "sombra, silhueta, fantasma",
+"radical": "彡",
+"radical_en": "bristle",
+"radical_pt": "pelos",
+"parts": [
+"口",
+"小",
+"日",
+"亠",
+"彡"
+],
+"on": "エイ",
+"kun": "かげ"
+},
 "役": {
 "en": "role, duty, service",
 "pt": "papel, função, serviço",
@@ -2512,6 +2901,20 @@ export const kanjiCatalog = {
 ],
 "on": "ヤク、エキ",
 "kun": ""
+},
+"彼": {
+"en": "he; that, yonder (彼岸)",
+"pt": "ele; aquele, além (彼岸)",
+"radical": "彳",
+"radical_en": "step",
+"radical_pt": "passo",
+"parts": [
+"皮",
+"又",
+"彳"
+],
+"on": "ヒ",
+"kun": "かれ、かの、か(の)"
 },
 "待": {
 "en": "wait",
@@ -2636,6 +3039,21 @@ export const kanjiCatalog = {
 "on": "ケイ、エ",
 "kun": "めぐ(む)、めぐ(み)"
 },
+"悪": {
+"en": "bad, evil",
+"pt": "mau, ruim, mal",
+"radical": "心",
+"radical_en": "heart",
+"radical_pt": "coração",
+"parts": [
+"｜",
+"一",
+"口",
+"心"
+],
+"on": "アク、オ",
+"kun": "わる(い)、わる、あ(し)"
+},
 "悲": {
 "en": "sad, sorrow",
 "pt": "triste, tristeza",
@@ -2648,6 +3066,21 @@ export const kanjiCatalog = {
 ],
 "on": "ヒ",
 "kun": "かな(しい)、かな(しむ)"
+},
+"慶": {
+"en": "joy, celebrate; used in names (Benkei)",
+"pt": "alegria, celebrar; usado em nomes (Benkei)",
+"radical": "心",
+"radical_en": "heart",
+"radical_pt": "coração",
+"parts": [
+"心",
+"冖",
+"夂",
+"广"
+],
+"on": "ケイ",
+"kun": "よろこ(び)"
 },
 "戦": {
 "en": "war, battle",
@@ -2677,6 +3110,21 @@ export const kanjiCatalog = {
 "on": "コ",
 "kun": "と"
 },
+"房": {
+"en": "room; tassel; wife (in 女房)",
+"pt": "aposento; borla; esposa (em 女房)",
+"radical": "戸",
+"radical_en": "door",
+"radical_pt": "porta",
+"parts": [
+"戸",
+"方",
+"一",
+"尸"
+],
+"on": "ボウ",
+"kun": "ふさ"
+},
 "所": {
 "en": "place",
 "pt": "lugar, local",
@@ -2691,6 +3139,22 @@ export const kanjiCatalog = {
 ],
 "on": "ショ",
 "kun": "ところ、どころ、とこ"
+},
+"扇": {
+"en": "folding fan",
+"pt": "leque",
+"radical": "戸",
+"radical_en": "door",
+"radical_pt": "porta",
+"parts": [
+"羽",
+"戸",
+"冫",
+"一",
+"尸"
+],
+"on": "セン",
+"kun": "おうぎ"
 },
 "手": {
 "en": "hand",
@@ -2820,6 +3284,37 @@ export const kanjiCatalog = {
 "on": "カイ",
 "kun": "あらた(める)、あらた(まる)"
 },
+"教": {
+"en": "teach",
+"pt": "ensinar",
+"radical": "攴",
+"radical_en": "strike",
+"radical_pt": "bater",
+"parts": [
+"子",
+"耂",
+"攵",
+"𠂉"
+],
+"on": "キョウ",
+"kun": "おし(える)、おそ(わる)"
+},
+"数": {
+"en": "number, count",
+"pt": "número, contar",
+"radical": "攴",
+"radical_en": "strike",
+"radical_pt": "bater",
+"parts": [
+"女",
+"米",
+"攵",
+"夂",
+"𠂉"
+],
+"on": "スウ、ス、サク",
+"kun": "かず、かぞ(える)、しばしば"
+},
 "敷": {
 "en": "spread, lay out",
 "pt": "estender, espalhar",
@@ -2945,6 +3440,22 @@ export const kanjiCatalog = {
 "on": "エイ",
 "kun": "うつ(る)、うつ(す)、は(える)"
 },
+"春": {
+"en": "spring (season)",
+"pt": "primavera",
+"radical": "日",
+"radical_en": "sun",
+"radical_pt": "sol",
+"parts": [
+"一",
+"二",
+"日",
+"人",
+"大"
+],
+"on": "シュン",
+"kun": "はる"
+},
 "時": {
 "en": "time, hour, o'clock",
 "pt": "tempo, hora",
@@ -2973,6 +3484,19 @@ export const kanjiCatalog = {
 ],
 "on": "バン",
 "kun": ""
+},
+"暑": {
+"en": "hot (weather), summer heat",
+"pt": "quente (clima), calor",
+"radical": "日",
+"radical_en": "sun",
+"radical_pt": "sol",
+"parts": [
+"日",
+"耂"
+],
+"on": "ショ",
+"kun": "あつ(い)"
 },
 "暮": {
 "en": "live, make a living; dusk",
@@ -3162,6 +3686,20 @@ export const kanjiCatalog = {
 "on": "ソク",
 "kun": "たば、たば(ねる)、つか"
 },
+"条": {
+"en": "avenue (in Kyoto, 五条); article, clause",
+"pt": "avenida (em Kyoto, 五条); artigo, cláusula",
+"radical": "木",
+"radical_en": "tree",
+"radical_pt": "árvore",
+"parts": [
+"木",
+"夂",
+"攵"
+],
+"on": "ジョウ、チョウ、デキ",
+"kun": "えだ、すじ"
+},
 "来": {
 "en": "come; next",
 "pt": "vir; próximo",
@@ -3233,6 +3771,35 @@ export const kanjiCatalog = {
 ],
 "on": "カ",
 "kun": "は(たす)、はた(す)、は(てる)"
+},
+"枝": {
+"en": "branch, twig",
+"pt": "galho, ramo",
+"radical": "木",
+"radical_en": "tree",
+"radical_pt": "árvore",
+"parts": [
+"支",
+"木",
+"十",
+"又"
+],
+"on": "シ",
+"kun": "えだ"
+},
+"柱": {
+"en": "pillar, post, cylinder",
+"pt": "pilar, poste, cilindro",
+"radical": "木",
+"radical_en": "tree",
+"radical_pt": "árvore",
+"parts": [
+"王",
+"木",
+"丶"
+],
+"on": "チュウ",
+"kun": "はしら"
 },
 "査": {
 "en": "investigate, inspect",
@@ -3437,6 +4004,22 @@ export const kanjiCatalog = {
 "on": "トウ、タク",
 "kun": "かい、かじ"
 },
+"櫛": {
+"en": "comb; in Kushinada (櫛名田)",
+"pt": "pente; em Kushinada (櫛名田)",
+"radical": "木",
+"radical_en": "tree",
+"radical_pt": "árvore",
+"parts": [
+"艮",
+"竹",
+"木",
+"卩",
+"𠂉"
+],
+"on": "シツ",
+"kun": "くし、くしけず(る)"
+},
 "欠": {
 "en": "lack, miss; cancel (in 欠航)",
 "pt": "faltar, falhar; cancelar (em 欠航)",
@@ -3472,6 +4055,19 @@ export const kanjiCatalog = {
 "parts": [],
 "on": "シ",
 "kun": "と(まる)、ど(まり)、と(める)"
+},
+"武": {
+"en": "warrior, military",
+"pt": "guerreiro, militar",
+"radical": "止",
+"radical_en": "stop",
+"radical_pt": "parar",
+"parts": [
+"止",
+"弋"
+],
+"on": "ブ、ム",
+"kun": "たけ、たけ(し)"
 },
 "歩": {
 "en": "walk, step",
@@ -3563,6 +4159,16 @@ export const kanjiCatalog = {
 "on": "マイ",
 "kun": "ごと、ごと(に)"
 },
+"毛": {
+"en": "hair, fur, feather",
+"pt": "pelo, cabelo, pena",
+"radical": "毛",
+"radical_en": "fur",
+"radical_pt": "pelo",
+"parts": [],
+"on": "モウ",
+"kun": "け"
+},
 "氏": {
 "en": "clan, family name",
 "pt": "clã, sobrenome",
@@ -3611,6 +4217,22 @@ export const kanjiCatalog = {
 "on": "チ",
 "kun": "いけ"
 },
+"決": {
+"en": "decide, settle",
+"pt": "decidir, resolver",
+"radical": "水",
+"radical_en": "water",
+"radical_pt": "água",
+"parts": [
+"氵",
+"人",
+"大",
+"二",
+"ユ"
+],
+"on": "ケツ",
+"kun": "き(める)、ぎ(め)、き(まる)"
+},
 "治": {
 "en": "heal, cure; govern",
 "pt": "sarar, curar; governar",
@@ -3624,6 +4246,19 @@ export const kanjiCatalog = {
 ],
 "on": "ジ、チ",
 "kun": "おさ(める)、おさ(まる)、なお(る)"
+},
+"泊": {
+"en": "stay overnight, lodge",
+"pt": "pernoitar, hospedar-se",
+"radical": "水",
+"radical_en": "water",
+"radical_pt": "água",
+"parts": [
+"氵",
+"白"
+],
+"on": "ハク",
+"kun": "と(まる)、と(める)"
 },
 "法": {
 "en": "law, method",
@@ -3741,6 +4376,21 @@ export const kanjiCatalog = {
 "on": "ショウ",
 "kun": "き(える)、け(す)"
 },
+"深": {
+"en": "deep, heighten, intensify",
+"pt": "fundo, aumentar, intensificar",
+"radical": "水",
+"radical_en": "water",
+"radical_pt": "água",
+"parts": [
+"氵",
+"木",
+"儿",
+"冖"
+],
+"on": "シン",
+"kun": "ふか(い)、ぶか(い)、ふか(まる)"
+},
 "渋": {
 "en": "astringent, bitter",
 "pt": "adstringente, amargo",
@@ -3797,6 +4447,21 @@ export const kanjiCatalog = {
 ],
 "on": "コウ",
 "kun": "みなと"
+},
+"湖": {
+"en": "lake",
+"pt": "lago",
+"radical": "水",
+"radical_en": "water",
+"radical_pt": "água",
+"parts": [
+"月",
+"口",
+"十",
+"氵"
+],
+"on": "コ",
+"kun": "みずうみ"
 },
 "満": {
 "en": "full",
@@ -3950,6 +4615,20 @@ export const kanjiCatalog = {
 "on": "ケン",
 "kun": "いぬ"
 },
+"狗": {
+"en": "dog; in tengu (天狗)",
+"pt": "cachorro; em tengu (天狗)",
+"radical": "犬",
+"radical_en": "dog",
+"radical_pt": "cachorro",
+"parts": [
+"口",
+"犭",
+"勹"
+],
+"on": "ク、コウ",
+"kun": "いぬ"
+},
 "猫": {
 "en": "cat",
 "pt": "gato",
@@ -4005,6 +4684,16 @@ export const kanjiCatalog = {
 "on": "ギョク",
 "kun": "たま、だま"
 },
+"王": {
+"en": "king",
+"pt": "rei",
+"radical": "玉",
+"radical_en": "jade",
+"radical_pt": "jade",
+"parts": [],
+"on": "オウ、ノウ",
+"kun": ""
+},
 "現": {
 "en": "appear; present, actual",
 "pt": "aparecer; atual, real",
@@ -4044,6 +4733,18 @@ export const kanjiCatalog = {
 "on": "ハ、ベ、ワ",
 "kun": ""
 },
+"瓜": {
+"en": "melon, gourd",
+"pt": "melão, cabaça",
+"radical": "瓜",
+"radical_en": "melon",
+"radical_pt": "melão",
+"parts": [
+"厶"
+],
+"on": "カ、ケ",
+"kun": "うり"
+},
 "生": {
 "en": "life, birth; student",
 "pt": "vida, nascimento; estudante",
@@ -4053,6 +4754,16 @@ export const kanjiCatalog = {
 "parts": [],
 "on": "セイ、ショウ",
 "kun": "い(きる)、い(かす)、い(ける)"
+},
+"田": {
+"en": "rice field, rice paddy",
+"pt": "arrozal, campo de arroz",
+"radical": "田",
+"radical_en": "rice field",
+"radical_pt": "campo de arroz",
+"parts": [],
+"on": "デン",
+"kun": "た"
 },
 "由": {
 "en": "reason, cause; free (in 自由)",
@@ -4122,6 +4833,19 @@ export const kanjiCatalog = {
 ],
 "on": "ガ、カク、エ",
 "kun": "えが(く)、かく(する)、かぎ(る)"
+},
+"畑": {
+"en": "field (dry), farm, garden",
+"pt": "roça, plantação, horta",
+"radical": "田",
+"radical_en": "rice field",
+"radical_pt": "campo de arroz",
+"parts": [
+"火",
+"田"
+],
+"on": "",
+"kun": "はた、はたけ、ばたけ"
 },
 "番": {
 "en": "number, turn; guard",
@@ -4286,6 +5010,21 @@ export const kanjiCatalog = {
 "on": "チ",
 "kun": "し(る)、し(らせる)"
 },
+"砲": {
+"en": "gun, cannon",
+"pt": "arma de fogo, canhão",
+"radical": "石",
+"radical_en": "stone",
+"radical_pt": "pedra",
+"parts": [
+"口",
+"石",
+"勹",
+"已"
+],
+"on": "ホウ",
+"kun": ""
+},
 "礼": {
 "en": "bow, thanks, manners",
 "pt": "reverência, agradecimento, boas maneiras",
@@ -4352,6 +5091,19 @@ export const kanjiCatalog = {
 ],
 "on": "シ",
 "kun": "わたくし、わたし"
+},
+"秋": {
+"en": "autumn",
+"pt": "outono",
+"radical": "禾",
+"radical_en": "grain",
+"radical_pt": "grão",
+"parts": [
+"火",
+"禾"
+],
+"on": "シュウ",
+"kun": "あき、とき"
 },
 "税": {
 "en": "tax",
@@ -4450,6 +5202,22 @@ export const kanjiCatalog = {
 "on": "ショウ",
 "kun": "わら(う)、え(む)"
 },
+"笛": {
+"en": "flute, whistle",
+"pt": "flauta, apito",
+"radical": "竹",
+"radical_en": "bamboo",
+"radical_pt": "bambu",
+"parts": [
+"｜",
+"竹",
+"日",
+"田",
+"𠂉"
+],
+"on": "テキ",
+"kun": "ふえ"
+},
 "符": {
 "en": "ticket, sign, mark",
 "pt": "bilhete, sinal, marca",
@@ -4464,6 +5232,22 @@ export const kanjiCatalog = {
 ],
 "on": "フ",
 "kun": ""
+},
+"答": {
+"en": "answer, reply",
+"pt": "resposta, responder",
+"radical": "竹",
+"radical_en": "bamboo",
+"radical_pt": "bambu",
+"parts": [
+"口",
+"竹",
+"𠆢",
+"一",
+"𠂉"
+],
+"on": "トウ",
+"kun": "こた(える)、こた(え)"
 },
 "箱": {
 "en": "box",
@@ -4495,6 +5279,21 @@ export const kanjiCatalog = {
 "on": "チョ、チャク",
 "kun": "はし"
 },
+"節": {
+"en": "season, occasion; joint (of bamboo)",
+"pt": "época, ocasião; nó (do bambu)",
+"radical": "竹",
+"radical_en": "bamboo",
+"radical_pt": "bambu",
+"parts": [
+"艮",
+"竹",
+"卩",
+"𠂉"
+],
+"on": "セツ、セチ",
+"kun": "ふし、ぶし、のっと"
+},
 "米": {
 "en": "rice; America",
 "pt": "arroz; Estados Unidos",
@@ -4504,6 +5303,21 @@ export const kanjiCatalog = {
 "parts": [],
 "on": "ベイ、マイ、メエトル",
 "kun": "こめ、よね"
+},
+"粉": {
+"en": "flour, powder, dust",
+"pt": "farinha, pó, poeira",
+"radical": "米",
+"radical_en": "rice",
+"radical_pt": "arroz",
+"parts": [
+"刀",
+"丷",
+"米",
+"ハ"
+],
+"on": "フン",
+"kun": "デシメートル、こ、こな"
 },
 "約": {
 "en": "promise; approximately",
@@ -4678,6 +5492,24 @@ export const kanjiCatalog = {
 "on": "セン",
 "kun": "すじ"
 },
+"織": {
+"en": "weave, fabric",
+"pt": "tecer, tecido",
+"radical": "糸",
+"radical_en": "silk",
+"radical_pt": "seda",
+"parts": [
+"音",
+"糸",
+"幺",
+"小",
+"日",
+"立",
+"戈"
+],
+"on": "ショク、シキ",
+"kun": "お(る)、お(り)、おり"
+},
 "置": {
 "en": "put, place",
 "pt": "colocar, pôr",
@@ -4723,6 +5555,24 @@ export const kanjiCatalog = {
 "on": "ビ、ミ",
 "kun": "うつく(しい)"
 },
+"義": {
+"en": "righteousness, justice; used in names (Yoshitsune)",
+"pt": "retidão, justiça; usado em nomes (Yoshitsune)",
+"radical": "羊",
+"radical_en": "sheep",
+"radical_pt": "ovelha",
+"parts": [
+"一",
+"王",
+"丷",
+"羊",
+"亅",
+"戈",
+"手"
+],
+"on": "ギ",
+"kun": ""
+},
 "羽": {
 "en": "feather, wing; counter for birds",
 "pt": "pena, asa; contador de aves",
@@ -4734,6 +5584,19 @@ export const kanjiCatalog = {
 ],
 "on": "ウ",
 "kun": "は、わ、はね"
+},
+"考": {
+"en": "consider, think over",
+"pt": "considerar, refletir",
+"radical": "老",
+"radical_en": "old",
+"radical_pt": "velho",
+"parts": [
+"耂",
+"勹"
+],
+"on": "コウ",
+"kun": "かんが(える)、かんが(え)"
 },
 "者": {
 "en": "person, -er",
@@ -4987,6 +5850,20 @@ export const kanjiCatalog = {
 "on": "チャ、サ",
 "kun": ""
 },
+"草": {
+"en": "grass, weeds, herbs",
+"pt": "grama, capim, erva",
+"radical": "艹",
+"radical_en": "grass",
+"radical_pt": "grama",
+"parts": [
+"十",
+"日",
+"艹"
+],
+"on": "ソウ",
+"kun": "くさ、ぐさ"
+},
 "荷": {
 "en": "luggage, load",
 "pt": "bagagem, carga",
@@ -5002,6 +5879,19 @@ export const kanjiCatalog = {
 ],
 "on": "カ",
 "kun": "に"
+},
+"菖": {
+"en": "iris (in 菖蒲)",
+"pt": "íris (em 菖蒲)",
+"radical": "艹",
+"radical_en": "grass",
+"radical_pt": "grama",
+"parts": [
+"日",
+"艹"
+],
+"on": "ショウ",
+"kun": ""
 },
 "菜": {
 "en": "vegetable, greens",
@@ -5032,6 +5922,52 @@ export const kanjiCatalog = {
 "on": "ラク",
 "kun": "お(ちる)、お(ち)、お(とす)"
 },
+"葉": {
+"en": "leaf",
+"pt": "folha",
+"radical": "艹",
+"radical_en": "grass",
+"radical_pt": "grama",
+"parts": [
+"木",
+"世",
+"艹"
+],
+"on": "ヨウ",
+"kun": "は"
+},
+"葬": {
+"en": "funeral, bury",
+"pt": "funeral, enterrar",
+"radical": "艹",
+"radical_en": "grass",
+"radical_pt": "grama",
+"parts": [
+"一",
+"夕",
+"匕",
+"廾",
+"艹"
+],
+"on": "ソウ",
+"kun": "ほうむ(る)"
+},
+"蒲": {
+"en": "cattail, bulrush; in 菖蒲 (iris)",
+"pt": "taboa, junco; em 菖蒲 (íris)",
+"radical": "艹",
+"radical_en": "grass",
+"radical_pt": "grama",
+"parts": [
+"氵",
+"用",
+"丶",
+"艹",
+"十"
+],
+"on": "ホ、ボ、フ",
+"kun": "がま、かば、かま"
+},
 "蔵": {
 "en": "storehouse; storage",
 "pt": "depósito; armazenar",
@@ -5048,6 +5984,21 @@ export const kanjiCatalog = {
 "on": "ゾウ、ソウ",
 "kun": "くら、おさ(める)、かく(れる)"
 },
+"薙": {
+"en": "mow down",
+"pt": "ceifar, derrubar",
+"radical": "艹",
+"radical_en": "grass",
+"radical_pt": "grama",
+"parts": [
+"矢",
+"艹",
+"隹",
+"𠂉"
+],
+"on": "テイ、チ",
+"kun": "な(ぐ)、なぎ、か(る)"
+},
 "薬": {
 "en": "medicine, drug",
 "pt": "remédio, medicamento",
@@ -5062,6 +6013,20 @@ export const kanjiCatalog = {
 ],
 "on": "ヤク",
 "kun": "くすり"
+},
+"蛇": {
+"en": "snake, serpent",
+"pt": "cobra, serpente",
+"radical": "虫",
+"radical_en": "insect",
+"radical_pt": "inseto",
+"parts": [
+"虫",
+"匕",
+"宀"
+],
+"on": "ジャ、ダ、イ",
+"kun": "へび"
 },
 "行": {
 "en": "go; conduct; line",
@@ -5420,6 +6385,45 @@ export const kanjiCatalog = {
 "on": "セキ、シャク",
 "kun": "あか、あか(い)、あか(らむ)"
 },
+"走": {
+"en": "run",
+"pt": "correr",
+"radical": "走",
+"radical_en": "run",
+"radical_pt": "correr",
+"parts": [
+"土"
+],
+"on": "ソウ",
+"kun": "はし(る)"
+},
+"起": {
+"en": "get up, wake up, happen",
+"pt": "levantar, acordar, acontecer",
+"radical": "走",
+"radical_en": "run",
+"radical_pt": "correr",
+"parts": [
+"走",
+"土",
+"已"
+],
+"on": "キ",
+"kun": "お(きる)、お(こる)、お(こす)"
+},
+"足": {
+"en": "leg, foot, be sufficient",
+"pt": "perna, pé, ser suficiente",
+"radical": "足",
+"radical_en": "foot",
+"radical_pt": "pé",
+"parts": [
+"口",
+"止"
+],
+"on": "ソク",
+"kun": "あし、た(りる)、た(る)"
+},
 "路": {
 "en": "road, route",
 "pt": "caminho, rota",
@@ -5444,6 +6448,19 @@ export const kanjiCatalog = {
 "parts": [],
 "on": "シャ",
 "kun": "くるま"
+},
+"軒": {
+"en": "eaves; counter for houses",
+"pt": "beiral; contador de casas",
+"radical": "車",
+"radical_en": "cart",
+"radical_pt": "carro",
+"parts": [
+"干",
+"車"
+],
+"on": "ケン",
+"kun": "のき"
 },
 "辺": {
 "en": "area, side, vicinity",
@@ -5470,6 +6487,47 @@ export const kanjiCatalog = {
 ],
 "on": "キン、コン",
 "kun": "ちか(い)"
+},
+"返": {
+"en": "return, give back; reply",
+"pt": "devolver, retribuir; responder",
+"radical": "辶",
+"radical_en": "walk",
+"radical_pt": "caminhar",
+"parts": [
+"辶",
+"又",
+"厂"
+],
+"on": "ヘン",
+"kun": "かえ(す)、かえ(る)"
+},
+"追": {
+"en": "chase, follow, drive away",
+"pt": "perseguir, seguir, expulsar",
+"radical": "辶",
+"radical_en": "walk",
+"radical_pt": "caminhar",
+"parts": [
+"｜",
+"口",
+"辶"
+],
+"on": "ツイ",
+"kun": "お(う)"
+},
+"退": {
+"en": "retreat, withdraw; drive away (退治)",
+"pt": "recuar, retirar-se; expulsar (退治)",
+"radical": "辶",
+"radical_en": "walk",
+"radical_pt": "caminhar",
+"parts": [
+"辶",
+"艮"
+],
+"on": "タイ",
+"kun": "しりぞ(く)、しりぞ(ける)、ひ(く)"
 },
 "送": {
 "en": "send; see off",
@@ -5674,6 +6732,19 @@ export const kanjiCatalog = {
 "on": "ハイ",
 "kun": "くば(る)"
 },
+"酒": {
+"en": "sake, alcohol",
+"pt": "sake, álcool",
+"radical": "酉",
+"radical_en": "wine",
+"radical_pt": "vinho",
+"parts": [
+"氵",
+"酉"
+],
+"on": "シュ",
+"kun": "さけ、さか"
+},
 "野": {
 "en": "field, plain; wild",
 "pt": "campo, planície; selvagem",
@@ -5715,6 +6786,23 @@ export const kanjiCatalog = {
 ],
 "on": "シン",
 "kun": "はり"
+},
+"鉄": {
+"en": "iron",
+"pt": "ferro",
+"radical": "金",
+"radical_en": "gold",
+"radical_pt": "ouro",
+"parts": [
+"ノ",
+"金",
+"二",
+"矢",
+"大",
+"𠂉"
+],
+"on": "テツ",
+"kun": "くろがね"
 },
 "銀": {
 "en": "silver",
@@ -5918,6 +7006,45 @@ export const kanjiCatalog = {
 "on": "ショウ",
 "kun": "さわ(る)"
 },
+"隠": {
+"en": "hide, conceal",
+"pt": "esconder, ocultar",
+"radical": "阝",
+"radical_en": "mound or city (阝)",
+"radical_pt": "monte ou cidade (阝)",
+"parts": [
+"ノ",
+"ヨ",
+"⺌",
+"心",
+"阝"
+],
+"on": "イン、オン",
+"kun": "かく(す)、かく(し)、かく(れる)"
+},
+"集": {
+"en": "gather, collect",
+"pt": "juntar, reunir",
+"radical": "隹",
+"radical_en": "short tailed bird",
+"radical_pt": "pássaro de cauda curta",
+"parts": [
+"木",
+"隹"
+],
+"on": "シュウ",
+"kun": "あつ(まる)、あつ(める)、つど(う)"
+},
+"雨": {
+"en": "rain",
+"pt": "chuva",
+"radical": "雨",
+"radical_en": "rain",
+"radical_pt": "chuva",
+"parts": [],
+"on": "ウ",
+"kun": "あめ、あま、さめ"
+},
 "雪": {
 "en": "snow",
 "pt": "neve",
@@ -6061,6 +7188,22 @@ export const kanjiCatalog = {
 "on": "オン、イン、ノン",
 "kun": "おと、ね"
 },
+"須": {
+"en": "used in names (Susanoo); necessarily",
+"pt": "usado em nomes (Susanoo); necessariamente",
+"radical": "頁",
+"radical_en": "leaf",
+"radical_pt": "página",
+"parts": [
+"貝",
+"目",
+"ハ",
+"頁",
+"彡"
+],
+"on": "ス、シュ",
+"kun": "すべから(く)、すべし、ひげ"
+},
 "預": {
 "en": "deposit, entrust",
 "pt": "depositar, deixar aos cuidados",
@@ -6079,6 +7222,24 @@ export const kanjiCatalog = {
 ],
 "on": "ヨ",
 "kun": "あず(ける)、あず(かる)"
+},
+"頭": {
+"en": "head; counter for large animals",
+"pt": "cabeça; contador de animais grandes",
+"radical": "頁",
+"radical_en": "leaf",
+"radical_pt": "página",
+"parts": [
+"貝",
+"目",
+"ハ",
+"口",
+"豆",
+"丷",
+"頁"
+],
+"on": "トウ、ズ、ト",
+"kun": "あたま、かしら、がしら"
 },
 "顔": {
 "en": "face",
@@ -6165,6 +7326,19 @@ export const kanjiCatalog = {
 "on": "ハン",
 "kun": "めし"
 },
+"飲": {
+"en": "drink, swallow",
+"pt": "beber, engolir",
+"radical": "食",
+"radical_en": "eat",
+"radical_pt": "comer",
+"parts": [
+"欠",
+"食"
+],
+"on": "イン、オン",
+"kun": "の(む)、の(み)"
+},
 "館": {
 "en": "large building, hall",
 "pt": "prédio, salão",
@@ -6179,6 +7353,20 @@ export const kanjiCatalog = {
 ],
 "on": "カン",
 "kun": "やかた、たて"
+},
+"首": {
+"en": "neck, head",
+"pt": "pescoço, cabeça",
+"radical": "首",
+"radical_en": "head",
+"radical_pt": "cabeça",
+"parts": [
+"自",
+"丷",
+"目"
+],
+"on": "シュ",
+"kun": "くび"
 },
 "馬": {
 "en": "horse",
@@ -6220,6 +7408,22 @@ export const kanjiCatalog = {
 ],
 "on": "コウ",
 "kun": "たか(い)、たか、だか"
+},
+"髪": {
+"en": "hair (on the head)",
+"pt": "cabelo",
+"radical": "髟",
+"radical_en": "hair",
+"radical_pt": "cabelo",
+"parts": [
+"夂",
+"一",
+"長",
+"彡",
+"髟"
+],
+"on": "ハツ",
+"kun": "かみ"
 },
 "鬼": {
 "en": "ogre, demon",

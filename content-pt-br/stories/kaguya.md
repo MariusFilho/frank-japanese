@@ -4,7 +4,7 @@ japanese: "かぐや姫[ひめ]"
 description: "Um velho cortador de bambu encontra uma menina minúscula num bambu que brilha, e numa noite clara a lua a chama de volta."
 age: "10 a 11 anos"
 level: "Longer tales"
-weight: 10
+weight: 22
 image: art/kaguya-1.webp
 ---
 

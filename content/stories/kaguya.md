@@ -4,7 +4,7 @@ japanese: "かぐや姫[ひめ]"
 description: "An old bamboo cutter finds a tiny girl in a glowing stalk, and one bright night the moon calls her home."
 age: "Ages 10–11"
 level: "Longer tales"
-weight: 10
+weight: 22
 image: art/kaguya-1.webp
 ---
 

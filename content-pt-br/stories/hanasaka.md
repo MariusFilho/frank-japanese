@@ -4,7 +4,7 @@ japanese: "花[はな]さかじいさん"
 description: "Um velhinho bondoso, um cachorro branco fiel e um punhado de cinzas que faz árvores secas florescerem."
 age: "7 a 8 anos"
 level: "Growing readers"
-weight: 5
+weight: 10
 image: art/hanasaka-1.webp
 ---
 

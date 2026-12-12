@@ -4,7 +4,7 @@ japanese: "鶴[つる]の恩返[おんがえ]し"
 description: "A poor young man frees a crane from a trap, and a mysterious young woman weaves cloth for him behind a closed screen."
 age: "Ages 8–9"
 level: "Growing readers"
-weight: 8
+weight: 15
 image: art/tsuru-1.webp
 ---
 

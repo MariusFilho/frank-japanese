@@ -4,7 +4,7 @@ japanese: "耳[みみ]なし芳一[ほういち]"
 description: "Um músico cego toca as antigas histórias de guerra tão bem que os fantasmas dos guerreiros mortos vêm ouvi-lo."
 age: "A partir de 12 anos"
 level: "Longer tales"
-weight: 12
+weight: 27
 image: art/hoichi-1.webp
 content_note: "Esta história de fantasma se passa entre túmulos, e um fantasma arranca as orelhas de um homem. O ferimento é mencionado de forma breve, sem detalhes explícitos."
 ---

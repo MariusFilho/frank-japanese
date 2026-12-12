@@ -4,7 +4,7 @@ japanese: "浦島[うらしま]太郎[たろう]"
 description: "Um jovem pescador vai nas costas de uma tartaruga até o palácio no fundo do mar e volta com uma caixa que nunca deve abrir."
 age: "8 a 9 anos"
 level: "Growing readers"
-weight: 7
+weight: 14
 image: art/urashima-1.webp
 ---
 

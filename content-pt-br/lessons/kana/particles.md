@@ -5,7 +5,7 @@ weight: 5
 sequence: 5
 ---
 
-Uma frase em japonês costuma terminar no verbo. Antes dele, cada palavra leva uma pequena etiqueta em hiragana, a *partícula*, que indica o papel dela: o tópico, a coisa que sofre a ação, o lugar, a direção. Neste site, a partícula fica dentro do botão da palavra, então **川[かわ]へ** é um toque só.
+Uma frase em japonês costuma terminar no verbo. Antes dele, cada palavra leva uma pequena etiqueta em hiragana, a *partícula*, que indica o papel dela: o tópico, a coisa que sofre a ação, o lugar, a direção. Neste site, a partícula fica dentro do botão da palavra, então **{{< ja "川[かわ]へ" >}}** é um toque só.
 
 Três partículas mantêm uma grafia antiga. Escreva **は**, diga **wa**. Escreva **へ**, diga **e**. Escreva **を**, diga **o**. A dica de pronúncia sempre mostra o que se fala: **ももたろうは** é **mo-mo-ta-roh-wa**. A regra de grafia vem do [Uso moderno dos kana](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gendaikana/index.html).
 

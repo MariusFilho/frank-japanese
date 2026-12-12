@@ -4,7 +4,7 @@ japanese: "耳[みみ]なし芳一[ほういち]"
 description: "A blind musician plays the old war tales so well that the ghosts of the fallen come to listen."
 age: "Ages 12+"
 level: "Longer tales"
-weight: 12
+weight: 27
 image: art/hoichi-1.webp
 content_note: "This ghost story takes place among graves, and a ghost tears off a man's ears. The injury is mentioned briefly, without graphic detail."
 ---

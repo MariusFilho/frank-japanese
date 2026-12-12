@@ -31,6 +31,14 @@
   "en": "middle, inside, during",
   "pt": "meio, dentro, durante"
  },
+ "丸": {
+  "en": "round, circle; ending of boys' names (牛若丸)",
+  "pt": "redondo, círculo; final de nomes de meninos (牛若丸)"
+ },
+ "主": {
+  "en": "master, lord, main",
+  "pt": "senhor, dono, principal"
+ },
  "之": {
   "en": "of (classical); used in names",
   "pt": "de (clássico); usado em nomes"
@@ -103,6 +111,10 @@
   "en": "live, reside",
   "pt": "morar, residir"
  },
+ "佐": {
+  "en": "help, assist; used in names (Susanoo)",
+  "pt": "ajudar, auxiliar; usado em nomes (Susanoo)"
+ },
  "体": {
   "en": "body",
   "pt": "corpo"
@@ -155,9 +167,17 @@
   "en": "colleague",
   "pt": "colega"
  },
+ "僧": {
+  "en": "Buddhist monk",
+  "pt": "monge budista"
+ },
  "元": {
   "en": "origin, source; former",
   "pt": "origem, fonte; antigo"
+ },
+ "兄": {
+  "en": "older brother",
+  "pt": "irmão mais velho"
  },
  "充": {
   "en": "fill, charge (battery)",
@@ -227,6 +247,10 @@
   "en": "cut; important (in 大切)",
   "pt": "cortar; importante (em 大切)"
  },
+ "列": {
+  "en": "row, line, file",
+  "pt": "fila, fileira"
+ },
  "判": {
   "en": "judge; seal, stamp",
   "pt": "julgar; selo, carimbo"
@@ -250,6 +274,10 @@
  "前": {
   "en": "front, before",
   "pt": "frente, antes"
+ },
+ "剣": {
+  "en": "sword, blade",
+  "pt": "espada, lâmina"
  },
  "割": {
   "en": "divide, discount; proportion",
@@ -291,6 +319,10 @@
   "en": "egg",
   "pt": "ovo"
  },
+ "原": {
+  "en": "field, plain; original",
+  "pt": "campo, planície; original"
+ },
  "参": {
   "en": "visit (a shrine); join",
   "pt": "visitar (um templo); participar"
@@ -306,6 +338,10 @@
  "口": {
   "en": "mouth; opening, entrance",
   "pt": "boca; abertura, entrada"
+ },
+ "句": {
+  "en": "phrase, verse",
+  "pt": "frase, verso"
  },
  "台": {
   "en": "stand, platform; counter for machines",
@@ -339,6 +375,10 @@
   "en": "name, famous",
   "pt": "nome, famoso"
  },
+ "向": {
+  "en": "face, toward; over there (向こう)",
+  "pt": "virar-se para, em direção a; lá (向こう)"
+ },
  "吹": {
   "en": "blow (wind, breath)",
   "pt": "soprar (vento, fôlego)"
@@ -355,6 +395,10 @@
   "en": "Japanese (style); harmony, peace",
   "pt": "japonês (estilo); harmonia, paz"
  },
+ "咲": {
+  "en": "bloom, blossom",
+  "pt": "florescer, desabrochar"
+ },
  "員": {
   "en": "member, staff",
   "pt": "membro, funcionário"
@@ -366,6 +410,14 @@
  "器": {
   "en": "device, container, utensil",
   "pt": "aparelho, recipiente, utensílio"
+ },
+ "回": {
+  "en": "times (counter), turn around",
+  "pt": "vezes (contador), girar"
+ },
+ "因": {
+  "en": "cause; used in names (Inaba)",
+  "pt": "causa; usado em nomes (Inaba)"
  },
  "団": {
   "en": "group; futon (in 布団)",
@@ -391,6 +443,10 @@
   "en": "slope, hill",
   "pt": "ladeira, subida"
  },
+ "坊": {
+  "en": "boy; Buddhist monk (お坊さん)",
+  "pt": "menino; monge budista (お坊さん)"
+ },
  "城": {
   "en": "castle",
   "pt": "castelo"
@@ -414,6 +470,10 @@
  "売": {
   "en": "sell",
   "pt": "vender"
+ },
+ "変": {
+  "en": "change; strange",
+  "pt": "mudar; estranho"
  },
  "夕": {
   "en": "evening",
@@ -443,6 +503,10 @@
   "en": "fat, thick; used in boys' names",
   "pt": "grosso, gordo; usado em nomes masculinos"
  },
+ "夫": {
+  "en": "husband, man; in 大丈夫",
+  "pt": "marido, homem; em 大丈夫"
+ },
  "失": {
   "en": "lose; fault",
   "pt": "perder; falha"
@@ -454,6 +518,10 @@
  "女": {
   "en": "woman, female",
   "pt": "mulher, feminino"
+ },
+ "姥": {
+  "en": "old woman, mountain hag (山姥)",
+  "pt": "velha, bruxa da montanha (山姥)"
  },
  "姿": {
   "en": "figure, appearance",
@@ -511,6 +579,10 @@
   "en": "cold (weather)",
   "pt": "frio (clima)"
  },
+ "寝": {
+  "en": "sleep, lie down",
+  "pt": "dormir, deitar-se"
+ },
  "察": {
   "en": "guess; police (in 警察)",
   "pt": "deduzir; polícia (em 警察)"
@@ -526,6 +598,10 @@
  "寺": {
   "en": "Buddhist temple",
   "pt": "templo budista"
+ },
+ "将": {
+  "en": "general, commander",
+  "pt": "general, comandante"
  },
  "小": {
   "en": "small, little",
@@ -550,6 +626,14 @@
  "屋": {
   "en": "shop; house, roof",
   "pt": "loja; casa, telhado"
+ },
+ "岐": {
+  "en": "fork, branch off; used in names (Oki, Yamata)",
+  "pt": "bifurcar, ramificar; usado em nomes (Oki, Yamata)"
+ },
+ "岸": {
+  "en": "shore, bank",
+  "pt": "margem, costa"
  },
  "川": {
   "en": "river",
@@ -594,6 +678,10 @@
  "帰": {
   "en": "return home, go back",
   "pt": "voltar para casa, retornar"
+ },
+ "幡": {
+  "en": "flag, banner; used in names (Inaba)",
+  "pt": "bandeira, estandarte; usado em nomes (Inaba)"
  },
  "干": {
   "en": "dry, hang out to dry",
@@ -647,6 +735,10 @@
   "en": "boxed lunch (in 弁当); speech",
   "pt": "marmita (em 弁当); fala"
  },
+ "式": {
+  "en": "ceremony, style",
+  "pt": "cerimônia, estilo"
+ },
  "引": {
   "en": "pull, draw",
   "pt": "puxar"
@@ -666,6 +758,10 @@
  "役": {
   "en": "role, duty, service",
   "pt": "papel, função, serviço"
+ },
+ "彼": {
+  "en": "he; that, yonder (彼岸)",
+  "pt": "ele; aquele, além (彼岸)"
  },
  "待": {
   "en": "wait",
@@ -699,9 +795,17 @@
   "en": "blessing, favor",
   "pt": "bênção, graça"
  },
+ "悪": {
+  "en": "bad, evil",
+  "pt": "mau, ruim, mal"
+ },
  "悲": {
   "en": "sad, sorrow",
   "pt": "triste, tristeza"
+ },
+ "慶": {
+  "en": "joy, celebrate; used in names (Benkei)",
+  "pt": "alegria, celebrar; usado em nomes (Benkei)"
  },
  "戦": {
   "en": "war, battle",
@@ -711,9 +815,17 @@
   "en": "door",
   "pt": "porta"
  },
+ "房": {
+  "en": "room; tassel; wife (in 女房)",
+  "pt": "aposento; borla; esposa (em 女房)"
+ },
  "所": {
   "en": "place",
   "pt": "lugar, local"
+ },
+ "扇": {
+  "en": "folding fan",
+  "pt": "leque"
  },
  "打": {
   "en": "hit, strike",
@@ -747,6 +859,14 @@
   "en": "reform, examine; change",
   "pt": "reformar, conferir; mudar"
  },
+ "教": {
+  "en": "teach",
+  "pt": "ensinar"
+ },
+ "数": {
+  "en": "number, count",
+  "pt": "número, contar"
+ },
  "敷": {
   "en": "spread, lay out",
   "pt": "estender, espalhar"
@@ -775,6 +895,10 @@
   "en": "reflect, project",
   "pt": "refletir, projetar"
  },
+ "春": {
+  "en": "spring (season)",
+  "pt": "primavera"
+ },
  "時": {
   "en": "time, hour, o'clock",
   "pt": "tempo, hora"
@@ -782,6 +906,10 @@
  "晩": {
   "en": "evening, night",
   "pt": "noite"
+ },
+ "暑": {
+  "en": "hot (weather), summer heat",
+  "pt": "quente (clima), calor"
  },
  "暮": {
   "en": "live, make a living; dusk",
@@ -835,6 +963,10 @@
   "en": "bundle; promise (in 約束)",
   "pt": "feixe; promessa (em 約束)"
  },
+ "条": {
+  "en": "avenue (in Kyoto, 五条); article, clause",
+  "pt": "avenida (em Kyoto, 五条); artigo, cláusula"
+ },
  "来": {
   "en": "come; next",
   "pt": "vir; próximo"
@@ -854,6 +986,10 @@
  "果": {
   "en": "fruit; result",
   "pt": "fruta; resultado"
+ },
+ "枝": {
+  "en": "branch, twig",
+  "pt": "galho, ramo"
  },
  "査": {
   "en": "investigate, inspect",
@@ -907,6 +1043,10 @@
   "en": "oar, paddle",
   "pt": "remo"
  },
+ "櫛": {
+  "en": "comb; in Kushinada (櫛名田)",
+  "pt": "pente; em Kushinada (櫛名田)"
+ },
  "欠": {
   "en": "lack, miss; cancel (in 欠航)",
   "pt": "faltar, falhar; cancelar (em 欠航)"
@@ -918,6 +1058,10 @@
  "止": {
   "en": "stop",
   "pt": "parar"
+ },
+ "武": {
+  "en": "warrior, military",
+  "pt": "guerreiro, militar"
  },
  "歩": {
   "en": "walk, step",
@@ -943,6 +1087,10 @@
   "en": "every",
   "pt": "todo, cada"
  },
+ "毛": {
+  "en": "hair, fur, feather",
+  "pt": "pelo, cabelo, pena"
+ },
  "氏": {
   "en": "clan, family name",
   "pt": "clã, sobrenome"
@@ -955,9 +1103,17 @@
   "en": "pond; battery (in 電池)",
   "pt": "lagoa; pilha (em 電池)"
  },
+ "決": {
+  "en": "decide, settle",
+  "pt": "decidir, resolver"
+ },
  "治": {
   "en": "heal, cure; govern",
   "pt": "sarar, curar; governar"
+ },
+ "泊": {
+  "en": "stay overnight, lodge",
+  "pt": "pernoitar, hospedar-se"
  },
  "法": {
   "en": "law, method",
@@ -1047,6 +1203,10 @@
   "en": "dog",
   "pt": "cachorro"
  },
+ "狗": {
+  "en": "dog; in tengu (天狗)",
+  "pt": "cachorro; em tengu (天狗)"
+ },
  "猫": {
   "en": "cat",
   "pt": "gato"
@@ -1063,6 +1223,10 @@
   "en": "ball, jewel",
   "pt": "bola, joia"
  },
+ "王": {
+  "en": "king",
+  "pt": "rei"
+ },
  "現": {
   "en": "appear; present, actual",
   "pt": "aparecer; atual, real"
@@ -1075,9 +1239,17 @@
   "en": "biwa lute (second half)",
   "pt": "alaúde biwa (segunda parte)"
  },
+ "瓜": {
+  "en": "melon, gourd",
+  "pt": "melão, cabaça"
+ },
  "生": {
   "en": "life, birth; student",
   "pt": "vida, nascimento; estudante"
+ },
+ "田": {
+  "en": "rice field, rice paddy",
+  "pt": "arrozal, campo de arroz"
  },
  "由": {
   "en": "reason, cause; free (in 自由)",
@@ -1098,6 +1270,10 @@
  "画": {
   "en": "picture, drawing; screen (in 画面)",
   "pt": "imagem, desenho; tela (em 画面)"
+ },
+ "畑": {
+  "en": "field (dry), farm, garden",
+  "pt": "roça, plantação, horta"
  },
  "番": {
   "en": "number, turn; guard",
@@ -1138,6 +1314,10 @@
  "知": {
   "en": "know",
   "pt": "saber, conhecer"
+ },
+ "砲": {
+  "en": "gun, cannon",
+  "pt": "arma de fogo, canhão"
  },
  "礼": {
   "en": "bow, thanks, manners",
@@ -1183,9 +1363,17 @@
   "en": "laugh, smile",
   "pt": "rir, sorrir"
  },
+ "笛": {
+  "en": "flute, whistle",
+  "pt": "flauta, apito"
+ },
  "符": {
   "en": "ticket, sign, mark",
   "pt": "bilhete, sinal, marca"
+ },
+ "答": {
+  "en": "answer, reply",
+  "pt": "resposta, responder"
  },
  "箱": {
   "en": "box",
@@ -1194,6 +1382,10 @@
  "箸": {
   "en": "chopsticks",
   "pt": "hashi, palitinhos"
+ },
+ "節": {
+  "en": "season, occasion; joint (of bamboo)",
+  "pt": "época, ocasião; nó (do bambu)"
  },
  "米": {
   "en": "rice; America",
@@ -1254,6 +1446,10 @@
  "美": {
   "en": "beautiful, beauty",
   "pt": "bonito, beleza"
+ },
+ "義": {
+  "en": "righteousness, justice; used in names (Yoshitsune)",
+  "pt": "retidão, justiça; usado em nomes (Yoshitsune)"
  },
  "羽": {
   "en": "feather, wing; counter for birds",
@@ -1323,9 +1519,17 @@
   "en": "tea; brown (in 茶色)",
   "pt": "chá; marrom (em 茶色)"
  },
+ "草": {
+  "en": "grass, weeds, herbs",
+  "pt": "grama, capim, erva"
+ },
  "荷": {
   "en": "luggage, load",
   "pt": "bagagem, carga"
+ },
+ "菖": {
+  "en": "iris (in 菖蒲)",
+  "pt": "íris (em 菖蒲)"
  },
  "菜": {
   "en": "vegetable, greens",
@@ -1335,13 +1539,33 @@
   "en": "fall, drop",
   "pt": "cair, deixar cair"
  },
+ "葉": {
+  "en": "leaf",
+  "pt": "folha"
+ },
+ "葬": {
+  "en": "funeral, bury",
+  "pt": "funeral, enterrar"
+ },
+ "蒲": {
+  "en": "cattail, bulrush; in 菖蒲 (iris)",
+  "pt": "taboa, junco; em 菖蒲 (íris)"
+ },
  "蔵": {
   "en": "storehouse; storage",
   "pt": "depósito; armazenar"
  },
+ "薙": {
+  "en": "mow down",
+  "pt": "ceifar, derrubar"
+ },
  "薬": {
   "en": "medicine, drug",
   "pt": "remédio, medicamento"
+ },
+ "蛇": {
+  "en": "snake, serpent",
+  "pt": "cobra, serpente"
  },
  "行": {
   "en": "go; conduct; line",
@@ -1431,6 +1655,14 @@
   "en": "resources, funds, material",
   "pt": "recursos, fundos, material"
  },
+ "走": {
+  "en": "run",
+  "pt": "correr"
+ },
+ "起": {
+  "en": "get up, wake up, happen",
+  "pt": "levantar, acordar, acontecer"
+ },
  "路": {
   "en": "road, route",
   "pt": "caminho, rota"
@@ -1439,6 +1671,10 @@
   "en": "car, vehicle, wheel",
   "pt": "carro, veículo, roda"
  },
+ "軒": {
+  "en": "eaves; counter for houses",
+  "pt": "beiral; contador de casas"
+ },
  "辺": {
   "en": "area, side, vicinity",
   "pt": "região, beira, arredores"
@@ -1446,6 +1682,18 @@
  "近": {
   "en": "near, close",
   "pt": "perto, próximo"
+ },
+ "返": {
+  "en": "return, give back; reply",
+  "pt": "devolver, retribuir; responder"
+ },
+ "追": {
+  "en": "chase, follow, drive away",
+  "pt": "perseguir, seguir, expulsar"
+ },
+ "退": {
+  "en": "retreat, withdraw; drive away (退治)",
+  "pt": "recuar, retirar-se; expulsar (退治)"
  },
  "送": {
   "en": "send; see off",
@@ -1567,6 +1815,14 @@
   "en": "hinder, obstruct; paper screen (in 障子)",
   "pt": "impedir, obstruir; divisória de papel (em 障子)"
  },
+ "隠": {
+  "en": "hide, conceal",
+  "pt": "esconder, ocultar"
+ },
+ "集": {
+  "en": "gather, collect",
+  "pt": "juntar, reunir"
+ },
  "霊": {
   "en": "spirit, ghost, soul",
   "pt": "espírito, fantasma, alma"
@@ -1591,9 +1847,17 @@
   "en": "sound",
   "pt": "som"
  },
+ "須": {
+  "en": "used in names (Susanoo); necessarily",
+  "pt": "usado em nomes (Susanoo); necessariamente"
+ },
  "預": {
   "en": "deposit, entrust",
   "pt": "depositar, deixar aos cuidados"
+ },
+ "頭": {
+  "en": "head; counter for large animals",
+  "pt": "cabeça; contador de animais grandes"
  },
  "顔": {
   "en": "face",
@@ -1619,9 +1883,17 @@
   "en": "meal, cooked rice",
   "pt": "refeição, arroz cozido"
  },
+ "飲": {
+  "en": "drink, swallow",
+  "pt": "beber, engolir"
+ },
  "館": {
   "en": "large building, hall",
   "pt": "prédio, salão"
+ },
+ "首": {
+  "en": "neck, head",
+  "pt": "pescoço, cabeça"
  },
  "馬": {
   "en": "horse",
@@ -1630,6 +1902,10 @@
  "高": {
   "en": "tall, high, expensive",
   "pt": "alto, caro"
+ },
+ "髪": {
+  "en": "hair (on the head)",
+  "pt": "cabelo"
  },
  "鬼": {
   "en": "ogre, demon",

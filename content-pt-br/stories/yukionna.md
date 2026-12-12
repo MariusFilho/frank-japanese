@@ -4,7 +4,7 @@ japanese: "雪女[ゆきおんな]"
 description: "Um jovem lenhador é poupado por uma mulher de neve, com uma condição que ele nunca pode quebrar."
 age: "11 a 12 anos"
 level: "Longer tales"
-weight: 11
+weight: 25
 image: art/yukionna-1.webp
 content_note: "Esta história de fantasma inclui um velho que morre de frio e um espírito que ameaça um rapaz. Nada é descrito de forma explícita."
 ---

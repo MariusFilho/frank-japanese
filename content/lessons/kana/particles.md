@@ -5,7 +5,7 @@ weight: 5
 sequence: 5
 ---
 
-A Japanese sentence usually ends with the verb. Before it, each word carries a small hiragana tag, a *particle*, that tells you its role: the topic, the thing acted on, the place, the direction. On this site the particle stays inside the word button, so **川[かわ]へ** is one tap.
+A Japanese sentence usually ends with the verb. Before it, each word carries a small hiragana tag, a *particle*, that tells you its role: the topic, the thing acted on, the place, the direction. On this site the particle stays inside the word button, so **{{< ja "川[かわ]へ" >}}** is one tap.
 
 Three particles keep an old spelling. Write **は**, say **wa**. Write **へ**, say **e**. Write **を**, say **o**. The ear-first hint always shows what you say: **ももたろうは** is **mo-mo-ta-roh-wa**. The spelling rule comes from [Modern Kana Usage](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gendaikana/index.html).
 

@@ -4,7 +4,7 @@ japanese: "鶴[つる]の恩返[おんがえ]し"
 description: "Um jovem pobre solta uma garça de uma armadilha, e uma moça misteriosa tece panos para ele atrás de uma porta fechada."
 age: "8 a 9 anos"
 level: "Growing readers"
-weight: 8
+weight: 15
 image: art/tsuru-1.webp
 ---
 

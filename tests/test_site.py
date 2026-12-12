@@ -293,7 +293,7 @@ class PublishedSite(unittest.TestCase):
 
     def test_story_spreads_and_word_glosses(self):
         stories = sorted((PUBLIC / "stories").glob("*/index.html"))
-        self.assertGreaterEqual(len(stories), 12)
+        self.assertEqual(len(stories), 27)
         for path in stories:
             with self.subTest(story=path.parent.name):
                 story = Page(path)
@@ -400,6 +400,7 @@ class PublishedSite(unittest.TestCase):
         for path in PUBLIC.rglob("index.html"):
             for word in Page(path).words:
                 used.update(HAN.findall(word["data-word"] + word["data-surface"]))
+        used.discard("々")  # The repetition mark in 次々 repeats the kanji before it; it has no card of its own.
         self.assertTrue(used)
         for char in used:
             with self.subTest(kanji=char):
@@ -448,6 +449,13 @@ class PublishedSite(unittest.TestCase):
                 if english.words:
                     glosses = [w["data-gloss"] for w in portuguese.words]
                     self.assertNotEqual(glosses, [w["data-gloss"] for w in english.words])
+
+    def test_no_page_shows_raw_furigana_markup(self):
+        raw = re.compile(r"[\u3400-\u9fff々]\[[\u3040-\u30ff]+\]")
+        for path in PUBLIC.rglob("*.html"):
+            text = re.sub(r"<[^>]*>", "", path.read_text(encoding="utf-8"))
+            with self.subTest(page=path):
+                self.assertIsNone(raw.search(text))
 
     def test_interface_strings_exist_in_both_languages(self):
         english = tomllib.loads(Path("i18n/en.toml").read_text(encoding="utf-8"))

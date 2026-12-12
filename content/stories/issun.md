@@ -4,7 +4,7 @@ japanese: "一寸[いっすん]法師[ぼうし]"
 description: "A boy no bigger than a thumb sails to the capital in a rice bowl and faces an ogre with a needle."
 age: "Ages 9–10"
 level: "Longer tales"
-weight: 9
+weight: 19
 image: art/issun-1.webp
 ---
 
