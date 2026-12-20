@@ -93,3 +93,54 @@ description: 論理展開 3: 〜たら, 〜ば〜ほど, 〜さえ〜ば. | Sequ
 ? ② Whenever he has free time, he plays video games. // ② Só tendo um tempo livre, fica jogando videogame. | ひまさえあればゲームをしている。
 ? ③ Just by looking up the words, you can read Japanese newspapers. // ③ Só pesquisando o vocabulário, pode ler o jornal japonês. | 単語[たんご]さえ調[しら]べれば日本[にほん]の新聞[しんぶん]が読[よ]める。
 ? ④ As long as we aren't careless, we probably won't lose. // ④ Só não cometendo descuidos, provavelmente não perderá. | ゆだんさえしなければ負[ま]けないだろう。
+
+# I 26a
+* Review of 〜たら, 〜ば〜ほど and 〜さえ〜ば (table of forms). | Revisão de 〜たら, 〜ば〜ほど e 〜さえ〜ば (tabela das formas).
+? 大学[だいがく]を卒業[そつぎょう]する → ao me graduar | 大学[だいがく]を卒業[そつぎょう]したら
+? 天気[てんき]がいい → se o tempo estiver bom | 天気[てんき]がよかったら
+? 知[し]る → quanto mais conhece | 知[し]れば知[し]るほど
+? 本[ほん]／読[よ]む → só lendo livros | 本[ほん]さえ読[よ]めば
+
+# I 26b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences. | Complete as frases.
+? ① 実際[じっさい]に…、自分[じぶん]が考[かんが]えていた日本[にほん]とはずいぶん違[ちが]っていた。 | 行[い]ったら
+? ② …、家[いえ]に遊[あそ]びに来[き]てください。 | ひまだったら
+? ③ …わかるものではない。 | 本[ほん]さえ読[よ]めば
+? ④ 日本[にほん]の文化[ぶんか]は…興味[きょうみ]深[ぶか]かった。 | 知[し]れば知[し]るほど
+? ⑤ …大学院[だいがくいん]に進[すす]むつもりだ。 | 大学[だいがく]を卒業[そつぎょう]したら
+? ⑥ …理解[りかい]できるものでもない。 | 言葉[ことば]さえ学[まな]べば
+? ⑦ ピアノは…上手[じょうず]になる。 | 練習[れんしゅう]すれば練習[れんしゅう]するほど
+? ⑧ …いっしょにテニスをしましょう。 | 天気[てんき]がよかったら
+
+# I 27a
+* Text I 21a in the polite style. | Texto I 21a no estilo formal.
+? ① pretend avançar // ① intend to advance | 進[すす]むつもりです
+? ② se possível // ② if possible | できたら
+? ③ de fato // ③ actually | 実際[じっさい]に
+? ④ coisas que me surpreenderam // ④ things that surprised me | 驚[おどろ]くこと
+
+# I 27b
+? ① Eu, quando me graduar na faculdade, pretendo avançar para a pós-graduação. // ① When I graduate, I intend to go on to graduate school. | ぼくは大学[だいがく]を卒業[そつぎょう]したら、大学院[だいがくいん]に進[すす]むつもりです。
+? ② Se possível, gostaria de estudar no Japão e morar lá. // ② If possible, I'd like to study in Japan and live there. | できたら日本[にほん]に留学[りゅうがく]して、日本[にほん]に住[す]んでみたいです。
+? ③ Quando fui de fato, era bastante diferente do Japão que eu pensava. // ③ When I actually went, it was quite different from what I imagined. | 実際[じっさい]に行[い]ったら、自分[じぶん]が考[かんが]えていた日本[にほん]とはずいぶん違[ちが]っていました。
+
+# I 28a
+* Text I 21b in the polite style. | Texto I 21b no estilo formal.
+? ① tive a experiência // ① I experienced | 経験[けいけん]しました
+? ② etiqueta // ② manners | 作法[さほう]
+? ③ se não experimentarmos morar // ③ unless we try living | 暮[く]らしてみないと
+
+# I 28b
+? ① Quanto mais conhecia a cultura japonesa, maior era o interesse. // ① The more I learned about Japanese culture, the more interesting it was. | 日本[にほん]の文化[ぶんか]は知[し]れば知[し]るほど興味[きょうみ]深[ぶか]かったです。
+? ② A cultura desse país não é algo que se entende só lendo livros. // ② A country's culture isn't understood just by reading books. | その国[くに]の文化[ぶんか]は本[ほん]さえ読[よ]めば、わかるものではありません。
+? ③ Também não é algo que se compreende só aprendendo a língua. // ③ Nor is it understood just by learning the language. | 言葉[ことば]さえ学[まな]べば、理解[りかい]できるものでもありません。
+
+# I 29a
+* Complete text I 21 with 卒業したら, 行ったら, 知れば知るほど, 本さえ読めば, 言葉さえ学べば. | Complete o texto I 21 com 卒業したら, 行ったら, 知れば知るほど, 本さえ読めば, 言葉さえ学べば.
+
+# I 29b
+? ① 大学[だいがく]を卒業[そつぎょう]したら、どうするつもりですか。 | 大学院[だいがくいん]に進[すす]むつもりです。
+? ② 日本[にほん]でホームステイを経験[けいけん]したとき、何[なに]を知[し]ることができましたか。 | 生活[せいかつ]の中[なか]のさまざまな文化[ぶんか]の違[ちが]いを知[し]ることができました。
+
+# I 30a
+* Review: kanji of text I 21 (進, 違, 驚, 経験, 作法, 暮). | Revisão: kanji do texto I 21 (進, 違, 驚, 経験, 作法, 暮).

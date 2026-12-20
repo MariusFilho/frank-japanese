@@ -1,0 +1,73 @@
+title: I 31–40 · A day at the amusement park | I 31–40 · Um dia no parque
+description: 論理展開 4: 〜からには, 〜どころか, せっかく〜のに, 〜からといって. | Sequência lógica 4: 〜からには, 〜どころか, せっかく〜のに, 〜からといって.
+
+# I 31a
+@ 論理[ろんり]展開[てんかい] 4 | Logical sequence 4 | Sequência lógica 4
+> 夏休[なつやす]み~summer vacation~férias de verão|に~in~nas|、~,~,|友達[ともだち]~friend~amigo|と~with~com|日本[にほん]~Japan~Japão|に~to~ao|行[い]った~行[い]く~went~fui|。~.~.
+= During summer vacation I went to Japan with a friend. | Nas férias de verão, fui ao Japão com um amigo.
+> 「~“~“|日本[にほん]~Japan~Japão|に~to~ao|来[き]たからには~来[く]る~now that we've come~uma vez que viemos|、~,~,|ディズニーランド~Disneyland~Disneylândia|に~to~à|行[い]こう~行[い]く~let's go~vamos|よ~(emphasis)~(ênfase)|。~.~.|」~”~”
+= “Now that we've come to Japan, let's go to Disneyland.” | “Uma vez que viemos ao Japão, vamos à Disneylândia.”
+> 「~“~“|平日[へいじつ]~weekday~dia de semana|だから~because~como é|、~,~,|きっと~surely~certamente|すいている~すく~uncrowded~vazio|でしょう~probably~deve estar|。~.~.|」~”~”
+= “It's a weekday, so it'll surely be empty.” | “É dia de semana, então certamente estará vazio.”
+> ところが~however~no entanto|、~,~,|行[い]ってみたら~行[い]く~when we went~quando fomos|、~,~,|ディズニーランド~Disneyland~Disneylândia|は~(topic)~(tópico)|すいているどころか~far from empty~longe de estar vazia|、~,~,|子供[こども]たち~children~crianças|で~with~de|いっぱいだった~was full~estava cheia|。~.~.
+= However, when we went, far from being empty, Disneyland was full of children. | No entanto, quando fomos, a Disneylândia não estava vazia; em vez disso, estava cheia de crianças.
+> どの~every~todas as|アトラクション~attraction~atração|に~at~em|も~also~também|長[なが]い~long~longas|行列[ぎょうれつ]~line~fila|が~(subject)~(sujeito)|でき~できる~formed~formavam-se|、~,~,|一時間[いちじかん]~one hour~uma hora|以上[いじょう]~more than~mais de|並[なら]ばなければならなかった~並[なら]ぶ~had to wait in line~foi preciso ficar na fila|。~.~.
+= Every attraction had long lines, and we had to wait more than an hour. | Em todas as atrações formavam-se longas filas e era necessário ficar na fila por mais de uma hora.
++ 平日[へいじつ]~weekday~dia de semana
++ 行列[ぎょうれつ]~line, queue~fila
++ 並[なら]ぶ~to line up~ficar na fila
++ アトラクション~attraction~atração
+
+# I 31b
+> 「~“~“|せっかく~with such~com tanta|楽[たの]しみにしていた~楽[たの]しみにする~looked forward~expectativa|のに~but~mas|、~,~,|すごく~very~muito|混[こ]んでいる~混[こ]む~crowded~lotado|ね~(agreement)~(concordância)|。~.~.|」~”~”
+= “We were so looking forward to it, but it's really crowded.” | “Estava com expectativa, mas infelizmente está bastante lotado, não é mesmo?”
+> 私[わたし]たち~we~nós|は~(topic)~(tópico)|、~,~,|先[さき]に~first~primeiro|お土産[みやげ]屋[や]さん~souvenir shop~loja de souvenirs|に~into~na|入[はい]る~to enter~entrar|ことにした~decided~decidimos|。~.~.
+= We decided to go into the souvenir shop first. | Nós decidimos entrar primeiro na loja de souvenirs.
+> 「~“~“|わあ~wow~nossa|、~,~,|この~this~este|ぬいぐるみ~stuffed toy~bicho de pelúcia|かわいい~cute~gracioso|ね~(agreement)~não é|。~.~.|」~”~”
+= “Wow, this stuffed toy is cute!” | “Nossa, este bicho de pelúcia é gracioso, não é?”
+> 「~“~“|あの~that~aquele|帽子[ぼうし]~hat~chapéu|も~also~também|すてき~nice~bacana|だよ~(emphasis)~(ênfase)|。~.~.|」~”~”
+= “That hat is nice too.” | “Aquele chapéu também é bacana.”
+> 「~“~“|ほしいからといって~ほしい~just because you want it~só porque quer|、~,~,|どれもこれも~everything~tudo|買[か]っていたら~買[う]う~if you keep buying~se ficar comprando|お金[かね]~money~dinheiro|が~(subject)~(sujeito)|なくなっちゃう~なくなる~will run out~vai acabar|。~.~.|」~”~”
+= “If you buy everything just because you want it, you'll run out of money.” | “Se ficar comprando de tudo só pelo fato de querer, vai ficar sem dinheiro.”
+> 私[わたし]たち~we~nós|は~(topic)~(tópico)|買[か]い物[もの]~shopping~compras|に~in~nas|夢中[むちゅう]になって~夢中[むちゅう]になる~got absorbed~ficamos entretidos|しまって~(completely)~(completamente)|、~,~,|時間[じかん]~time~tempo|が~(subject)~(sujeito)|たつ~to pass~passar|の~(nominalizer)~(nominalizador)|を~(object)~(objeto)|忘[わす]れてしまった~忘[わす]れる~forgot~esquecemos|。~.~.
+= We got so absorbed in shopping that we lost track of time. | Por nós termos ficado entretidos com as compras, acabamos nos esquecendo das horas que se passaram.
++ ぬいぐるみ~stuffed toy~bicho de pelúcia
++ 帽子[ぼうし]~hat~chapéu
++ 夢中[むちゅう]になる~to be absorbed~ficar entretido
++ すてきだ~nice~ser bacana
+
+# I 32a
+* 〜からには: since / now that ~ (so one must). | 〜からには: uma vez que ~.
+? 来[く]る → uma vez que viemos // 来[く]る → now that we've come | 来[き]たからには
+? ① 始[はじ]める → uma vez que começou // ① 始[はじ]める → since you started | 始[はじ]めたからには
+? ② 出[で]る → uma vez que participou // ② 出[で]る → since you took part | 出[で]たからには
+? ③ 注文[ちゅうもん]する → uma vez que fez o pedido // ③ 注文[ちゅうもん]する → since you ordered | 注文[ちゅうもん]したからには
+? ④ 決[き]める → uma vez que decidiu // ④ 決[き]める → since you decided | 決[き]めたからには
+
+# I 32b
+? ① Since you started, you have to keep going to the end. // ① Uma vez que começou, é preciso se empenhar até o final. | 始[はじ]めたからには、最後[さいご]までがんばらなくちゃ。
+? ② Since we're in the match, we have to win. // ② Uma vez que participou do jogo, é preciso ganhar sem falta. | 試合[しあい]に出[で]たからには、必[かなら]ず勝[か]たなくちゃ。
+? ③ Since you ordered it, you have to eat it all. // ③ Uma vez que fez o pedido, é preciso comer tudo. | 注文[ちゅうもん]したからには、全部[ぜんぶ]食[た]べなければならない。
+? ④ Since we decided to go, let's leave right away. // ④ Uma vez que decidimos ir, vamos partir logo. | 行[い]くと決[き]めたからには、すぐに出発[しゅっぱつ]しよう。
+
+# I 33a
+* 〜どころか: far from ~ (the opposite is true). | 〜どころか: em vez de ~ / longe de ~.
+? すいている → não estava vazio, em vez disso // すいている → far from empty | すいているどころか
+? ① 上[あ]がる → não subir, em vez disso // ① 上[あ]がる → far from rising | 上[あ]がるどころか
+? ② 書[か]ける → não conseguir escrever, nem ao menos // ② 書[か]ける → far from being able to write | 書[か]けるどころか
+? ③ 行[い]く → não ir, nem ao menos // ③ 行[い]く → far from going | 行[い]くどころか
+? ④ すずしい → não estar fresco, em vez disso // ④ すずしい → far from cool | すずしいどころか
+
+# I 33b
+? ① Far from going up, my grades only keep going down. // ① As notas da escola não sobem, em vez disso só baixam. | 学校[がっこう]の成績[せいせき]は上[あ]がるどころか、下[さ]がるばかりだ。
+? ② Far from writing kanji, I can't even write hiragana. // ② Não consegue escrever kanji, nem ao menos hiragana. | 漢字[かんじ]が書[か]けるどころか、ひらがなさえ書[か]けない。
+? ③ Far from going abroad, I've never even ridden a plane. // ③ Nunca foi ao exterior, nem ao menos subiu em um avião. | 外国[がいこく]に行[い]くどころか、飛行機[ひこうき]に乗[の]ったこともない。
+? ④ Far from cool, it's over thirty degrees. // ④ Não está fresco, em vez disso a temperatura é de mais de trinta graus. | すずしいどころか、気温[きおん]は三十度[さんじゅうど]以上[いじょう]だ。
+
+# I 34a
+* せっかく〜のに: after all that effort/expectation, but unfortunately ~. | せっかく〜のに: com tanta expectativa/esforço, mas infelizmente ~.
+? 楽[たの]しみにしていた → estava com expectativa, mas infelizmente // 楽[たの]しみにしていた → was looking forward, but | せっかく楽[たの]しみにしていたのに
+? ① 遠[とお]くから来[き]た → veio de longe, mas infelizmente // ① 遠[とお]くから来[き]た → came from far away, but | せっかく遠[とお]くから来[き]たのに
+? ② 呼[よ]んでくれた → convidou-me, mas infelizmente // ② 呼[よ]んでくれた → invited me, but | せっかく呼[よ]んでくれたのに
+? ③ 動詞[どうし]の活用[かつよう]を覚[おぼ]えた → memorizou a conjugação dos verbos, mas // ③ 動詞[どうし]の活用[かつよう]を覚[おぼ]えた → memorized the conjugations, but | せっかく動詞[どうし]の活用[かつよう]を覚[おぼ]えたのに
+? ④ 時計[とけい]を買[か]ってあげた → comprou-lhe um relógio, mas // ④ 時計[とけい]を買[か]ってあげた → bought him a watch, but | せっかく時計[とけい]を買[か]ってあげたのに
