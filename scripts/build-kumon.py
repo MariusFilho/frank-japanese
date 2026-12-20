@@ -205,8 +205,8 @@ def convert(path):
                 body[L].append(f"| {w} | {g} |")
         elif tag == "*":
             en, pt = split3(rest, 2, where)
-            body["en"].append(en + "\n")
-            body["pt"].append(pt + "\n")
+            body["en"].append(inline_ja(en) + "\n")
+            body["pt"].append(inline_ja(pt) + "\n")
         else:
             errors.append(f"{where}: linha não reconhecida: {s[:40]!r}")
     if pending is not None:
