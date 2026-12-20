@@ -101,6 +101,11 @@ class Page(HTMLParser):
         ]
 
 
+def audited_pages():
+    """Pages covered by the word audio and kanji catalogs. The local Kumon study section has none of those."""
+    return [p for p in sorted(PUBLIC.rglob("index.html")) if "kumon" not in p.relative_to(PUBLIC).parts]
+
+
 def reader_pages(language=PUBLIC):
     for directory in ("lessons", "stories"):
         yield from sorted((language / directory).rglob("index.html"))
@@ -326,7 +331,7 @@ class PublishedSite(unittest.TestCase):
         audio = PUBLIC / "audio"
         index = json.loads((audio / "index.json").read_text(encoding="utf-8"))
         packs = [(audio / name).read_bytes() for name in index["packs"]]
-        for path in PUBLIC.rglob("index.html"):
+        for path in audited_pages():
             page = Page(path)
             terms = {word[field] for word in page.words for field in ("data-word", "data-surface")}
             terms.update(
@@ -359,7 +364,7 @@ class PublishedSite(unittest.TestCase):
         index = json.loads((audio / "index.json").read_text(encoding="utf-8"))
         packs = [(audio / name).read_bytes() for name in index["packs"]]
         readings = generated("spoken-japanese.mjs")
-        headwords = {word["data-word"] for path in PUBLIC.rglob("index.html") for word in Page(path).words}
+        headwords = {word["data-word"] for path in audited_pages() for word in Page(path).words}
         self.assertEqual(set(catalog["words"]), headwords)
         phrases = set()
         for language in (PUBLIC, PUBLIC / "pt-br"):
@@ -399,7 +404,7 @@ class PublishedSite(unittest.TestCase):
     def test_kanji_cards_cover_every_kanji_on_the_site(self):
         catalog = generated("kanji-data.mjs")
         used = set()
-        for path in PUBLIC.rglob("index.html"):
+        for path in audited_pages():
             for word in Page(path).words:
                 used.update(HAN.findall(word["data-word"] + word["data-surface"]))
         used.discard("々")  # The repetition mark in 次々 repeats the kanji before it; it has no card of its own.

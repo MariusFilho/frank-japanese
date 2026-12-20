@@ -53,6 +53,17 @@ def check(text, where):
         errors.append(f"{where}: kanji sem leitura ou colchete aberto em {text!r}")
 
 
+JA_RUN = re.compile(r"(?:[぀-ヿー%s「」『』、。〜～・！？]|\[[぀-ヿー]+\])+" % HAN)
+
+
+def inline_ja(text):
+    """Notes are plain Markdown: wrap Japanese runs (with [readings]) in the ja shortcode so ruby renders."""
+    def one(m):
+        run = m.group(0)
+        return "{{< ja %s >}}" % q(run) if HAN_RE.search(run) else run
+    return JA_RUN.sub(one, text)
+
+
 def q(s):
     """Shortcode argument in double quotes (no ASCII quotes inside)."""
     s = s.replace('"', "”")
