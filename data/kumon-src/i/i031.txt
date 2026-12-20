@@ -27,7 +27,7 @@ description: 論理展開 4: 〜からには, 〜どころか, せっかく〜�
 = “Wow, this stuffed toy is cute!” | “Nossa, este bicho de pelúcia é gracioso, não é?”
 > 「~“~“|あの~that~aquele|帽子[ぼうし]~hat~chapéu|も~also~também|すてき~nice~bacana|だよ~(emphasis)~(ênfase)|。~.~.|」~”~”
 = “That hat is nice too.” | “Aquele chapéu também é bacana.”
-> 「~“~“|ほしいからといって~ほしい~just because you want it~só porque quer|、~,~,|どれもこれも~everything~tudo|買[か]っていたら~買[う]う~if you keep buying~se ficar comprando|お金[かね]~money~dinheiro|が~(subject)~(sujeito)|なくなっちゃう~なくなる~will run out~vai acabar|。~.~.|」~”~”
+> 「~“~“|ほしいからといって~ほしい~just because you want it~só porque quer|、~,~,|どれもこれも~everything~tudo|買[か]っていたら~買[か]う~if you keep buying~se ficar comprando|お金[かね]~money~dinheiro|が~(subject)~(sujeito)|なくなっちゃう~なくなる~will run out~vai acabar|。~.~.|」~”~”
 = “If you buy everything just because you want it, you'll run out of money.” | “Se ficar comprando de tudo só pelo fato de querer, vai ficar sem dinheiro.”
 > 私[わたし]たち~we~nós|は~(topic)~(tópico)|買[か]い物[もの]~shopping~compras|に~in~nas|夢中[むちゅう]になって~夢中[むちゅう]になる~got absorbed~ficamos entretidos|しまって~(completely)~(completamente)|、~,~,|時間[じかん]~time~tempo|が~(subject)~(sujeito)|たつ~to pass~passar|の~(nominalizer)~(nominalizador)|を~(object)~(objeto)|忘[わす]れてしまった~忘[わす]れる~forgot~esquecemos|。~.~.
 = We got so absorbed in shopping that we lost track of time. | Por nós termos ficado entretidos com as compras, acabamos nos esquecendo das horas que se passaram.

@@ -114,7 +114,7 @@ description: 論理展開 3: 〜たら, 〜ば〜ほど, 〜さえ〜ば. | Sequ
 
 # I 27a
 * Text I 21a in the polite style. | Texto I 21a no estilo formal.
-? ① pretend avançar // ① intend to advance | 進[すす]むつもりです
+? ① pretendo avançar // ① intend to advance | 進[すす]むつもりです
 ? ② se possível // ② if possible | できたら
 ? ③ de fato // ③ actually | 実際[じっさい]に
 ? ④ coisas que me surpreenderam // ④ things that surprised me | 驚[おどろ]くこと
