@@ -1,21 +1,29 @@
-{{- /* A running text to read straight through: word buttons, a Listen button beside each sentence, the translation underneath. */ -}}
+{{- /* A Renshū text laid out like a story scene (scene.html) without the picture: the lines, then Listen to the text, then the translation. */ -}}
 {{- $parts := split (strings.TrimSpace .Inner) "\n---\n" -}}
 {{- if ne (len $parts) 2 -}}
   {{- errorf "A passage at %s needs Japanese and a translation separated by a line containing ---" .Position -}}
 {{- else -}}
-  <div class="passage reading-passage">
-    <p class="japanese-line passage-text" lang="ja">
-      {{- range split (strings.TrimSpace (index $parts 0)) "\n" -}}
-        {{- with strings.TrimSpace . -}}
-          {{- $tokens := partial "japanese-tokens.html" . -}}
-          {{- $plain := delimit (apply $tokens "index" "." "plain") "" -}}
-          {{- $ruby := delimit (apply $tokens "index" "." "surface") "" -}}
-          <span class="passage-sentence">{{ partial "japanese-line.html" $tokens }}<span class="sound-example sentence-audio"><button class="audio" type="button" data-say="{{ $plain }}" data-ruby="{{ $ruby }}" data-audio-library="examples" aria-label="{{ T "frank-listen-phrase" }}" title="{{ T "frank-listen-phrase" }}">{{ T "frank-listen-phrase" }}</button><span class="sound-status" role="status"></span></span></span>
-        {{- end -}}
-      {{- end -}}
-    </p>
-    <details class="passage-translation"><summary>{{ T "frank-translation" }}</summary>
-      <p>{{ delimit (apply (split (strings.TrimSpace (index $parts 1)) "\n") "strings.TrimSpace" ".") " " }}</p>
-    </details>
-  </div>
+  {{- $paragraphs := slice -}}
+  {{- $spoken := slice -}}
+  {{- $ruby := slice -}}
+  {{- range split (strings.TrimSpace (index $parts 0)) "\n" -}}
+    {{- with strings.TrimSpace . -}}
+      {{- $tokens := partial "japanese-tokens.html" . -}}
+      {{- $paragraphs = $paragraphs | append (dict "tokens" $tokens) -}}
+      {{- $spoken = $spoken | append (delimit (apply $tokens "index" "." "plain") "") -}}
+      {{- $ruby = $ruby | append (delimit (apply $tokens "index" "." "surface") "") -}}
+    {{- end -}}
+  {{- end -}}
+  <section class="spread spread-plain">
+    <div class="spread-text">
+      {{ range $i, $paragraph := $paragraphs }}<p class="japanese-line" lang="ja">{{ partial "japanese-line.html" $paragraph.tokens }}</p><p class="line-hint" data-line-pronunciation="{{ index $spoken $i }}"></p>{{ end }}
+      <div class="passage-audio">
+        <span class="sound-example"><button class="audio" type="button" data-say="{{ delimit $spoken "" }}" data-ruby="{{ delimit $ruby "" }}" data-audio-library="examples">{{ T "frank-listen-text" }}</button><span class="sound-status" role="status"></span></span>
+        <button type="button" class="setting-toggle line-hint-toggle" data-line-hint-toggle aria-pressed="false">{{ T "frank-pronunciation" }}</button>
+      </div>
+      <details><summary>{{ T "frank-translation" }}</summary>
+        {{ range split (strings.TrimSpace (index $parts 1)) "\n" }}{{ with strings.TrimSpace . }}<p>{{ . }}</p>{{ end }}{{ end }}
+      </details>
+    </div>
+  </section>
 {{- end -}}

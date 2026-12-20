@@ -1415,37 +1415,13 @@ html[data-line-hints="on"] .line-hint {
   }
 }
 
-/* Renshū passages: one running text with a small Listen button after each sentence. */
-.reading-passage {
-  margin: 0.5rem 0 1.4rem;
+/* Renshū texts use the story scene layout, without the picture column. */
+.spread.spread-plain {
+  grid-template-columns: minmax(0, 1fr);
 }
-.reading-passage .passage-text {
-  line-height: 2.4;
+.spread-plain .passage-audio {
+  margin: 1rem 0 0;
 }
-.sentence-audio {
-  display: inline;
-  white-space: nowrap;
-}
-.sentence-audio .audio {
-  min-height: 0;
-  margin: 0 0.35rem 0 0.25rem;
-  padding: 0.05rem 0.45rem;
-  font-size: 0.72rem;
-  line-height: 1.5;
-  vertical-align: 0.25em;
-}
-.sentence-audio .sound-status {
+.spread-plain .passage-audio .audio {
   margin-left: 0;
-  font: 0.75rem/1 var(--body);
-}
-.sentence-audio .sound-status:empty {
-  display: none;
-}
-.passage-translation {
-  margin-top: 0.5rem;
-}
-.passage-translation p {
-  margin: 0.5rem 0 0;
-  font-size: 1.05rem;
-  color: var(--muted);
 }
