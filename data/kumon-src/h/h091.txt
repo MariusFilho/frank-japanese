@@ -1,0 +1,271 @@
+title: H 91–100 · Stories 2: Japanese writing | H 91–100 · Histórias 2: a escrita japonesa
+description: An essay on kanji, hiragana and katakana, reviewing the passive, ため, せいで and おかげで. | Um texto sobre kanji, hiragana e katakana, revisando a passiva, ため, せいで e おかげで.
+
+# H 91a
+@ ストーリー 2 · 日本語[にほんご]の文字[もじ] | Stories 2 · Japanese writing | Histórias 2 · A escrita japonesa
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+> 日本語[にほんご]には~日本語[にほんご]~in Japanese~no japonês|*四種類[よんしゅるい]の~四種類[よんしゅるい]~four kinds of~quatro tipos de|*文字[もじ]が~文字[もじ]~writing (subject)~escrita (sujeito)|使[つか]われている。~使[つか]う~are used~são usados
+= Four kinds of writing are used in Japanese. | No japonês, são usados quatro tipos de escritas.
+> 漢字[かんじ]、~漢字[かんじ]~kanji,~kanji,|ひらがな、~hiragana,~hiragana,|かたかな、~katakana,~katakana,|そして~and~e|*アルファベットだ。~アルファベット~the alphabet~o alfabeto
+= Kanji, hiragana, katakana, and the alphabet. | São kanji, hiragana, katakana e alfabeto.
+> いちばん~most~mais|古[ふる]くから~古[ふる]い~from long ago~desde antigamente|使[つか]われているのは~使[つか]う~what has been used (topic)~a usada (tópico)|漢字[かんじ]で、~漢字[かんじ]~is kanji, and~é o kanji e
+= The oldest in use is kanji, | A mais antiga a ser usada é o kanji e
+> 今[いま]から~今[いま]~from now~a partir de agora|千五百年[せんごひゃくねん]~千五百年[せんごひゃくねん]~1,500 years~1.500 anos|くらい~about~uns|前[まえ]に~前[まえ]~ago~atrás|中国[ちゅうごく]から~中国[ちゅうごく]~from China~da China|日本[にほん]に~日本[にほん]~to Japan~para o Japão|*伝[つた]えられた。~伝[つた]える~was brought~foi transmitida
+= brought from China to Japan about 1,500 years ago. | foi transmitida há uns 1.500 anos, da China para o Japão.
+> その~that~essa|ころの~ころ~time's~época|日本[にほん]には~日本[にほん]~in Japan~no Japão|まだ~still~ainda|文字[もじ]が~文字[もじ]~writing (subject)~escrita (sujeito)|なかったため、~ない~because (there) wasn't,~como não havia,
+= Because Japan had no writing at that time, | Nessa época, como no Japão ainda não havia escrita,
+> 文章[ぶんしょう]は~文章[ぶんしょう]~texts (topic)~os textos (tópico)|*すべて~all~todos|漢字[かんじ]で~漢字[かんじ]~in kanji~em kanji|書[か]き表[あらわ]していた。~書[か]き表[あらわ]す~were written~eram descritos
+= all texts were written in kanji. | todos os textos eram descritos em kanji.
+* アルファベット: alphabet. 伝えられた < 伝える: to pass on. すべて: all. | アルファベット: alfabeto. 伝えられた < 伝える: transmitir. すべて: todos, tudo.
+! 本文[ほんぶん]の内容[ないよう]に合[あ]うものに✔をつけなさい。 | Check the statements that match the text. | Marque um ✔ nas alternativas corretas segundo o texto.
+? 日本語[にほんご]にはアルファベットも使[つか]われている。 | はい (◯)
+? 漢字[かんじ]は千五百年[せんごひゃくねん]くらい前[まえ]から日本[にほん]で使[つか]われている。 | はい (◯)
+? 日本[にほん]の漢字[かんじ]が中国[ちゅうごく]へ伝[つた]わった。 | いいえ (✕) | It came from China to Japan. | Veio da China para o Japão.
+
+# H 91b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+* Text: H 91a. | Texto: H 91a.
+? ① 日本語[にほんご]にはどんな文字[もじ]が使[つか]われていますか。 | 漢字[かんじ]、ひらがな、かたかな、そしてアルファベットが使[つか]われています。 | What kinds of writing are used in Japanese? | Quais tipos de escritas são usados no japonês?
+? ② 千五百年[せんごひゃくねん]くらい前[まえ]、文章[ぶんしょう]をすべて漢字[かんじ]で書[か]き表[あらわ]していたのはなぜですか。 | 日本[にほん]にはまだ文字[もじ]がなかったからです。 | Why were all texts written in kanji 1,500 years ago? | Por que há uns 1.500 anos, os textos eram todos descritos em kanji?
+! 本文[ほんぶん]の内容[ないよう]に合[あ]った文[ぶん]を完成[かんせい]しなさい。 | Complete the summary according to the text. | Complete de acordo com o texto.
+? 日本語[にほんご]には四種類[よんしゅるい]の文字[もじ]が…。いちばん古[ふる]くから使[つか]われている漢字[かんじ]は、今[いま]から千五百年[せんごひゃくねん]くらい前[まえ]に中国[ちゅうごく]から日本[にほん]に…。 | 日本語[にほんご]には四種類[よんしゅるい]の文字[もじ]が使[つか]われている。…中国[ちゅうごく]から日本[にほん]に伝[つた]えられた。
+
+# H 92a
+@ ストーリー 2 | Stories 2 | Histórias 2
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+> 私[わたし]が~私[わたし]~I (subject)~eu (sujeito)|日本語[にほんご]を~日本語[にほんご]~Japanese (object)~japonês (objeto)|学[まな]んでいて、~学[まな]ぶ~while learning,~aprendendo,|いちばん~most~mais|*苦労[くろう]したのが~苦労[くろう]する~what I struggled with (subject)~o que sofri (sujeito)|漢字[かんじ]だ。~漢字[かんじ]~is kanji~é o kanji
+= What I struggled with most in learning Japanese was kanji. | Aprendendo o japonês, o que eu mais sofri foi com o kanji.
+> 日本語[にほんご]では、~日本語[にほんご]~in Japanese (contrast),~no japonês (contraste),|多[おお]くの~多[おお]い~many~a maioria dos|漢字[かんじ]に~漢字[かんじ]~kanji~kanji|二種類[にしゅるい]以上[いじょう]の~二種類[にしゅるい]以上[いじょう]~two or more kinds of~dois ou mais tipos de|*読[よ]み方[かた]が~読[よ]み方[かた]~readings (subject)~leituras (sujeito)|ある。~ある~there are~há
+= In Japanese, many kanji have two or more readings. | No japonês, a maioria dos kanji possui dois ou mais tipos de leituras.
+> 「山[やま]」という~山[やま]~called "mountain"~chamado “montanha”|漢字[かんじ]が~漢字[かんじ]~the kanji (subject)~o kanji (sujeito)|表[あらわ]す~表[あらわ]す~expresses~expressa|ものを~もの~the thing (object)~a coisa (objeto)|中国語[ちゅうごくご]では~中国語[ちゅうごくご]~in Chinese (contrast)~em chinês (contraste)|「サン」と~サン~"san"~“san”|言[い]い、~言[い]う~(they) say, and~dizem e
+= The thing the kanji 山 stands for is "san" in Chinese | Em chinês, o kanji que expressa “montanha” se diz “san”
+> 日本語[にほんご]では~日本語[にほんご]~in Japanese (contrast)~em japonês (contraste)|「やま」と~やま~"yama"~“yama”|言[い]った。~言[い]う~(they) said~diziam
+= and "yama" in Japanese. | e em japonês se diz “yama”.
+> 「山[やま]」という~山[やま]~called 山~chamado 山|漢字[かんじ]を~漢字[かんじ]~the kanji (object)~o kanji (objeto)|*取[と]り入[い]れたとき、~取[と]り入[い]れる~when (they) adopted,~quando introduziram,
+= When the kanji 山 was adopted, | Quando introduziram o kanji de “montanha”,
+> その~those~essas|*両方[りょうほう]の~両方[りょうほう]~both~ambas as|読[よ]み方[かた]を~読[よ]み方[かた]~readings (object)~leituras (objeto)|残[のこ]したため、~残[のこ]す~because (they) kept,~como mantiveram,|「山[やま]」は~山[やま]~山 (topic)~山 (tópico)|二種類[にしゅるい]の~二種類[にしゅるい]~two kinds of~dois tipos de|読[よ]み方[かた]を~読[よ]み方[かた]~readings (object)~leituras (objeto)|持[も]つことになった。~持[も]つ~came to have~passou a ter
+= both readings were kept, so 山 came to have two readings. | como mantiveram ambas as leituras, “montanha” passou a ter dois tipos de leituras.
+* 取り入れた < 取り入れる: to adopt, introduce. 両方: both. | 取り入れた < 取り入れる: introduzir. 両方: ambas.
+! 本文[ほんぶん]の内容[ないよう]に合[あ]うものに✔をつけなさい。 | Check the statements that match the text. | Marque um ✔ nas alternativas corretas segundo o texto.
+? 私[わたし]は日本語[にほんご]の漢字[かんじ]にいちばん苦労[くろう]した。 | はい (◯)
+? 中国語[ちゅうごくご]では「山[やま]」を「やま」と読[よ]む。 | いいえ (✕) | In Chinese it is サン. | Em chinês é サン.
+? 日本語[にほんご]は、漢字[かんじ]の中国語[ちゅうごくご]での読[よ]み方[かた]も残[のこ]した。 | はい (◯)
+
+# H 92b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+* Text: H 92a. | Texto: H 92a.
+? ① 「山[やま]」という漢字[かんじ]が表[あらわ]すものを何[なん]と言[い]いましたか。 | 中国語[ちゅうごくご]では「サン」、日本語[にほんご]では「やま」と言[い]いました。 | What was the thing 山[やま] stands for called? | Como se diz o kanji que expressa “montanha”?
+? ② 「山[やま]」という漢字[かんじ]が二種類[にしゅるい]の読[よ]み方[かた]を持[も]つことになったのはなぜですか。 | 中国語[ちゅうごくご]と日本語[にほんご]、両方[りょうほう]の読[よ]み方[かた]を残[のこ]したからです。 | Why did 山[やま] come to have two readings? | Por que o kanji de “montanha” passou a ter dois tipos de leituras?
+! 本文[ほんぶん]の内容[ないよう]に合[あ]った文[ぶん]を完成[かんせい]しなさい。 | Complete the summary according to the text. | Complete de acordo com o texto.
+? 日本語[にほんご]では、多[おお]くの漢字[かんじ]に…がある。だから、私[わたし]は日本語[にほんご]の漢字[かんじ]にいちばん…。 | 多[おお]くの漢字[かんじ]に二種類[にしゅるい]以上[いじょう]の読[よ]み方[かた]がある。だから、私[わたし]は日本語[にほんご]の漢字[かんじ]にいちばん苦労[くろう]した。
+
+# H 93a
+@ ストーリー 2 | Stories 2 | Histórias 2
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+> 私[わたし]は~私[わたし]~I (topic)~eu (tópico)|漢字[かんじ]の~漢字[かんじ]~kanji~do kanji|読[よ]み方[かた]を~読[よ]み方[かた]~readings (object)~leitura (objeto)|覚[おぼ]えるのに~覚[おぼ]える~in memorizing~para memorizar|苦労[くろう]した。~苦労[くろう]する~struggled~sofri
+= I had a hard time memorizing kanji readings. | Eu sofri para memorizar a leitura do kanji.
+> けれども、~but,~mas,|ひらがなと~ひらがな~hiragana and~hiragana e|かたかなを~かたかな~katakana (object)~katakana (objeto)|覚[おぼ]えるのは~覚[おぼ]える~memorizing (topic)~memorizar (tópico)|*楽[らく]だった。~楽[らく]~was easy~foi fácil
+= But memorizing hiragana and katakana was easy. | Mas memorizar hiragana e katakana foi fácil.
+> 漢字[かんじ]に~漢字[かんじ]~to kanji~ao kanji|比[くら]べて~比[くら]べる~compared~comparados|数[かず]が~数[かず]~the number (subject)~a quantidade (sujeito)|少[すく]ないし、~少[すく]ない~is small, and~é menor e|読[よ]み方[かた]も~読[よ]み方[かた]~reading too~leitura também|一種類[いっしゅるい]だからだ。~一種類[いっしゅるい]~because (it's) one kind~porque é um tipo
+= Compared with kanji there are fewer of them, and each has only one reading. | Porque, comparados ao kanji, a quantidade é menor e há um tipo de leitura.
+> しかし、~however,~porém,|「は」と~は{は}~"ha" and~“ha” e|「へ」には~へ{へ}~"he" (topic)~“he” (tópico)|二種類[にしゅるい]の~二種類[にしゅるい]~two kinds of~dois tipos de|読[よ]み方[かた]が~読[よ]み方[かた]~readings (subject)~leituras (sujeito)|ある。~ある~there are~há
+= However, は and へ have two readings. | Porém, “は” e “へ” possuem dois tipos de leituras.
+> 日本[にほん]に~日本[にほん]~to Japan~ao Japão|来[き]たばかりの~来[く]る~having just come~recém-chegado|頃[ころ]は、~頃[ころ]~(in those) days,~na época,|読[よ]み方[かた]を~読[よ]み方[かた]~the reading (object)~a leitura (objeto)|*間違[まちが]えたせいで、~間違[まちが]える~because I got wrong,~por ter errado,
+= When I had just arrived in Japan, because I read them wrong, | Quando recém-cheguei ao Japão, por ter errado a forma da leitura,
+> 友達[ともだち]に~友達[ともだち]~by friends~pelos amigos|笑[わら]われたことも~笑[わら]う~being laughed at too~ser alvo de risadas também|ある。~ある~has happened~aconteceu
+= my friends sometimes laughed at me. | cheguei a ser alvo de risadas de meus amigos.
+* 楽だった < 楽だ: to be easy. | 楽だった < 楽だ: ser fácil, tranquilo.
+! 本文[ほんぶん]の内容[ないよう]に合[あ]うものに✔をつけなさい。 | Check the statements that match the text. | Marque um ✔ nas alternativas corretas segundo o texto.
+? 私[わたし]はかたかなの読[よ]み方[かた]を覚[おぼ]えるのが大変[たいへん]だった。 | いいえ (✕) | It was easy (楽[らく]だった). | Foi fácil (楽[らく]だった).
+? ひらがなにも二種類[にしゅるい]の読[よ]み方[かた]があるものがある。 | はい (◯)
+? 私[わたし]は「は」と「へ」の読[よ]み方[かた]を間違[まちが]えたことがある。 | はい (◯)
+
+# H 93b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+* Text: H 93a. | Texto: H 93a.
+? ① ひらがなとかたかなを覚[おぼ]えるのが楽[らく]だったのはなぜですか。 | 漢字[かんじ]に比[くら]べて数[かず]が少[すく]ないし、読[よ]み方[かた]も一種類[いっしゅるい]だからです。 | Why was memorizing hiragana and katakana easy? | Por que foi fácil memorizar hiragana e katakana?
+? ② 私[わたし]が友達[ともだち]に笑[わら]われたのはなぜですか。 | 「は」と「へ」の読[よ]み方[かた]を間違[まちが]えたからです。 | Why did my friends laugh at me? | Por que fui alvo de risadas dos meus amigos?
+! 本文[ほんぶん]の内容[ないよう]に合[あ]った文[ぶん]を完成[かんせい]しなさい。 | Complete the summary according to the text. | Complete de acordo com o texto.
+? 私[わたし]は漢字[かんじ]の読[よ]み方[かた]を…が、ひらがなとかたかなは漢字[かんじ]に比[くら]べて数[かず]が少[すく]ないし、読[よ]み方[かた]も一種類[いっしゅるい]だから…。 | 私[わたし]は漢字[かんじ]の読[よ]み方[かた]を覚[おぼ]えるのに苦労[くろう]したが、…一種類[いっしゅるい]だから楽[らく]だった。
+
+# H 94a
+@ ストーリー 2 | Stories 2 | Histórias 2
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+> ひらがなと~ひらがな~hiragana and~hiragana e|かたかなは、~かたかな~katakana (topic),~katakana (tópico),|日本人[にほんじん]によって~日本人[にほんじん]~by the Japanese~pelos japoneses|*発明[はつめい]された。~発明[はつめい]する~were invented~foram inventados
+= Hiragana and katakana were invented by the Japanese. | Hiragana e katakana foram inventados pelos japoneses.
+> 漢字[かんじ]は~漢字[かんじ]~kanji (topic)~kanji (tópico)|*画数[かくすう]が~画数[かくすう]~strokes (subject)~traços (sujeito)|多[おお]く、~多[おお]い~are many, and~são muitos e|書[か]くのに~書[か]く~to write~para escrever|時間[じかん]が~時間[じかん]~time (subject)~tempo (sujeito)|かかる。~かかる~takes~leva
+= Kanji have many strokes and take time to write. | Kanji possui numerosos traços e leva mais tempo para escrever.
+> それで、~so,~por isso,|より~more~ainda mais|簡単[かんたん]な~簡単[かんたん]~simple~simples|文字[もじ]が~文字[もじ]~writing (subject)~escrita (sujeito)|*望[のぞ]まれていた。~望[のぞ]む~was hoped for~era esperada
+= So a simpler script was wanted. | Por isso se esperava uma escrita ainda mais simples.
+> ひらがなも~ひらがな~hiragana too~tanto o hiragana|かたかなも、~かたかな~katakana too,~como o katakana,|漢字[かんじ]より~漢字[かんじ]~than kanji~do que o kanji|書[か]くのが~書[か]く~writing (subject)~escrever (sujeito)|楽[らく]な~楽[らく]~easy~fácil|文字[もじ]だ。~文字[もじ]~are scripts~são escritas
+= Both hiragana and katakana are easier to write than kanji. | Tanto o hiragana como o katakana são escritas mais fáceis de escrever do que o kanji.
+> ひらがなと~ひらがな~hiragana and~hiragana e|かたかなが~かたかな~katakana (subject)~katakana (sujeito)|できたおかげで、~できる~thanks to being created,~graças à criação,
+= Thanks to the creation of hiragana and katakana, | Graças à criação do hiragana e katakana,
+> より~more~mais|多[おお]くの~多[おお]い~many~muitas|人[ひと]が~人[ひと]~people (subject)~pessoas (sujeito)|文章[ぶんしょう]を~文章[ぶんしょう]~texts (object)~textos (objeto)|書[か]くようになった。~書[か]く~came to write~passaram a escrever
+= many more people came to write. | muito mais pessoas passaram a escrever textos.
+* 画数: the number of strokes in a kanji. 望まれていた < 望む: to hope for. | 画数: quantidade de traços que compõem o kanji. 望まれていた < 望む: esperar.
+! 本文[ほんぶん]の内容[ないよう]に合[あ]うものに✔をつけなさい。 | Check the statements that match the text. | Marque um ✔ nas alternativas corretas segundo o texto.
+? 日本人[にほんじん]がひらがなとかたかなを発明[はつめい]した。 | はい (◯)
+? 漢字[かんじ]より簡単[かんたん]で書[か]くのが楽[らく]な文字[もじ]がひらがなとかたかなだ。 | はい (◯)
+? より多[おお]くの人[ひと]が漢字[かんじ]を書[か]くようになった。 | いいえ (✕) | They came to write texts (文章[ぶんしょう]). | Passaram a escrever textos (文章[ぶんしょう]).
+
+# H 94b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+* Text: H 94a. | Texto: H 94a.
+? ① 漢字[かんじ]より簡単[かんたん]な文字[もじ]が望[のぞ]まれていたのはなぜですか。 | 漢字[かんじ]は画数[かくすう]が多[おお]く、書[か]くのに時間[じかん]がかかるからです。 | Why was a script simpler than kanji wanted? | Por que se esperava uma escrita mais simples do que o kanji?
+? ② より多[おお]くの人[ひと]が文章[ぶんしょう]を書[か]くようになったのはなぜですか。 | 漢字[かんじ]より書[か]くのが楽[らく]な、ひらがなとかたかなができたおかげです。 | Why did many more people come to write? | Por que muito mais pessoas passaram a escrever textos?
+! 本文[ほんぶん]の内容[ないよう]に合[あ]った文[ぶん]を完成[かんせい]しなさい。 | Complete the summary according to the text. | Complete de acordo com o texto.
+? 画数[かくすう]が多[おお]く、書[か]くのに時間[じかん]がかかる…より簡単[かんたん]な文字[もじ]が…。そして、日本人[にほんじん]によってひらがなとかたかなが…。 | 画数[かくすう]が多[おお]く、書[か]くのに時間[じかん]がかかるため、より簡単[かんたん]な文字[もじ]が望[のぞ]まれていた。そして、日本人[にほんじん]によってひらがなとかたかなが発明[はつめい]された。
+
+# H 95a
+@ ストーリー 2 | Stories 2 | Histórias 2
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+> 日本[にほん]を~日本[にほん]~Japan (object)~o Japão (objeto)|*代表[だいひょう]する~代表[だいひょう]する~representing~que representa|*古典[こてん]文学[ぶんがく]である~古典[こてん]文学[ぶんがく]~which is classical literature~que é literatura clássica|『源氏[げんじ]物語[ものがたり]』は、~源氏[げんじ]物語[ものがたり]~The Tale of Genji (topic),~Contos de Genji (tópico),
+= The Tale of Genji, the classic that represents Japan, | “Contos de Genji”, literatura clássica que representa o Japão,
+> 漢字[かんじ]と~漢字[かんじ]~kanji and~kanji e|ひらがなを~ひらがな~hiragana (object)~hiragana (objeto)|混[ま]ぜて~混[ま]ぜる~mixing~misturando|書[か]かれている。~書[か]く~is written~foi escrito
+= is written in a mix of kanji and hiragana. | foi escrito misturando kanji e hiragana.
+> 『源氏[げんじ]物語[ものがたり]』は~源氏[げんじ]物語[ものがたり]~The Tale of Genji (topic)~Contos de Genji (tópico)|約[やく]~about~aproximadamente|百万字[ひゃくまんじ]に~百万字[ひゃくまんじ]~to a million characters~a um milhão de letras|およぶ~reaching~que chega|*長編[ちょうへん]小説[しょうせつ]だ。~長編[ちょうへん]小説[しょうせつ]~is a long novel~é um romance extenso
+= The Tale of Genji is a long novel of about a million characters. | “Contos de Genji” é um romance extenso com aproximadamente um milhão de letras.
+> ひらがなの~ひらがな~hiragana's~do hiragana|おかげで、~おかげ~thanks to,~graças ao,|これだけ~this~tão|長[なが]い~長[なが]い~long~extenso|小説[しょうせつ]が~小説[しょうせつ]~a novel (subject)~um romance (sujeito)|生[う]まれたのだろう。~生[う]まれる~probably came to be~talvez tenha surgido
+= Probably it was thanks to hiragana that such a long novel came to be. | Graças ao hiragana, talvez tenha surgido um romance tão extenso como este.
+> もしも~if~caso|漢字[かんじ]しか~漢字[かんじ]~only kanji~só o kanji|なかったら、~ない~had (there) been,~existisse,|書[か]くのが~書[か]く~writing (subject)~escrever (sujeito)|大変[たいへん]だったために、~大変[たいへん]~because (it) was hard,~por ser difícil,
+= If there had been only kanji, because writing would have been hard, | Caso existisse só o kanji, por ser difícil de escrever,
+> もっと~more~mais|短[みじか]く~短[みじか]い~short~curto|なっていたかもしれない。~なる~might have become~talvez tivesse sido
+= it might have been much shorter. | talvez tivesse sido mais curto.
+* 代表する: to represent. 古典文学: classical literature. 長編小説: long novel. | 代表する: representar. 古典文学: literatura clássica. 長編小説: romance extenso.
+! 本文[ほんぶん]の内容[ないよう]に合[あ]うものに✔をつけなさい。 | Check the statements that match the text. | Marque um ✔ nas alternativas corretas segundo o texto.
+? 『源氏[げんじ]物語[ものがたり]』は漢字[かんじ]とかたかなを混[ま]ぜて書[か]かれている。 | いいえ (✕) | Kanji and hiragana. | Kanji e hiragana.
+? ひらがなのおかげで、『源氏[げんじ]物語[ものがたり]』は生[う]まれたのだろう。 | はい (◯)
+? 漢字[かんじ]しかなかったら、『源氏[げんじ]物語[ものがたり]』を書[か]くのは大変[たいへん]だった。 | はい (◯)
+
+# H 95b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+* Text: H 95a. | Texto: H 95a.
+? ① 『源氏[げんじ]物語[ものがたり]』はどんな文学[ぶんがく]ですか。 | 日本[にほん]を代表[だいひょう]する古典[こてん]文学[ぶんがく]です。 | What kind of literature is The Tale of Genji? | Que tipo de literatura é “Contos de Genji”?
+? ② 『源氏[げんじ]物語[ものがたり]』はどんな小説[しょうせつ]ですか。 | 約[やく]百万字[ひゃくまんじ]におよぶ長編[ちょうへん]小説[しょうせつ]です。 | What kind of novel is The Tale of Genji? | Que tipo de romance é “Contos de Genji”?
+! 本文[ほんぶん]の内容[ないよう]に合[あ]った文[ぶん]を完成[かんせい]しなさい。 | Complete the summary according to the text. | Complete de acordo com o texto.
+? 約[やく]百万字[ひゃくまんじ]におよぶ長編[ちょうへん]小説[しょうせつ]『源氏[げんじ]物語[ものがたり]』は、漢字[かんじ]しかなかったら、書[か]くのが…、もっと短[みじか]くなっていたかもしれない。これだけ長[なが]い小説[しょうせつ]が生[う]まれたのは、…だろう。 | 書[か]くのが大変[たいへん]だったために、…生[う]まれたのは、ひらがなのおかげだろう。
+
+# H 96a
+@ ストーリー 2 | Stories 2 | Histórias 2
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+> かたかなは~かたかな~katakana (topic)~katakana (tópico)|形[かたち]の~形[かたち]~in shape~de formato|よく~closely~bem|似[に]たものが~似[に]る~similar ones (subject)~semelhantes (sujeito)|多[おお]い。~多[おお]い~are many~são muitos
+= Many katakana look alike. | Há muitos katakana com formatos similares.
+> 「ツ」と~ツ~ツ and~ツ e|「シ」、~シ~シ,~シ,|「ソ」と~ソ~ソ and~ソ e|「ン」などは~ン~ン etc. (topic)~ン etc. (tópico)|*区別[くべつ]するのが~区別[くべつ]する~telling apart (subject)~distinguir (sujeito)|難[むずか]しい。~難[むずか]しい~is difficult~é difícil
+= It's hard to tell ツ from シ, ソ from ン, and so on. | É difícil distinguir “ツ” do “シ” e “ソ” do “ン”, etc.
+> 私[わたし]は~私[わたし]~I (topic)~eu (tópico)|かたかなの~かたかな~katakana~do katakana|*学習[がくしゅう]を~学習[がくしゅう]~study (object)~estudo (objeto)|なまけたせいで、~なまける~because I slacked off,~por ter relaxado,
+= Because I slacked off studying katakana, | Por eu ter relaxado no estudo de katakana,
+> 日本語[にほんご]の~日本語[にほんご]~Japanese~de japonês|試験[しけん]で~試験[しけん]~on the exam~no teste|書[か]き間違[まちが]えたことも~書[か]き間違[まちが]える~miswriting too~escrever errado também|ある。~ある~has happened~aconteceu
+= I've even miswritten them on a Japanese exam. | cheguei também a escrever errado no teste de japonês.
+> かたかなは~かたかな~katakana (topic)~katakana (tópico)|*主[おも]に~mainly~principalmente|外国[がいこく]から~外国[がいこく]~from abroad~do exterior|入[はい]ってきた~入[はい]る~that came in~que vieram|言葉[ことば]に~言葉[ことば]~for words~para palavras|使[つか]われ、~使[つか]う~is used, and~é usado e
+= Katakana is used mainly for words that came from abroad, | Katakana é usado principalmente para as palavras que vieram do exterior,
+> 外国[がいこく]の~外国[がいこく]~foreign~estrangeiros|*地名[ちめい]や~地名[ちめい]~place names and~nomes de lugares e|*人名[じんめい]も~人名[じんめい]~personal names too~nomes de pessoas também|かたかなで~かたかな~in katakana~em katakana|書[か]く。~書[か]く~(we) write~escrevem-se
+= and foreign place and personal names are written in katakana too. | e nomes de lugares e pessoas do exterior também se escrevem em katakana.
+* 主に: mainly. 地名: place name. 人名: personal name. | 主に: principalmente. 地名: nome de lugar. 人名: nome de pessoa.
+! 本文[ほんぶん]の内容[ないよう]に合[あ]うものに✔をつけなさい。 | Check the statements that match the text. | Marque um ✔ nas alternativas corretas segundo o texto.
+? 「ツ」と「シ」、「ソ」と「ン」などは形[かたち]がよく似[に]ている。 | はい (◯)
+? 私[わたし]はひらがなの学習[がくしゅう]をなまけたせいで笑[わら]われた。 | いいえ (✕) | It was katakana, and it caused mistakes on an exam. | Foi o katakana, e causou erros no teste.
+? かたかなで外国[がいこく]の地名[ちめい]や人名[じんめい]を書[か]く。 | はい (◯)
+
+# H 96b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+* Text: H 96a. | Texto: H 96a.
+? ① 私[わたし]がかたかなを書[か]き間違[まちが]えたのはなぜですか。 | かたかなの学習[がくしゅう]をなまけたからです。 | Why did I miswrite katakana? | Por que eu escrevi errado o katakana?
+? ② かたかなは何[なに]に使[つか]われますか。 | 主[おも]に外国[がいこく]から入[はい]ってきた言葉[ことば]や、外国[がいこく]の地名[ちめい]や人名[じんめい]です。 | What is katakana used for? | Para que é usado o katakana?
+! 本文[ほんぶん]の内容[ないよう]に合[あ]った文[ぶん]を完成[かんせい]しなさい。 | Complete the summary according to the text. | Complete de acordo com o texto.
+? 外国[がいこく]から入[はい]ってきた言葉[ことば]や、外国[がいこく]の地名[ちめい]や人名[じんめい]に使[つか]われる…は、形[かたち]の…が多[おお]く、区別[くべつ]するのが…。 | …使[つか]われるかたかなは、形[かたち]のよく似[に]たものが多[おお]く、区別[くべつ]するのが難[むずか]しい。
+
+# H 97a
+@ ストーリー 2 | Stories 2 | Histórias 2
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+> アルファベットは、~アルファベット~the alphabet (topic),~o alfabeto (tópico),|言葉[ことば]を~言葉[ことば]~words (object)~palavras (objeto)|*省略[しょうりゃく]する~省略[しょうりゃく]する~abbreviate~abreviar|ときに~とき~when~quando|よく~often~com frequência|用[もち]いられる。~用[もち]いる~is used~é usado
+= The alphabet is often used to abbreviate words. | O alfabeto é usado com frequência para abreviar as palavras.
+> *たとえば、~for example,~por exemplo,|「Japan Railways」は~Japan Railways~"Japan Railways" (topic)~“Japan Railways” (tópico)|その~its~suas|*頭文字[かしらもじ]を~頭文字[かしらもじ]~initials (object)~iniciais (objeto)|とって~とる~taking~tomando|JRという。~JR~is called JR~chama-se JR
+= For example, "Japan Railways" takes its initials and is called JR. | Por exemplo, “Japan Railways”, a partir das iniciais, se diz “JR”.
+> テレビ局[きょく]の~テレビ局[きょく]~the TV station~o canal de televisão|NHKは~NHK~NHK (topic)~NHK (tópico)|「Nippon Hōsō Kyōkai」、~Nippon Hōsō Kyōkai~"Nippon Hōsō Kyōkai",~“Nippon Hōsō Kyōkai”,
+= The TV station NHK is "Nippon Hōsō Kyōkai," | O canal de televisão NHK é “Nippon Hōsō Kyōkai”,
+> すなわち~that is~ou seja|「日本[にっぽん]放送[ほうそう]協会[きょうかい]」の~日本[にっぽん]放送[ほうそう]協会[きょうかい]~of the Japan Broadcasting Corporation~da Corporação de Radiodifusão Japonesa|頭文字[かしらもじ]である。~頭文字[かしらもじ]~is the initials~são as iniciais
+= that is, the initials of the Japan Broadcasting Corporation. | ou seja, iniciais de “Nippon Hōsō Kyōkai” (Corporação de Radiodifusão Japonesa).
+> これは~これ~this (topic)~isto (tópico)|英語[えいご]ではなく、~英語[えいご]~not English, but~não do inglês, mas|日本語[にほんご]を~日本語[にほんご]~Japanese (object)~japonês (objeto)|*ローマ字[じ]で~ローマ字[じ]~in roman letters~em alfabeto romano|書[か]いたときの~書[か]く~when written~quando escrito|頭文字[かしらもじ]を~頭文字[かしらもじ]~initials (object)~iniciais (objeto)|とったものだ。~とる~is what was taken~foram retiradas
+= These are not English initials but those of Japanese written in roman letters. | Estas iniciais foram retiradas, não do inglês, mas do japonês escrito em alfabeto romano.
+* 省略する: to abbreviate. たとえば: for example. 頭文字: initials. ローマ字: roman letters. | 省略する: abreviar. たとえば: por exemplo. 頭文字: iniciais. ローマ字: alfabeto romano.
+! 本文[ほんぶん]の内容[ないよう]に合[あ]うものに✔をつけなさい。 | Check the statements that match the text. | Marque um ✔ nas alternativas corretas segundo o texto.
+? 言葉[ことば]を省略[しょうりゃく]するときにアルファベットをよく用[もち]いる。 | はい (◯)
+? 「日本[にっぽん]放送[ほうそう]協会[きょうかい]」の頭文字[かしらもじ]がNHKである。 | はい (◯)
+? 「JR」は英語[えいご]ではなく、ローマ字[じ]の頭文字[かしらもじ]である。 | いいえ (✕) | JR comes from the English "Japan Railways"; it is NHK that comes from romanized Japanese. | JR vem do inglês “Japan Railways”; é NHK que vem do japonês em alfabeto romano.
+
+# H 97b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+* Text: H 97a. | Texto: H 97a.
+? ① アルファベットはどんなときに用[もち]いられる文字[もじ]ですか。 | 言葉[ことば]を省略[しょうりゃく]するときによく用[もち]いられる文字[もじ]です。 | When is the alphabet used? | Quando se usa o alfabeto?
+? ② JRとは何[なん]ですか。 | 「Japan Railways」の頭文字[かしらもじ]です。 | What is JR? | O que é JR?
+! 本文[ほんぶん]の内容[ないよう]に合[あ]った文[ぶん]を完成[かんせい]しなさい。 | Complete the summary according to the text. | Complete de acordo com o texto.
+? NHKは「日本[にっぽん]放送[ほうそう]協会[きょうかい]」という日本語[にほんご]を…「Nippon Hōsō Kyōkai」の…をとったものだ。 | NHKは「日本[にっぽん]放送[ほうそう]協会[きょうかい]」という日本語[にほんご]をローマ字[じ]で書[か]いたときの「Nippon Hōsō Kyōkai」の頭文字[かしらもじ]をとったものだ。
+
+# H 98a
+@ ストーリー 2 | Stories 2 | Histórias 2
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+> 日本人[にほんじん]は~日本人[にほんじん]~Japanese people (topic)~os japoneses (tópico)|小中学校[しょうちゅうがっこう]で~小中学校[しょうちゅうがっこう]~in elementary and junior high school~nas escolas do ensino fundamental|約[やく]~about~aproximadamente|二千[にせん]の~二千[にせん]~two thousand~dois mil|漢字[かんじ]を~漢字[かんじ]~kanji (object)~kanji (objeto)|学[まな]ぶ。~学[まな]ぶ~learn~aprendem
+= Japanese people learn about 2,000 kanji in elementary and junior high school. | Os japoneses aprendem aproximadamente dois mil kanji nas escolas do ensino fundamental.
+> 学校[がっこう]の~学校[がっこう]~school~das escolas|*国語[こくご]の~国語[こくご]~Japanese-language~de língua pátria|授業[じゅぎょう]では、~授業[じゅぎょう]~in classes (contrast),~nas aulas (contraste),|漢字[かんじ]学習[がくしゅう]の~漢字[かんじ]学習[がくしゅう]~kanji study~aprendizado do kanji|ために、~ため~for,~para,
+= In Japanese-language classes at school, | Nas aulas de língua pátria nas escolas,
+> 多[おお]くの~多[おお]い~a lot of~muito|時間[じかん]を~時間[じかん]~time (object)~tempo (objeto)|*割[さ]いている。~割[さ]く~(they) devote~dedica-se
+= a lot of time is devoted to learning kanji. | dedica-se muito tempo ao aprendizado do kanji.
+> 人[ひと]の~人[ひと]~people's~de pessoas|名前[なまえ]に~名前[なまえ]~in names~em nomes|使[つか]う~使[つか]う~used~usados|漢字[かんじ]は~漢字[かんじ]~kanji (topic)~kanji (tópico)|さらに~even~ainda|多[おお]く、~多[おお]い~more, and~mais numerosos e|約[やく]~about~aproximadamente|三千字[さんぜんじ]~三千字[さんぜんじ]~3,000 characters~três mil letras|ある。~ある~there are~existem
+= Kanji used in names are even more numerous: about 3,000. | Kanji usados em nomes de pessoas são ainda mais numerosos, e existem aproximadamente três mil letras.
+> そして、~and,~e,|人[ひと]の~人[ひと]~people's~de pessoas|名前[なまえ]に~名前[なまえ]~to names~a nomes|*限[かぎ]っては、~限[かぎ]る~limited (to),~restritamente,
+= And for personal names only, | E restritamente a nomes de pessoas,
+> どんな~any~qualquer|読[よ]み方[かた]を~読[よ]み方[かた]~reading (object)~forma de leitura (objeto)|することも~する~doing too~fazer também|*許[ゆる]されている。~許[ゆる]す~is allowed~é permitida
+= any reading is allowed. | é permitida qualquer forma de leitura.
+* 割いている < 割く: to set aside time or money. 限って < 限る: to limit. 許されている < 許す: to allow. | 割いている < 割く: dedicar uma parte do tempo ou dinheiro. 限って < 限る: restringir. 許されている < 許す: permitir.
+! 本文[ほんぶん]の内容[ないよう]に合[あ]うものに✔をつけなさい。 | Check the statements that match the text. | Marque um ✔ nas alternativas corretas segundo o texto.
+? 日本人[にほんじん]は学校[がっこう]で約[やく]三千字[さんぜんじ]学習[がくしゅう]する。 | いいえ (✕) | About 2,000 at school. | Cerca de dois mil na escola.
+? 名前[なまえ]に使[つか]う漢字[かんじ]は学校[がっこう]で学[まな]ぶ漢字[かんじ]より多[おお]い。 | はい (◯)
+? 名前[なまえ]に使[つか]う漢字[かんじ]はどんな読[よ]み方[かた]も許[ゆる]されている。 | はい (◯)
+
+# H 98b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+* Text: H 98a. | Texto: H 98a.
+? ① 学校[がっこう]では何[なん]のために、多[おお]くの時間[じかん]を割[さ]いていますか。 | 漢字[かんじ]学習[がくしゅう]のために、多[おお]くの時間[じかん]を割[さ]いています。 | What do schools devote a lot of time to? | A que se dedica muito tempo nas escolas?
+? ② 人[ひと]の名前[なまえ]に使[つか]う漢字[かんじ]はどれくらいありますか。 | 小中学校[しょうちゅうがっこう]で学[まな]ぶ約[やく]二千[にせん]の漢字[かんじ]よりも多[おお]く、約[やく]三千字[さんぜんじ]あります。 | How many kanji are used in names? | Existem quantos kanji usados em nomes de pessoas?
+! 本文[ほんぶん]の内容[ないよう]に合[あ]った文[ぶん]を完成[かんせい]しなさい。 | Complete the summary according to the text. | Complete de acordo com o texto.
+? 日本人[にほんじん]の…漢字[かんじ]は、人[ひと]の名前[なまえ]に限[かぎ]っては、…をすることも…し、約[やく]三千字[さんぜんじ]もある。 | 日本人[にほんじん]の名前[なまえ]に使[つか]う漢字[かんじ]は、人[ひと]の名前[なまえ]に限[かぎ]っては、どんな読[よ]み方[かた]をすることも許[ゆる]されているし、約[やく]三千字[さんぜんじ]もある。
+
+# H 99a
+@ ストーリー 2 | Stories 2 | Histórias 2
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+> たとえば、~for example,~por exemplo,|「大翔[ひろと]」~大翔[ひろと]~"大翔"~“大翔”|(大[おお]きく~大[おお]きい~widely~amplamente|*翔[と]ぶ)と~翔[と]ぶ~fly)~voar)|書[か]いて~書[か]く~is written, and~escreve-se e|「ひろと」と~ひろと~"Hiroto"~“Hiroto”|読[よ]んだり、~読[よ]む~is read,~lê-se,
+= For example, 大翔 ("fly widely") may be read Hiroto, | Por exemplo, escreve-se “大翔 (voar amplamente)”, e lê-se “ひろと”,
+> 「はると」と~はると~"Haruto"~“Haruto”|読[よ]んだり、~読[よ]む~read,~lê-se,|「そら」と~そら~"Sora"~“Sora”|読[よ]んだりする。~読[よ]む~or read~ou lê-se
+= or Haruto, or Sora. | ou lê-se “はると”, ou lê-se “そら”.
+> *名札[なふだ]に~名札[なふだ]~on the name tag~no crachá|*ふりがなを~ふりがな~furigana (object)~furigana (objeto)|つけていなかったせいで、~つける~because (it) wasn't added,~por não ter colocado,
+= Because their name tags have no furigana, | Por não ter furigana no crachá,
+> 学校[がっこう]の~学校[がっこう]~school~da escola|先生[せんせい]に~先生[せんせい]~by teachers~pelos professores|名前[なまえ]を~名前[なまえ]~names (object)~nomes (objeto)|間違[まちが]えられる~間違[まちが]える~are misread~são lidos errado|子供[こども]も~子供[こども]~children too~crianças também|いる。~いる~there are~há
+= some children have their names misread by their teachers. | há crianças cujos nomes são lidos errado pelos professores da escola.
+> また、~also,~e,|漢字[かんじ]ではなく、~漢字[かんじ]~not kanji, but~não em kanji, mas|ひらがなや~ひらがな~hiragana or~hiragana ou|かたかなで~かたかな~in katakana~em katakana|名前[なまえ]を~名前[なまえ]~names (object)~nomes (objeto)|つける~give~dar|人[ひと]も~人[ひと]~people too~pessoas também|いる。~いる~there are~há
+= There are also people who give names in hiragana or katakana instead of kanji. | E, há também pessoas que dão nomes não em kanji, mas em hiragana ou katakana.
+> しかし、~however,~porém,|アルファベットの~アルファベット~alphabet~em alfabeto|名前[なまえ]は~名前[なまえ]~names (topic)~nomes (tópico)|認[みと]められていない。~認[みと]める~are not allowed~não são permitidos
+= But names in the alphabet are not allowed. | Porém, não é permitido nomes em alfabeto.
+* 翔ぶ: same meaning as 飛ぶ (to fly). 名札: name tag. ふりがな: kanji reading written in hiragana or katakana. | 翔ぶ: tem o mesmo sentido de 飛ぶ (とぶ). 名札: crachá. ふりがな: leitura de kanji, pode ser indicado em hiragana ou katakana.
+! 本文[ほんぶん]の内容[ないよう]に合[あ]うものに✔をつけなさい。 | Check the statements that match the text. | Marque um ✔ nas alternativas corretas segundo o texto.
+? 「大翔[ひろと]」と書[か]いて「そら」と読[よ]んだりする。 | はい (◯)
+? 学校[がっこう]の先生[せんせい]に名札[なふだ]を間違[まちが]えられる子供[こども]もいる。 | いいえ (✕) | It is the name (名前[なまえ]) that gets misread. | É o nome (名前[なまえ]) que é lido errado.
+? 最近[さいきん]はアルファベットで名前[なまえ]をつける人[ひと]もいる。 | いいえ (✕) | Alphabet names are not allowed. | Nomes em alfabeto não são permitidos.
+
+# H 99b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às questões.
+* Text: H 99a. | Texto: H 99a.
+? ① 「大翔[ひろと]」と書[か]いてどう読[よ]みますか。 | 「ひろと」と読[よ]んだり、「はると」と読[よ]んだり、「そら」と読[よ]んだりします。 | How is 大翔[ひろと] read? | Como se lê “大翔[ひろと]”?
+? ② 学校[がっこう]の先生[せんせい]に名前[なまえ]を間違[まちが]えられるのはなぜですか。 | 名札[なふだ]にふりがなをつけていなかったせいです。 | Why do teachers misread some names? | Por que há crianças cujos nomes são lidos errado pelos professores da escola?
+! 本文[ほんぶん]の内容[ないよう]に合[あ]った文[ぶん]を完成[かんせい]しなさい。 | Complete the summary according to the text. | Complete de acordo com o texto.
+? 名札[なふだ]にふりがなを…、先生[せんせい]に名前[なまえ]を…子供[こども]もいる。また、アルファベットの名前[なまえ]は…が、ひらがなやかたかなで名前[なまえ]をつける人[ひと]もいる。 | 名札[なふだ]にふりがなをつけていなかったせいで、先生[せんせい]に名前[なまえ]を間違[まちが]えられる子供[こども]もいる。また、アルファベットの名前[なまえ]は認[みと]められていないが、…
++ 名札[なふだ]~name tag~crachá
+
+# H 100a
+@ ストーリー 2 · 日本語[にほんご]の文字[もじ] | Stories 2 · Japanese writing | Histórias 2 · A escrita japonesa
+! 次[つぎ]の文章[ぶんしょう]を読[よ]みなさい。読[よ]みにかかった時間[じかん]も計[はか]りなさい。 | Read the text and time yourself. | Leia o seguinte texto. Marque o tempo que levou para ler o texto.
+* The whole essay (H 91a–99a, 622 characters) in one go. Read it aloud and note your time. | O texto inteiro (H 91a a 99a, 622 caracteres) de uma vez. Leia em voz alta e anote o tempo.
+
+# H 100b
+! 次[つぎ]の文[ぶん]を日本語[にほんご]にしなさい。 | Write the sentences in Japanese. | Passe as frases para o japonês.
+? ① Hiragana and katakana were invented by the Japanese. // ① Hiragana e katakana foram inventados pelos japoneses. | ひらがなとかたかなは、日本人[にほんじん]によって発明[はつめい]された。

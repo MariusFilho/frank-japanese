@@ -1,0 +1,147 @@
+title: H 121–130 · Possibility of action and state 3 | H 121–130 · Possibilidade de ação e estado 3
+description: Noun + ができる, 〜そうだ (looks like I can), 〜かもしれない and 〜と思う with the potential. | Substantivo + ができる, 〜そうだ (parece que posso), 〜かもしれない e 〜と思う com a potencial.
+
+# H 121a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 3 | Possibility of action and state 3 | Possibilidade de ação e estado 3
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 今年[ことし]の~今年[ことし]~this year's~deste ano|夏休[なつやす]みに、~夏休[なつやす]み~in the summer vacation,~nas férias de verão,|日本[にほん]を~日本[にほん]~Japan (object)~o Japão (objeto)|旅行[りょこう]しようと~旅行[りょこう]する~to travel (around)~viajar|思[おも]う。~思[おも]う~I'm thinking~penso
+= This summer vacation I'm thinking of traveling around Japan. | Nas férias de verão deste ano penso em fazer uma viagem pelo Japão.
+> 二年前[にねんまえ]に~二年前[にねんまえ]~two years ago~há dois anos|日本語[にほんご]の~日本語[にほんご]~Japanese~de japonês|勉強[べんきょう]を~勉強[べんきょう]~study (object)~estudo (objeto)|始[はじ]め、~始[はじ]める~I started, and~comecei e
+= I started studying Japanese two years ago, | Há dois anos comecei a estudar japonês e
+> 今[いま]は~今[いま]~now (topic)~agora (tópico)|日本語[にほんご]で、~日本語[にほんご]~in Japanese,~em japonês,|*ある程度[ていど]~ある程度[ていど]~to some extent~razoavelmente|会話[かいわ]が~会話[かいわ]~conversation (subject)~conversa (sujeito)|できるようになった。~できる~became able to~passei a poder
+= and now I can hold a conversation in Japanese to some extent. | agora, passei a poder conversar razoavelmente em japonês.
+> これまでの~これまで~so far~até agora|勉強[べんきょう]の~勉強[べんきょう]~of my studies~dos meus estudos|*成果[せいか]を、~成果[せいか]~the results (object),~o resultado (objeto),|日本[にほん]で~日本[にほん]~in Japan~no Japão|*確[たし]かめてみたい。~確[たし]かめる~I want to try out~gostaria de verificar
+= I want to test the results of my studies in Japan. | Gostaria de verificar no Japão o resultado dos meus estudos até agora.
+> 去年[きょねん]から~去年[きょねん]~since last year~desde o ano passado|アルバイトをして、~アルバイト~doing part-time work,~fazendo trabalhos temporários,|*貯金[ちょきん]が~貯金[ちょきん]~savings (subject)~poupança (sujeito)|かなり~quite a lot~boa|貯[た]まった。~貯[た]まる~have built up~juntei
+= Since last year I've been working part-time and have saved quite a bit. | Desde o ano passado fiz uns trabalhos temporários e pude juntar uma boa poupança.
+> もう~a little~um|少[すこ]し~少[すこ]し~more~pouco mais|貯[た]めれば、~貯[た]める~if (I) save,~caso junte,|夏頃[なつごろ]には~夏頃[なつごろ]~around summer~na época do verão|なんとか~somehow~de alguma maneira|日本[にほん]に~日本[にほん]~to Japan~ao Japão|行[い]けそうだ。~行[い]ける~it looks like I can go~parece que poderei ir
+= If I save a bit more, it looks like I'll somehow be able to go to Japan around summer. | Caso junte mais um pouco, parece que de alguma maneira, poderei ir ao Japão na época do verão.
+* 貯まった < 貯まる: (intransitive) to accumulate. 貯めれば < 貯める: (transitive) to save up. | 貯まった < 貯まる: (verbo intransitivo) juntar-se. 貯めれば < 貯める: (verbo transitivo) juntar.
+? ① to some extent // ① razoavelmente | ある程度[ていど]
+? ② results // ② resultado | 成果[せいか]
+? ③ I want to try out // ③ gostaria de verificar | 確[たし]かめてみたい
+? ④ savings // ④ poupança | 貯金[ちょきん]
++ 成果[せいか]~results, outcome~resultado
++ 貯金[ちょきん]~savings~poupança
+
+# H 121b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 東京[とうきょう]では、~東京[とうきょう]~in Tokyo,~em Tóquio,|友達[ともだち]の~友達[ともだち]~a friend's~de uma amiga|家[いえ]を~家[いえ]~house (object)~a casa (objeto)|*訪[たず]ねてみたい。~訪[たず]ねる~I want to visit~quero visitar
+= In Tokyo I want to visit a friend's home. | Em Tóquio, quero visitar a casa de uma amiga.
+> 一年前[いちねんまえ]から~一年前[いちねんまえ]~for a year~há um ano|Eメールを~Eメール~e-mails (object)~e-mails (objeto)|交換[こうかん]している~交換[こうかん]する~exchanging~trocando|*メル友[とも]だ。~メル友[とも]~is an e-mail pen pal~é uma amiga de correspondência eletrônica
+= She's an e-mail pen pal I've been writing to for a year. | É uma amiga de correspondência eletrônica com quem estou trocando e-mails há um ano.
+> 連絡[れんらく]を~連絡[れんらく]~contact (object)~contato (objeto)|すれば、~する~if (I) make,~caso entre em,|彼女[かのじょ]の~彼女[かのじょ]~her~dela|家[いえ]に~家[いえ]~at the house~na casa|泊[と]まれるかもしれない。~泊[と]まれる~I might be able to stay~talvez possa me hospedar
+= If I get in touch, I might be able to stay at her place. | Caso entre em contato, talvez possa me hospedar na casa dela.
+> 東京[とうきょう]に~東京[とうきょう]~to Tokyo~a Tóquio|行[い]ったら、~行[い]く~if (I) go,~se for,|*ぜひ~by all means~sem falta|ディズニーランドに~ディズニーランド~to Disneyland~para a Disneylândia|行[い]きたい。~行[い]く~I want to go~quero ir
+= If I go to Tokyo, I definitely want to go to Disneyland. | Se for a Tóquio, quero ir sem falta para a Disneylândia.
+> いろいろな~various~vários|所[ところ]に~所[ところ]~to places~lugares|行[い]って~行[い]く~going, and~indo e|日本語[にほんご]を~日本語[にほんご]~Japanese (object)~japonês (objeto)|使[つか]えば、~使[つか]う~if (I) use,~usando,
+= If I go to all sorts of places and use Japanese, | Indo a vários lugares e usando japonês,
+> 私[わたし]の~私[わたし]~my~meu|日本語力[にほんごりょく]を~日本語力[にほんごりょく]~Japanese ability (object)~nível de japonês (objeto)|もっと~more~mais|*伸[の]ばせると~伸[の]ばせる~that (I) can improve~que posso aperfeiçoar|思[おも]う。~思[おも]う~I think~acho
+= I think I can improve my Japanese even more. | acho que posso aperfeiçoar mais o meu nível de japonês.
+? ① I want to visit // ① quero visitar | 訪[たず]ねてみたい
+? ② e-mail pen pal // ② amiga de correspondência eletrônica | メル友[とも]
+? ③ by all means // ③ sem falta | ぜひ
+? ④ (I) can improve // ④ posso aperfeiçoar | 伸[の]ばせる
++ 泊[と]まる~to stay overnight~hospedar-se
+
+# H 122a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 3 | Possibility of action and state 3 | Possibilidade de ação e estado 3
+* Text: lines 1–3 of H 121a. | Texto: linhas 1 a 3 da H 121a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 日本語[にほんご]の会話[かいわ] (Japanese conversation) → can converse in Japanese // Ex. 日本語[にほんご]の会話[かいわ] (conversação em japonês) → poder conversar em japonês | 日本語[にほんご]の会話[かいわ]ができる | Adding ができる to a noun of action expresses the ability to do it. | O acréscimo de “ができる” ao substantivo que expressa ação indica a possibilidade de realizar essa ação.
+? ① 料理[りょうり] (cooking) // ① 料理[りょうり] (culinária) | 料理[りょうり]ができる
+? ② 発音[はつおん] (pronunciation) // ② 発音[はつおん] (pronúncia) | 発音[はつおん]ができる
+? ③ かけ算[ざん] (multiplication) // ③ かけ算[ざん] (multiplicação) | かけ算[ざん]ができる
+? ④ 車[くるま]の運転[うんてん] (driving a car) // ④ 車[くるま]の運転[うんてん] (condução do carro) | 車[くるま]の運転[うんてん]ができる
+
+# H 122b
+! 例[れい]にならって、文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences following the example. | Siga o exemplo e complete as frases.
+? Ex. 日本語[にほんご]の会話[かいわ] | 日本語[にほんご]の会話[かいわ]ができるようになった。 | I've become able to converse in Japanese. | Passei a poder conversar em japonês.
+? ① 料理[りょうり] | 料理[りょうり]ができるようになった。 | I've become able to cook. | Passei a conseguir cozinhar.
+? ② 難[むずか]しい発音[はつおん] | 難[むずか]しい発音[はつおん]ができるようになった。 | I've become able to pronounce difficult sounds. | Passei a conseguir pronunciar (sons) difíceis.
+? ③ かけ算[ざん] | かけ算[ざん]ができるようになった。 | I've become able to multiply. | Passei a conseguir multiplicar.
+? ④ 車[くるま]の運転[うんてん] | 車[くるま]の運転[うんてん]ができるようになった。 | I've become able to drive. | Passei a poder dirigir o carro.
+
+# H 123a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 3 | Possibility of action and state 3 | Possibilidade de ação e estado 3
+* Text: lines 4–6 of H 121a. | Texto: linhas 4 a 6 da H 121a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 行[い]く (go) → can go → looks like I can go // Ex. 行[い]く (ir) → poder ir → parece poder ir | 行[い]ける → 行[い]けそうだ
+? ① 帰[かえ]る (go home) // ① 帰[かえ]る (voltar) | 帰[かえ]れる → 帰[かえ]れそうだ
+? ② 入[はい]る (enter) // ② 入[はい]る (entrar) | 入[はい]れる → 入[はい]れそうだ
+? ③ 買[か]う (buy) // ③ 買[か]う (comprar) | 買[か]える → 買[か]えそうだ
+? ④ 開催[かいさい]する (hold an event) // ④ 開催[かいさい]する (realizar) | 開催[かいさい]できる → 開催[かいさい]できそうだ
+
+# H 123b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 夏頃[なつごろ]に日本[にほん]に行[い]く。 | 夏頃[なつごろ]に日本[にほん]に行[い]けそうだ。 | It looks like I'll be able to go to Japan around summer. | Parece que poderei ir ao Japão na época do verão.
+? ① 今日[きょう]は早[はや]く家[いえ]に帰[かえ]る。 | 今日[きょう]は早[はや]く家[いえ]に帰[かえ]れそうだ。 | It looks like I can go home early today. | Hoje, parece que poderei voltar cedo para casa.
+? ② 自分[じぶん]が働[はたら]きたい会社[かいしゃ]に入[はい]る。 | 自分[じぶん]が働[はたら]きたい会社[かいしゃ]に入[はい]れそうだ。 | It looks like I can join the company I want to work for. | Parece que poderei entrar na empresa em que gostaria de trabalhar.
+? ③ 二万円[にまんえん]でデジタルカメラを買[か]う。 | 二万円[にまんえん]でデジタルカメラが買[か]えそうだ。 | It looks like I can buy a digital camera for 20,000 yen. | Com vinte mil ienes, parece que poderei comprar uma câmera digital.
+? ④ いい天気[てんき]なので、運動会[うんどうかい]を開催[かいさい]する。 | いい天気[てんき]なので、運動会[うんどうかい]が開催[かいさい]できそうだ。 | The weather is good, so it looks like the sports day can be held. | Como o tempo está bom, parece que poderão realizar a gincana poliesportiva.
++ 運動会[うんどうかい]~sports day~gincana poliesportiva
+
+# H 124a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 3 | Possibility of action and state 3 | Possibilidade de ação e estado 3
+* Text: lines 1–3 of H 121b. | Texto: linhas 1 a 3 da H 121b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 泊[と]まる (stay overnight) → maybe I can stay // Ex. 泊[と]まる (hospedar-se) → talvez possa hospedar-se | 泊[と]まれるかもしれない
+? ① もらう (receive) // ① もらう (ganhar) | もらえるかもしれない
+? ② 行[い]く (go) // ② 行[い]く (ir) | 行[い]けるかもしれない
+? ③ 紹介[しょうかい]する (introduce) // ③ 紹介[しょうかい]する (apresentar) | 紹介[しょうかい]できるかもしれない
+? ④ 帰[かえ]って来[く]る (come back) // ④ 帰[かえ]って来[く]る (voltar) | 帰[かえ]って来[こ]られるかもしれない
+
+# H 124b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 友達[ともだち]の家[いえ]に泊[と]まる。 | 友達[ともだち]の家[いえ]に泊[と]まれるかもしれない。 | Maybe I can stay at a friend's house. | Talvez possa me hospedar na casa de um amigo.
+? ① 祖母[そぼ]におこづかいをもらう。 | 祖母[そぼ]におこづかいをもらえるかもしれない。 | Maybe I can get some pocket money from my grandmother. | Talvez possa ganhar uns trocados da minha avó.
+? ② 北海道[ほっかいどう]に住[す]んでいるおじさんに会[あ]いに行[い]く。 | 北海道[ほっかいどう]に住[す]んでいるおじさんに会[あ]いに行[い]けるかもしれない。 | Maybe I can go see my uncle who lives in Hokkaido. | Talvez possa ir me encontrar com um tio que mora em Hokkaido.
+? ③ 両親[りょうしん]に友達[ともだち]を紹介[しょうかい]する。 | 両親[りょうしん]に友達[ともだち]を紹介[しょうかい]できるかもしれない。 | Maybe I can introduce my friend to my parents. | Talvez possa apresentar um amigo aos meus pais.
+? ④ 午後[ごご]四時[よじ]までに帰[かえ]って来[く]る。 | 午後[ごご]四時[よじ]までに帰[かえ]って来[こ]られるかもしれない。 | Maybe I can be back by 4 p.m. | Talvez possa voltar até as quatro horas da tarde.
++ おこづかい~pocket money~mesada, trocados
+
+# H 125a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 3 | Possibility of action and state 3 | Possibilidade de ação e estado 3
+* Text: lines 4–6 of H 121b. | Texto: linhas 4 a 6 da H 121b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 伸[の]ばす (improve) → I think I can improve // Ex. 伸[の]ばす (aperfeiçoar) → achar que pode aperfeiçoar | 伸[の]ばせると思[おも]う
+? ① 寝[ね]る (sleep) // ① 寝[ね]る (dormir) | 寝[ね]られると思[おも]う
+? ② 出発[しゅっぱつ]する (depart) // ② 出発[しゅっぱつ]する (partir) | 出発[しゅっぱつ]できると思[おも]う
+? ③ 優勝[ゆうしょう]する (win the title) // ③ 優勝[ゆうしょう]する (vencer) | 優勝[ゆうしょう]できると思[おも]う
+? ④ 来[く]る (come) // ④ 来[く]る (vir) | 来[こ]られると思[おも]う
+
+# H 125b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 日本語力[にほんごりょく]を伸[の]ばす。 | 日本語力[にほんごりょく]を伸[の]ばせると思[おも]う。 | I think I can improve my Japanese. | Acho que posso aperfeiçoar o nível de japonês.
+? ① エアコンを買[か]ったので、すずしく寝[ね]る。 | エアコンを買[か]ったので、すずしく寝[ね]られると思[おも]う。 | I bought an air conditioner, so I think I can sleep cool. | Como comprei o ar-condicionado, acho que posso dormir fresco.
+? ② 雨[あめ]がやんだので、出発[しゅっぱつ]する。 | 雨[あめ]がやんだので、出発[しゅっぱつ]できると思[おも]う。 | The rain stopped, so I think we can leave. | Como parou de chover, acho que posso partir.
+? ③ 一生[いっしょう]けんめい練習[れんしゅう]すれば、優勝[ゆうしょう]する。 | 一生[いっしょう]けんめい練習[れんしゅう]すれば、優勝[ゆうしょう]できると思[おも]う。 | If I train as hard as I can, I think I can win. | Caso me dedique ao máximo nos treinos, acho que poderei vencer.
+? ④ たけしくんもパーティーに来[く]る。 | たけしくんもパーティーに来[こ]られると思[おも]う。 | I think Takeshi-kun can come to the party too. | Acho que Takeshi-kun também poderá vir à festa.
+
+# H 126a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 3 | Possibility of action and state 3 | Possibilidade de ação e estado 3
+! □に適切[てきせつ]な語[ご]を書[か]きなさい。 | Fill in the boxes with the right words. | Escreva nos quadros as palavras adequadas.
+* Noun of action + ができるようになる: become able to ~. Potential stem + そうだ: looks like I can ~. Potential + かもしれない: maybe I can ~. Potential + と思う: I think I can ~. | Substantivo com sentido de ação + ができるようになる: passar a poder, conseguir ~. Radical do verbo na forma potencial + そうだ: parece poder ~. Verbo na forma potencial + かもしれない: talvez possa ~. Verbo na forma potencial + と思う: achar que pode ~.
+? 発音[はつおん] → became able to pronounce (formal) // 発音[はつおん] → passei a conseguir pronunciar (formal) | 発音[はつおん]ができるようになりました
+? 買[か]う → looks like I can buy (formal) // 買[か]う → parece que poderei comprar (formal) | 買[か]えそうです
+? 帰[かえ]って来[く]る → maybe I can come back (formal) // 帰[かえ]って来[く]る → talvez possa voltar (formal) | 帰[かえ]って来[こ]られるかもしれません
+? 優勝[ゆうしょう]する → I think I can win (formal) // 優勝[ゆうしょう]する → acho que posso vencer (formal) | 優勝[ゆうしょう]できると思[おも]います
+
+# H 126b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences. | Complete as frases.
+? ① It looks like I'll be able to go to Japan around summer. (formal) → 夏頃[なつごろ]に日本[にほん]に… // ① Parece que poderei ir ao Japão na época do verão. (formal) → 夏頃[なつごろ]に日本[にほん]に… | 夏頃[なつごろ]に日本[にほん]に行[い]けそうです。
+? ② I've become able to pronounce difficult sounds. (formal) → 難[むずか]しい発音[はつおん]が… // ② Passei a conseguir pronunciar (sons) difíceis. (formal) → 難[むずか]しい発音[はつおん]が… | 難[むずか]しい発音[はつおん]ができるようになりました。
+? ③ Maybe I can be back by 4 p.m. (formal) → 午後[ごご]四時[よじ]までに… // ③ Talvez possa voltar até as quatro horas da tarde. (formal) → 午後[ごご]四時[よじ]までに… | 午後[ごご]四時[よじ]までに帰[かえ]って来[こ]られるかもしれません。
+? ④ I think I can improve my Japanese more. (formal) → 日本語力[にほんごりょく]をもっと… // ④ Acho que posso aperfeiçoar mais o nível do japonês. (formal) → 日本語力[にほんごりょく]をもっと… | 日本語力[にほんごりょく]をもっと伸[の]ばせると思[おも]います。
+? ⑤ It looks like I can buy a digital camera for 20,000 yen. (formal) → 二万円[にまんえん]でデジタルカメラが… // ⑤ Com vinte mil ienes, parece que poderei comprar uma câmera digital. (formal) → 二万円[にまんえん]でデジタルカメラが… | 二万円[にまんえん]でデジタルカメラが買[か]えそうです。
+? ⑥ Maybe I can introduce my friend to my parents. (formal) → 両親[りょうしん]に友達[ともだち]を… // ⑥ Talvez possa apresentar um amigo aos meus pais. (formal) → 両親[りょうしん]に友達[ともだち]を… | 両親[りょうしん]に友達[ともだち]を紹介[しょうかい]できるかもしれません。
+? ⑦ Since coming to Japan I've become able to cook. (formal) → 日本[にほん]に来[き]てから、… // ⑦ Depois que vim ao Japão, passei a conseguir cozinhar. (formal) → 日本[にほん]に来[き]てから、… | 日本[にほん]に来[き]てから、料理[りょうり]ができるようになりました。
+
+# H 127a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 3 | Possibility of action and state 3 | Possibilidade de ação e estado 3
+* Text: H 121a in the polite style (思います, なりました, 確かめてみたいです, 貯まりました, 行けそうです). | Texto: H 121a no estilo formal (思います, なりました, 確かめてみたいです, 貯まりました, 行けそうです).
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write the words in Japanese. | Passe as palavras para o japonês.
+? ① trip // ① viagem | 旅行[りょこう]
+? ② to some extent // ② razoavelmente | ある程度[ていど]
+? ③ to verify // ③ verificar | 確[たし]かめる
+? ④ savings // ④ poupança | 貯金[ちょきん]

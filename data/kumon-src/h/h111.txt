@@ -1,0 +1,157 @@
+title: H 111–120 · Possibility of action and state 2 | H 111–120 · Possibilidade de ação e estado 2
+description: The potential of group I verbs (使える, 書ける, 持ち運べる) and 〜ようになる. | A potencial dos verbos do grupo I (使える, 書ける, 持ち運べる) e 〜ようになる.
+
+# H 111a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 2 | Possibility of action and state 2 | Possibilidade de ação e estado 2
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> この間[あいだ]、~この間[あいだ]~the other day,~outro dia,|父[ちち]が~父[ちち]~my father (subject)~meu pai (sujeito)|*最新型[さいしんがた]の~最新型[さいしんがた]~latest-model~de último modelo|*ノートパソコンを~ノートパソコン~a laptop (object)~um laptop (objeto)|買[か]ってくれた。~買[か]う~bought (for me)~comprou para mim
+= The other day my father bought me the latest laptop. | Outro dia, meu pai comprou para mim um laptop de último modelo.
+> 今[いま]までは~今[いま]まで~until now (topic)~até agora (tópico)|兄[あに]と~兄[あに]~with my older brother~com meu irmão mais velho|いっしょに~together~junto|使[つか]っていたので、~使[つか]う~because (I) was using,~como estava usando,|とても~very~muito|不便[ふべん]だった。~不便[ふべん]~was inconvenient~era inconveniente
+= Until now I shared one with my older brother, which was very inconvenient. | Até agora, como estava usando junto com meu irmão mais velho, era muito inconveniente.
+> これからは~これから~from now on (topic)~a partir de agora (tópico)|自由[じゆう]に~自由[じゆう]~freely~livremente|使[つか]えるようになった。~使[つか]える~I've become able to use (it)~passei a poder usar
+= From now on I can use one freely. | A partir de agora, passarei a poder usá-lo livremente.
+> 今[いま]まで~今[いま]まで~until now~até agora|使[つか]っていた~使[つか]う~(I) had been using~estava usando|ノートパソコンは、~ノートパソコン~the laptop (topic),~o laptop (tópico),|五年前[ごねんまえ]に~五年前[ごねんまえ]~five years ago~há cinco anos|買[か]ったものだ。~買[か]う~is one (we) bought~é um que comprei
+= The laptop I'd been using was bought five years ago. | O laptop que estava usando até agora é um que comprei há cinco anos.
+> *当時[とうじ]の~当時[とうじ]~at the time~na época|最新型[さいしんがた]で、~最新型[さいしんがた]~the latest model, and~o último modelo e|*性能[せいのう]も~性能[せいのう]~performance too~funções também|良[よ]かった。~良[よ]い~was good~eram boas
+= It was the latest model back then, and it worked well. | Era o último modelo na época e as suas funções também eram boas.
+> けれども、~but,~porém,|大[おお]きくて~大[おお]きい~being big and~por ser grande e|重[おも]いので、~重[おも]い~heavy,~pesado,|簡単[かんたん]には~簡単[かんたん]~easily~facilmente|持[も]ち運[はこ]べない。~持[も]ち運[はこ]ぶ~can't carry around~não posso carregar
+= But it's big and heavy, so it isn't easy to carry around. | Porém, por ser grande e pesado, não posso carregá-lo facilmente.
+* 持ち運べない < 持ち運ぶ: to carry. | 持ち運べない < 持ち運ぶ: carregar.
+? ① latest model // ① último modelo | 最新型[さいしんがた]
+? ② laptop // ② laptop | ノートパソコン
+? ③ at the time // ③ na época | 当時[とうじ]
+? ④ performance, functions // ④ funções | 性能[せいのう]
++ 最新型[さいしんがた]~latest model~último modelo
++ 性能[せいのう]~performance~desempenho, funções
+
+# H 111b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> パソコンが~パソコン~a computer (subject)~um computador (sujeito)|あると、~ある~when (you) have,~quando se tem,|とても~very~muito|便利[べんり]だ。~便利[べんり]~is convenient~é conveniente
+= Having a computer is very convenient. | Quando se tem um computador é muito conveniente.
+> ゲームも~ゲーム~games too~jogos também|できるし、~できる~(I) can play, and~posso jogar e|いろいろな~various~vários|文章[ぶんしょう]も~文章[ぶんしょう]~texts too~textos também|書[か]ける。~書[か]く~(I) can write~posso escrever
+= I can play games and write all kinds of texts. | Posso jogar games e também posso escrever vários textos.
+> 文章[ぶんしょう]だけでなく、~文章[ぶんしょう]~not only texts,~não somente textos,|*表[ひょう]も、~表[ひょう]~tables too,~tabelas também,|*グラフも~グラフ~graphs too~gráficos também|書[か]くことができる。~書[か]く~can make~é possível criar
+= Not just texts, I can also make tables and graphs. | Não somente textos, mas é possível criar também tabelas e gráficos.
+> インターネットを~インターネット~the internet (object)~a internet (objeto)|利用[りよう]すれば、~利用[りよう]する~if (I) use,~caso use,|もっと~more~ainda mais|楽[たの]しめる。~楽[たの]しむ~(I) can enjoy~posso me divertir
+= Using the internet, I can have even more fun. | Caso use a internet, posso me divertir ainda mais.
+> *Eメールも~Eメール~e-mail too~e-mail também|送[おく]れるし、~送[おく]る~(I) can send, and~posso enviar e|家[いえ]に~家[いえ]~at home~em casa|いながら、~いる~while being,~estando,
+= I can send e-mail, and while staying at home, | Posso enviar e-mail e estando em casa,
+> 世界中[せかいじゅう]の~世界中[せかいじゅう]~from all over the world~do mundo inteiro|*情報[じょうほう]も~情報[じょうほう]~information too~informações também|集[あつ]められる。~集[あつ]める~(I) can gather~posso coletar
+= I can gather information from all over the world. | também posso coletar informações do mundo inteiro.
+> 昔[むかし]は~昔[むかし]~in the past (topic)~no passado (tópico)|考[かんが]えられなかった~考[かんが]える~unthinkable~não se poderia pensar|ことだ。~こと~is a thing~é algo
+= In the past this was unthinkable. | No passado era algo que não se poderia pensar.
+* 楽しめる < 楽しむ: to enjoy. いながら < いる + ながら; 〜ながら expresses two actions or states at the same time (here "being at home" and "gathering information"). | 楽しめる < 楽しむ: divertir-se. いながら < いる + ながら; 〜ながら expressa múltiplas ações ou estados que ocorrem ao mesmo tempo (aqui, “estar em casa” e “coletar informações”).
+? ① tables // ① tabelas | 表[ひょう]
+? ② graphs // ② gráficos | グラフ
+? ③ e-mail // ③ e-mail | Eメール
+? ④ information // ④ informações | 情報[じょうほう]
++ 情報[じょうほう]~information~informações
+
+# H 112a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 2 | Possibility of action and state 2 | Possibilidade de ação e estado 2
+* Text: lines 1–3 of H 111a. | Texto: linhas 1 a 3 da H 111a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 使[つか]う (use) → can use // Ex. 使[つか]う (usar) → poder usar | 使[つか]える | Group I potential: change the last sound to the え row and add る. | A forma potencial dos verbos do grupo I é formada trocando a última letra do verbo no infinitivo para a linha “え” e acrescentando “る”.
+? ① 話[はな]す (speak) // ① 話[はな]す (falar) | 話[はな]せる
+? ② 作[つく]る (make) // ② 作[つく]る (preparar) | 作[つく]れる
+? ③ ひく (play an instrument) // ③ ひく (tocar instrumento) | ひける
+? ④ 読[よ]む (read) // ④ 読[よ]む (ler) | 読[よ]める
+
+# H 112b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. パソコンを使[つか]う。(母[はは]) | 母[はは]はパソコンが使[つか]える。 | My mother can use a computer. | Minha mãe pode usar o computador.
+? ① 英語[えいご]を話[はな]す。(田中[たなか]くん) | 田中[たなか]くんは英語[えいご]が話[はな]せる。 | Tanaka-kun can speak English. | Tanaka-kun pode falar inglês.
+? ② ケーキを作[つく]る。(母[はは]) | 母[はは]はケーキが作[つく]れる。 | My mother can make cake. | Minha mãe pode preparar o bolo.
+? ③ ピアノをひく。(姉[あね]) | 姉[あね]はピアノがひける。 | My older sister can play the piano. | Minha irmã mais velha pode tocar piano.
+? ④ スペイン語[ご]を読[よ]む。(山田[やまだ]部長[ぶちょう]) | 山田[やまだ]部長[ぶちょう]はスペイン語[ご]が読[よ]める。 | Department head Yamada can read Spanish. | O chefe do departamento, senhor Yamada, pode ler espanhol.
+* The underlined part can also be said を使える: 〜が + potential can be replaced by 〜を + potential. | A parte sublinhada também pode ser dita “を使える”; “〜が + verbo na forma potencial” pode ser substituído por “〜を + verbo na forma potencial”.
+
+# H 113a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 2 | Possibility of action and state 2 | Possibilidade de ação e estado 2
+* Text: lines 4–6 of H 111a. | Texto: linhas 4 a 6 da H 111a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 持[も]ち運[はこ]ぶ (carry) → can carry → can't carry // Ex. 持[も]ち運[はこ]ぶ (carregar) → poder carregar → não poder carregar | 持[も]ち運[はこ]べる → 持[も]ち運[はこ]べない
+? ① 走[はし]る (run) // ① 走[はし]る (correr) | 走[はし]れる → 走[はし]れない
+? ② 買[か]う (buy) // ② 買[か]う (comprar) | 買[か]える → 買[か]えない
+? ③ 休[やす]む (rest) // ③ 休[やす]む (descansar) | 休[やす]める → 休[やす]めない
+? ④ 行[い]く (go) // ④ 行[い]く (ir) | 行[い]ける → 行[い]けない
+
+# H 113b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. パソコンが重[おも]い。持[も]ち運[はこ]ぶ。 | パソコンが重[おも]いので、持[も]ち運[はこ]べない。 | The computer is heavy, so I can't carry it. | Como o computador é pesado, não posso carregar.
+? ① 足[あし]が痛[いた]い。走[はし]る。 | 足[あし]が痛[いた]いので、走[はし]れない。 | My legs hurt, so I can't run. | Como as pernas doem, não posso correr.
+? ② 今[いま]はお金[かね]がない。買[か]う。 | 今[いま]はお金[かね]がないので、買[か]えない。 | I have no money now, so I can't buy it. | Como agora não tenho dinheiro, não posso comprar.
+? ③ 仕事[しごと]がいそがしい。週末[しゅうまつ]に休[やす]む。 | 仕事[しごと]がいそがしいので、週末[しゅうまつ]に休[やす]めない。 | I'm busy with work, so I can't rest on the weekend. | Como estou ocupado com o trabalho, não posso descansar no fim de semana.
+? ④ 用事[ようじ]がある。パーティーに行[い]く。 | 用事[ようじ]があるので、パーティーに行[い]けない。 | I have something to do, so I can't go to the party. | Como tenho um compromisso, não posso ir à festa.
++ 用事[ようじ]~errand, something to do~compromisso
++ 週末[しゅうまつ]~weekend~fim de semana
+
+# H 114a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 2 | Possibility of action and state 2 | Possibilidade de ação e estado 2
+* Text: lines 1–3 of H 111b. | Texto: linhas 1 a 3 da H 111b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 書[か]ける (can write) = it's possible to write // Ex. 書[か]ける (poder escrever) = ser possível escrever | 書[か]くことができる
+? ① 送[おく]れる (can send) // ① 送[おく]れる (poder enviar) | 送[おく]ることができる
+? ② 歌[うた]える (can sing) // ② 歌[うた]える (poder cantar) | 歌[うた]うことができる
+? ③ 読[よ]める (can read) // ③ 読[よ]める (poder ler) | 読[よ]むことができる
+? ④ 飼[か]える (can keep an animal) // ④ 飼[か]える (poder criar animais) | 飼[か]うことができる
+
+# H 114b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. いろいろな文章[ぶんしょう]を書[か]くことができる。 | いろいろな文章[ぶんしょう]が書[か]ける。 | I can write all kinds of texts. | Posso escrever vários textos.
+? ① 自宅[じたく]からもEメールを送[おく]ることができる。 | 自宅[じたく]からもEメールが送[おく]れる。 | I can send e-mail from home too. | Da minha casa também posso enviar e-mail.
+? ② スミスさんは日本[にほん]の歌[うた]を歌[うた]うことができる。 | スミスさんは日本[にほん]の歌[うた]が歌[うた]える。 | Smith-san can sing Japanese songs. | Smith-san pode cantar canção japonesa.
+? ③ 林[はやし]さんは中国語[ちゅうごくご]の新聞[しんぶん]を読[よ]むことができる。 | 林[はやし]さんは中国語[ちゅうごくご]の新聞[しんぶん]が読[よ]める。 | Hayashi-san can read Chinese newspapers. | Hayashi-san pode ler jornal em chinês.
+? ④ このマンションでは、ペットを飼[か]うことができる。 | このマンションでは、ペットが飼[か]える。 | You can keep pets in this apartment building. | Neste prédio posso criar animal de estimação.
+* The underlined part can also be said を書ける. 自宅: one's own home. | A parte sublinhada também pode ser dita “を書ける”. 自宅: própria casa, residência.
++ 自宅[じたく]~one's home~própria casa
++ 飼[か]う~to keep (an animal)~criar (animais)
+
+# H 115a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 2 | Possibility of action and state 2 | Possibilidade de ação e estado 2
+* Text: lines 4–7 of H 111b. | Texto: linhas 4 a 7 da H 111b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 送[おく]る (send) → can send → can send, and also // Ex. 送[おく]る (enviar) → poder enviar → poder enviar e (também) | 送[おく]れる → 送[おく]れるし
+? ① 話[はな]す (speak) // ① 話[はな]す (falar) | 話[はな]せる → 話[はな]せるし
+? ② 書[か]く (write) // ② 書[か]く (escrever) | 書[か]ける → 書[か]けるし
+? ③ 作[つく]る (make) // ③ 作[つく]る (preparar) | 作[つく]れる → 作[つく]れるし
+? ④ 吹[ふ]く (play a wind instrument) // ④ 吹[ふ]く (tocar instrumento de sopro) | 吹[ふ]ける → 吹[ふ]けるし
+
+# H 115b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. Eメールを送[おく]る。世界中[せかいじゅう]の情報[じょうほう]を集[あつ]める。 | Eメールも送[おく]れるし、世界中[せかいじゅう]の情報[じょうほう]も集[あつ]められる。 | I can send e-mail and gather information from all over the world. | Posso enviar e-mail e também posso coletar informações do mundo inteiro.
+? ① 中国語[ちゅうごくご]を話[はな]す。英語[えいご]を話[はな]す。 | 中国語[ちゅうごくご]も話[はな]せるし、英語[えいご]も話[はな]せる。 | I can speak Chinese and English too. | Posso falar chinês e também posso falar inglês.
+? ② ひらがなを書[か]く。漢字[かんじ]を書[か]く。 | ひらがなも書[か]けるし、漢字[かんじ]も書[か]ける。 | I can write hiragana and kanji too. | Posso escrever hiragana e também posso escrever kanji.
+? ③ ドーナツを作[つく]る。ケーキを作[つく]る。 | ドーナツも作[つく]れるし、ケーキも作[つく]れる。 | I can make donuts and cake too. | Posso preparar donuts e também posso preparar bolo.
+? ④ 笛[ふえ]を吹[ふ]く。ピアノをひく。 | 笛[ふえ]も吹[ふ]けるし、ピアノもひける。 | I can play the flute and the piano too. | Posso tocar flauta e também posso tocar piano.
+
+# H 116a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 2 | Possibility of action and state 2 | Possibilidade de ação e estado 2
+! □に適切[てきせつ]な語[ご]を書[か]きなさい。 | Fill in the boxes with the right words. | Escreva nos quadros as palavras adequadas.
+? 行[い]ける (can go): informal non-past, affirmative / negative // 行[い]ける (poder ir): informal não pretérito, afirmativo / negativo | 行[い]ける / 行[い]けない
+? 行[い]ける: informal past // 行[い]ける: informal pretérito | 行[い]けた / 行[い]けなかった
+? 行[い]ける: formal non-past // 行[い]ける: formal não pretérito | 行[い]けます / 行[い]けません
+? 行[い]ける: formal past // 行[い]ける: formal pretérito | 行[い]けました / 行[い]けませんでした
+? 買[か]える (can buy): informal non-past // 買[か]える (poder comprar): informal não pretérito | 買[か]える / 買[か]えない
+? 買[か]える: informal past // 買[か]える: informal pretérito | 買[か]えた / 買[か]えなかった
+? 買[か]える: formal non-past // 買[か]える: formal não pretérito | 買[か]えます / 買[か]えません
+? 買[か]える: formal past // 買[か]える: formal pretérito | 買[か]えました / 買[か]えませんでした
+
+# H 116b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。(〜ことができる は使[つか]わない) | Complete the sentences (don't use 〜ことができる). | Complete as frases (não use “〜ことができる”).
+? ① I have no money now, so I can't buy it. (formal) → 今[いま]はお金[かね]がないので、… // ① Como agora não tenho dinheiro, não posso comprar. (formal) → 今[いま]はお金[かね]がないので、… | 今[いま]はお金[かね]がないので、買[か]えません。
+? ② Department head Yamada can read Spanish. (formal) → 山田[やまだ]部長[ぶちょう]はスペイン語[ご]が… // ② O chefe do departamento, senhor Yamada, pode ler espanhol. (formal) → 山田[やまだ]部長[ぶちょう]はスペイン語[ご]が… | 山田[やまだ]部長[ぶちょう]はスペイン語[ご]が読[よ]めます。
+? ③ I can make donuts and cake too. (informal) → ドーナツも…、ケーキも… // ③ Posso preparar donuts e também posso preparar bolo. (informal) → ドーナツも…、ケーキも… | ドーナツも作[つく]れるし、ケーキも作[つく]れる。
+? ④ I can speak neither Chinese nor English. (informal) → 中国語[ちゅうごくご]も…、英語[えいご]も… // ④ Não posso falar chinês nem posso falar inglês. (informal) → 中国語[ちゅうごくご]も…、英語[えいご]も… | 中国語[ちゅうごくご]も話[はな]せないし、英語[えいご]も話[はな]せない。
+? ⑤ I couldn't send e-mail from home either. (formal) → 自宅[じたく]からもEメールが… // ⑤ Da minha casa também não pude enviar e-mail. (formal) → 自宅[じたく]からもEメールが… | 自宅[じたく]からもEメールが送[おく]れませんでした。
+? ⑥ My older sister became able to play the piano well. (formal) → 姉[あね]はピアノが上手[じょうず]に… // ⑥ Minha irmã mais velha pôde tocar bem piano. (formal) → 姉[あね]はピアノが上手[じょうず]に… | 姉[あね]はピアノが上手[じょうず]にひけました。
+? ⑦ I had something to do, so I couldn't go to the party. (informal) → 用事[ようじ]があったので、パーティーに… // ⑦ Como tive um compromisso, não pude ir à festa. (informal) → 用事[ようじ]があったので、パーティーに… | 用事[ようじ]があったので、パーティーに行[い]けなかった。
+
+# H 117a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 2 | Possibility of action and state 2 | Possibilidade de ação e estado 2
+* Text: H 111a in the polite style (買ってくれました, 不便でした, なりました, ものです, 良かったです, 持ち運べません). | Texto: H 111a no estilo formal (買ってくれました, 不便でした, なりました, ものです, 良かったです, 持ち運べません).
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write the words in Japanese. | Passe as palavras para o japonês.
+? ① latest model // ① último modelo | 最新型[さいしんがた]
+? ② freely // ② livremente | 自由[じゆう]に
+? ③ performance, functions // ③ funções | 性能[せいのう]
+? ④ easily // ④ facilmente | 簡単[かんたん]には

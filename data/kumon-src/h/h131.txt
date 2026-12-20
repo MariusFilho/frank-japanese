@@ -1,0 +1,99 @@
+title: H 131–140 · Possibility of action and state 4 | H 131–140 · Possibilidade de ação e estado 4
+description: Risk and likelihood: 〜おそれがある, 〜可能性がある, 〜得る / 〜得ない. | Risco e probabilidade: 〜おそれがある, 〜可能性がある, 〜得る / 〜得ない.
+
+# H 131a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 4 | Possibility of action and state 4 | Possibilidade de ação e estado 4
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 今日[きょう]、~今日[きょう]~today,~hoje,|午後[ごご]五時頃[ごじごろ]、~午後[ごご]五時頃[ごじごろ]~around 5 p.m.,~aproximadamente às cinco da tarde,|九州[きゅうしゅう]地方[ちほう]で~九州[きゅうしゅう]地方[ちほう]~in the Kyushu region~na região de Kyushu|*地震[じしん]が~地震[じしん]~an earthquake (subject)~um terremoto (sujeito)|発生[はっせい]しました。~発生[はっせい]する~occurred~ocorreu
+= Today around 5 p.m. an earthquake struck the Kyushu region. | Hoje, aproximadamente às cinco horas da tarde, ocorreu um terremoto na região de Kyushu.
+> 福岡[ふくおか]が~福岡[ふくおか]~Fukuoka (subject)~Fukuoka (sujeito)|*震度[しんど]四[よん]、~震度[しんど]四[よん]~intensity 4,~nível quatro,|長崎[ながさき]が~長崎[ながさき]~Nagasaki (subject)~Nagasaki (sujeito)|震度[しんど]三[さん]、~震度[しんど]三[さん]~intensity 3,~nível três,|鹿児島[かごしま]が~鹿児島[かごしま]~Kagoshima (subject)~Kagoshima (sujeito)|震度[しんど]二[に]でした。~震度[しんど]二[に]~was intensity 2~foi nível dois
+= The seismic intensity was 4 in Fukuoka, 3 in Nagasaki, and 2 in Kagoshima. | O nível na escala sísmica foi quatro em Fukuoka, três em Nagasaki e dois em Kagoshima.
+> 気象庁[きしょうちょう]は~気象庁[きしょうちょう]~the Meteorological Agency (topic)~a Agência Meteorológica (tópico)|*余震[よしん]が~余震[よしん]~aftershocks (subject)~abalos secundários (sujeito)|起[お]こる~起[お]こる~occur~ocorrerem|おそれがあると~おそれ~that there is a risk~que há riscos|発表[はっぴょう]しました。~発表[はっぴょう]する~announced~anunciou
+= The Meteorological Agency announced that aftershocks may occur. | A Agência Meteorológica anunciou que há riscos de ocorrerem abalos secundários.
+> 震度[しんど]四[よん]を~震度[しんど]四[よん]~intensity 4 (object)~nível quatro (objeto)|記録[きろく]した~記録[きろく]する~recorded~registrado|福岡[ふくおか]では、~福岡[ふくおか]~in Fukuoka,~em Fukuoka,
+= In Fukuoka, which recorded intensity 4, | Em Fukuoka, onde foi registrado nível quatro na escala sísmica,
+> 倒[たお]れた~倒[たお]れる~fallen~que caíram|家具[かぐ]で~家具[かぐ]~by furniture~por causa dos móveis|五人[ごにん]が~五人[ごにん]~five people (subject)~cinco pessoas (sujeito)|けがを~けが~injury (object)~ferimento (objeto)|しました。~する~suffered~sofreram
+= five people were injured by falling furniture. | cinco pessoas ficaram feridas por causa dos móveis que caíram.
+> けが人[にん]の~けが人[にん]~of injured people~de feridos|数[かず]は、~数[かず]~the number (topic),~o número (tópico),|今後[こんご]~今後[こんご]~from now on~daqui para frente|増[ふ]える~増[ふ]える~increase~aumentar|*可能性[かのうせい]が~可能性[かのうせい]~a possibility (subject)~a possibilidade (sujeito)|あります。~ある~there is~há
+= The number of injured may rise. | Há a possibilidade de aumentar o número de feridos daqui para frente.
+* 福岡, 長崎, 鹿児島: prefectures in the Kyushu region. 気象庁: Meteorological Agency. 記録した < 記録する: to record. 倒れた < 倒れる: to fall. けが: injury. | 福岡, 長崎, 鹿児島: nomes de províncias da região de Kyushu. 気象庁: Agência Meteorológica. 記録した < 記録する: registrar. 倒れた < 倒れる: cair. けが: ferimentos.
+? ① earthquake // ① terremoto | 地震[じしん]
+? ② seismic intensity // ② escala sísmica | 震度[しんど]
+? ③ aftershocks // ③ abalos secundários | 余震[よしん]
+? ④ possibility // ④ possibilidade | 可能性[かのうせい]
++ 地震[じしん]~earthquake~terremoto
++ 余震[よしん]~aftershock~abalo secundário
++ 可能性[かのうせい]~possibility~possibilidade
+
+# H 131b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 地震[じしん]の~地震[じしん]~earthquake~em terremotos|*専門家[せんもんか]は、~専門家[せんもんか]~experts (topic),~especialistas (tópico),|今回[こんかい]の~今回[こんかい]~this~este|地震[じしん]の~地震[じしん]~earthquake's~terremoto|後[あと]、~後[あと]~after,~após,
+= Earthquake experts believe that after this earthquake, | Especialistas em terremotos analisam que após este terremoto,
+> 小[ちい]さな~小[ちい]さい~small~pequenos|地震[じしん]が~地震[じしん]~tremors (subject)~tremores (sujeito)|続[つづ]く~続[つづ]く~continuing~continuar|ことは~こと~(that) (topic)~(isso) (tópico)|*あり得[う]るが、~あり得[う]る~is possible, but~é provável, mas
+= small tremors may continue, | é provável que continue havendo pequenos tremores,
+> 大地震[おおじしん]に~大地震[おおじしん]~to a major earthquake~com um grande terremoto|*つながる~つながる~leading~se relacione|ことは~こと~(that) (topic)~(isso) (tópico)|あり得[え]ないと~あり得[え]ない~is impossible~é improvável|見[み]ています。~見[み]る~(they) judge~analisam
+= but that it is unlikely to lead to a major earthquake. | mas é improvável que se relacione com um grande terremoto.
+> ただ、~however,~porém,|長期的[ちょうきてき]には、~長期的[ちょうきてき]~in the long term,~a longo prazo,|今後[こんご]~今後[こんご]~from now~daqui|三年[さんねん]以内[いない]に、~三年[さんねん]以内[いない]~within three years,~num período de três anos,
+= However, in the long term, within the next three years, | Porém, a longo prazo, num período de três anos,
+> 震度[しんど]五[ご]以上[いじょう]の~震度[しんど]五[ご]以上[いじょう]~intensity 5 or more~nível cinco ou mais|地震[じしん]が~地震[じしん]~an earthquake (subject)~um terremoto (sujeito)|九州[きゅうしゅう]地方[ちほう]で~九州[きゅうしゅう]地方[ちほう]~in the Kyushu region~na região de Kyushu|起[お]こり得[う]るので、~起[お]こり得[う]る~can occur, so~pode ocorrer, então
+= an earthquake of intensity 5 or more could occur in Kyushu, so | como é provável que ocorra um terremoto de nível cinco ou mais na escala sísmica na região de Kyushu,
+> *地震[じしん]に対[たい]する~地震[じしん]に対[たい]する~for earthquakes~contra o terremoto|準備[じゅんび]を~準備[じゅんび]~preparation (object)~preparação (objeto)|しておくように、~しておく~to do in advance~para que façam|注意[ちゅうい]を~注意[ちゅうい]~attention (object)~atenção (objeto)|呼[よ]びかけています。~呼[よ]びかける~(they) are calling for~estão chamando
+= they are urging people to prepare for earthquakes. | (os especialistas) estão chamando a atenção para que se previnam contra o terremoto.
+* あり得る can also be read ありうる; あり得ない is not read ありうない. 長期的: long-term. 以内: within. 呼びかけています < 呼びかける: to call out, appeal. | あり得る: também pode-se ler “ありうる”. あり得ない: não se lê “ありうない”. 長期的: a longo prazo. 以内: num período de, dentro de. 呼びかけています < 呼びかける: chamar.
+? ① experts // ① especialistas | 専門家[せんもんか]
+? ② is possible // ② é provável | あり得[う]る
+? ③ lead to, relate to // ③ se relacione | つながる
+? ④ against earthquakes // ④ contra o terremoto | 地震[じしん]に対[たい]する
++ 専門家[せんもんか]~expert, specialist~especialista
++ あり得[う]る~to be possible~ser possível
+
+# H 132a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 4 | Possibility of action and state 4 | Possibilidade de ação e estado 4
+* Text: lines 1–3 of H 131a. | Texto: linhas 1 a 3 da H 131a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 起[お]こる (occur) → there is a risk it will occur // Ex. 起[お]こる (ocorrer) → haver o risco de ocorrer | 起[お]こるおそれがある | おそれがある is used for negative things. | “おそれがある” é usado para fatos negativos.
+? ① 広[ひろ]がる (spread) // ① 広[ひろ]がる (espalhar) | 広[ひろ]がるおそれがある
+? ② 止[と]まる (stop) // ② 止[と]まる (parar) | 止[と]まるおそれがある
+? ③ およぼす (cause, bring about) // ③ およぼす (causar) | およぼすおそれがある
+? ④ 増加[ぞうか]する (increase) // ④ 増加[ぞうか]する (aumentar) | 増加[ぞうか]するおそれがある
+
+# H 132b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 大地震[おおじしん]が発生[はっせい]する。余震[よしん]が起[お]こる。 | 大地震[おおじしん]が発生[はっせい]して、余震[よしん]が起[お]こるおそれがある。 | A major earthquake struck, and there is a risk of aftershocks. | Ocorre um grande terremoto e há o risco de ocorrerem abalos secundários.
+? ① 強[つよ]い風[かぜ]が吹[ふ]く。山火事[やまかじ]が広[ひろ]がる。 | 強[つよ]い風[かぜ]が吹[ふ]いて、山火事[やまかじ]が広[ひろ]がるおそれがある。 | A strong wind is blowing, and the forest fire may spread. | Sopra um vento forte e há o risco do incêndio da montanha se espalhar.
+? ② 雪[ゆき]がたくさん降[ふ]る。電車[でんしゃ]が止[と]まる。 | 雪[ゆき]がたくさん降[ふ]って、電車[でんしゃ]が止[と]まるおそれがある。 | It's snowing hard, and the trains may stop. | Neva muito e há o risco do trem parar.
+? ③ 台風[たいふう]が接近[せっきん]する。農作物[のうさくもつ]に被害[ひがい]をおよぼす。 | 台風[たいふう]が接近[せっきん]して、農作物[のうさくもつ]に被害[ひがい]をおよぼすおそれがある。 | A typhoon is approaching and may damage crops. | O tufão se aproxima e há o risco de causar danos aos produtos agrícolas.
+? ④ 仕事[しごと]が少[すく]なくなる。失業者[しつぎょうしゃ]が増加[ぞうか]する。 | 仕事[しごと]が少[すく]なくなって、失業者[しつぎょうしゃ]が増加[ぞうか]するおそれがある。 | Jobs are decreasing, and unemployment may rise. | Diminui o trabalho e há o risco dos desempregados aumentarem.
++ 山火事[やまかじ]~forest fire~incêndio na montanha
++ 農作物[のうさくもつ]~crops~produtos agrícolas
++ 失業者[しつぎょうしゃ]~unemployed person~desempregado
+
+# H 133a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 4 | Possibility of action and state 4 | Possibilidade de ação e estado 4
+* Text: lines 4–6 of H 131a. | Texto: linhas 4 a 6 da H 131a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 増[ふ]える (increase) → there's a possibility it will increase // Ex. 増[ふ]える (aumentar) → haver a possibilidade de aumentar | 増[ふ]える可能性[かのうせい]がある | 可能性[かのうせい]がある is used for both positive and negative things. | “可能性[かのうせい]がある” é usado tanto para fatos positivos quanto para fatos negativos.
+? ① 上[あ]がる (rise) // ① 上[あ]がる (subir) | 上[あ]がる可能性[かのうせい]がある
+? ② 下[さ]がる (fall) // ② 下[さ]がる (abaixar) | 下[さ]がる可能性[かのうせい]がある
+? ③ 起[お]こる (occur) // ③ 起[お]こる (ocorrer) | 起[お]こる可能性[かのうせい]がある
+? ④ 登場[とうじょう]する (appear) // ④ 登場[とうじょう]する (surgir) | 登場[とうじょう]する可能性[かのうせい]がある
+
+# H 133b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 調査[ちょうさ]が進[すす]む。けが人[にん]の数[かず]が増[ふ]える。 | 調査[ちょうさ]が進[すす]めば、けが人[にん]の数[かず]が増[ふ]える可能性[かのうせい]がある。 | As the investigation proceeds, the number of injured may increase. | Caso a investigação avance, há a possibilidade do número de feridos aumentar.
+? ① 性能[せいのう]がよくなる。値段[ねだん]が上[あ]がる。 | 性能[せいのう]がよくなれば、値段[ねだん]が上[あ]がる可能性[かのうせい]がある。 | If performance improves, the price may go up. | Caso a função melhore, há a possibilidade do preço subir.
+? ② 人気[にんき]がなくなる。値段[ねだん]が下[さ]がる。 | 人気[にんき]がなくなれば、値段[ねだん]が下[さ]がる可能性[かのうせい]がある。 | If it loses popularity, the price may drop. | Caso perca a popularidade, há a possibilidade do preço abaixar.
+? ③ 人口[じんこう]が増[ふ]える。いろいろな問題[もんだい]が起[お]こる。 | 人口[じんこう]が増[ふ]えれば、いろいろな問題[もんだい]が起[お]こる可能性[かのうせい]がある。 | If the population grows, various problems may arise. | Caso aumente a população, há a possibilidade de vários problemas ocorrerem.
+? ④ 科学[かがく]が発達[はったつ]する。空[そら]を飛[と]ぶ車[くるま]が登場[とうじょう]する。 | 科学[かがく]が発達[はったつ]すれば、空[そら]を飛[と]ぶ車[くるま]が登場[とうじょう]する可能性[かのうせい]がある。 | If science advances, flying cars may appear. | Caso a ciência evolua, há a possibilidade de surgirem carros que voem pelo céu.
++ 調査[ちょうさ]~investigation, survey~investigação
++ 科学[かがく]~science~ciência
+
+# H 134a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 4 | Possibility of action and state 4 | Possibilidade de ação e estado 4
+* Text: lines 1–3 of H 131b. | Texto: linhas 1 a 3 da H 131b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 続[つづ]く (continue) → it's possible it continues → it's impossible it continues // Ex. 続[つづ]く (continuar) → ser provável que continue → ser improvável que continue | 続[つづ]くことはあり得[う]る → 続[つづ]くことはあり得[え]ない
+? ① 治[なお]らない (not heal) → it's possible // ① 治[なお]らない (não se curar) → ser provável | 治[なお]らないことはあり得[う]る
+? ② つながる (be connected) → it's impossible // ② つながる (relacionar-se) → ser improvável | つながることはあり得[え]ない
+? ③ わからない (not understand) → it's possible // ③ わからない (não entender) → ser provável | わからないことはあり得[う]る
+? ④ つかまえる (catch) → it's impossible // ④ つかまえる (pegar) → ser improvável | つかまえることはあり得[え]ない
