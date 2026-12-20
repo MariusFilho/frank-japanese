@@ -15,9 +15,9 @@ description: 論理展開 3: 〜たら, 〜ば〜ほど, 〜さえ〜ば. | Sequ
 = When I actually went, it was quite different from the Japan I had imagined. | Quando fui de fato, era bastante diferente do Japão que eu estava pensando.
 > 本[ほん]~books~livros|に~in~em|は~(contrast)~(contraste)|書[か]いていない~書[か]く~not written~não estão escritos|こと~things~coisas|で~with~com|、~,~,|驚[おどろ]く~to be surprised~surpreender-se|こと~things~coisas|が~(subject)~(sujeito)|たくさん~many~muitas|あった~ある~there were~havia|のだ~(explanation)~(explicação)|。~.~.
 = There were many surprising things that aren't written in books. | Eram coisas que não estavam escritas nos livros, e muitas coisas me surpreenderam.
-? ① pretendo avançar // ① intend to advance | 進[すす]むつもり
-? ② faculdade // ② university | 大学[だいがく]
-? ③ na faculdade // ③ at university | 大学[だいがく]に
+? ① intend to advance // ① pretendo avançar | 進[すす]むつもり
+? ② university // ② faculdade | 大学[だいがく]
+? ③ at university // ③ na faculdade | 大学[だいがく]に
 ? ④ surpreender-se // ④ to be surprised | 驚[おどろ]くこと
 
 # I 21b
@@ -114,26 +114,26 @@ description: 論理展開 3: 〜たら, 〜ば〜ほど, 〜さえ〜ば. | Sequ
 
 # I 27a
 * Text I 21a in the polite style. | Texto I 21a no estilo formal.
-? ① pretendo avançar // ① intend to advance | 進[すす]むつもりです
-? ② se possível // ② if possible | できたら
-? ③ de fato // ③ actually | 実際[じっさい]に
-? ④ coisas que me surpreenderam // ④ things that surprised me | 驚[おどろ]くこと
+? ① intend to advance // ① pretendo avançar | 進[すす]むつもりです
+? ② if possible // ② se possível | できたら
+? ③ actually // ③ de fato | 実際[じっさい]に
+? ④ things that surprised me // ④ coisas que me surpreenderam | 驚[おどろ]くこと
 
 # I 27b
-? ① Eu, quando me graduar na faculdade, pretendo avançar para a pós-graduação. // ① When I graduate, I intend to go on to graduate school. | ぼくは大学[だいがく]を卒業[そつぎょう]したら、大学院[だいがくいん]に進[すす]むつもりです。
-? ② Se possível, gostaria de estudar no Japão e morar lá. // ② If possible, I'd like to study in Japan and live there. | できたら日本[にほん]に留学[りゅうがく]して、日本[にほん]に住[す]んでみたいです。
-? ③ Quando fui de fato, era bastante diferente do Japão que eu pensava. // ③ When I actually went, it was quite different from what I imagined. | 実際[じっさい]に行[い]ったら、自分[じぶん]が考[かんが]えていた日本[にほん]とはずいぶん違[ちが]っていました。
+? ① When I graduate, I intend to go on to graduate school. // ① Eu, quando me graduar na faculdade, pretendo avançar para a pós-graduação. | ぼくは大学[だいがく]を卒業[そつぎょう]したら、大学院[だいがくいん]に進[すす]むつもりです。
+? ② If possible, I'd like to study in Japan and live there. // ② Se possível, gostaria de estudar no Japão e morar lá. | できたら日本[にほん]に留学[りゅうがく]して、日本[にほん]に住[す]んでみたいです。
+? ③ When I actually went, it was quite different from what I imagined. // ③ Quando fui de fato, era bastante diferente do Japão que eu pensava. | 実際[じっさい]に行[い]ったら、自分[じぶん]が考[かんが]えていた日本[にほん]とはずいぶん違[ちが]っていました。
 
 # I 28a
 * Text I 21b in the polite style. | Texto I 21b no estilo formal.
-? ① tive a experiência // ① I experienced | 経験[けいけん]しました
-? ② etiqueta // ② manners | 作法[さほう]
-? ③ se não experimentarmos morar // ③ unless we try living | 暮[く]らしてみないと
+? ① I experienced // ① tive a experiência | 経験[けいけん]しました
+? ② manners // ② etiqueta | 作法[さほう]
+? ③ unless we try living // ③ se não experimentarmos morar | 暮[く]らしてみないと
 
 # I 28b
-? ① Quanto mais conhecia a cultura japonesa, maior era o interesse. // ① The more I learned about Japanese culture, the more interesting it was. | 日本[にほん]の文化[ぶんか]は知[し]れば知[し]るほど興味[きょうみ]深[ぶか]かったです。
-? ② A cultura desse país não é algo que se entende só lendo livros. // ② A country's culture isn't understood just by reading books. | その国[くに]の文化[ぶんか]は本[ほん]さえ読[よ]めば、わかるものではありません。
-? ③ Também não é algo que se compreende só aprendendo a língua. // ③ Nor is it understood just by learning the language. | 言葉[ことば]さえ学[まな]べば、理解[りかい]できるものでもありません。
+? ① The more I learned about Japanese culture, the more interesting it was. // ① Quanto mais conhecia a cultura japonesa, maior era o interesse. | 日本[にほん]の文化[ぶんか]は知[し]れば知[し]るほど興味[きょうみ]深[ぶか]かったです。
+? ② A country's culture isn't understood just by reading books. // ② A cultura desse país não é algo que se entende só lendo livros. | その国[くに]の文化[ぶんか]は本[ほん]さえ読[よ]めば、わかるものではありません。
+? ③ Nor is it understood just by learning the language. // ③ Também não é algo que se compreende só aprendendo a língua. | 言葉[ことば]さえ学[まな]べば、理解[りかい]できるものでもありません。
 
 # I 29a
 * Complete text I 21 with 卒業したら, 行ったら, 知れば知るほど, 本さえ読めば, 言葉さえ学べば. | Complete o texto I 21 com 卒業したら, 行ったら, 知れば知るほど, 本さえ読めば, 言葉さえ学べば.
