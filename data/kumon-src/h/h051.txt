@@ -1,0 +1,156 @@
+title: H 51–60 · Influence from others 1 | H 51–60 · Influências de terceiros 1
+description: The passive voice (〜られる / 〜れる), with に and によって for the agent. | A voz passiva (〜られる / 〜れる), com に e によって para o agente.
+
+# H 51a
+@ 外部[がいぶ]からの影響[えいきょう] 1 | Influence from others 1 | Influências de terceiros 1
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 「*発明王[はつめいおう]」~発明王[はつめいおう]~"king of invention"~“rei da invenção”|エジソンは、~エジソン~Edison (topic),~Edison (tópico),|一八四七年[せんはっぴゃくよんじゅうななねん]に~一八四七年[せんはっぴゃくよんじゅうななねん]~in 1847~em 1847|アメリカで~アメリカ~in America~nos Estados Unidos|生[う]まれた。~生[う]まれる~was born~nasceu
+= Edison, the "king of invention," was born in America in 1847. | Edison, o “rei da invenção”, nasceu nos Estados Unidos em 1847.
+> 彼[かれ]は、~彼[かれ]~he (topic),~ele (tópico),|*一生[いっしょう]の~一生[いっしょう]~of his whole life~de toda a vida|間[あいだ]に~間[あいだ]~during~ao longo|たくさんの~many~várias|発明[はつめい]を~発明[はつめい]~inventions (object)~invenções (objeto)|したことで~する~for having made~por ter feito|有名[ゆうめい]だ。~有名[ゆうめい]~is famous~é famoso
+= He is famous for making many inventions over his lifetime. | Ele é famoso pelas várias invenções feitas ao longo de toda a vida.
+> *電球[でんきゅう]や~電球[でんきゅう]~light bulbs and~lâmpadas e|レコードなどが、~レコード~records etc. (subject),~fonógrafos etc. (sujeito),|エジソンによって~エジソン~by Edison~por Edison|発明[はつめい]された。~発明[はつめい]する~were invented~foram inventados
+= Light bulbs, phonographs and more were invented by Edison. | Lâmpadas, fonógrafos, etc. foram inventados por Edison.
+> 幼[おさな]い~幼[おさな]い~young~pequeno|頃[ころ]の~頃[ころ]~(in the) days~época|エジソンは~エジソン~Edison (topic)~Edison (tópico)|変[か]わった~変[か]わる~unusual~diferente|子供[こども]だった。~子供[こども]~was a child~era uma criança
+= As a young boy, Edison was an unusual child. | Edison foi uma criança diferente na infância.
+> いつも、~always,~sempre,|自分[じぶん]が~自分[じぶん]~he himself (subject)~ele próprio (sujeito)|*興味[きょうみ]を~興味[きょうみ]~interest (object)~interesse (objeto)|持[も]っていることしか~持[も]つ~only what (he) had~somente o que tinha|しなかったので、~する~did, so~fazia, por isso
+= Because he only ever did what interested him, | Como sempre fazia apenas o que tinha interesse,
+> 友達[ともだち]に~友達[ともだち]~by his friends~pelos colegas|よく~often~frequentemente|いじめられた。~いじめる~was bullied~era judiado
+= he was often bullied by his classmates. | frequentemente era judiado pelos colegas.
+* In passive sentences the agent is usually marked with に; when に (by) could be confused with に (for), によって is used (エジソンに発明された could also mean "invented for Edison"). | Nas frases na voz passiva, normalmente o agente vem indicado por “に (por)”. Porém, se “に (por)” pode ser confundido com “に (para)”, usa-se “によって” (“エジソンに発明された” pode significar também “algo que foi inventado para Edison”).
+? ① king of invention // ① rei da invenção | 発明王[はつめいおう]
+? ② whole life // ② toda a vida | 一生[いっしょう]
+? ③ light bulbs // ③ lâmpadas | 電球[でんきゅう]
+? ④ interest // ④ interesse | 興味[きょうみ]
++ 発明[はつめい]~invention~invenção
++ いじめる~to bully~judiar, maltratar
+
+# H 51b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> そんな~such~nesses|とき、~とき~times,~momentos,|エジソンを~エジソン~Edison (object)~Edison (objeto)|守[まも]ってくれたのが~守[まも]る~the one who protected (him)~quem defendia|母親[ははおや]だった。~母親[ははおや]~was his mother~era a mãe
+= At such times, it was his mother who stood up for Edison. | Nesses momentos, quem defendia o Edison era a mãe.
+> エジソンの~エジソン~Edison's~de Edison|*才能[さいのう]は、~才能[さいのう]~talent (topic),~talento (tópico),|愛情[あいじょう]深[ぶか]い~愛情[あいじょう]深[ぶか]い~loving~amorosa|母[はは]によって~母[はは]~by (his) mother~pela mãe|育[そだ]てられた。~育[そだ]てる~was nurtured~foi cultivado
+= Edison's talent was nurtured by his loving mother. | O talento de Edison foi cultivado pela sua mãe amorosa.
+> 母[はは]は、~母[はは]~his mother (topic),~a mãe (tópico),|息子[むすこ]の~息子[むすこ]~her son~do filho|ために~ため~for~para|実験室[じっけんしつ]を~実験室[じっけんしつ]~a laboratory (object)~um laboratório (objeto)|作[つく]った。~作[つく]る~made~montou
+= His mother set up a laboratory for her son. | A mãe montou um laboratório para o seu filho.
+> しかし、~however,~mas,|彼[かれ]は~彼[かれ]~he (topic)~ele (tópico)|学校[がっこう]では~学校[がっこう]~at school (contrast)~na escola (contraste)|あまり~(not) much~não muito|*認[みと]められなかった。~認[みと]める~was not recognized~não era reconhecido
+= But he was not well regarded at school. | Mas, ele não era muito reconhecido na escola.
+> 好奇心[こうきしん]が~好奇心[こうきしん]~curiosity (subject)~curiosidade (sujeito)|強[つよ]かった~強[つよ]い~was strong~era forte|エジソンが、~エジソン~Edison (subject),~Edison (sujeito),
+= Because Edison, who was very curious, | Porque Edison, que tinha muita curiosidade,
+> あまりにも~too~demais|たくさんの~many~tantas|質問[しつもん]を~質問[しつもん]~questions (object)~perguntas (objeto)|して、~する~asked, and~fez e|先生[せんせい]を~先生[せんせい]~the teacher (object)~o professor (objeto)|*困[こま]らせたからだ。~困[こま]らせる~because (he) troubled~porque incomodou
+= asked so many questions that he troubled the teacher. | fazia tantas perguntas que incomodou o professor.
+> 結局[けっきょく]、~in the end,~por fim,|彼[かれ]は~彼[かれ]~he (topic)~ele (tópico)|入学[にゅうがく]して~入学[にゅうがく]する~after entering school~depois de entrar na escola|*三[さん]か月[げつ]後[ご]、~三[さん]か月[げつ]後[ご]~three months later,~três meses após,|小学校[しょうがっこう]を~小学校[しょうがっこう]~elementary school (object)~a escola primária (objeto)|やめてしまった。~やめる~ended up quitting~acabou desistindo
+= In the end, three months after starting, he left elementary school. | Por fim, ele, três meses após entrar na escola, acabou desistindo da escola do ensino fundamental.
+* 愛情深い: loving. 実験室: laboratory. 好奇心: curiosity. あまりにも: too much. | 愛情深い: amorosa. 実験室: laboratório. 好奇心: curiosidade. あまりにも: muito, em excesso.
+? ① talent // ① talento | 才能[さいのう]
+? ② was not recognized // ② não era reconhecido | 認[みと]められなかった
+? ③ troubled // ③ incomodou | 困[こま]らせた
+? ④ three months later // ④ três meses após | 三[さん]か月[げつ]後[ご]
++ 才能[さいのう]~talent~talento
++ 好奇心[こうきしん]~curiosity~curiosidade
+
+# H 52a
+@ 外部[がいぶ]からの影響[えいきょう] 1 | Influence from others 1 | Influências de terceiros 1
+* Text: lines 1–3 of H 51a. | Texto: linhas 1 a 3 da H 51a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 発明[はつめい]する (invent) → be invented → was invented // Ex. 発明[はつめい]する (inventar) → ser inventado → foi inventado | 発明[はつめい]される → 発明[はつめい]された | Passive of 〜する verbs: replace する with される. | A voz passiva dos verbos irregulares “〜する” é formada trocando “する” por “される”.
+? ① 開発[かいはつ]する (develop) // ① 開発[かいはつ]する (desenvolver) | 開発[かいはつ]される → 開発[かいはつ]された
+? ② 発見[はっけん]する (discover) // ② 発見[はっけん]する (descobrir) | 発見[はっけん]される → 発見[はっけん]された
+? ③ 配達[はいたつ]する (deliver) // ③ 配達[はいたつ]する (entregar) | 配達[はいたつ]される → 配達[はいたつ]された
+? ④ 飼育[しいく]する (raise animals) // ④ 飼育[しいく]する (criar animais) | 飼育[しいく]される → 飼育[しいく]された
+
+# H 52b
+! 例[れい]にならって、文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences following the example. | Siga o exemplo e complete as frases.
+? Ex. 電球[でんきゅう] / エジソン / 発明[はつめい]する | 電球[でんきゅう]はエジソンによって発明[はつめい]された。 | The light bulb was invented by Edison. | A lâmpada foi inventada por Edison.
+? ① CD / ソニー / 開発[かいはつ]する | CDはソニーによって開発[かいはつ]された。 | The CD was developed by Sony. | O CD foi desenvolvido pela Sony.
+? ② アメリカ大陸[たいりく] / コロンブス / 発見[はっけん]する | アメリカ大陸[たいりく]はコロンブスによって発見[はっけん]された。 | The American continent was discovered by Columbus. | O continente americano foi descoberto por Colombo.
+? ③ 今朝[けさ]の新聞[しんぶん] / アルバイトの少年[しょうねん] / 配達[はいたつ]する | 今朝[けさ]の新聞[しんぶん]はアルバイトの少年[しょうねん]によって配達[はいたつ]された。 | This morning's paper was delivered by a part-time boy. | O jornal matinal de hoje foi entregue pelo jovem (contratado) temporário.
+? ④ 迷子[まいご]の犬[いぬ] / 留学生[りゅうがくせい]たち / 飼育[しいく]する | 迷子[まいご]の犬[いぬ]は留学生[りゅうがくせい]たちによって飼育[しいく]された。 | The lost dog was raised by the foreign students. | O cachorro perdido foi criado pelos estudantes estrangeiros.
++ 大陸[たいりく]~continent~continente
++ 迷子[まいご]~lost (child or pet)~perdido
+
+# H 53a
+@ 外部[がいぶ]からの影響[えいきょう] 1 | Influence from others 1 | Influências de terceiros 1
+* Text: lines 4–6 of H 51a. | Texto: linhas 4 a 6 da H 51a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. いじめる (bully) → be bullied → was bullied // Ex. いじめる (judiar) → ser judiado → foi judiado | いじめられる → いじめられた | Passive of group II verbs: replace る with られる. | A forma passiva dos verbos do grupo II é formada trocando “る” por “られる”.
+? ① ほめる (praise) // ① ほめる (elogiar) | ほめられる → ほめられた
+? ② 認[みと]める (recognize) // ② 認[みと]める (reconhecer) | 認[みと]められる → 認[みと]められた
+? ③ 食[た]べる (eat) // ③ 食[た]べる (comer) | 食[た]べられる → 食[た]べられた
+? ④ おいかける (chase) // ④ おいかける (perseguir) | おいかけられる → おいかけられた
+
+# H 53b
+! 例[れい]にならって、文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences following the example. | Siga o exemplo e complete as frases.
+? Ex. エジソン / 友達[ともだち] / いじめる | エジソンは友達[ともだち]にいじめられた。 | Edison was bullied by his classmates. | Edison foi judiado pelos colegas.
+? ① 妹[いもうと] / 母[はは] / ほめる | 妹[いもうと]は母[はは]にほめられた。 | My little sister was praised by my mother. | Minha irmã mais nova foi elogiada pela minha mãe.
+? ② 私[わたし] / 先生[せんせい] / 認[みと]める | 私[わたし]は先生[せんせい]に認[みと]められた。 | I was recognized by the teacher. | Eu fui reconhecida pelo professor.
+? ③ ひつじ / おおかみ / 食[た]べる | ひつじはおおかみに食[た]べられた。 | The sheep was eaten by the wolf. | O carneiro foi comido pelo lobo.
+? ④ 男[おとこ]の子[こ] / 犬[いぬ] / おいかける | 男[おとこ]の子[こ]は犬[いぬ]においかけられた。 | The boy was chased by the dog. | O menino foi perseguido pelo cachorro.
+
+# H 54a
+@ 外部[がいぶ]からの影響[えいきょう] 1 | Influence from others 1 | Influências de terceiros 1
+* Text: lines 1–3 of H 51b. | Texto: linhas 1 a 3 da H 51b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 育[そだ]てる (raise) → be raised → was raised // Ex. 育[そだ]てる (cultivar) → ser cultivado → foi cultivado | 育[そだ]てられる → 育[そだ]てられた
+? ① たてる (build) // ① たてる (construir) | たてられる → たてられた
+? ② 発明[はつめい]する (invent) // ② 発明[はつめい]する (inventar) | 発明[はつめい]される → 発明[はつめい]された
+? ③ 作曲[さっきょく]する (compose) // ③ 作曲[さっきょく]する (compor música) | 作曲[さっきょく]される → 作曲[さっきょく]された
+? ④ つたえる (pass on) // ④ つたえる (transmitir) | つたえられる → つたえられた
+
+# H 54b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 母[はは]がエジソンの才能[さいのう]を育[そだ]てた。 | エジソンの才能[さいのう]は母[はは]によって育[そだ]てられた。 | Edison's talent was nurtured by his mother. | O talento de Edison foi cultivado pela sua mãe.
+? ① エジプトの王様[おうさま]がピラミッドをたてた。 | ピラミッドはエジプトの王様[おうさま]によってたてられた。 | The pyramids were built by the kings of Egypt. | As pirâmides foram construídas pelos reis do Egito.
+? ② ノーベルがダイナマイトを発明[はつめい]した。 | ダイナマイトはノーベルによって発明[はつめい]された。 | Dynamite was invented by Nobel. | A dinamite foi inventada por Nobel.
+? ③ ベートーベンが「エリーゼのために」を作曲[さっきょく]した。 | 「エリーゼのために」はベートーベンによって作曲[さっきょく]された。 | "Für Elise" was composed by Beethoven. | “Para Elisa” foi composta por Beethoven.
+? ④ スペイン人[じん]がキリスト教[きょう]を日本[にほん]につたえた。 | キリスト教[きょう]はスペイン人[じん]によって日本[にほん]につたえられた。 | Christianity was brought to Japan by the Spanish. | A religião católica foi transmitida ao Japão pelos espanhóis.
++ 王様[おうさま]~king~rei
++ 作曲[さっきょく]する~to compose (music)~compor (música)
+
+# H 55a
+@ 外部[がいぶ]からの影響[えいきょう] 1 | Influence from others 1 | Influências de terceiros 1
+* Text: lines 4–7 of H 51b. | Texto: linhas 4 a 7 da H 51b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 認[みと]める (recognize) → be recognized → was not recognized // Ex. 認[みと]める (reconhecer) → ser reconhecido → não foi reconhecido | 認[みと]められる → 認[みと]められなかった
+? ① 食[た]べる (eat) // ① 食[た]べる (comer) | 食[た]べられる → 食[た]べられなかった
+? ② ほめる (praise) // ② ほめる (elogiar) | ほめられる → ほめられなかった
+? ③ いじめる (bully) // ③ いじめる (judiar) | いじめられる → いじめられなかった
+? ④ 注射[ちゅうしゃ]する (give a shot) → get a shot → didn't get a shot // ④ 注射[ちゅうしゃ]する (aplicar injeção) → receber injeção → não recebeu injeção | 注射[ちゅうしゃ]される → 注射[ちゅうしゃ]されなかった
+
+# H 55b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. エジソンは先生[せんせい]に認[みと]められた。 | エジソンは先生[せんせい]に認[みと]められなかった。 | Edison was not recognized by the teacher. | Edison não foi reconhecido pelo professor.
+? ① うさぎはとらに食[た]べられた。 | うさぎはとらに食[た]べられなかった。 | The rabbit was not eaten by the tiger. | O coelho não foi comido pelo tigre.
+? ② 田中[たなか]くんは校長[こうちょう]先生[せんせい]にほめられた。 | 田中[たなか]くんは校長[こうちょう]先生[せんせい]にほめられなかった。 | Tanaka-kun was not praised by the principal. | Tanaka-kun não foi elogiado pelo diretor da escola.
+? ③ エジソンは友達[ともだち]にいじめられた。 | エジソンは友達[ともだち]にいじめられなかった。 | Edison was not bullied by his classmates. | Edison não foi judiado pelos colegas.
+? ④ 私[わたし]は医者[いしゃ]に注射[ちゅうしゃ]された。 | 私[わたし]は医者[いしゃ]に注射[ちゅうしゃ]されなかった。 | I did not get a shot from the doctor. | Eu não recebi uma injeção do médico.
++ 校長[こうちょう]先生[せんせい]~school principal~diretor da escola
+
+# H 56a
+@ 外部[がいぶ]からの影響[えいきょう] 1 | Influence from others 1 | Influências de terceiros 1
+! □に適切[てきせつ]な語[ご]を書[か]きなさい。 | Fill in the boxes with the right words. | Escreva nos quadros as palavras adequadas.
+* Passive of group II verbs and 〜する verbs, formal style. | Forma passiva dos verbos do grupo II e verbos irregulares “〜する”, estilo formal.
+? いじめられる (be bullied): formal non-past, affirmative / negative // いじめられる (ser judiado): formal não pretérito, afirmativo / negativo | いじめられます / いじめられません
+? いじめられる: formal past // いじめられる: formal pretérito | いじめられました / いじめられませんでした
+? 認[みと]められる (be recognized): formal non-past // 認[みと]められる (ser reconhecido): formal não pretérito | 認[みと]められます / 認[みと]められません
+? 認[みと]められる: formal past // 認[みと]められる: formal pretérito | 認[みと]められました / 認[みと]められませんでした
+? 発明[はつめい]される (be invented): formal non-past // 発明[はつめい]される (ser inventado): formal não pretérito | 発明[はつめい]されます / 発明[はつめい]されません
+? 発明[はつめい]される: formal past // 発明[はつめい]される: formal pretérito | 発明[はつめい]されました / 発明[はつめい]されませんでした
+
+# H 56b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences. | Complete as frases.
+? ① The lost dog is raised by the foreign students. (formal) → 迷子[まいご]の犬[いぬ]は留学生[りゅうがくせい]たちによって… // ① O cachorro perdido é criado pelos estudantes estrangeiros. (formal) → 迷子[まいご]の犬[いぬ]は留学生[りゅうがくせい]たちによって… | 迷子[まいご]の犬[いぬ]は留学生[りゅうがくせい]たちによって飼育[しいく]されます。
+? ② My son is sometimes bullied by his friends. (formal) → 息子[むすこ]はときどき友達[ともだち]に… // ② Às vezes meu filho é judiado pelos colegas. (formal) → 息子[むすこ]はときどき友達[ともだち]に… | 息子[むすこ]はときどき友達[ともだち]にいじめられます。
+? ③ My little sister was praised by my mother. (formal) → 妹[いもうと]は母[はは]に… // ③ Minha irmã mais nova foi elogiada pela minha mãe. (formal) → 妹[いもうと]は母[はは]に… | 妹[いもうと]は母[はは]にほめられました。
+? ④ Dynamite was invented by Nobel. (formal) → ダイナマイトはノーベルによって… // ④ A dinamite foi inventada por Nobel. (formal) → ダイナマイトはノーベルによって… | ダイナマイトはノーベルによって発明[はつめい]されました。
+? ⑤ The rabbit was not eaten by the tiger. (formal) → うさぎはとらに… // ⑤ O coelho não foi comido pelo tigre. (formal) → うさぎはとらに… | うさぎはとらに食[た]べられませんでした。
+? ⑥ I did not get a shot from the doctor. (formal) → 私[わたし]は医者[いしゃ]に… // ⑥ Eu não recebi uma injeção do médico. (formal) → 私[わたし]は医者[いしゃ]に… | 私[わたし]は医者[いしゃ]に注射[ちゅうしゃ]されませんでした。
+? ⑦ Even if my son studies hard, the teacher doesn't recognize it. (formal) → よく勉強[べんきょう]しても、息子[むすこ]は先生[せんせい]に… // ⑦ Mesmo que meu filho estude muito, não é reconhecido pelo professor. (formal) → よく勉強[べんきょう]しても、息子[むすこ]は先生[せんせい]に… | よく勉強[べんきょう]しても、息子[むすこ]は先生[せんせい]に認[みと]められません。
+
+# H 57a
+@ 外部[がいぶ]からの影響[えいきょう] 1 | Influence from others 1 | Influências de terceiros 1
+* Text: H 51a in the polite style (生まれました, 有名です, 発明されました, 子供でした, いじめられました). | Texto: H 51a no estilo formal (生まれました, 有名です, 発明されました, 子供でした, いじめられました).
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write the words in Japanese. | Passe as palavras para o japonês.
+? ① king of invention // ① rei da invenção | 発明王[はつめいおう]
+? ② whole life // ② toda a vida | 一生[いっしょう]
+? ③ in childhood // ③ na infância | 幼[おさな]い頃[ころ]
+? ④ interest // ④ interesse | 興味[きょうみ]

@@ -1,0 +1,158 @@
+title: H 61–70 · Influence from others 2 | H 61–70 · Influências de terceiros 2
+description: The passive of group I verbs (〜れる): 開かれる, 作られる, 歌われる, 奪われる. | A passiva dos verbos do grupo I (〜れる): 開かれる, 作られる, 歌われる, 奪われる.
+
+# H 61a
+@ 外部[がいぶ]からの影響[えいきょう] 2 | Influence from others 2 | Influências de terceiros 2
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> *オリンピックは~オリンピック~the Olympics (topic)~a Olimpíada (tópico)|ワールドカップと~ワールドカップ~as the World Cup~como a Copa do Mundo|同[おな]じように~同[おな]じ~in the same way~do mesmo jeito
+= The Olympics, like the World Cup, | A Olimpíada, assim como a Copa do Mundo,
+> 四年[よねん]に~四年[よねん]~every four years~a cada quatro anos|一度[いちど]~once~uma vez|開[ひら]かれる。~開[ひら]く~are held~é realizada
+= are held once every four years. | é realizada uma vez a cada quatro anos.
+> *開催[かいさい]する~開催[かいさい]する~hosting~sediar|国[くに]は~国[くに]~the country (topic)~o país (tópico)|投票[とうひょう]で~投票[とうひょう]~by vote~por votação|決[き]まる。~決[き]まる~is decided~é definido
+= The host country is decided by vote. | O país a sediar (o evento) é definido por votação.
+> 一九六四年[せんきゅうひゃくろくじゅうよねん]には、~一九六四年[せんきゅうひゃくろくじゅうよねん]~in 1964,~em 1964,|アジアで~アジア~in Asia~na Ásia|初[はじ]めて~for the first time~pela primeira vez|日本[にほん]の~日本[にほん]~Japan's~do Japão|東京[とうきょう]で~東京[とうきょう]~in Tokyo~em Tóquio|開[ひら]かれた。~開[ひら]く~were held~foi realizada
+= In 1964 they were held in Tokyo, Japan, the first time in Asia. | Em 1964, pela primeira vez na Ásia, foi realizada em Tóquio, no Japão.
+> オリンピックでは、~オリンピック~at the Olympics (contrast),~na Olimpíada (contraste),|*世界中[せかいじゅう]から~世界中[せかいじゅう]~from all over the world~do mundo todo|たくさんの~many~muitos|選手[せんしゅ]や~選手[せんしゅ]~athletes and~atletas e|観客[かんきゃく]が~観客[かんきゃく]~spectators (subject)~espectadores (sujeito)|*やって来[く]る。~やって来[く]る~come~vêm
+= To the Olympics come many athletes and spectators from all over the world. | Para a Olimpíada, vêm muitos atletas e espectadores do mundo todo.
+> その~those~essas|人[ひと]たちの~人[ひと]たち~people's~das pessoas|ために、~ため~for,~para,|新[あたら]しい~新[あたら]しい~new~novos|ホテルや~ホテル~hotels and~hotéis e|地下鉄[ちかてつ]が~地下鉄[ちかてつ]~subways (subject)~metrôs (sujeito)|作[つく]られた。~作[つく]る~were built~foram construídos
+= For those people, new hotels and subways were built. | Para essas pessoas, novos hotéis e metrôs foram construídos.
+> オリンピックの~オリンピック~Olympic~da Olimpíada|歌[うた]も~歌[うた]~a song too~a canção também|作[つく]られ、~作[つく]る~was made, and~foi produzida e|日本中[にほんじゅう]の~日本中[にほんじゅう]~all over Japan~de todo o Japão|子供[こども]たちに~子供[こども]たち~by the children~pelas crianças|歌[うた]われた。~歌[うた]う~was sung~foi cantada
+= An Olympic song was also written and sung by children all over Japan. | A canção da Olimpíada também foi produzida e foi cantada pelas crianças de todo o Japão.
+* 投票: vote. 作られ = 作られて < 作る: to produce. | 投票: votação. 作られ = 作られて < 作る: produzir.
+? ① Olympics // ① Olimpíada | オリンピック
+? ② host country // ② país a sediar | 開催[かいさい]する国[くに]
+? ③ the whole world // ③ mundo todo | 世界中[せかいじゅう]
+? ④ come // ④ vêm | やって来[く]る
++ 開催[かいさい]する~to host (an event)~sediar
++ 投票[とうひょう]~vote~votação
++ 観客[かんきゃく]~spectators~espectadores
+
+# H 61b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> *開会式[かいかいしき]には、~開会式[かいかいしき]~at the opening ceremony,~na cerimônia de abertura,|世界中[せかいじゅう]から~世界中[せかいじゅう]~from all over the world~do mundo todo|多[おお]くの~多[おお]い~many~muitos|選手[せんしゅ]が~選手[せんしゅ]~athletes (subject)~atletas (sujeito)|*参加[さんか]した。~参加[さんか]する~took part~participaram
+= Many athletes from all over the world took part in the opening ceremony. | Na cerimônia de abertura, participaram muitos atletas do mundo todo.
+> 観客[かんきゃく]は~観客[かんきゃく]~the spectators (topic)~os espectadores (tópico)|世界[せかい]の~世界[せかい]~the world's~do mundo|一流[いちりゅう]~一流[いちりゅう]~top-class~melhores|選手[せんしゅ]たちの~選手[せんしゅ]たち~athletes'~dos atletas|姿[すがた]に~姿[すがた]~by the sight~pela imagem|*目[め]を奪[うば]われた。~目[め]を奪[うば]う~had their eyes captivated~tiveram os olhos fascinados
+= The spectators were captivated by the sight of the world's top athletes. | Os espectadores tiveram os olhos fascinados pela imagem dos melhores atletas do mundo.
+> 日本[にほん]の~日本[にほん]~Japan's~do Japão|選手[せんしゅ]が~選手[せんしゅ]~athletes (subject)~atletas (sujeito)|入場[にゅうじょう]すると、~入場[にゅうじょう]する~when (they) entered,~quando entraram,|会場[かいじょう]は~会場[かいじょう]~the arena (topic)~a arena (tópico)|大[おお]きな~big~grande|拍手[はくしゅ]に~拍手[はくしゅ]~by applause~por aplauso|包[つつ]まれた。~包[つつ]む~was wrapped~foi envolvida
+= When the Japanese athletes entered, the arena was filled with loud applause. | Quando entraram os atletas do Japão, a arena foi envolvida por um grande aplauso.
+> 女子[じょし]~女子[じょし]~women's~feminino|バレーボールでは~バレーボール~in volleyball (contrast)~no voleibol (contraste)|日本[にほん]が~日本[にほん]~Japan (subject)~o Japão (sujeito)|金[きん]メダルを~金[きん]メダル~the gold medal (object)~a medalha de ouro (objeto)|取[と]った。~取[と]る~won~conquistou
+= In women's volleyball, Japan won the gold medal. | No voleibol feminino, o Japão conquistou a medalha de ouro.
+> しかし、~but,~mas,|柔道[じゅうどう]では~柔道[じゅうどう]~in judo (contrast)~no judô (contraste)|外国[がいこく]の~外国[がいこく]~foreign~estrangeiros|選手[せんしゅ]に~選手[せんしゅ]~by athletes~por atletas|金[きん]メダルを~金[きん]メダル~the gold medal (object)~a medalha de ouro (objeto)|取[と]られた。~取[と]る~had (it) taken~teve conquistada
+= But in judo, the gold medal was taken by foreign athletes. | Mas no judô, teve a medalha de ouro conquistada por atletas estrangeiros.
+> 今度[こんど]の~今度[こんど]~the next~próxima|オリンピックでは~オリンピック~at the Olympics (contrast)~na Olimpíada (contraste)|どんな~what kind of~quais|選手[せんしゅ]が~選手[せんしゅ]~athletes (subject)~atletas (sujeito)|*活躍[かつやく]するだろう。~活躍[かつやく]する~will shine, I wonder~irão atuar, será
+= I wonder which athletes will shine at the next Olympics. | Na próxima Olimpíada, quais os atletas que irão atuar?
+* 入場: entrance. 拍手: applause. 包まれた < 包む: to wrap, envelop. | 入場: entrada (entrar). 拍手: aplauso. 包まれた < 包む: envolver.
+? ① opening ceremony // ① cerimônia de abertura | 開会式[かいかいしき]
+? ② took part // ② participaram | 参加[さんか]した
+? ③ had their eyes captivated // ③ tiveram os olhos fascinados | 目[め]を奪[うば]われた
+? ④ shine, be active // ④ atuar | 活躍[かつやく]する
++ 参加[さんか]する~to take part~participar
++ 活躍[かつやく]する~to be active, shine~atuar, destacar-se
+
+# H 62a
+@ 外部[がいぶ]からの影響[えいきょう] 2 | Influence from others 2 | Influências de terceiros 2
+* Text: lines 1–4 of H 61a. | Texto: linhas 1 a 4 da H 61a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 開[ひら]く (hold) → ない form → be held // Ex. 開[ひら]く (realizar) → forma ない → ser realizado | 開[ひら]かない → 開[ひら]かれる | Passive of group I verbs: add れる to the stem of the ない form. | A voz passiva dos verbos do grupo I é formada acrescentando “れる” ao radical do verbo na “forma ない”.
+? ① 運[はこ]ぶ (carry) // ① 運[はこ]ぶ (transportar) | 運[はこ]ばない → 運[はこ]ばれる
+? ② 行[おこな]う (carry out) // ② 行[おこな]う (realizar) | 行[おこな]わない → 行[おこな]われる
+? ③ 作[つく]る (make) // ③ 作[つく]る (fazer) | 作[つく]らない → 作[つく]られる
+? ④ 使[つか]う (use) // ④ 使[つか]う (usar) | 使[つか]わない → 使[つか]われる
+
+# H 62b
+! 例[れい]にならって、文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences following the example. | Siga o exemplo e complete as frases.
+? Ex. 日本[にほん] / オリンピック / 開[ひら]く | 日本[にほん]でオリンピックが開[ひら]かれる。 | The Olympics are held in Japan. | A Olimpíada é realizada no Japão.
+? ① 港[みなと] / 荷物[にもつ] / 運[はこ]ぶ | 港[みなと]で荷物[にもつ]が運[はこ]ばれる。 | Cargo is carried at the port. | A carga é transportada no porto.
+? ② グラウンド / 野球[やきゅう]の試合[しあい] / 行[おこな]う | グラウンドで野球[やきゅう]の試合[しあい]が行[おこな]われる。 | A baseball game is held on the field. | O jogo de beisebol é realizado no campo.
+? ③ フランス / ワイン / 作[つく]る | フランスでワインが作[つく]られる。 | Wine is made in France. | Os vinhos são feitos na França.
+? ④ 工場[こうじょう] / いろいろな機械[きかい] / 使[つか]う | 工場[こうじょう]でいろいろな機械[きかい]が使[つか]われる。 | Various machines are used in the factory. | Diversas máquinas são usadas na fábrica.
++ 港[みなと]~port~porto
++ 機械[きかい]~machine~máquina
+
+# H 63a
+@ 外部[がいぶ]からの影響[えいきょう] 2 | Influence from others 2 | Influências de terceiros 2
+* Text: lines 5–7 of H 61a. | Texto: linhas 5 a 7 da H 61a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 歌[うた]う (sing) → be sung → was sung // Ex. 歌[うた]う (cantar) → ser cantado → foi cantado | 歌[うた]われる → 歌[うた]われた
+? ① 呼[よ]ぶ (call) // ① 呼[よ]ぶ (chamar) | 呼[よ]ばれる → 呼[よ]ばれた
+? ② しかる (scold) // ② しかる (repreender) | しかられる → しかられた
+? ③ だます (deceive) // ③ だます (enganar) | だまされる → だまされた
+? ④ はげます (encourage) // ④ はげます (encorajar) | はげまされる → はげまされた
+
+# H 63b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 日本中[にほんじゅう]の子供[こども]たちがオリンピックの歌[うた]を歌[うた]った。 | オリンピックの歌[うた]は日本中[にほんじゅう]の子供[こども]たちに歌[うた]われた。 | The Olympic song was sung by children all over Japan. | A canção da Olimpíada foi cantada pelas crianças de todo o Japão.
+? ① 父[ちち]が私[わたし]を呼[よ]んだ。 | 私[わたし]は父[ちち]に呼[よ]ばれた。 | I was called by my father. | Eu fui chamado pelo meu pai.
+? ② 先生[せんせい]が竹内[たけうち]くんをしかった。 | 竹内[たけうち]くんは先生[せんせい]にしかられた。 | Takeuchi-kun was scolded by the teacher. | Takeuchi-kun foi repreendido pelo professor.
+? ③ 田中[たなか]くんが山口[やまぐち]くんをだました。 | 山口[やまぐち]くんは田中[たなか]くんにだまされた。 | Yamaguchi-kun was tricked by Tanaka-kun. | Yamaguchi-kun foi enganado pelo Tanaka-kun.
+? ④ コーチが選手[せんしゅ]をはげました。 | 選手[せんしゅ]はコーチにはげまされた。 | The athletes were encouraged by the coach. | Os atletas foram encorajados pelo técnico.
+
+# H 64a
+@ 外部[がいぶ]からの影響[えいきょう] 2 | Influence from others 2 | Influências de terceiros 2
+* Text: lines 1–3 of H 61b. | Texto: linhas 1 a 3 da H 61b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 奪[うば]う (captivate) → have (something) captivated → had (something) captivated // Ex. 奪[うば]う (fascinar) → ter (algo) fascinado → teve (algo) fascinado | 奪[うば]われる → 奪[うば]われた
+? ① かむ (bite) // ① かむ (morder) | かまれる → かまれた
+? ② たたく (tap, hit) // ② たたく (tocar, bater) | たたかれる → たたかれた
+? ③ ふむ (step on) // ③ ふむ (pisar) | ふまれる → ふまれた
+? ④ ぬすむ (steal) // ④ ぬすむ (roubar) | ぬすまれる → ぬすまれた
+
+# H 64b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 選手[せんしゅ]たちの姿[すがた]が観客[かんきゃく]の目[め]を奪[うば]った。 | 観客[かんきゃく]は選手[せんしゅ]たちの姿[すがた]に目[め]を奪[うば]われた。 | The spectators were captivated by the sight of the athletes. | Os espectadores tiveram os olhos fascinados pela imagem dos atletas.
+? ① 犬[いぬ]が私[わたし]の手[て]をかんだ。 | 私[わたし]は犬[いぬ]に手[て]をかまれた。 | I had my hand bitten by the dog. | Eu tive a minha mão mordida pelo cachorro.
+? ② 見知[みし]らぬ人[ひと]が姉[あね]のかたをたたいた。 | 姉[あね]は見知[みし]らぬ人[ひと]にかたをたたかれた。 | My older sister had her shoulder tapped by a stranger. | Minha irmã mais velha teve o ombro tocado por uma pessoa desconhecida.
+? ③ となりの人[ひと]が私[わたし]の足[あし]をふんだ。 | 私[わたし]はとなりの人[ひと]に足[あし]をふまれた。 | I had my foot stepped on by the person next to me. | Eu tive o meu pé pisado pela pessoa ao meu lado.
+? ④ どろぼうが母[はは]のさいふをぬすんだ。 | 母[はは]はどろぼうにさいふをぬすまれた。 | My mother had her wallet stolen by a thief. | Minha mãe teve a carteira roubada pelo ladrão.
+* In this "suffering passive", the person affected is the subject and the thing affected stays with を. | Nesta passiva “de sofrer a ação”, a pessoa afetada é o sujeito e a coisa afetada fica com を.
++ 見知[みし]らぬ人[ひと]~stranger~pessoa desconhecida
++ かた~shoulder~ombro
+
+# H 65a
+@ 外部[がいぶ]からの影響[えいきょう] 2 | Influence from others 2 | Influências de terceiros 2
+* Text: lines 4–6 of H 61b. | Texto: linhas 4 a 6 da H 61b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 取[と]る (take, win) → have (something) taken // Ex. 取[と]る (conquistar) → ter (algo) conquistado | 取[と]られる → 取[と]られた
+? ① かわいがる (dote on) // ① かわいがる (mimar) | かわいがられる → かわいがられた
+? ② 読[よ]む (read) // ② 読[よ]む (ler) | 読[よ]まれる → 読[よ]まれた
+? ③ 言[い]う (say) // ③ 言[い]う (dizer) | 言[い]われる → 言[い]われた
+? ④ 頼[たの]む (ask) // ④ 頼[たの]む (pedir) | 頼[たの]まれる → 頼[たの]まれた
+
+# H 65b
+! 例[れい]にならって、文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences following the example. | Siga o exemplo e complete as frases.
+? Ex. 日本[にほん]の選手[せんしゅ] / 外国[がいこく]の選手[せんしゅ] / 金[きん]メダルを取[と]る | 日本[にほん]の選手[せんしゅ]は外国[がいこく]の選手[せんしゅ]に金[きん]メダルを取[と]られた。 | The Japanese athletes had the gold medals taken by foreign athletes. | Os atletas do Japão tiveram as medalhas de ouro conquistadas pelos atletas estrangeiros.
+? ① 弟[おとうと] / 祖父[そふ] / かわいがる | 弟[おとうと]は祖父[そふ]にかわいがられた。 | My little brother was doted on by my grandfather. | Meu irmão mais novo foi mimado pelo meu avô.
+? ② 私[わたし] / 母[はは] / 日記[にっき]を読[よ]む | 私[わたし]は母[はは]に日記[にっき]を読[よ]まれた。 | I had my diary read by my mother. | Eu tive o meu diário lido pela minha mãe.
+? ③ 私[わたし] / 山田[やまだ]さん / 悪口[わるくち]を言[い]う | 私[わたし]は山田[やまだ]さんに悪口[わるくち]を言[い]われた。 | I was badmouthed by Yamada-san. | Eu fui caluniado pelo Yamada-san.
+? ④ 田中[たなか]さん / 部長[ぶちょう] / 仕事[しごと]を頼[たの]む | 田中[たなか]さんは部長[ぶちょう]に仕事[しごと]を頼[たの]まれた。 | Tanaka-san was asked by the department head to do a job. | Tanaka-san teve um pedido de trabalho feito pelo chefe do departamento.
++ 祖父[そふ]~grandfather~avô
++ 悪口[わるくち]~badmouthing, slander~calúnia, falar mal
+
+# H 66a
+@ 外部[がいぶ]からの影響[えいきょう] 2 | Influence from others 2 | Influências de terceiros 2
+! □に適切[てきせつ]な語[ご]を書[か]きなさい。 | Fill in the boxes with the right words. | Escreva nos quadros as palavras adequadas.
+? 開[ひら]かれる (be held): informal non-past, affirmative / negative // 開[ひら]かれる (ser realizado): informal não pretérito, afirmativo / negativo | 開[ひら]かれる / 開[ひら]かれない
+? 開[ひら]かれる: informal past // 開[ひら]かれる: informal pretérito | 開[ひら]かれた / 開[ひら]かれなかった
+? 開[ひら]かれる: formal non-past // 開[ひら]かれる: formal não pretérito | 開[ひら]かれます / 開[ひら]かれません
+? 開[ひら]かれる: formal past // 開[ひら]かれる: formal pretérito | 開[ひら]かれました / 開[ひら]かれませんでした
+? Compare group II: 認[みと]められる, formal non-past // Compare com o grupo II: 認[みと]められる, formal não pretérito | 認[みと]められます / 認[みと]められません
+? 認[みと]められる: formal past // 認[みと]められる: formal pretérito | 認[みと]められました / 認[みと]められませんでした
+
+# H 66b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences. | Complete as frases.
+? ① The baseball game is not held on the field. (informal) → グラウンドで野球[やきゅう]の試合[しあい]が… // ① O jogo de beisebol não é realizado no campo. (informal) → グラウンドで野球[やきゅう]の試合[しあい]が… | グラウンドで野球[やきゅう]の試合[しあい]が行[おこな]われない。
+? ② Yamaguchi-kun is not tricked by Tanaka-kun. (formal) → 山口[やまぐち]くんは田中[たなか]くんに… // ② Yamaguchi-kun não é enganado pelo Tanaka-kun. (formal) → 山口[やまぐち]くんは田中[たなか]くんに… | 山口[やまぐち]くんは田中[たなか]くんにだまされません。
+? ③ My mother did not have her wallet stolen by the thief. (informal) → 母[はは]はどろぼうにさいふを… // ③ Minha mãe não teve a carteira roubada pelo ladrão. (informal) → 母[はは]はどろぼうにさいふを… | 母[はは]はどろぼうにさいふをぬすまれなかった。
+? ④ Takeuchi-kun was not scolded by the teacher. (formal) → 竹内[たけうち]くんは先生[せんせい]に… // ④ Takeuchi-kun não foi repreendido pelo professor. (formal) → 竹内[たけうち]くんは先生[せんせい]に… | 竹内[たけうち]くんは先生[せんせい]にしかられませんでした。
+? ⑤ Wine is made in France. (formal) → フランスでワインが… // ⑤ Os vinhos são feitos na França. (formal) → フランスでワインが… | フランスでワインが作[つく]られます。
+? ⑥ The Japanese athletes had the gold medals taken by foreign athletes. (formal) → 日本[にほん]の選手[せんしゅ]は外国[がいこく]の選手[せんしゅ]に金[きん]メダルを… // ⑥ Os atletas do Japão tiveram as medalhas de ouro conquistadas pelos atletas estrangeiros. (formal) → 日本[にほん]の選手[せんしゅ]は外国[がいこく]の選手[せんしゅ]に金[きん]メダルを… | 日本[にほん]の選手[せんしゅ]は外国[がいこく]の選手[せんしゅ]に金[きん]メダルを取[と]られました。
+? ⑦ The spectators were captivated by the athletes. (informal) → 観客[かんきゃく]は選手[せんしゅ]たちの姿[すがた]に目[め]を… // ⑦ Os espectadores tiveram os olhos fascinados com a imagem dos atletas. (informal) → 観客[かんきゃく]は選手[せんしゅ]たちの姿[すがた]に目[め]を… | 観客[かんきゃく]は選手[せんしゅ]たちの姿[すがた]に目[め]を奪[うば]われた。
+
+# H 67a
+@ 外部[がいぶ]からの影響[えいきょう] 2 | Influence from others 2 | Influências de terceiros 2
+* Text: H 61a in the polite style (開かれます, 決まります, 開かれました, やって来ます, 作られました, 歌われました). | Texto: H 61a no estilo formal (開かれます, 決まります, 開かれました, やって来ます, 作られました, 歌われました).
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write the words in Japanese. | Passe as palavras para o japonês.
+? ① host country // ① país a sediar | 開催[かいさい]する国[くに]
+? ② the whole world // ② mundo todo | 世界中[せかいじゅう]
+? ③ subways // ③ metrôs | 地下鉄[ちかてつ]
+? ④ was sung // ④ foi cantada | 歌[うた]われた

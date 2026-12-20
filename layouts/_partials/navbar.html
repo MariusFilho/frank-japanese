@@ -3,7 +3,7 @@
     <a class="brand" href="{{ site.Home.RelPermalink }}"><span class="brand-mark" lang="ja">日</span><span>Frank <strong>Japanese</strong></span></a>
     <div class="masthead-navigation">
       <nav class="primary-nav" aria-label="{{ T "frank-nav" }}">
-        {{ range slice (dict "path" "lessons" "label" "frank-lessons") (dict "path" "stories" "label" "frank-stories") (dict "path" "vocabulary" "label" "frank-words") }}
+        {{ range slice (dict "path" "lessons" "label" "frank-lessons") (dict "path" "stories" "label" "frank-stories") (dict "path" "kumon" "label" "frank-kumon") (dict "path" "vocabulary" "label" "frank-words") }}
           {{ $current := eq $.Section .path }}
           {{ $label := T .label }}
           {{ with site.GetPage (printf "/%s" .path) }}

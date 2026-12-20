@@ -1,0 +1,200 @@
+title: H 11–20 · Influencing others 2 | H 11–20 · Influenciando os demais 2
+description: Asking and giving permission with 〜てもいい and 〜てもかまわない, and listing reasons with 〜し. | Pedir e dar permissão com 〜てもいい e 〜てもかまわない, e enumerar com 〜し.
+
+# H 11a
+@ 外部[がいぶ]への影響[えいきょう] 2 | Influencing others 2 | Influenciando os demais 2
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 「めぐみ、~Megumi,~Megumi,|ちょっと~a little~um pouco|聞[き]いても~聞[き]く~(if I) ask~(se eu) perguntar|いい。」~いい~is it OK?~pode?
+= "Megumi, can I ask you something? | “Megumi, posso perguntar?
+> 日本[にほん]では~日本[にほん]~in Japan (contrast)~no Japão (contraste)|家[いえ]で~家[いえ]~at home~em casa|ハンバーグを~ハンバーグ~hamburger steak (object)~hambúrguer (objeto)|作[つく]る~make~preparar|ことも~こと~(the case) also~(o caso) também|あると~ある~that there is~que há|聞[き]いたけど、~聞[き]く~I heard, but~ouvi dizer, mas
+= I heard that in Japan people sometimes make hamburger steak at home, | Ouvi dizer que no Japão às vezes preparam hambúrguer em casa, mas
+> *めぐみも~めぐみ~Megumi too~Megumi também|*作[つく]り方[かた]を~作[つく]り方[かた]~how to make (object)~modo de preparar (objeto)|知[し]ってる。」~知[し]る~know (casual)~sabe (informal)
+= do you know how to make it too, Megumi?" | Megumi (você) também sabe como preparar?”
+> 「うん、~yeah,~sim,|*もちろん。~of course~claro|私[わたし]も~私[わたし]~I too~eu também|*たまに~once in a while~de vez em quando|作[つく]るよ。」~作[つく]る~make (you know)~preparo (viu)
+= "Yes, of course! I make it once in a while too." | “Sim, claro! Eu também preparo de vez em quando.”
+> 「肉[にく]は~肉[にく]~the meat (topic)~a carne (tópico)|*牛肉[ぎゅうにく]を~牛肉[ぎゅうにく]~beef (object)~carne de vaca (objeto)|使[つか]うの。」~使[つか]う~do you use?~usa?
+= "For the meat, do you use beef?" | “A carne, você usa carne de vaca?”
+> 「うん、~yeah,~sim,|牛肉[ぎゅうにく]を~牛肉[ぎゅうにく]~beef (object)~carne de vaca (objeto)|*使[つか]っても~使[つか]う~(even) using~usar|いいし、~いい~is fine, and~pode, e|*豚肉[ぶたにく]を~豚肉[ぶたにく]~pork (object)~carne de porco (objeto)|*混[ま]ぜても~混[ま]ぜる~(even) mixing in~misturar|いいよ。」~いい~is fine~pode
+= "Yes, you can use beef, and you can also mix in pork." | “Sim, pode usar carne de vaca e também pode misturar carne de porco.”
+* 知ってる is the casual short form of 知っている. | 知ってる é a forma abreviada de 知っている.
+? ① of course // ① claro | もちろん
+? ② once in a while // ② de vez em quando | たまに
+? ③ you can also mix in pork // ③ pode misturar carne de porco | 豚肉[ぶたにく]を混[ま]ぜてもいい
++ 豚肉[ぶたにく]~pork~carne de porco
++ 混[ま]ぜる~to mix~misturar
+
+# H 11b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 「たまねぎ、~onions,~cebola,|*パン粉[こ]、~パン粉[こ]~breadcrumbs,~farinha de rosca,|卵[たまご]なども~卵[たまご]~eggs and such too~ovo etc. também|*必要[ひつよう]なの。」~必要[ひつよう]~are (they) needed?~são necessários?
+= "Do you also need onions, breadcrumbs, eggs and so on?" | “Também são necessários cebola, farinha de rosca, ovo, etc.”
+> 「にんにくを~にんにく~garlic (object)~alho (objeto)|入[い]れても~入[い]れる~(if I) put in~(se eu) puser|いいの。」~いい~is it OK?~pode?
+= "Can I put in garlic?" | “Pode pôr alho?”
+> 「うん、~yeah,~sim,|入[い]れたいなら、~入[い]れる~if you want to put it in,~se quiser pôr,|入[い]れても~入[い]れる~putting it in~pôr|*かまわないよ。」~かまわない~is no problem~não há problema
+= "Yes, if you want to put it in, that's no problem." | “Sim, se quiser pôr, não há problema em pôr.”
+> 「食[た]べるときは~食[た]べる~when eating (topic)~quando come (tópico)|*必[かなら]ず~always~sempre|ケチャップを~ケチャップ~ketchup (object)~ketchup (objeto)|*かけるの。」~かける~do you pour on?~coloca?
+= "When you eat it, do you always put ketchup on it?" | “Quando come, sempre coloca o ketchup?”
+> 「いや、~no,~não,|ケチャップは~ケチャップ~ketchup (topic)~ketchup (tópico)|かけなくても~かける~(even) without pouring~mesmo sem colocar|かまわないよ。~かまわない~is no problem~não há problema
+= "No, it's fine not to put ketchup on it. | “Não, não há problema se não colocar o ketchup.
+> 私[わたし]は~私[わたし]~I (topic)~eu (tópico)|しょうゆと~しょうゆ~soy sauce and~molho de soja e|*大根[だいこん]おろしで~大根[だいこん]おろし~with grated daikon~com nabo ralado|食[た]べるのが~食[た]べる~eating (subject)~comer (sujeito)|好[す]き。」~好[す]き~like~gosto
+= I like to eat it with soy sauce and grated daikon." | Eu gosto de comer com molho de soja e nabo ralado.”
+* いや means "no", used in replies to signal disagreement. | いや: não. Expressão usada na resposta para indicar negação.
+? ① breadcrumbs // ① farinha de rosca | パン粉[こ]
+? ② are needed // ② são necessários | 必要[ひつよう]
+? ③ to put (sauce) on // ③ colocar (molho) | かける
+? ④ grated daikon // ④ nabo ralado | 大根[だいこん]おろし
++ パン粉[こ]~breadcrumbs~farinha de rosca
++ 必要[ひつよう]~necessary~necessário
++ 大根[だいこん]~daikon radish~nabo japonês
+
+# H 12a
+@ 外部[がいぶ]への影響[えいきょう] 2 | Influencing others 2 | Influenciando os demais 2
+* Text: the first three lines of H 11a. | Texto: as três primeiras linhas da H 11a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 聞[き]く (ask) → て form → may I ask? // Ex. 聞[き]く (perguntar) → forma て → posso perguntar? | 聞[き]いて → 聞[き]いてもいい | 〜てもいい is the short form of 〜てもいいですか, used to ask permission. | 〜てもいい é a forma abreviada de 〜てもいいですか e serve para pedir permissão.
+? ① つける (turn on) → may I turn it on? // ① つける (ligar) → posso ligar? | つけて → つけてもいい
+? ② 借[か]りる (borrow) → may I borrow? // ② 借[か]りる (pedir emprestado) → posso pedir emprestado? | 借[か]りて → 借[か]りてもいい
+? ③ 注文[ちゅうもん]する (order) → may I order? // ③ 注文[ちゅうもん]する (fazer pedido) → posso fazer o pedido? | 注文[ちゅうもん]して → 注文[ちゅうもん]してもいい
+? ④ 頼[たの]む (ask a favor) → may I ask? // ④ 頼[たの]む (pedir um favor) → posso pedir? | 頼[たの]んで → 頼[たの]んでもいい
+
+# H 12b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. ハンバーグの作[つく]り方[かた]を聞[き]く。 | ハンバーグの作[つく]り方[かた]を聞[き]いてもいい。 | May I ask how to make hamburger steak? | Posso perguntar o modo de preparar hambúrguer?
+? ① エアコンをつける。 | エアコンをつけてもいい。 | May I turn on the air conditioner? | Posso ligar o ar-condicionado?
+? ② 電話[でんわ]をちょっと借[か]りる。 | 電話[でんわ]をちょっと借[か]りてもいい。 | May I borrow the phone for a moment? | Posso pedir emprestado o telefone por um instante?
+? ③ もっと料理[りょうり]を注文[ちゅうもん]する。 | もっと料理[りょうり]を注文[ちゅうもん]してもいい。 | May I order more dishes? | Posso fazer o pedido de mais pratos?
+? ④ 会場[かいじょう]の案内[あんない]を頼[たの]む。 | 会場[かいじょう]の案内[あんない]を頼[たの]んでもいい。 | May I ask for directions to the venue? | Posso pedir a indicação do local?
++ 会場[かいじょう]~venue (of a meeting or party)~local (da reunião ou festa)
++ 案内[あんない]~guidance, directions~indicação, orientação
+
+# H 13a
+@ 外部[がいぶ]への影響[えいきょう] 2 | Influencing others 2 | Influenciando os demais 2
+* Text: the last three lines of H 11a. | Texto: as três últimas linhas da H 11a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. いい (may) → may, and also // Ex. いい (poder) → pode e também | いいし | し links two or more verbs or adjectives in the dictionary form or the ない form. | し é usado para ligar dois ou mais verbos ou adjetivos no infinitivo (forma de dicionário) ou na forma ない.
+? ① 上手[じょうず]だ (be skilled) → is skilled, and also // ① 上手[じょうず]だ (ser habilidoso) → é habilidoso e também | 上手[じょうず]だし
+? ② すう (smoke) → smokes, and also // ② すう (fumar) → fuma e também | すうし
+? ③ 使[つか]ってもいい (may use) → may use, and also // ③ 使[つか]ってもいい (poder usar) → pode usar e também | 使[つか]ってもいいし
+? ④ いない (there is no one) → there is no one, nor // ④ いない (não haver) → não há nem | いないし
+
+# H 13b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 彼女[かのじょ]は頭[あたま]もいい。性格[せいかく]もいい。 | 彼女[かのじょ]は頭[あたま]もいいし、性格[せいかく]もいい。 | She is smart, and she also has a good character. | Ela é inteligente e também tem bom caráter.
+? ① 高橋[たかはし]さんは英語[えいご]も上手[じょうず]だ。中国語[ちゅうごくご]も上手[じょうず]だ。 | 高橋[たかはし]さんは英語[えいご]も上手[じょうず]だし、中国語[ちゅうごくご]も上手[じょうず]だ。 | Takahashi-san is good at English and also good at Chinese. | Takahashi-san é habilidoso em inglês e também é habilidoso em chinês.
+? ② 私[わたし]の父[ちち]はたばこもすう。おさけも飲[の]む。 | 私[わたし]の父[ちち]はたばこもすうし、おさけも飲[の]む。 | My father smokes and also drinks alcohol. | Meu pai fuma e também bebe bebida alcoólica.
+? ③ 牛肉[ぎゅうにく]を使[つか]ってもいい。豚肉[ぶたにく]を混[ま]ぜてもいい。 | 牛肉[ぎゅうにく]を使[つか]ってもいいし、豚肉[ぶたにく]を混[ま]ぜてもいい。 | You can use beef, and you can also mix in pork. | Pode usar carne de vaca e também pode misturar carne de porco.
+? ④ 話[はなし]をする人[ひと]もいない。席[せき]を立[た]つ人[ひと]もいない。 | 話[はなし]をする人[ひと]もいないし、席[せき]を立[た]つ人[ひと]もいない。 | No one is talking, and no one is getting up from their seat. | Não há pessoas que conversam, nem há pessoas que se levantam.
++ 性格[せいかく]~character, personality~caráter, personalidade
++ 席[せき]を立[た]つ~席[せき]を立[た]つ~to get up from one's seat~levantar-se do assento
+
+# H 14a
+@ 外部[がいぶ]への影響[えいきょう] 2 | Influencing others 2 | Influenciando os demais 2
+* Text: lines 1–3 of H 11b. | Texto: linhas 1 a 3 da H 11b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 入[い]れる (put in) → it's fine to put it in // Ex. 入[い]れる (pôr dentro) → não há problema em pôr | 入[い]れて → 入[い]れてもかまわない | 〜てもかまわない means "there is no problem in ~". | 〜てもかまわない expressa o sentido de “não haver problema em ~”.
+? ① 捨[す]てる (throw away) → it's fine to throw it away // ① 捨[す]てる (jogar fora) → não há problema em jogar | 捨[す]てて → 捨[す]ててもかまわない
+? ② あげる (give) → it's fine to give // ② あげる (dar) → não há problema em dar | あげて → あげてもかまわない
+? ③ 乗[の]る (ride) → it's fine to take (a vehicle) // ③ 乗[の]る (pegar condução) → não há problema em pegar | 乗[の]って → 乗[の]ってもかまわない
+? ④ 帰[かえ]る (go home) → it's fine to go home // ④ 帰[かえ]る (voltar) → não há problema em voltar | 帰[かえ]って → 帰[かえ]ってもかまわない
+
+# H 14b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. にんにくを入[い]れたい。入[い]れる。 | にんにくを入[い]れたいなら、入[い]れてもかまわない。 | If you want to put in garlic, it's fine to put it in. 〜なら expresses a condition. | Se quiser pôr alho, não há problema em pôr. 〜なら é uma expressão de condição.
+? ① 必要[ひつよう]ない。捨[す]てる。 | 必要[ひつよう]ないなら、捨[す]ててもかまわない。 | If you don't need it, it's fine to throw it away. | Se não houver necessidade, não há problema em jogar (fora).
+? ② 気[き]に入[い]らない。人[ひと]にあげる。 | 気[き]に入[い]らないなら、人[ひと]にあげてもかまわない。 | If you don't like it, it's fine to give it to someone else. | Se não agradar, não há problema em dar para outra pessoa.
+? ③ 急[いそ]ぐ。タクシーに乗[の]る。 | 急[いそ]ぐなら、タクシーに乗[の]ってもかまわない。 | If you're in a hurry, it's fine to take a taxi. | Se tiver pressa, não há problema em pegar o táxi.
+? ④ 体[からだ]の具合[ぐあい]が悪[わる]い。家[いえ]に帰[かえ]る。 | 体[からだ]の具合[ぐあい]が悪[わる]いなら、家[いえ]に帰[かえ]ってもかまわない。 | If you feel sick, it's fine to go home. | Se sentir-se mal, não há problema em voltar para casa.
++ 気[き]に入[い]る~気[き]に入[い]る~to like, to be pleased with~gostar, agradar
++ 具合[ぐあい]~condition, state~estado, condição
+
+# H 15a
+@ 外部[がいぶ]への影響[えいきょう] 2 | Influencing others 2 | Influenciando os demais 2
+* Text: lines 4–6 of H 11b. | Texto: linhas 4 a 6 da H 11b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. かける (pour on) → ない form → it's fine not to pour // Ex. かける (colocar em cima) → forma ない → não há problema se não colocar | かけない → かけなくてもかまわない | 〜なくてもかまわない means "there is no problem if you don't ~". | 〜なくてもかまわない expressa o sentido de “não haver problema se não ~”.
+? ① はらう (pay) → it's fine not to pay // ① はらう (pagar) → não há problema se não pagar | はらわない → はらわなくてもかまわない
+? ② 書[か]く (write) → it's fine not to write // ② 書[か]く (escrever) → não há problema se não escrever | 書[か]かない → 書[か]かなくてもかまわない
+? ③ 用意[ようい]する (prepare) → it's fine not to prepare // ③ 用意[ようい]する (providenciar) → não há problema se não providenciar | 用意[ようい]しない → 用意[ようい]しなくてもかまわない
+? ④ 着[き]て来[く]る (come wearing) → it's fine not to come wearing // ④ 着[き]て来[く]る (vir vestido) → não há problema se não vier vestido | 着[き]て来[こ]ない → 着[き]て来[こ]なくてもかまわない
+
+# H 15b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. ケチャップをかける。 | ケチャップをかけなくてもかまわない。 | It's fine not to put ketchup on it. | Não há problema se não colocar o ketchup.
+? ① 今[いま]すぐ料金[りょうきん]をはらう。 | 今[いま]すぐ料金[りょうきん]をはらわなくてもかまわない。 | You don't have to pay the bill right now. | Não há problema se não pagar imediatamente a conta.
+? ② レポートを日本語[にほんご]で書[か]く。 | レポートを日本語[にほんご]で書[か]かなくてもかまわない。 | You don't have to write the report in Japanese. | Não há problema se não escrever o relatório em japonês.
+? ③ 字引[じびき]を用意[ようい]する。 | 字引[じびき]を用意[ようい]しなくてもかまわない。 | You don't have to bring a dictionary. | Não há problema se não providenciar um dicionário.
+? ④ パーティーにスーツを着[き]て来[く]る。 | パーティーにスーツを着[き]て来[こ]なくてもかまわない。 | You don't have to come to the party in a suit. | Não há problema se não vier vestido de terno para a festa.
++ 料金[りょうきん]~fee, bill~tarifa, conta
++ 字引[じびき]~dictionary~dicionário
+
+# H 16a
+@ 外部[がいぶ]への影響[えいきょう] 2 | Influencing others 2 | Influenciando os demais 2
+! □に適切[てきせつ]な語[ご]を書[か]きなさい。 | Fill in the boxes with the right words. | Escreva nos quadros as palavras adequadas.
+* 〜てもいい: may ~ · 〜てもかまわない: it's fine to ~ · 〜なくてもかまわない: it's fine not to ~ · し: links verbs or adjectives in the dictionary form or the ない form. | 〜てもいい: poder ~ · 〜てもかまわない: não haver problema em ~ · 〜なくてもかまわない: não haver problema se não ~ · し: liga verbos ou adjetivos na forma de dicionário ou na forma ない.
+? Ex. 聞[き]く → May I ask? / short form // Ex. 聞[き]く → Posso perguntar? / forma abreviada | 聞[き]いてもいいですか / 聞[き]いてもいい
+? 借[か]りる → May I borrow? / short form // 借[か]りる → Posso pedir emprestado? / forma abreviada | 借[か]りてもいいですか / 借[か]りてもいい
+? 乗[の]る → It's fine to take (it). / formal // 乗[の]る → Não há problema em pegar. / estilo formal | 乗[の]ってもかまわない / 乗[の]ってもかまいません
+? 着[き]て来[く]る → It's fine not to come wearing. / formal // 着[き]て来[く]る → Não há problema se não vier vestido. / estilo formal | 着[き]て来[こ]なくてもかまわない / 着[き]て来[こ]なくてもかまいません
+? い adjective: 頭[あたま]もいい → is smart, and also // Adjetivo い: 頭[あたま]もいい → é inteligente e também | 頭[あたま]もいいし
+? な adjective: 上手[じょうず]だ → is skilled, and also // Adjetivo な: 上手[じょうず]だ → é habilidoso e também | 上手[じょうず]だし
+
+# H 16b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences. | Complete as frases.
+? ① She is smart and also has a good character. → 彼女[かのじょ]は…、性格[せいかく]もいい。 // ① Ela é inteligente e também tem bom caráter. → 彼女[かのじょ]は…、性格[せいかく]もいい。 | 彼女[かのじょ]は頭[あたま]もいいし、性格[せいかく]もいい。
+? ② If you want to put in garlic, it's fine (informal). → にんにくを入[い]れたいなら、… // ② Se quiser pôr alho, não há problema em pôr (informal). → にんにくを入[い]れたいなら、… | にんにくを入[い]れたいなら、入[い]れてもかまわない。
+? ③ May I borrow the phone for a moment? → 電話[でんわ]をちょっと… // ③ Posso pedir emprestado o telefone por um instante? → 電話[でんわ]をちょっと… | 電話[でんわ]をちょっと借[か]りてもいいですか。
+? ④ It's fine not to come to the party in a suit (formal). → パーティーにスーツを… // ④ Não há problema se não vier vestido de terno para a festa (formal). → パーティーにスーツを… | パーティーにスーツを着[き]て来[こ]なくてもかまいません。
+? ⑤ If you're in a hurry, it's fine to take a taxi (formal). → 急[いそ]ぐなら、タクシーに… // ⑤ Se tiver pressa, não há problema em pegar o táxi (formal). → 急[いそ]ぐなら、タクシーに… | 急[いそ]ぐなら、タクシーに乗[の]ってもかまいません。
+? ⑥ It's fine not to put ketchup on it (informal). → ケチャップを… // ⑥ Não há problema se não colocar o ketchup (informal). → ケチャップを… | ケチャップをかけなくてもかまわない。
+? ⑦ May I ask how to make hamburger steak? (short form) → ハンバーグの作[つく]り方[かた]を… // ⑦ Posso perguntar o modo de preparar hambúrguer? (forma abreviada) → ハンバーグの作[つく]り方[かた]を… | ハンバーグの作[つく]り方[かた]を聞[き]いてもいい。
+
+# H 17a
+@ 外部[がいぶ]への影響[えいきょう] 2 | Influencing others 2 | Influenciando os demais 2
+* Text: the whole text of H 11a. | Texto: o texto completo da H 11a.
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write the words in Japanese. | Passe as palavras para o japonês.
+? ① may I ask // ① posso perguntar | 聞[き]いてもいい
+? ② you may use, and also // ② pode usar e também | 使[つか]ってもいいし
+? ③ pork // ③ carne de porco | 豚肉[ぶたにく]
+? ④ you may mix in // ④ pode misturar | 混[ま]ぜてもいい
+
+# H 17b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の読[よ]みをひらがなで書[か]きなさい。 | Read the text and write the readings of the underlined words in hiragana. | Leia o texto e escreva em hiragana a leitura das palavras sublinhadas.
+* Text: H 11a. | Texto: H 11a.
+? ① 作[つく]り方[かた] | つくりかた
+? ② 牛肉[ぎゅうにく] | ぎゅうにく
+? ③ 豚肉[ぶたにく] | ぶたにく
+? ④ 混[ま]ぜて | まぜて
+! 次[つぎ]の文[ぶん]を日本語[にほんご]にしなさい。 | Write the sentences in Japanese. | Passe as frases para o japonês.
+? ① Can I ask? // ① Posso perguntar? | 聞[き]いてもいい。
+? ② Do you know how to make it too, Megumi? // ② Megumi (você) também sabe como preparar? | めぐみも作[つく]り方[かた]を知[し]ってる。
+? ③ You can use beef, and you can also mix in pork. // ③ Pode usar carne de vaca e também pode misturar carne de porco. | 牛肉[ぎゅうにく]を使[つか]ってもいいし、豚肉[ぶたにく]を混[ま]ぜてもいい。
+
+# H 18a
+@ 外部[がいぶ]への影響[えいきょう] 2 | Influencing others 2 | Influenciando os demais 2
+* Text: the whole text of H 11b. | Texto: o texto completo da H 11b.
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write the words in Japanese. | Passe as palavras para o japonês.
+? ① breadcrumbs // ① farinha de rosca | パン粉[こ]
+? ② are needed // ② são necessários | 必要[ひつよう]
+? ③ is no problem // ③ não há problema | かまわない
+? ④ grated daikon // ④ nabo ralado | 大根[だいこん]おろし
+
+# H 18b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の読[よ]みをひらがなで書[か]きなさい。 | Read the text and write the readings of the underlined words in hiragana. | Leia o texto e escreva em hiragana a leitura das palavras sublinhadas.
+* Text: H 11b. | Texto: H 11b.
+? ① パン粉[こ] | パンこ
+? ② 必要[ひつよう] | ひつよう
+? ③ 必[かなら]ず | かならず
+? ④ 大根[だいこん]おろし | だいこんおろし
+! 次[つぎ]の文[ぶん]を日本語[にほんご]にしなさい。 | Write the sentences in Japanese. | Passe as frases para o japonês.
+? ① Can I put in garlic? // ① Pode pôr alho? | にんにくを入[い]れてもいいの。
+? ② If you want to put it in, it's no problem. // ② Se quiser pôr, não há problema em pôr. | 入[い]れたいなら、入[い]れてもかまわない。
+? ③ It's fine not to put ketchup on it. // ③ Não há problema se não colocar o ketchup. | ケチャップはかけなくてもかまわない。
+
+# H 19a
+@ 外部[がいぶ]への影響[えいきょう] 2 | Influencing others 2 | Influenciando os demais 2
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+* Choose from: 使ってもいいし · 入れてもいいの · 聞いてもいい · かけなくてもかまわないよ · 入れてもかまわないよ | Escolha entre: 使ってもいいし · 入れてもいいの · 聞いてもいい · かけなくてもかまわないよ · 入れてもかまわないよ
+? 「めぐみ、ちょっと…。」 | 「めぐみ、ちょっと聞[き]いてもいい。」
+? 「うん、牛肉[ぎゅうにく]を…、豚肉[ぶたにく]を混[ま]ぜてもいいよ。」 | 「うん、牛肉[ぎゅうにく]を使[つか]ってもいいし、豚肉[ぶたにく]を混[ま]ぜてもいいよ。」
+? 「にんにくを…。」 | 「にんにくを入[い]れてもいいの。」
+? 「うん、入[い]れたいなら、…。」 | 「うん、入[い]れたいなら、入[い]れてもかまわないよ。」
+? 「いや、ケチャップは…。」 | 「いや、ケチャップはかけなくてもかまわないよ。」

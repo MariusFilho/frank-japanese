@@ -1,0 +1,155 @@
+title: H 71–80 · Influence from others 3 | H 71–80 · Influências de terceiros 3
+description: Giving a cause with 〜ため (〜のため, 〜だったため, 〜たため). | Indicar a causa com 〜ため (〜のため, 〜だったため, 〜たため).
+
+# H 71a
+@ 外部[がいぶ]からの影響[えいきょう] 3 | Influence from others 3 | Influências de terceiros 3
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 昨日[きのう]、~昨日[きのう]~yesterday,~ontem,|夜[よる]遅[おそ]くまで~夜[よる]遅[おそ]く~until late at night~até tarde da noite|勉強[べんきょう]を~勉強[べんきょう]~studying (object)~estudo (objeto)|していたので、~する~because (I) was doing,~como estive fazendo,|*寝坊[ねぼう]してしまった。~寝坊[ねぼう]する~I ended up oversleeping~acabei perdendo a hora
+= I studied until late last night, so I overslept. | Ontem, como estive estudando até tarde da noite, acabei perdendo a hora.
+> 一時間目[いちじかんめ]の~一時間目[いちじかんめ]~first-period~do primeiro horário|日本語[にほんご]の~日本語[にほんご]~Japanese~de japonês|試験[しけん]は、~試験[しけん]~exam (topic),~prova (tópico),|九時[くじ]からだ。~九時[くじ]~is from nine~é a partir das nove
+= The first-period Japanese exam starts at nine. | O primeiro horário da prova de japonês é a partir das nove horas.
+> 駅[えき]まで~駅[えき]~to the station~até a estação|走[はし]ったが、~走[はし]る~I ran, but~corri, mas|雨[あめ]のため~雨[あめ]~because of the rain~devido à chuva|*地面[じめん]が~地面[じめん]~the ground (subject)~o piso (sujeito)|すべって~すべる~was slippery, and~escorregava e|走[はし]りにくかった。~走[はし]りにくい~was hard to run on~era difícil de correr
+= I ran to the station, but the rain made the ground slippery and hard to run on. | Corri até a estação, mas devido à chuva, o piso estava escorregadio e difícil de correr.
+> 電車[でんしゃ]に~電車[でんしゃ]~the train~no trem|乗[の]ったら、~乗[の]る~when I got on,~ao subir,|*幸[さいわ]い~fortunately~felizmente|席[せき]が~席[せき]~seats (subject)~assentos (sujeito)|空[あ]いていた。~空[あ]く~were free~estavam vagos
+= When I got on the train, luckily there were free seats. | Ao subir no trem, felizmente havia assentos vagos.
+> 席[せき]に~席[せき]~in a seat~no assento|すわって、~すわる~I sat, and~sentei e|さっそく~right away~imediatamente|日本語[にほんご]の~日本語[にほんご]~Japanese~de japonês|教科書[きょうかしょ]を~教科書[きょうかしょ]~textbook (object)~livro didático (objeto)|開[ひら]いた。~開[ひら]く~opened~abri
+= I sat down and right away opened my Japanese textbook. | Sentei no assento e imediatamente abri o livro didático de japonês.
+> *寝不足[ねぶそく]だったため、~寝不足[ねぶそく]~because I was short of sleep,~como estava com falta de sono,|すぐに~soon~logo|眠[ねむ]くなってきた。~眠[ねむ]い~(I) started getting sleepy~fiquei sonolento
+= Because I hadn't slept enough, I soon got sleepy. | Como estava com falta de (horas de) sono, logo fiquei sonolento.
+? ① ended up oversleeping // ① acabei perdendo a hora | 寝坊[ねぼう]してしまった
+? ② ground // ② piso | 地面[じめん]
+? ③ fortunately // ③ felizmente | 幸[さいわ]い
+? ④ was short of sleep // ④ estava com falta de sono | 寝不足[ねぶそく]だった
++ 寝坊[ねぼう]する~to oversleep~perder a hora
++ 寝不足[ねぶそく]~lack of sleep~falta de sono
+
+# H 71b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> なんとか~somehow~de alguma forma|試験[しけん]の~試験[しけん]~the exam's~da prova|*開始[かいし]時間[じかん]に~開始[かいし]時間[じかん]~for the start time~para o horário de início|間[ま]に合[あ]った。~間[ま]に合[あ]う~made it in time~cheguei a tempo
+= Somehow I made it in time for the start of the exam. | De alguma forma consegui chegar a tempo do horário de início da prova.
+> 試験[しけん]が~試験[しけん]~the exam (subject)~a prova (sujeito)|始[はじ]まった。~始[はじ]まる~began~começou|最初[さいしょ]の~最初[さいしょ]~the first~a primeira|問題[もんだい]は~問題[もんだい]~question (topic)~questão (tópico)|動詞[どうし]の~動詞[どうし]~verb~de verbos|活用[かつよう]だった。~活用[かつよう]~was conjugation~era conjugação
+= The exam began. The first question was on verb conjugation. | A prova começou. A primeira questão era conjugação de verbos.
+> 昨日[きのう]、~昨日[きのう]~yesterday,~ontem,|一生[いっしょう]けんめい~一生[いっしょう]けんめい~with all my effort~com todo o empenho|覚[おぼ]えたため、~覚[おぼ]える~because I memorized,~como memorizei,|すらすら~smoothly~sem dificuldades|できた。~できる~I could do it~pude fazer
+= I had memorized it hard yesterday, so I did it smoothly. | Ontem, como memorizei com todo o empenho, pude fazer sem dificuldades.
+> 次[つぎ]の~次[つぎ]~the next~a seguinte|*読解[どっかい]問題[もんだい]は~読解[どっかい]問題[もんだい]~reading question (topic)~questão de compreensão de leitura (tópico)|とても~very~muito|難[むずか]しかった。~難[むずか]しい~was difficult~foi difícil
+= The next reading comprehension question was very hard. | A seguinte questão de compreensão de leitura foi muito difícil.
+> 教科書[きょうかしょ]とは~教科書[きょうかしょ]~from the textbook~do livro didático|*違[ちが]う~違[ちが]う~different~diferentes|*文章[ぶんしょう]が~文章[ぶんしょう]~texts (subject)~textos (sujeito)|出[で]たためだ。~出[で]る~because (they) came up~porque apareceram
+= That's because texts different from the textbook came up. | Porque apareceram textos diferentes do livro didático.
+> 文章[ぶんしょう]も~文章[ぶんしょう]~the text too~o texto também|長[なが]いし、~長[なが]い~was long, and~era longo e|知[し]らない~知[し]る~unknown~desconhecidas|単語[たんご]も~単語[たんご]~words too~palavras também|多[おお]かった。~多[おお]い~were many~eram muitas
+= The text was long, and there were many words I didn't know. | O texto também era longo e havia também muitas palavras que não conhecia.
+> 結局[けっきょく]、~in the end,~no final das contas,|時間[じかん]が~時間[じかん]~time (subject)~tempo (sujeito)|足[た]りなかったため、~足[た]りる~because (it) wasn't enough,~como faltou,|最後[さいご]まで~最後[さいご]~to the end~até o fim|できなかった。~できる~couldn't do~não pude fazer
+= In the end, I ran out of time and couldn't finish. | No final das contas, como faltou tempo, não pude fazer até o fim.
+* なんとか: somehow, finding a way to manage. すらすら: smoothly, without difficulty. | なんとか: de alguma forma; utilizar-se de meios para conseguir realizar algo. すらすら: sem dificuldades; quando as coisas avançam de forma favorável.
+? ① start time // ① horário de início | 開始[かいし]時間[じかん]
+? ② reading comprehension question // ② questão de compreensão de leitura | 読解[どっかい]問題[もんだい]
+? ③ different // ③ diferentes | 違[ちが]う
+? ④ texts // ④ textos | 文章[ぶんしょう]
++ 間[ま]に合[あ]う~to be in time~chegar a tempo
++ 活用[かつよう]~conjugation~conjugação
+
+# H 72a
+@ 外部[がいぶ]からの影響[えいきょう] 3 | Influence from others 3 | Influências de terceiros 3
+* Text: lines 1–3 of H 71a. | Texto: linhas 1 a 3 da H 71a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 雨[あめ] (rain) → because of the rain // Ex. 雨[あめ] (chuva) → devido à chuva | 雨[あめ]のため
+? ① 病気[びょうき] (illness) // ① 病気[びょうき] (doença) | 病気[びょうき]のため
+? ② 工事[こうじ] (construction work) // ② 工事[こうじ] (obra) | 工事[こうじ]のため
+? ③ 台風[たいふう] (typhoon) // ③ 台風[たいふう] (tufão) | 台風[たいふう]のため
+? ④ 運動[うんどう]不足[ぶそく] (lack of exercise) // ④ 運動[うんどう]不足[ぶそく] (falta de exercício) | 運動[うんどう]不足[ぶそく]のため
+
+# H 72b
+! 例[れい]にならって、文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences following the example. | Siga o exemplo e complete as frases.
+? Ex. 雨[あめ] / 走[はし]りにくい | 雨[あめ]のため、走[はし]りにくかった。 | Because of the rain, it was hard to run. | Devido à chuva, estava difícil de correr.
+? ① 病気[びょうき] / 学校[がっこう]を休[やす]む | 病気[びょうき]のため、学校[がっこう]を休[やす]んだ。 | Because of illness, I missed school. | Devido à doença, faltei à escola.
+? ② 工事[こうじ] / 一日中[いちにちじゅう]うるさい | 工事[こうじ]のため、一日中[いちにちじゅう]うるさかった。 | Because of the construction, it was noisy all day. | Devido à obra, esteve ruidoso o dia todo.
+? ③ 台風[たいふう] / 川[かわ]の水[みず]が増[ふ]える | 台風[たいふう]のため、川[かわ]の水[みず]が増[ふ]えた。 | Because of the typhoon, the river rose. | Devido ao tufão, a água do rio aumentou.
+? ④ 運動[うんどう]不足[ぶそく] / 太[ふと]ってしまう | 運動[うんどう]不足[ぶそく]のため、太[ふと]ってしまった。 | Because of lack of exercise, I ended up gaining weight. | Devido à falta de exercício, acabei engordando.
++ 工事[こうじ]~construction work~obra
++ 台風[たいふう]~typhoon~tufão
+
+# H 73a
+@ 外部[がいぶ]からの影響[えいきょう] 3 | Influence from others 3 | Influências de terceiros 3
+* Text: lines 4–6 of H 71a. | Texto: linhas 4 a 6 da H 71a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 寝不足[ねぶそく]だ (be short of sleep) → was → because (I) was // Ex. 寝不足[ねぶそく]だ (estar com falta de sono) → estava → como estava | 寝不足[ねぶそく]だった → 寝不足[ねぶそく]だったため
+? ① 不便[ふべん]だ (be inconvenient) // ① 不便[ふべん]だ (ser inconveniente) | 不便[ふべん]だった → 不便[ふべん]だったため
+? ② 不安[ふあん]だ (be anxious) // ② 不安[ふあん]だ (estar inseguro) | 不安[ふあん]だった → 不安[ふあん]だったため
+? ③ 生意気[なまいき]だ (be cheeky) // ③ 生意気[なまいき]だ (ser atrevido) | 生意気[なまいき]だった → 生意気[なまいき]だったため
+? ④ 心配[しんぱい]だ (be worried) // ④ 心配[しんぱい]だ (estar preocupado) | 心配[しんぱい]だった → 心配[しんぱい]だったため
+
+# H 73b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 寝不足[ねぶそく]だ。眠[ねむ]くなってくる。 | 寝不足[ねぶそく]だったため、眠[ねむ]くなってきた。 | Because I was short of sleep, I started getting sleepy. | Como estava com falta de sono, comecei a ficar sonolento.
+? ① 交通[こうつう]が不便[ふべん]だ。引[ひ]っこしする。 | 交通[こうつう]が不便[ふべん]だったため、引[ひ]っこしした。 | Because transportation was inconvenient, I moved. | Como o meio de transporte era inconveniente, me mudei.
+? ② 一人[ひとり]では不安[ふあん]だ。友達[ともだち]といっしょに行[い]く。 | 一人[ひとり]では不安[ふあん]だったため、友達[ともだち]といっしょに行[い]った。 | Because I felt uneasy alone, I went with a friend. | Como estava inseguro sozinho, fui junto com um amigo.
+? ③ 竹内[たけうち]くんは生意気[なまいき]だ。友達[ともだち]に嫌[きら]われる。 | 竹内[たけうち]くんは生意気[なまいき]だったため、友達[ともだち]に嫌[きら]われた。 | Because Takeuchi-kun was cheeky, his friends disliked him. | Como Takeuchi-kun era atrevido, era odiado pelos amigos.
+? ④ 友達[ともだち]のことが心配[しんぱい]だ。友達[ともだち]の家[いえ]に電話[でんわ]する。 | 友達[ともだち]のことが心配[しんぱい]だったため、友達[ともだち]の家[いえ]に電話[でんわ]した。 | Because I was worried about my friend, I called their house. | Como estava preocupado com um amigo, telefonei para a casa do amigo.
++ 引[ひ]っこしする~to move (house)~mudar-se
++ 嫌[きら]われる~嫌[きら]う~to be disliked~ser odiado
+
+# H 74a
+@ 外部[がいぶ]からの影響[えいきょう] 3 | Influence from others 3 | Influências de terceiros 3
+* Text: lines 1–3 of H 71b. | Texto: linhas 1 a 3 da H 71b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 覚[おぼ]える (memorize) → memorized → because (I) memorized // Ex. 覚[おぼ]える (memorizar) → memorizou → como memorizou | 覚[おぼ]えた → 覚[おぼ]えたため
+? ① 降[ふ]る (rain, snow) // ① 降[ふ]る (chover, nevar) | 降[ふ]った → 降[ふ]ったため
+? ② さわぐ (make noise) // ② さわぐ (badernar) | さわいだ → さわいだため
+? ③ おれる (break) // ③ おれる (quebrar) | おれた → おれたため
+? ④ 遅刻[ちこく]する (be late) // ④ 遅刻[ちこく]する (atrasar) | 遅刻[ちこく]した → 遅刻[ちこく]したため
+
+# H 74b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 一生[いっしょう]けんめい覚[おぼ]える。すらすらできる。 | 一生[いっしょう]けんめい覚[おぼ]えたため、すらすらできた。 | Because I memorized hard, I could do it smoothly. | Como memorizei com todo o empenho, pude fazer sem dificuldades.
+? ① 雨[あめ]が降[ふ]る。遠足[えんそく]が中止[ちゅうし]になる。 | 雨[あめ]が降[ふ]ったため、遠足[えんそく]が中止[ちゅうし]になった。 | Because it rained, the school trip was canceled. | Como choveu, a excursão foi cancelada.
+? ② 教室[きょうしつ]でさわぐ。先生[せんせい]にしかられる。 | 教室[きょうしつ]でさわいだため、先生[せんせい]にしかられた。 | Because they made noise in class, they were scolded by the teacher. | Como badernaram na sala de aula, foram repreendidos pelo professor.
+? ③ 足[あし]のほねがおれる。病院[びょういん]に行[い]く。 | 足[あし]のほねがおれたため、病院[びょういん]に行[い]った。 | Because I broke my leg, I went to the hospital. | Como quebrou o osso da perna, foi ao hospital.
+? ④ 明子[あきこ]さんが遅刻[ちこく]する。出発[しゅっぱつ]が遅[おく]れる。 | 明子[あきこ]さんが遅刻[ちこく]したため、出発[しゅっぱつ]が遅[おく]れた。 | Because Akiko-san was late, the departure was delayed. | Como Akiko-san se atrasou, atrasou a partida.
++ 遠足[えんそく]~school trip~excursão
++ 中止[ちゅうし]~cancellation~cancelamento
+
+# H 75a
+@ 外部[がいぶ]からの影響[えいきょう] 3 | Influence from others 3 | Influências de terceiros 3
+* Text: lines 4–7 of H 71b. | Texto: linhas 4 a 7 da H 71b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 足[た]りない (be short) → was short → because (it) was short // Ex. 足[た]りない (faltar) → faltou → como faltou | 足[た]りなかった → 足[た]りなかったため
+? ① ひどい (be bad, severe) // ① ひどい (ser grave) | ひどかった → ひどかったため
+? ② ない (not have) // ② ない (não ter) | なかった → なかったため
+? ③ いそがしい (be busy) // ③ いそがしい (estar atarefado) | いそがしかった → いそがしかったため
+? ④ まずい (taste bad) // ④ まずい (ser ruim) | まずかった → まずかったため
+
+# H 75b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 時間[じかん]が足[た]りない。最後[さいご]までできない。 | 時間[じかん]が足[た]りなかったため、最後[さいご]までできなかった。 | Because time ran out, I couldn't finish. | Como faltou tempo, não pude fazer até o fim.
+? ① 風邪[かぜ]がひどい。会社[かいしゃ]を休[やす]む。 | 風邪[かぜ]がひどかったため、会社[かいしゃ]を休[やす]んだ。 | Because my cold was bad, I took a day off work. | Como o resfriado era grave, faltei ao trabalho.
+? ② お金[かね]がない。買[か]い物[もの]ができない。 | お金[かね]がなかったため、買[か]い物[もの]ができなかった。 | Because I had no money, I couldn't go shopping. | Como não tinha dinheiro, não pude fazer as compras.
+? ③ 仕事[しごと]がいそがしい。休[やす]むことができない。 | 仕事[しごと]がいそがしかったため、休[やす]むことができなかった。 | Because work was busy, I couldn't take time off. | Como estava atarefado no trabalho, não pude faltar.
+? ④ 料理[りょうり]がまずい。少[すこ]ししか食[た]べない。 | 料理[りょうり]がまずかったため、少[すこ]ししか食[た]べなかった。 | Because the food was bad, I only ate a little. | Como a comida era ruim, comi só um pouco.
+* しか: only (followed by a negative); it singles out one thing and denies the rest. | しか: só, somente, apenas (seguido de uma negativa); destaca uma informação e as demais são negadas.
+
+# H 76a
+@ 外部[がいぶ]からの影響[えいきょう] 3 | Influence from others 3 | Influências de terceiros 3
+! □に適切[てきせつ]な語[ご]を書[か]きなさい。 | Fill in the boxes with the right words. | Escreva nos quadros as palavras adequadas.
+* 〜ため: because of ~, as ~ (cause or reason). Not used after polite forms: いそがしかったですため ✕, 不便でしたため ✕, 降りましたため ✕. | 〜ため: devido a ~, como ~ (indica causa ou motivo). Não se usa ため após o estilo formal: いそがしかったですため ✕, 不便でしたため ✕, 降りましたため ✕.
+? Noun: 雨[あめ] → 雨[あめ]のため / 工事[こうじ] → ? // Substantivo: 雨[あめ] → 雨[あめ]のため / 工事[こうじ] → ? | 工事[こうじ]のため
+? い adjective: いそがしい → いそがしかったため / まずい → ? // Adjetivo い: いそがしい → いそがしかったため / まずい → ? | まずかったため
+? な adjective: 不便[ふべん]だ → 不便[ふべん]だったため / 心配[しんぱい]だ → ? // Adjetivo な: 不便[ふべん]だ → 不便[ふべん]だったため / 心配[しんぱい]だ → ? | 心配[しんぱい]だったため
+? Verb: 降[ふ]る → 降[ふ]ったため / 遅刻[ちこく]する → ? // Verbo: 降[ふ]る → 降[ふ]ったため / 遅刻[ちこく]する → ? | 遅刻[ちこく]したため
+
+# H 76b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences. | Complete as frases.
+? ① Because work was busy, I couldn't take time off. → 仕事[しごと]が…、休[やす]むことができませんでした。 // ① Como estava atarefado no trabalho, não pude faltar. → 仕事[しごと]が…、休[やす]むことができませんでした。 | 仕事[しごと]がいそがしかったため、休[やす]むことができませんでした。
+? ② Because Akiko-san was late, the departure was delayed. → 明子[あきこ]さんが…、出発[しゅっぱつ]が遅[おく]れました。 // ② Como Akiko-san se atrasou, atrasou a partida. → 明子[あきこ]さんが…、出発[しゅっぱつ]が遅[おく]れました。 | 明子[あきこ]さんが遅刻[ちこく]したため、出発[しゅっぱつ]が遅[おく]れました。
+? ③ Because transportation was inconvenient, I moved. → 交通[こうつう]が…、引[ひ]っこしました。 // ③ Como o meio de transporte era inconveniente, me mudei. → 交通[こうつう]が…、引[ひ]っこしました。 | 交通[こうつう]が不便[ふべん]だったため、引[ひ]っこしました。
+? ④ Because I was worried about my friend, I called their house. → 友達[ともだち]のことが…、友達[ともだち]の家[いえ]に電話[でんわ]しました。 // ④ Como estava preocupado com um amigo, telefonei para a casa do amigo. → 友達[ともだち]のことが…、友達[ともだち]の家[いえ]に電話[でんわ]しました。 | 友達[ともだち]のことが心配[しんぱい]だったため、友達[ともだち]の家[いえ]に電話[でんわ]しました。
+? ⑤ Because of the construction, it was noisy all day. → …、一日中[いちにちじゅう]うるさかったです。 // ⑤ Devido à obra, esteve ruidoso o dia todo. → …、一日中[いちにちじゅう]うるさかったです。 | 工事[こうじ]のため、一日中[いちにちじゅう]うるさかったです。
+? ⑥ Because the food was bad, I only ate a little. → 料理[りょうり]が…、少[すこ]ししか食[た]べませんでした。 // ⑥ Como a comida era ruim, comi só um pouco. → 料理[りょうり]が…、少[すこ]ししか食[た]べませんでした。 | 料理[りょうり]がまずかったため、少[すこ]ししか食[た]べませんでした。
+? ⑦ Because it rained, the school trip was canceled. → 雨[あめ]が…、遠足[えんそく]が中止[ちゅうし]になりました。 // ⑦ Como choveu, a excursão foi cancelada. → 雨[あめ]が…、遠足[えんそく]が中止[ちゅうし]になりました。 | 雨[あめ]が降[ふ]ったため、遠足[えんそく]が中止[ちゅうし]になりました。
+
+# H 77a
+@ 外部[がいぶ]からの影響[えいきょう] 3 | Influence from others 3 | Influências de terceiros 3
+* Text: H 71a in the polite style (寝坊してしまいました, 九時からです, 走りにくかったです, 空いていました, 開きました, 眠くなってきました). | Texto: H 71a no estilo formal (寝坊してしまいました, 九時からです, 走りにくかったです, 空いていました, 開きました, 眠くなってきました).
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write the words in Japanese. | Passe as palavras para o japonês.
+? ① I ended up oversleeping // ① acabei perdendo a hora | 寝坊[ねぼう]してしまいました
+? ② ground // ② piso | 地面[じめん]
+? ③ fortunately // ③ felizmente | 幸[さいわ]い
+? ④ was short of sleep // ④ estava com falta de sono | 寝不足[ねぶそく]だった
