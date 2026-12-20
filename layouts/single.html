@@ -17,7 +17,7 @@
     <details class="lesson-toc"><summary>{{ T "frank-in-lesson" }}</summary>{{ .TableOfContents }}</details>
     {{ end }}
     <div class="reading">{{ .Content }}</div>
-    {{ if or (eq .Section "lessons") $story (eq .Section "kumon") }}
+    {{ if or (eq .Section "lessons") $story (eq .Section "renshu") }}
       {{ $series := .CurrentSection.RegularPages.ByWeight }}
       {{ if eq .Section "lessons" }}{{ $series = (.Site.GetPage "/lessons").RegularPagesRecursive.ByParam "sequence" }}{{ end }}
       {{ $pos := -1 }}{{ range $i, $p := $series }}{{ if eq $p.RelPermalink $.RelPermalink }}{{ $pos = $i }}{{ end }}{{ end }}

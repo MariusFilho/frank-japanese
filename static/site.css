@@ -1414,3 +1414,38 @@ html[data-line-hints="on"] .line-hint {
     padding: 1.1rem 1.1rem 0.4rem;
   }
 }
+
+/* Renshū passages: one running text with a small Listen button after each sentence. */
+.reading-passage {
+  margin: 0.5rem 0 1.4rem;
+}
+.reading-passage .passage-text {
+  line-height: 2.4;
+}
+.sentence-audio {
+  display: inline;
+  white-space: nowrap;
+}
+.sentence-audio .audio {
+  min-height: 0;
+  margin: 0 0.35rem 0 0.25rem;
+  padding: 0.05rem 0.45rem;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  vertical-align: 0.25em;
+}
+.sentence-audio .sound-status {
+  margin-left: 0;
+  font: 0.75rem/1 var(--body);
+}
+.sentence-audio .sound-status:empty {
+  display: none;
+}
+.passage-translation {
+  margin-top: 0.5rem;
+}
+.passage-translation p {
+  margin: 0.5rem 0 0;
+  font-size: 1.05rem;
+  color: var(--muted);
+}

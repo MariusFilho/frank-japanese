@@ -1,0 +1,21 @@
+{{- /* A running text to read straight through: word buttons, a Listen button beside each sentence, the translation underneath. */ -}}
+{{- $parts := split (strings.TrimSpace .Inner) "\n---\n" -}}
+{{- if ne (len $parts) 2 -}}
+  {{- errorf "A passage at %s needs Japanese and a translation separated by a line containing ---" .Position -}}
+{{- else -}}
+  <div class="passage reading-passage">
+    <p class="japanese-line passage-text" lang="ja">
+      {{- range split (strings.TrimSpace (index $parts 0)) "\n" -}}
+        {{- with strings.TrimSpace . -}}
+          {{- $tokens := partial "japanese-tokens.html" . -}}
+          {{- $plain := delimit (apply $tokens "index" "." "plain") "" -}}
+          {{- $ruby := delimit (apply $tokens "index" "." "surface") "" -}}
+          <span class="passage-sentence">{{ partial "japanese-line.html" $tokens }}<span class="sound-example sentence-audio"><button class="audio" type="button" data-say="{{ $plain }}" data-ruby="{{ $ruby }}" data-audio-library="examples" aria-label="{{ T "frank-listen-phrase" }}" title="{{ T "frank-listen-phrase" }}">{{ T "frank-listen-phrase" }}</button><span class="sound-status" role="status"></span></span></span>
+        {{- end -}}
+      {{- end -}}
+    </p>
+    <details class="passage-translation"><summary>{{ T "frank-translation" }}</summary>
+      <p>{{ delimit (apply (split (strings.TrimSpace (index $parts 1)) "\n") "strings.TrimSpace" ".") " " }}</p>
+    </details>
+  </div>
+{{- end -}}

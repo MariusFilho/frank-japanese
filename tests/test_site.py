@@ -102,8 +102,8 @@ class Page(HTMLParser):
 
 
 def audited_pages():
-    """Pages covered by the word audio and kanji catalogs. The local Kumon study section has none of those."""
-    return [p for p in sorted(PUBLIC.rglob("index.html")) if "kumon" not in p.relative_to(PUBLIC).parts]
+    """Pages covered by the word audio and kanji catalogs. The local Renshū study section has none of those."""
+    return [p for p in sorted(PUBLIC.rglob("index.html")) if "renshu" not in p.relative_to(PUBLIC).parts]
 
 
 def reader_pages(language=PUBLIC):
