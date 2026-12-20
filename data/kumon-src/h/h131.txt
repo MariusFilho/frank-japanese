@@ -97,3 +97,60 @@ description: Risk and likelihood: 〜おそれがある, 〜可能性がある, 
 ? ② つながる (be connected) → it's impossible // ② つながる (relacionar-se) → ser improvável | つながることはあり得[え]ない
 ? ③ わからない (not understand) → it's possible // ③ わからない (não entender) → ser provável | わからないことはあり得[う]る
 ? ④ つかまえる (catch) → it's impossible // ④ つかまえる (pegar) → ser improvável | つかまえることはあり得[え]ない
+
+# H 134b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 小[ちい]さな地震[じしん]が続[つづ]く。(あり得[う]る) | 小[ちい]さな地震[じしん]が続[つづ]くことはあり得[う]る。 | It's possible that small tremors will continue. | É provável que os pequenos tremores continuem.
+? ① 薬[くすり]を飲[の]んでも、病気[びょうき]が治[なお]らない。(あり得[う]る) | 薬[くすり]を飲[の]んでも、病気[びょうき]が治[なお]らないことはあり得[う]る。 | Even if you take medicine, the illness may not heal. | Mesmo que tome o remédio, é provável que a doença não se cure.
+? ② 大地震[おおじしん]につながる。(あり得[え]ない) | 大地震[おおじしん]につながることはあり得[え]ない。 | It's unlikely to lead to a major earthquake. | É improvável que se relacione com um grande terremoto.
+? ③ 先生[せんせい]の説明[せつめい]を聞[き]いてもわからない。(あり得[う]る) | 先生[せんせい]の説明[せつめい]を聞[き]いてもわからないことはあり得[う]る。 | Even after hearing the teacher's explanation, you might not understand. | É provável que não entenda, mesmo ouvindo a explicação do professor.
+? ④ ねずみがねこをつかまえる。(あり得[え]ない) | ねずみがねこをつかまえることはあり得[え]ない。 | It's impossible for a mouse to catch a cat. | É improvável que o rato pegue o gato.
+
+# H 135a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 4 | Possibility of action and state 4 | Possibilidade de ação e estado 4
+* Text: lines 4–6 of H 131b. | Texto: linhas 4 a 6 da H 131b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 起[お]こります (occur) → may occur → can't occur // Ex. 起[お]こります (ocorrer) → ser provável que ocorra → ser improvável que ocorra | 起[お]こり得[う]る → 起[お]こり得[え]ない
+? ① あります (there is) // ① あります (haver) | あり得[う]る → あり得[え]ない
+? ② 表[あらわ]します (express) // ② 表[あらわ]します (expressar) | 表[あらわ]し得[う]る → 表[あらわ]し得[え]ない
+? ③ なります (become) // ③ なります (tornar-se) | なり得[う]る → なり得[え]ない
+? ④ 証明[しょうめい]します (prove) // ④ 証明[しょうめい]します (comprovar) | 証明[しょうめい]し得[う]る → 証明[しょうめい]し得[え]ない
+
+# H 135b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 地震[じしん]が九州[きゅうしゅう]地方[ちほう]で起[お]こる。(得[う]る) | 地震[じしん]が九州[きゅうしゅう]地方[ちほう]で起[お]こり得[う]る。 | An earthquake may occur in Kyushu. | É provável que ocorra um terremoto na região de Kyushu.
+? ① 大雨[おおあめ]が続[つづ]くことがある。(得[う]る) | 大雨[おおあめ]が続[つづ]くことがあり得[う]る。 | Heavy rain may continue. | É provável que haja casos em que as chuvas fortes continuem.
+? ② 今[いま]の気持[きも]ちは言葉[ことば]で表[あらわ]す。(得[え]ない) | 今[いま]の気持[きも]ちは言葉[ことば]で表[あらわ]し得[え]ない。 | My feelings right now can't be put into words. | É improvável que expresse o sentimento atual por meio de palavras.
+? ③ これは問題[もんだい]を解決[かいけつ]する手[て]がかりになる。(得[う]る) | これは問題[もんだい]を解決[かいけつ]する手[て]がかりになり得[う]る。 | This may become a clue to solving the problem. | É provável que isto se torne uma pista para resolver o problema.
+? ④ お化[ば]けは科学[かがく]で証明[しょうめい]する。(得[え]ない) | お化[ば]けは科学[かがく]で証明[しょうめい]し得[え]ない。 | Ghosts can't be proven by science. | É improvável que comprove (a existência de) fantasmas por meio da ciência.
++ 解決[かいけつ]する~to solve~resolver
++ 手[て]がかり~clue~pista
+
+# H 136a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 4 | Possibility of action and state 4 | Possibilidade de ação e estado 4
+! □に適切[てきせつ]な語[ご]を書[か]きなさい。 | Fill in the boxes with the right words. | Escreva nos quadros as palavras adequadas.
+* Dictionary form + おそれがある: there is a risk of ~. Dictionary form + 可能性がある: there is a possibility of ~. ます stem + 得る: it is possible that ~. ます stem + 得ない: it is impossible that ~. | Verbo no infinitivo + おそれがある: haver o risco de ~. Verbo no infinitivo + 可能性[かのうせい]がある: haver a possibilidade de ~. Radical da forma ます + 得[う]る: ser provável ~. Radical da forma ます + 得[え]ない: ser improvável ~.
+? 広[ひろ]がる → there's a risk it will spread (formal) // 広[ひろ]がる → haver o risco de espalhar (formal) | 広[ひろ]がるおそれがあります
+? 登場[とうじょう]する → there's a possibility it will appear (formal) // 登場[とうじょう]する → haver a possibilidade de surgir (formal) | 登場[とうじょう]する可能性[かのうせい]があります
+? 起[お]こる → it may occur (formal) // 起[お]こる → ser provável que ocorra (formal) | 起[お]こり得[え]ます
+? ある → it can't be (informal) // ある → ser improvável que haja (informal) | あり得[え]ない
+* In the formal style 得る becomes 得ます (えます): あり得ます, 起こり得ます. | No estilo formal, 得[う]る vira 得[え]ます: あり得[え]ます, 起[お]こり得[え]ます.
+
+# H 136b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。(③はふつう体[たい]、他[ほか]はていねい体[たい]。) | Complete the sentences (③ in the plain style, the others in the polite style). | Complete as frases (③ escreva no estilo informal, os demais no estilo formal).
+? ① A strong wind is blowing, and the forest fire may spread. → 強[つよ]い風[かぜ]が吹[ふ]いて、山火事[やまかじ]が… // ① Sopra um vento forte e há o risco do incêndio da montanha se espalhar. → 強[つよ]い風[かぜ]が吹[ふ]いて、山火事[やまかじ]が… | 強[つよ]い風[かぜ]が吹[ふ]いて、山火事[やまかじ]が広[ひろ]がるおそれがあります。
+? ② If science advances, flying cars may appear. → 科学[かがく]が発達[はったつ]すれば、空[そら]を飛[と]ぶ車[くるま]が… // ② Caso a ciência evolua, há a possibilidade de surgirem carros que voem pelo céu. → 科学[かがく]が発達[はったつ]すれば、空[そら]を飛[と]ぶ車[くるま]が… | 科学[かがく]が発達[はったつ]すれば、空[そら]を飛[と]ぶ車[くるま]が登場[とうじょう]する可能性[かのうせい]があります。
+? ③ It's impossible for a mouse to catch a cat. → ねずみがねこをつかまえることは… // ③ É improvável que o rato pegue o gato. → ねずみがねこをつかまえることは… | ねずみがねこをつかまえることはあり得[え]ない。
+? ④ A major earthquake struck, and there's a risk of aftershocks. → 大地震[おおじしん]が発生[はっせい]して、余震[よしん]が… // ④ Ocorre um grande terremoto e há o risco de ocorrerem abalos secundários. → 大地震[おおじしん]が発生[はっせい]して、余震[よしん]が… | 大地震[おおじしん]が発生[はっせい]して、余震[よしん]が起[お]こるおそれがあります。
+? ⑤ An earthquake may occur in Kyushu. → 地震[じしん]が九州[きゅうしゅう]地方[ちほう]で… // ⑤ É provável que ocorra um terremoto na região de Kyushu. → 地震[じしん]が九州[きゅうしゅう]地方[ちほう]で… | 地震[じしん]が九州[きゅうしゅう]地方[ちほう]で起[お]こり得[え]ます。
+? ⑥ Even if you take medicine, the illness may not heal. → 薬[くすり]を飲[の]んでも、病気[びょうき]が治[なお]らないことは… // ⑥ Mesmo que tome o remédio, é provável que a doença não se cure. → 薬[くすり]を飲[の]んでも、病気[びょうき]が治[なお]らないことは… | 薬[くすり]を飲[の]んでも、病気[びょうき]が治[なお]らないことはあり得[え]ます。
+? ⑦ If it loses popularity, the price may drop. → 人気[にんき]がなくなれば、値段[ねだん]が… // ⑦ Caso perca a popularidade, há a possibilidade do preço abaixar. → 人気[にんき]がなくなれば、値段[ねだん]が… | 人気[にんき]がなくなれば、値段[ねだん]が下[さ]がる可能性[かのうせい]があります。
+
+# H 137a
+@ 行動[こうどう]と状況[じょうきょう]の可能性[かのうせい] 4 | Possibility of action and state 4 | Possibilidade de ação e estado 4
+* Text: H 131a, already in the polite style. | Texto: H 131a, já no estilo formal.
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write the words in Japanese. | Passe as palavras para o japonês.
+? ① seismic intensity // ① escala sísmica | 震度[しんど]
+? ② aftershocks // ② abalos secundários | 余震[よしん]
+? ③ announced // ③ anunciou | 発表[はっぴょう]しました
+? ④ possibility // ④ possibilidade | 可能性[かのうせい]

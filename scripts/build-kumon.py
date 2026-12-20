@@ -27,7 +27,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "data" / "kumon-src"
 OUT = {"en": ROOT / "content" / "kumon", "pt": ROOT / "content-pt-br" / "kumon"}
 
-HAN = "㐀-䶿一-鿿豈-﫿々〆"
+HAN = "\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\u3005\u3006\u3007"
 RUBY = re.compile(r"([%sヶ0-9０-９]+)\[([^\]]+)\]" % HAN)
 HAN_RE = re.compile("[%s]" % HAN)
 JP_RE = re.compile(r"[぀-ヿ%s]" % HAN)

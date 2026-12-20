@@ -1,0 +1,152 @@
+title: H 151–160 · Expressions of certainty 1 | H 151–160 · Expressões de certeza 1
+description: Strong expectation with 〜はずだ and its negative 〜はずがない. | Forte expectativa com 〜はずだ e a negativa 〜はずがない.
+
+# H 151a
+@ 表現[ひょうげん]の確実性[かくじつせい] 1 | Expressions of certainty 1 | Expressões de certeza 1
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> *宇宙[うちゅう]は~宇宙[うちゅう]~the universe (topic)~o Universo (tópico)|とても~very~muito|広[ひろ]い。~広[ひろ]い~is vast~é vasto
+= The universe is very vast. | O Universo é muito vasto.
+> そして、~and,~e,|宇宙[うちゅう]には~宇宙[うちゅう]~in the universe~no Universo|たくさんの~many~muitos|星[ほし]が~星[ほし]~stars (subject)~astros (sujeito)|かがやいている。~かがやく~are shining~estão brilhando
+= And many stars are shining in the universe. | E muitos astros estão brilhando no Universo.
+> その~those~esses|ような~ような~like~como|星[ほし]の~星[ほし]~stars'~dos astros|中[なか]には、~中[なか]~among,~em meio a,|*地球[ちきゅう]に~地球[ちきゅう]~to the Earth~à Terra|にた~にる~similar~semelhante|星[ほし]も~星[ほし]~a star too~um astro também|あるはずだ。~ある~there must be~deve haver
+= Among those stars, there must be one similar to Earth. | Em meio a esses astros, deve haver um astro semelhante à Terra.
+> 地球[ちきゅう]に~地球[ちきゅう]~to the Earth~à Terra|にた~にる~similar~semelhante|星[ほし]であれば、~星[ほし]~if (it) is a star,~se for um astro,|そこに~there~aí|*生物[せいぶつ]が~生物[せいぶつ]~living things (subject)~seres vivos (sujeito)|いてもいいはずだ。~いる~should be able to exist~deve ser possível existirem
+= If it's like Earth, living things could well be there. | Se for um astro semelhante à Terra, aí deve ser possível existirem seres vivos.
+> もしかすると、~perhaps,~talvez,|人間[にんげん]より~人間[にんげん]~than humans~do que os seres humanos|高[たか]い~高[たか]い~higher~superior|*知能[ちのう]を~知能[ちのう]~intelligence (object)~inteligência (objeto)|持[も]った~持[も]つ~having~com|宇宙人[うちゅうじん]が、~宇宙人[うちゅうじん]~aliens (subject),~alienígenas (sujeito),
+= Perhaps aliens with higher intelligence than humans | Talvez possam existir alienígenas com inteligência superior a dos seres humanos
+> この~this~deste|広[ひろ]い~広[ひろ]い~vast~vasto|宇宙[うちゅう]の~宇宙[うちゅう]~universe's~Universo|どこかに~どこか~somewhere~em algum lugar|いるかもしれない。~いる~may exist~talvez existam
+= may exist somewhere in this vast universe. | em algum lugar deste vasto Universo.
+* かがやいている < かがやく: to shine. 〜てもいい: expresses concession or permission. 宇宙人: alien. | かがやいている < かがやく: brilhar. 〜てもいい: expressa concessão, permissão. 宇宙人: alienígena.
+? ① universe // ① Universo | 宇宙[うちゅう]
+? ② Earth // ② Terra | 地球[ちきゅう]
+? ③ living things // ③ seres vivos | 生物[せいぶつ]
+? ④ intelligence // ④ inteligência | 知能[ちのう]
++ 宇宙[うちゅう]~universe, space~universo
++ 宇宙人[うちゅうじん]~alien~alienígena
+
+# H 151b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 昔[むかし]、~昔[むかし]~long ago,~antigamente,|*火星[かせい]には~火星[かせい]~on Mars~em Marte|宇宙人[うちゅうじん]が~宇宙人[うちゅうじん]~aliens (subject)~alienígenas (sujeito)|いるはずだと、~いる~that there must be~que deviam existir|考[かんが]えられていた。~考[かんが]える~it was thought~pensavam
+= Long ago, people thought there must be aliens on Mars. | Antigamente, pensavam que deviam existir alienígenas em Marte.
+> しかし、~but,~mas,|今[いま]は~今[いま]~now (topic)~agora (tópico)|宇宙人[うちゅうじん]なんて~宇宙人[うちゅうじん]~aliens and such~alienígenas|*存在[そんざい]する~存在[そんざい]する~exist~existir|はずがないと~はず~that (they) can't possibly~que não devem|考[かんが]える~考[かんが]える~think~pensam|人[ひと]が~人[ひと]~people (subject)~pessoas (sujeito)|多[おお]い。~多[おお]い~are many~são muitas
+= But now many people think aliens can't possibly exist. | Mas agora há muitas pessoas que pensam que não devem existir alienígenas.
+> だが、~however,~porém,|本当[ほんとう]に~本当[ほんとう]~really~de verdade|宇宙人[うちゅうじん]は~宇宙人[うちゅうじん]~aliens (topic)~alienígenas (tópico)|いないのだろうか。~いる~don't exist, I wonder?~será que não existem?
+= But do aliens really not exist? | Porém, será que não existem de verdade alienígenas?
+> 科学者[かがくしゃ]の~科学者[かがくしゃ]~scientists~dos cientistas|中[なか]には、~中[なか]~among,~entre,|高[たか]い~高[たか]い~high~alta|知能[ちのう]を~知能[ちのう]~intelligence (object)~inteligência (objeto)|持[も]った~持[も]つ~having~com|宇宙人[うちゅうじん]の~宇宙人[うちゅうじん]~of aliens~de alienígenas|存在[そんざい]を~存在[そんざい]~existence (object)~existência (objeto)|*信[しん]じる~信[しん]じる~believe~acreditam|人[ひと]も~人[ひと]~people too~pessoas também|いる。~いる~there are~há
+= Among scientists, some believe intelligent aliens exist. | Entre os cientistas, há também pessoas que acreditam na existência de alienígenas com alta inteligência.
+> 「宇宙人[うちゅうじん]は~宇宙人[うちゅうじん]~aliens (topic)~os alienígenas (tópico)|私[わたし]たちに~私[わたし]たち~toward us~a nós|*向[む]けて~向[む]ける~directed~em direção|メッセージを~メッセージ~messages (object)~mensagens (objeto)|発信[はっしん]しているはずだ。」~発信[はっしん]する~must be sending~devem estar emitindo
+= "Aliens must be sending messages toward us." | “Os alienígenas devem estar emitindo mensagens em nossa direção.”
+> 彼[かれ]らは~彼[かれ]ら~they (topic)~eles (tópico)|その~that~dessa|ように~ように~way~forma|考[かんが]えて、~考[かんが]える~thinking, and~pensam e|*毎晩[まいばん]、~毎晩[まいばん]~every night,~todas as noites,|宇宙[うちゅう]に~宇宙[うちゅう]~to the universe~ao Universo|目[め]を向[む]けている。~目[め]を向[む]ける~are turning their eyes~estão atentos
+= Thinking that way, they watch the skies every night. | Eles pensam dessa forma e, todas as noites, estão atentos ao Universo.
+* 本当に: really. 毎晩: every night. | 本当に: de verdade. 毎晩: todas as noites.
+? ① Mars // ① Marte | 火星[かせい]
+? ② exist // ② existir | 存在[そんざい]する
+? ③ people who believe // ③ pessoas que acreditam | 信[しん]じる人[ひと]
+? ④ toward us // ④ em nossa direção | 私[わたし]たちに向[む]けて
++ 存在[そんざい]する~to exist~existir
++ 信[しん]じる~to believe~acreditar
+
+# H 152a
+@ 表現[ひょうげん]の確実性[かくじつせい] 1 | Expressions of certainty 1 | Expressões de certeza 1
+* Text: lines 1–3 of H 151a. | Texto: linhas 1 a 3 da H 151a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. ある (there is) → there must be // Ex. ある (haver) → deve haver | あるはずだ
+? ① 着[つ]く (arrive) // ① 着[つ]く (chegar) | 着[つ]くはずだ
+? ② できる (be able) // ② できる (dominar) | できるはずだ
+? ③ 入学[にゅうがく]する (enter a school) // ③ 入学[にゅうがく]する (ingressar em escola) | 入学[にゅうがく]するはずだ
+? ④ 来[く]る (come) // ④ 来[く]る (chegar) | 来[く]るはずだ
+
+# H 152b
+! 例[れい]にならって、文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences following the example. | Siga o exemplo e complete as frases.
+? Ex. 宇宙[うちゅう]にはたくさんの星[ほし]がある。地球[ちきゅう]ににた星[ほし]もある。 | 宇宙[うちゅう]にはたくさんの星[ほし]があるから、地球[ちきゅう]ににた星[ほし]もあるはずだ。 | Since there are many stars, there must be ones like Earth too. | Como no Universo há muitos astros, deve haver também astros semelhantes à Terra.
+? ① 昨日[きのう]宅配便[たくはいびん]で荷物[にもつ]を送[おく]った。今日[きょう]着[つ]く。 | 昨日[きのう]宅配便[たくはいびん]で荷物[にもつ]を送[おく]ったから、今日[きょう]着[つ]くはずだ。 | I sent the package by express delivery yesterday, so it should arrive today. | Como despachei a bagagem pelo takuhaibin ontem, deve chegar hoje.
+? ② みきはアメリカで生[う]まれた。英語[えいご]ができる。 | みきはアメリカで生[う]まれたから、英語[えいご]ができるはずだ。 | Miki was born in America, so she should speak English. | Como Miki nasceu nos Estados Unidos, deve dominar inglês.
+? ③ 洋子[ようこ]は大学[だいがく]にうかった。四月[しがつ]に入学[にゅうがく]する。 | 洋子[ようこ]は大学[だいがく]にうかったから、四月[しがつ]に入学[にゅうがく]するはずだ。 | Yoko passed the university exam, so she should start in April. | Como Yoko passou na faculdade, deve ingressar em abril.
+? ④ 今[いま]二時[にじ]五十七分[ごじゅうななふん]だ。もうすぐ電車[でんしゃ]が来[く]る。 | 今[いま]二時[にじ]五十七分[ごじゅうななふん]だから、もうすぐ電車[でんしゃ]が来[く]るはずだ。 | It's 2:57 now, so the train should come soon. | Como agora são duas horas e cinquenta e sete minutos, daqui a pouco o trem deve chegar.
+* 宅配便: door-to-door express delivery, common in Japan. | 宅配便: sistema de entrega expressa em domicílio, comum no Japão.
++ 宅配便[たくはいびん]~express home delivery~entrega expressa em domicílio
+
+# H 153a
+@ 表現[ひょうげん]の確実性[かくじつせい] 1 | Expressions of certainty 1 | Expressões de certeza 1
+* Text: lines 4–6 of H 151a. | Texto: linhas 4 a 6 da H 151a.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. いい (good, OK) → should be OK // Ex. いい (ser possível) → deve ser possível | いいはずだ
+? ① おいしい (tasty) // ① おいしい (gostoso) | おいしいはずだ
+? ② いそがしい (busy) // ② いそがしい (atarefado) | いそがしいはずだ
+? ③ 辛[から]い (spicy) // ③ 辛[から]い (picante) | 辛[から]いはずだ
+? ④ 多[おお]い (many) // ④ 多[おお]い (muito) | 多[おお]いはずだ
+
+# H 153b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 地球[ちきゅう]ににている。生物[せいぶつ]がいてもいい。 | 地球[ちきゅう]ににているから、生物[せいぶつ]がいてもいいはずだ。 | Since it's like Earth, living things could well be there. | Como é semelhante à Terra, deve ser possível existir seres vivos.
+? ① いい材料[ざいりょう]を使[つか]っている。おいしい。 | いい材料[ざいりょう]を使[つか]っているから、おいしいはずだ。 | They use good ingredients, so it should be tasty. | Como se utilizam bons ingredientes, deve ser gostoso.
+? ② 山田[やまだ]さんは銀行員[ぎんこういん]だ。月末[げつまつ]はいそがしい。 | 山田[やまだ]さんは銀行員[ぎんこういん]だから、月末[げつまつ]はいそがしいはずだ。 | Yamada-san is a bank clerk, so she must be busy at the end of the month. | Como Yamada-san é bancário, no fim de mês deve estar atarefado.
+? ③ わさびを入[い]れすぎた。辛[から]い。 | わさびを入[い]れすぎたから、辛[から]いはずだ。 | I put in too much wasabi, so it must be spicy. | Como coloquei wasabi demais, deve estar picante.
+? ④ バーゲンセール中[ちゅう]だ。デパートに人[ひと]が多[おお]い。 | バーゲンセール中[ちゅう]だから、デパートに人[ひと]が多[おお]いはずだ。 | It's sale season, so the department stores must be crowded. | Como é período de liquidação, devem ser muitas as pessoas nas lojas de departamentos.
++ 銀行員[ぎんこういん]~bank clerk~bancário
++ 月末[げつまつ]~end of the month~fim de mês
+
+# H 154a
+@ 表現[ひょうげん]の確実性[かくじつせい] 1 | Expressions of certainty 1 | Expressões de certeza 1
+* Text: lines 1–3 of H 151b. | Texto: linhas 1 a 3 da H 151b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 存在[そんざい]する (exist) → can't possibly exist // Ex. 存在[そんざい]する (existir) → não deve existir | 存在[そんざい]するはずがない
+? ① 上[あ]がる (rise) // ① 上[あ]がる (subir) | 上[あ]がるはずがない
+? ② 覚[おぼ]えている (remember) // ② 覚[おぼ]えている (lembrar) | 覚[おぼ]えているはずがない
+? ③ いじめる (bully) // ③ いじめる (judiar) | いじめるはずがない
+? ④ 優勝[ゆうしょう]する (win) // ④ 優勝[ゆうしょう]する (vencer) | 優勝[ゆうしょう]するはずがない
+
+# H 154b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 火星[かせい]には酸素[さんそ]がない。宇宙人[うちゅうじん]が存在[そんざい]する。 | 火星[かせい]には酸素[さんそ]がないから、宇宙人[うちゅうじん]が存在[そんざい]するはずがない。 | Mars has no oxygen, so aliens can't possibly exist there. | Como em Marte não há oxigênio, não devem existir alienígenas.
+? ① 勉強[べんきょう]しない。成績[せいせき]が上[あ]がる。 | 勉強[べんきょう]しないから、成績[せいせき]が上[あ]がるはずがない。 | You don't study, so your grades can't possibly go up. | Como não estuda, as notas não devem subir.
+? ② 十年前[じゅうねんまえ]のことだ。はっきり覚[おぼ]えている。 | 十年前[じゅうねんまえ]のことだから、はっきり覚[おぼ]えているはずがない。 | It was ten years ago, so I can't possibly remember it clearly. | Como é um acontecimento de dez anos atrás, não deve lembrar muito bem.
+? ③ 田中[たなか]くんはやさしい。弟[おとうと]をいじめる。 | 田中[たなか]くんはやさしいから、弟[おとうと]をいじめるはずがない。 | Tanaka-kun is kind, so he can't possibly bully his brother. | Como Tanaka-kun é carinhoso, não deve judiar do irmão mais novo.
+? ④ 皆[みな]が練習[れんしゅう]しない。優勝[ゆうしょう]する。 | 皆[みな]が練習[れんしゅう]しないから、優勝[ゆうしょう]するはずがない。 | Nobody practices, so they can't possibly win. | Como ninguém treina, não deve vencer.
+
+# H 155a
+@ 表現[ひょうげん]の確実性[かくじつせい] 1 | Expressions of certainty 1 | Expressões de certeza 1
+* Text: lines 4–6 of H 151b. | Texto: linhas 4 a 6 da H 151b.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Reescreva as palavras seguindo o exemplo.
+? Ex. 発信[はっしん]する (transmit) → must be transmitting // Ex. 発信[はっしん]する (emitir) → deve estar emitindo | 発信[はっしん]しているはずだ
+? ① 混[こ]む (be crowded) // ① 混[こ]む (congestionar) | 混[こ]んでいるはずだ
+? ② さく (bloom) // ② さく (florescer) | さいているはずだ
+? ③ 勉強[べんきょう]する (study) // ③ 勉強[べんきょう]する (estudar) | 勉強[べんきょう]しているはずだ
+? ④ うける (take a class) // ④ うける (assistir à aula) | うけているはずだ
+
+# H 155b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases seguindo o exemplo.
+? Ex. 宇宙人[うちゅうじん]は私[わたし]たちに向[む]けてメッセージを発信[はっしん]している。 | 宇宙人[うちゅうじん]は私[わたし]たちに向[む]けてメッセージを発信[はっしん]しているはずだ。 | Aliens must be sending messages toward us. | Os alienígenas devem estar emitindo mensagens em nossa direção.
+? ① 月曜日[げつようび]の朝[あさ]だから、道[みち]が混[こ]んでいる。 | 月曜日[げつようび]の朝[あさ]だから、道[みち]が混[こ]んでいるはずだ。 | It's Monday morning, so the roads must be crowded. | Como é segunda-feira de manhã, as ruas devem estar congestionadas.
+? ② もう四月[しがつ]だから、東京[とうきょう]にはさくらがさいている。 | もう四月[しがつ]だから、東京[とうきょう]にはさくらがさいているはずだ。 | It's already April, so the cherry trees in Tokyo must be blooming. | Como já estamos em abril, em Tóquio as cerejeiras devem estar floridas.
+? ③ 明日[あした]試験[しけん]だから、一生[いっしょう]けんめい勉強[べんきょう]している。 | 明日[あした]試験[しけん]だから、一生[いっしょう]けんめい勉強[べんきょう]しているはずだ。 | The exam is tomorrow, so (he) must be studying hard. | Como a prova é amanhã, deve estar estudando com muito afinco.
+? ④ まだ二時[にじ]だから、弟[おとうと]は授業[じゅぎょう]をうけている。 | まだ二時[にじ]だから、弟[おとうと]は授業[じゅぎょう]をうけているはずだ。 | It's only two o'clock, so my brother must still be in class. | Como ainda são duas horas, meu irmão mais novo deve estar assistindo à aula.
+
+# H 156a
+@ 表現[ひょうげん]の確実性[かくじつせい] 1 | Expressions of certainty 1 | Expressões de certeza 1
+! □に適切[てきせつ]な語[ご]を書[か]きなさい。 | Fill in the boxes with the right words. | Escreva nos quadros as palavras adequadas.
+* 〜はずだ: it's natural that it is so. 〜はずがない: it's natural that it isn't so. | 〜はずだ: é natural que seja assim. 〜はずがない: é natural que não seja assim.
+? 入学[にゅうがく]する → should enter (formal) // 入学[にゅうがく]する → deve ingressar (formal) | 入学[にゅうがく]するはずです
+? 発信[はっしん]している → must be transmitting (formal) // 発信[はっしん]している → deve estar emitindo (formal) | 発信[はっしん]しているはずです
+? 多[おお]い → there must be many (formal) // 多[おお]い → deve ser muito (formal) | 多[おお]いはずです
+? 存在[そんざい]する → can't possibly exist (formal) // 存在[そんざい]する → não deve existir (formal) | 存在[そんざい]するはずがありません
+? 覚[おぼ]えている → can't possibly remember (formal) // 覚[おぼ]えている → não deve lembrar (formal) | 覚[おぼ]えているはずがありません
+
+# H 156b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences. | Complete as frases.
+? ① You don't study, so your grades can't possibly go up. (formal) → 勉強[べんきょう]しないから、成績[せいせき]が… // ① Como não estuda, as notas não devem subir. (formal) → 勉強[べんきょう]しないから、成績[せいせき]が… | 勉強[べんきょう]しないから、成績[せいせき]が上[あ]がるはずがありません。
+? ② There must be stars like Earth in the universe. (formal) → 宇宙[うちゅう]には地球[ちきゅう]ににた星[ほし]も… // ② No Universo, deve haver astros semelhantes à Terra. (formal) → 宇宙[うちゅう]には地球[ちきゅう]ににた星[ほし]も… | 宇宙[うちゅう]には地球[ちきゅう]ににた星[ほし]もあるはずです。
+? ③ Aliens must be sending messages. (formal) → 宇宙人[うちゅうじん]はメッセージを… // ③ Os alienígenas devem estar emitindo mensagens. (formal) → 宇宙人[うちゅうじん]はメッセージを… | 宇宙人[うちゅうじん]はメッセージを発信[はっしん]しているはずです。
+? ④ They use good ingredients, so it should be tasty. (formal) → いい材料[ざいりょう]を使[つか]っているから、… // ④ Como utilizam-se bons ingredientes, deve ser gostoso. (formal) → いい材料[ざいりょう]を使[つか]っているから、… | いい材料[ざいりょう]を使[つか]っているから、おいしいはずです。
+? ⑤ There can't possibly be aliens on Mars. (formal) → 火星[かせい]には宇宙人[うちゅうじん]が… // ⑤ Em Marte, não devem existir alienígenas. (formal) → 火星[かせい]には宇宙人[うちゅうじん]が… | 火星[かせい]には宇宙人[うちゅうじん]が存在[そんざい]するはずがありません。
+? ⑥ It's sale season, so the department stores must be crowded. (formal) → バーゲンセール中[ちゅう]だから、デパートに人[ひと]が… // ⑥ Como é período de liquidação, devem ser muitas as pessoas nas lojas de departamentos. (formal) → バーゲンセール中[ちゅう]だから、デパートに人[ひと]が… | バーゲンセール中[ちゅう]だから、デパートに人[ひと]が多[おお]いはずです。
+? ⑦ Yoko should start (school) in April. (formal) → 洋子[ようこ]は四月[しがつ]に… // ⑦ Yoko deve ingressar (na escola) em abril. (formal) → 洋子[ようこ]は四月[しがつ]に… | 洋子[ようこ]は四月[しがつ]に入学[にゅうがく]するはずです。
+
+# H 157a
+@ 表現[ひょうげん]の確実性[かくじつせい] 1 | Expressions of certainty 1 | Expressões de certeza 1
+* Text: H 151a in the polite style (広いです, かがやいています, あるはずです, いいはずです, いるかもしれません). | Texto: H 151a no estilo formal (広いです, かがやいています, あるはずです, いいはずです, いるかもしれません).
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write the words in Japanese. | Passe as palavras para o japonês.
+? ① are shining // ① estão brilhando | かがやいています
+? ② Earth // ② Terra | 地球[ちきゅう]
+? ③ there must be // ③ deve haver | あるはずです
+? ④ aliens // ④ alienígenas | 宇宙人[うちゅうじん]
