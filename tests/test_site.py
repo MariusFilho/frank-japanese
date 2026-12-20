@@ -8,7 +8,9 @@ import tomllib
 import unittest
 
 PUBLIC = Path("public")
-BASE = "/"
+# The site may live under a sub-path (GitHub Pages project sites), so read it from hugo.toml.
+_BASE_URL = urlsplit(tomllib.loads(Path("hugo.toml").read_text(encoding="utf-8"))["baseURL"])
+BASE = _BASE_URL.path if _BASE_URL.path.endswith("/") else _BASE_URL.path + "/"
 JAPANESE = re.compile(r"[぀-ヿ㐀-䶿一-鿿々]")
 HAN = re.compile(r"[㐀-䶿一-鿿々]")
 READING = re.compile(r"([々〆ヶ一-鿿㐀-䶿0-9０-９]+)\[([^\]]+)\]")
@@ -175,7 +177,7 @@ class PublishedSite(unittest.TestCase):
                     self.assertTrue(target.is_file() or (target / "index.html").is_file())
 
     def test_all_external_references_preview_in_the_same_page(self):
-        site_host = "japanese.akitaonrails.com"
+        site_host = _BASE_URL.netloc
         reference_count = 0
         for path in reader_pages():
             page = Page(path)
