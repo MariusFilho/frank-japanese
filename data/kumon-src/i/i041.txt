@@ -46,3 +46,125 @@ description: ストーリー 1: texto sobre cumprimentos em japonês (あいさ�
 > 目上[めうえ]~superior~superior|の~of~de|人[ひと]~person~pessoa|に~to~a|は~(topic)~(tópico)|「~“~“|おはよう~good morning~bom dia|ございます~(polite)~(polite)|」~”~”|と~(quote)~(citação)|言[い]い~言[い]う~say~diz|、~,~,|家族[かぞく]~family~familiares|や~and~ou|友達[ともだち]~friends~amigos|には~to~a|「~“~“|おはよう~good morning~bom dia|」~”~”|と~(quote)~(citação)|言[い]う~say~diz|。~.~.
 = To superiors you say “ohayo gozaimasu”; to family or friends you say “ohayo.” | A pessoas superiores, diz “ohayo gozaimasu”; para familiares e amigos, “ohayo”.
 + 目上[めうえ]~superior~superior (hierarquia)
+
+# I 43b
+> 朝[あさ]起[お]きたら~起[お]きる~when they wake up~ao acordar|「~“~“|おはよう~good morning~bom dia|」~”~”|と~(quote)~(citação)|あいさつする~greet~cumprimentam|。~.~.
+= When they get up in the morning, they say “ohayo.” | Quando acordam de manhã, cumprimentam dizendo “ohayo”.
+> 家族[かぞく]~family~família|の~of~de|間[あいだ]~between~entre|でも~even~mesmo|お互[たが]いに~to each other~mutuamente|「~“~“|おはよう~good morning~bom dia|」~”~”|と~(quote)~(citação)|あいさつをする~greet~se cumprimentam|。~.~.
+= Even within a family they greet each other with “ohayo.” | Mesmo entre os familiares, cumprimentam-se mutuamente com “ohayo”.
+? ① 目上[めうえ]の人[ひと]には、何[なん]とあいさつしますか。 | 「おはようございます」とあいさつします。
+? ② 朝[あさ]知[し]っている人[ひと]に会[あ]ったら、何[なん]と言[い]いますか。 | 必[かなら]ず「おはよう」と言[い]います。
+
+# I 44a
+> ご飯[はん]~rice, meal~refeição|を~(object)~(objeto)|用意[ようい]した~用意[ようい]する~prepared~preparou|お母[かあ]さん~mother~mãe|が~(subject)~(sujeito)|「~“~“|めしあがれ~please eat~sirva-se|」~”~”|と~(quote)~(citação)|言[い]う~says~diz|。~.~.
+= The mother who prepared the meal says “meshiagare.” | A mãe que preparou a refeição diz “meshiagare”.
+> ご飯[はん]を食[た]べる~食[た]べる~one who eats~quem come|人[ひと]~person~pessoa|は~(topic)~(tópico)|「~“~“|いただきます~itadakimasu~itadakimasu|」~”~”|と~(quote)~(citação)|言[い]う~says~diz|。~.~.
+= The person who eats says “itadakimasu.” | A pessoa que vai comer diz “itadakimasu”.
+> 食[た]べ終[お]わったら~食[た]べ終[お]わる~when finished eating~ao terminar de comer|「~“~“|ごちそうさまでした~gochisosama deshita~gochisosama deshita|」~”~”|と~(quote)~(citação)|言[い]う~says~diz|。~.~.
+= When finished eating, one says “gochisosama deshita.” | Ao terminar de comer, diz “gochisosama deshita”.
+* 「めしあがる」is the honorific of 「食[た]べる」; 「いただく」is its humble form. | 「めしあがる」é a linguagem de respeito de 「食[た]べる」; 「いただく」é a linguagem de modéstia.
++ 尊敬語[そんけいご]~honorific language~linguagem de respeito
++ 謙譲語[けんじょうご]~humble language~linguagem de modéstia
++ 返[かえ]す~to reply~responder
+
+# I 44b
+? ① ご飯[はん]を食[た]べるときは「いただきます」と言[い]い、食[た]べ終[お]わったら「ごちそうさまでした」と言[い]う。 | 食[た]べるとき: いただきます／食[た]べ終[お]わったら: ごちそうさまでした
+? ② 「食[く]う」の尊敬語[そんけいご]は何[なん]ですか。 // ② Qual é a linguagem de respeito de 「食[く]う」? | めしあがる
+? ③ 「食[く]う」の謙譲語[けんじょうご]は何[なん]ですか。 // ③ Qual é a linguagem de modéstia de 「食[く]う」? | いただく
+
+# I 45a
+> 「~“~“|いただきます~itadakimasu~itadakimasu|」~”~”|は~(topic)~(tópico)|食事[しょくじ]~meal~refeição|を~(object)~(objeto)|作[つく]ってくれた~作[つく]る~who made for me~que preparou para mim|人[ひと]~person~pessoa|へ~to~a|の~of~de|お礼[れい]~thanks~agradecimento|の~of~de|言葉[ことば]~words~palavra|だろうか~I wonder~será que é|。~.~.
+= Is “itadakimasu” a word of thanks to the person who made the meal? | Será que “itadakimasu” é uma expressão de agradecimento à pessoa que preparou a refeição?
+> 自分[じぶん]で~oneself~eu mesma|作[つく]ったからといって~作[つく]る~just because one made it~só pelo fato de ter preparado|「~“~“|いただきます~itadakimasu~itadakimasu|」~”~”|と~(quote)~(citação)|言[い]わない~言[い]う~doesn't say~não diz|のだろうか~I wonder~será|。~.~.
+= Does a person who cooked it herself not say it? | Será que não se diz “itadakimasu” só pelo fato de ter preparado a própria refeição?
+> いや~no~não|、~,~,|自分[じぶん]で作[つく]っても~作[つく]る~even if one made it~mesmo que prepare|「~“~“|いただきます~itadakimasu~itadakimasu|」~”~”|と~(quote)~(citação)|言[い]う~say~diz|。~.~.
+= No — even if she cooked it herself, she says “itadakimasu.” | Não, mesmo que prepare por conta própria, diz “itadakimasu”.
+> 「~“~“|いただく~to receive (humble)~receber (modéstia)|」~”~”|は~(topic)~(tópico)|「~“~“|もらう~to receive~receber|」~”~”|の~of~de|謙譲語[けんじょうご]~humble language~linguagem de modéstia|でもある~also~também é|。~.~.
+= “Itadaku” is also the humble form of “morau.” | “Itadaku” também é a linguagem de modéstia de “morau”.
+> 自然[しぜん]~nature~natureza|の~of~da|恵[めぐ]み~bounty~graça|で~that is~que é|ある~is~é|食[た]べ物[もの]~food~alimento|を~(object)~(objeto)|「~“~“|もらう~to receive~receber|」~”~”|という~called~chamado|意味[いみ]~meaning~significado|も~also~também|ある~has~tem|。~.~.
+= It also means “receiving” food, the bounty of nature. | Também tem o significado de “receber” os alimentos, que são uma graça da natureza.
++ 恵[めぐ]み~bounty, blessing~graça, bênção
++ 自然[しぜん]~nature~natureza
+
+# I 45b
+? ① 「いただきます」は誰[だれ]への言葉[ことば]ですか。 | 食事[しょくじ]を作[つく]ってくれた人[ひと]や、自然[しぜん]の恵[めぐ]みへの言葉[ことば]です。
+? ② 「もらう」の謙譲語[けんじょうご]は何[なん]ですか。 | いただく
+? ③ 自分[じぶん]で作[つく]っても「いただきます」と言[い]いますか。 | はい、言[い]います。
+
+# I 46a
+@ 家[いえ]を出[で]るときのあいさつ | Greetings when leaving home | Cumprimentos ao sair de casa
+> 家[いえ]を出[で]る~出[で]る~to leave home~sair de casa|ときに~when~quando|「~“~“|行[い]ってきます~I'm off~vou e volto|」~”~”|と~(quote)~(citação)|言[い]う~say~diz|。~.~.
+= When leaving home, one says “ittekimasu.” | Ao sair de casa, diz-se “ittekimasu”.
+> 見送[みおく]る~to see off~despedir-se|人[ひと]~person~pessoa|は~(topic)~(tópico)|「~“~“|行[い]ってらっしゃい~have a good day~vá com cuidado|」~”~”|と~(quote)~(citação)|言[い]う~say~diz|。~.~.
+= The person seeing you off says “itterasshai.” | A pessoa que se despede diz “itterasshai”.
+> 人[ひと]に会[あ]った~会[あ]う~met someone~encontrou alguém|ときの~when~quando|あいさつ~greeting~cumprimento|は~(topic)~(tópico)|「~“~“|おはよう~good morning~bom dia|」~”~”|と~and~e|「~“~“|こんにちは~good afternoon~boa tarde|」~”~”|の~of~de|境目[さかいめ]~boundary~limite|が~(subject)~(sujeito)|はっきり~clearly~claramente|決[き]まっていない~決[き]まる~isn't fixed~não está definido|。~.~.
+= The boundary between “ohayo” and “konnichiwa” isn't clearly fixed. | O limite entre “ohayo” e “konnichiwa” não é claramente determinado.
++ 見送[みおく]る~to see off~despedir-se de alguém
++ 境目[さかいめ]~boundary~limite
+
+# I 46b
+? ① 「行[い]ってきます」はいつ使[つか]うあいさつですか。 | 家[いえ]を出[で]るときに使[つか]うあいさつです。
+? ② 「こんにちは」はどんなあいさつですか。 | 昼間[ひるま]、人[ひと]に会[あ]ったときのあいさつです。
+? ③ たとえば、十一時[じゅういちじ]前[まえ]に人[ひと]に会[あ]ったときには、「おはよう」と「こんにちは」のどちらを使[つか]うほうがいいですか。 | はっきりとは決[き]まっていないので、どちらでもいいです。
+
+# I 47a
+> 書[か]くとき~書[か]く~when writing~ao escrever|は~(topic)~(tópico)|「~“~“|こんにちわ~(wrong)~(errado)|」~”~”|ではなく~not~e não|「~“~“|こんにちは~hello~boa tarde|」~”~”|である~is~é|。~.~.
+= When writing, it's “konnichiwa” written with は, not わ. | Ao escrever, é “こんにちは”, e não “こんにちわ”.
+> 夜[よる]~night~noite|の~of~da|あいさつ~greeting~cumprimento|も~also~também|「~“~“|こんばんは~good evening~boa noite|」~”~”|である~is~é|。~.~.
+= The evening greeting is also written with は. | O cumprimento da noite também é “こんばんは”.
+> もともと~originally~originalmente|は~(topic)~(tópico)|「~“~“|今日[きょう]は~today~hoje|いい~nice~bom|お天気[てんき]~weather~tempo|ですね~isn't it~não é|」~”~”|など~etc.~etc.|と~(quote)~(citação)|後[あと]~after~depois|に~in~no|言葉[ことば]~words~frase|が~(subject)~(sujeito)|続[つづ]いていた~続[つづ]く~continued~continuava|らしい~apparently~parece|。~.~.
+= Originally, a phrase like “Today's nice weather, isn't it?” apparently followed. | Originalmente, parece que continuava com frases como “Hoje o tempo está bom, não é?”.
+> いくら~no matter how much~não importa o quanto|正[ただ]しく~correctly~corretamente|あいさつできても~あいさつする~even if one can greet~mesmo que consiga cumprimentar|、~,~,|書[か]くときに~when writing~ao escrever|間違[まちが]えたら~間違[まちが]える~if one makes a mistake~se errar|もったいない~a waste~é um desperdício|。~.~.
+= No matter how well you greet, it's a waste if you make a mistake when writing. | Não importa o quanto cumprimente corretamente, se errar ao escrever, é um desperdício.
+> ここまで~this far~até aqui|日本語[にほんご]~Japanese~japonês|を~(object)~(objeto)|学[まな]んだからには~学[まな]ぶ~now that one has studied~uma vez que estudou|、~,~,|書[か]き間違[まちが]えない~書[か]き間違[まちが]える~not make writing mistakes~não errar ao escrever|ように~so that~para|注意[ちゅうい]しよう~注意[ちゅうい]する~let's be careful~vamos prestar atenção|。~.~.
+= Having come this far in Japanese, let's be careful not to make writing mistakes. | Uma vez que estudamos japonês até aqui, vamos prestar atenção para não errar ao escrever.
++ 注意[ちゅうい]する~to be careful~prestar atenção
++ もったいない~wasteful~desperdício
+
+# I 47b
+? ① 「こんにちは」の「は」は、書[か]くとき何[なに]と書[か]きますか。 | 「は」と書[か]きます。「わ」ではありません。
+? ② 「こんばんは」は、書[か]くとき「こんばんわ」と書[か]いてもいいですか。 | いいえ、「こんばんは」と書[か]きます。
+? ③ ここまで日本語[にほんご]を学[まな]んだからには、何[なに]に注意[ちゅうい]しましょう。 | 書[か]き間違[まちが]えないように注意[ちゅうい]しましょう。
+
+# I 48a
+> 学校[がっこう]や~school or~escola ou|会社[かいしゃ]~company~empresa|から~from~da|家[いえ]~home~casa|に~to~para|帰[かえ]ったら~帰[かえ]る~when one returns~ao voltar|「~“~“|ただいま~I'm home~cheguei|」~”~”|と~(quote)~(citação)|言[い]う~say~diz|。~.~.
+= When you return home from school or work, you say “tadaima.” | Ao voltar da escola ou da empresa para casa, diz-se “tadaima”.
+> これは~this~isto|「~“~“|ただいま帰[かえ]りました~I have returned~voltei agora|」~”~”|の~of~de|省略形[しょうりゃくけい]~abbreviation~forma abreviada|だ~is~é|。~.~.
+= This is the abbreviation of “tadaima kaerimashita.” | Esta é a forma abreviada de “tadaima kaerimashita”.
+> 家[いえ]に~at home~em casa|いる~is~está|人[ひと]~person~pessoa|は~(topic)~(tópico)|「~“~“|お帰[かえ]りなさい~welcome back~bem-vindo de volta|」~”~”|と~(quote)~(citação)|言[い]う~say~diz|。~.~.
+= The people at home say “okaerinasai.” | Quem está em casa diz “okaerinasai”.
+> このように~like this~dessa forma|、~,~,|あいさつ~greetings~cumprimentos|は~(topic)~(tópico)|二[ふた]つ~two~dois|で~as~como|一組[ひとくみ]~a pair~um par|に~(result)~(resultado)|なっている~なる~have become~formam|ものもある~also exist~também há|。~.~.
+= In this way, some greetings come in pairs. | Dessa forma, há também cumprimentos que formam um par.
++ 省略形[しょうりゃくけい]~abbreviation~forma abreviada
++ 習慣[しゅうかん]~habit~hábito
+
+# I 48b
+? ① 「ただいま」は何[なん]の省略形[しょうりゃくけい]ですか。 | 「ただいま帰[かえ]りました」の省略形[しょうりゃくけい]です。
+? ② 「ただいま」と言[い]われたら、何[なん]と言[い]いますか。 | 「お帰[かえ]りなさい」と言[い]います。
+? ③ 家[いえ]に誰[だれ]もいなくても「ただいま」と言[い]う人[ひと]がいるのはなぜですか。 // ③ Por que há quem diga “tadaima” mesmo sem ninguém em casa? | 多[おお]くの日本人[にほんじん]にとって、習慣[しゅうかん]になっているからです。
+
+# I 49a
+> 日本語[にほんご]の~of Japanese~do japonês|あいさつ~greetings~cumprimentos|は~(topic)~(tópico)|学[まな]べば学[まな]ぶほど~学[まな]ぶ~the more one studies~quanto mais se estuda|興味深[きょうみぶか]い~interesting~interessante|。~.~.
+= The more you study Japanese greetings, the more interesting they are. | Quanto mais se estuda os cumprimentos do japonês, mais interessantes eles são.
+> ところが~however~no entanto|、~,~,|いろいろな~various~vários|あいさつ~greetings~cumprimentos|が~(subject)~(sujeito)|ある~there are~há|ので~so~por isso|難[むずか]しく~difficult~difícil|感[かん]じる~feel~sentem|人[ひと]~people~pessoas|も~also~também|いる~there are~há|ようだ~it seems~parece|。~.~.
+= However, there seem to be people who find it hard because there are so many. | No entanto, parece que há também pessoas que sentem dificuldade por haver vários cumprimentos.
+> せっかく~after all that effort~com tanto esforço|あいさつしたのに~あいさつする~but I greeted~mas cumprimentei|返事[へんじ]~reply~resposta|が~(subject)~(sujeito)|返[かえ]ってこないと~返[かえ]る~if no reply comes~se não vier|さびしく~lonely~triste|なる~becomes~fica|。~.~.
+= If you greet someone and get no reply, you feel lonely. | Mesmo tendo cumprimentado com tanto esforço, se não vier resposta, fica-se triste.
+> たとえ~even if~mesmo que|あいさつを間違[まちが]えてしまっても~間違[まちが]える~even if you make a mistake~errar o cumprimento|、~,~,|きっと~surely~certamente|親[した]しみ~warmth~simpatia|が~(subject)~(sujeito)|増[ま]す~increases~aumentará|はずだ~must~deve|。~.~.
+= Even if you get the greeting wrong, warmth surely grows. | Mesmo que erre o cumprimento, certamente crescerá a simpatia.
+> 日本語[にほんご]の~of Japanese~do japonês|あいさつ~greetings~cumprimentos|を~(object)~(objeto)|どんどん~one after another~cada vez mais|使[つか]ってみよう~使[つか]う~let's try using~vamos experimentar usar|。~.~.
+= Let's try using Japanese greetings more and more. | Vamos usar cada vez mais os cumprimentos do japonês.
++ 親[した]しみ~warmth, familiarity~simpatia
++ 返事[へんじ]~reply~resposta
+
+# I 49b
+? ① 日本語[にほんご]のあいさつはどんなものですか。 | 学[まな]べば学[まな]ぶほど興味深[きょうみぶか]いものです。
+? ② さびしくなるのは、どんなときですか。 | せっかくあいさつしたのに、返事[へんじ]が返[かえ]ってこないときです。
+? ③ たとえあいさつを間違[まちが]えても、どうなりますか。 | きっと親[した]しみが増[ま]すはずです。
+
+# I 50a
+* Reading practice: the whole text 日本語[にほんご]のあいさつ is read once, and the time taken is recorded. | Prática de leitura: lê-se o texto completo 日本語[にほんご]のあいさつ e anota-se o tempo (minutos e segundos).
+
+# I 50b
+? ① Se conseguir pelo menos cumprimentar, passará uma boa impressão à outra pessoa. // ① If you can at least greet, you'll make a good impression on the other person. | あいさつさえできれば、相手[あいて]にいい印象[いんしょう]を持[も]ってもらえる。
+? ② Mesmo que acabe errando o cumprimento, certamente crescerá a simpatia. // ② Even if you get the greeting wrong, warmth will surely grow. | たとえあいさつを間違[まちが]えてしまっても、きっと親[した]しみが増[ま]すはずだ。
