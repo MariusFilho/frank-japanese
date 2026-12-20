@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the local Kumon study pages from one transcription per block of sheets.
 
-Source: data/kumon-src/<level>/<level><start>.txt (one file per ten sheets, e.g. h/h101.txt = H 101-110).
+Source: kumon-src/<level>/<level><start>.txt (one file per ten sheets, e.g. h/h101.txt = H 101-110).
 Output: content/kumon/... (English) and content-pt-br/kumon/... (Portuguese), same paths, same Japanese.
 
 Line format of a source file (blank lines and lines starting with ';' are ignored):
@@ -24,7 +24,7 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SRC = ROOT / "data" / "kumon-src"
+SRC = ROOT / "kumon-src"
 OUT = {"en": ROOT / "content" / "kumon", "pt": ROOT / "content-pt-br" / "kumon"}
 
 HAN = "\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\u3005\u3006\u3007"
