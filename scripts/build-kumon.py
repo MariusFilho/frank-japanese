@@ -60,7 +60,12 @@ def inline_ja(text):
     """Notes are plain Markdown: wrap Japanese runs (with [readings]) in the ja shortcode so ruby renders."""
     def one(m):
         run = m.group(0)
-        return "{{< ja %s >}}" % q(run) if HAN_RE.search(run) else run
+        if not HAN_RE.search(run):
+            return run
+        if not HAN_RE.search(RUBY.sub(r"", run)):
+            return "{{< ja %s >}}" % q(run)
+        # Some kanji have no reading (kanji lists in review notes): wrap only the ones that do.
+        return RUBY.sub(lambda r: "{{< ja %s >}}" % q(r.group(0)), run)
     return JA_RUN.sub(one, text)
 
 
