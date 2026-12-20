@@ -18,7 +18,7 @@ description: 論理展開 3: 〜たら, 〜ば〜ほど, 〜さえ〜ば. | Sequ
 ? ① intend to advance // ① pretendo avançar | 進[すす]むつもり
 ? ② university // ② faculdade | 大学[だいがく]
 ? ③ at university // ③ na faculdade | 大学[だいがく]に
-? ④ surpreender-se // ④ to be surprised | 驚[おどろ]くこと
+? ④ to be surprised // ④ surpreender-se | 驚[おどろ]くこと
 
 # I 21b
 > たった~only~somente|三日間[みっかかん]~three days~três dias|だった~was~foi|が~but~mas|、~,~,|ホームステイ~homestay~homestay|も~also~também|経験[けいけん]した~経験[けいけん]する~experienced~tive a experiência|。~.~.
