@@ -19,6 +19,7 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 import importlib.util
 import json
+import re
 from pathlib import Path
 import sys
 
@@ -34,6 +35,11 @@ def read_line(item):
     result, error = speech.analyze(text, ruby)
     if result:
         return text, result, None
+    if re.search(r"[A-Za-z]", text):
+        # Latin letters (Eメール, NHK) have no furigana: keep VOICEVOX's own reading of the line.
+        query = speech.audio_query(text)
+        kana = "".join(speech.query_units(query))
+        return text, {"query": query, "kana": kana, "hint": speech.hint_for(query, text), "fallback": None}, error
     kana = speech.kana_text(ruby)
     query = speech.audio_query(speech.katakana(kana))
     return text, {"query": query, "kana": kana, "hint": speech.hint_for(query, kana), "fallback": None}, error
@@ -67,7 +73,7 @@ def main():
     readings = json.loads(rest.rpartition(";")[0])
     added = 0
     for text, (result, _) in results.items():
-        if text not in readings:
+        if readings.get(text) != [result["kana"], result["hint"]]:
             readings[text] = [result["kana"], result["hint"]]
             added += 1
     spoken_path.write_text(head + "export const spokenJapanese = "

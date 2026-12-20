@@ -284,6 +284,18 @@ class PublishedSite(unittest.TestCase):
                 self.assertEqual(clip[1] & 0xE0, 0xE0)
             self.assertEqual(spoken, page.full_lines)
 
+    def test_each_renshu_audio_player_has_its_recording(self):
+        players = [p for path in (PUBLIC / "renshu").rglob("index.html") for p in Page(path).select("audio")]
+        self.assertTrue(players)
+        for player in players:
+            script = player["data-passage"]
+            name = sha256(script.encode()).hexdigest()[:20] + ".mp3"
+            with self.subTest(passage=name):
+                self.assertEqual(player["src"], BASE + "audio/passages/" + name)
+                clip = (PUBLIC / "audio" / "passages" / name).read_bytes()
+                self.assertGreater(len(clip), 15_000)
+                self.assertEqual(clip[0], 0xFF)
+
     def test_every_story_line_has_a_pronunciation_hint_behind_a_toggle(self):
         readings = generated("spoken-japanese.mjs")
         for language in (PUBLIC, PUBLIC / "pt-br"):
