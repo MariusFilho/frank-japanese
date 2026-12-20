@@ -1,0 +1,149 @@
+title: I 11–20 · Logical sequence 2 | I 11–20 · Sequência lógica 2
+description: Manga, anime and learning Japanese; connectives and questions with それとも, なぜなら. | Mangá, anime e o estudo do japonês; conjunções e perguntas com それとも, なぜなら.
+
+# I 11a
+@ 論理[ろんり]展開[てんかい] 2 | Logical sequence 2 | Sequência lógica 2
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> *最近[さいきん]、~最近[さいきん]~recently,~ultimamente,|世界中[せかいじゅう]で~世界中[せかいじゅう]~all over the world~no mundo inteiro|日本[にほん]の~日本[にほん]~Japanese~japoneses|マンガや~マンガ~manga and~mangás e|アニメの~アニメ~anime's~animes|*評判[ひょうばん]が~評判[ひょうばん]~reputation (subject)~reputação (sujeito)|高[たか]い。~高[たか]い~is high~é alta
+= Recently, Japanese manga and anime have a great reputation worldwide. | Ultimamente no mundo inteiro é alta a reputação dos mangás e animes japoneses.
+> この~this~este|*ブームは~ブーム~boom (topic)~boom (tópico)|*一時的[いちじてき]な~一時的[いちじてき]~temporary~temporário|ものに~もの~as a thing~como algo|終[お]わるだろうか、~終[お]わる~will it end,~terminará,|*それとも~or~ou|これからも~from now on too~daqui para frente|ずっと~always~sempre|続[つづ]くだろうか。~続[つづ]く~will it continue?~continuará?
+= Will this boom turn out to be temporary, or will it go on and on? | Este boom será que terminará sendo algo temporário ou será que continuará daqui para frente?
+> 日本[にほん]の~日本[にほん]~Japanese~japonês|マンガを~マンガ~manga (object)~mangá (objeto)|*きっかけに、~きっかけ~as a trigger,~como incentivo,|日本語[にほんご]を~日本語[にほんご]~Japanese (object)~japonês (objeto)|学[まな]ぶ~学[まな]ぶ~learning~que estudam|人[ひと]も~人[ひと]~people too~pessoas também|増[ふ]えている。~増[ふ]える~are increasing~estão aumentando
+= More and more people are learning Japanese, sparked by manga. | Estão aumentando as pessoas que estudam japonês tendo o mangá japonês como incentivo.
+> マンガの~マンガ~manga~de mangá|好[す]きな~好[す]き~who like~que gostam|人[ひと]たちは~人[ひと]たち~people (topic)~pessoas (tópico)|とても~very~muito|*熱心[ねっしん]に~熱心[ねっしん]~eagerly~com afinco|日本語[にほんご]を~日本語[にほんご]~Japanese (object)~japonês (objeto)|学[まな]んでいる。~学[まな]ぶ~are studying~estão estudando
+= Manga fans study Japanese very eagerly. | As pessoas que gostam de mangá estão estudando japonês com muito afinco.
+> なぜなら、~because,~porque,|日本[にほん]の~日本[にほん]~Japanese~japonesas|作品[さくひん]を~作品[さくひん]~works (object)~obras (objeto)|*原文[げんぶん]で~原文[げんぶん]~in the original~na versão original|読[よ]みたいからだ。~読[よ]む~it's because (they) want to read~é porque querem ler
+= Because they want to read Japanese works in the original. | É porque querem ler as obras japonesas na versão original.
+* 一時的な < 一時的だ: temporary. | 一時的な < 一時的だ: temporário, provisório.
+? ① reputation // ① reputação | 評判[ひょうばん]
+? ② boom // ② boom | ブーム
+? ③ eagerly // ③ com muito afinco | 熱心[ねっしん]に
+? ④ in the original // ④ na versão original | 原文[げんぶん]で
++ 評判[ひょうばん]~reputation~reputação
++ きっかけ~trigger, occasion~incentivo, motivo
+
+# I 11b
+> *目標[もくひょう]が~目標[もくひょう]~a goal (subject)~uma meta (sujeito)|ないと、~ない~if (you) don't have,~se não tiver,|いくら~however much~não importa o quanto|勉強[べんきょう]しても~勉強[べんきょう]する~(you) study~estude|なかなか~(not) easily~custa|読[よ]めるようにならない。~読[よ]める~(you) won't become able to read~a tornar-se capaz de ler
+= Without a goal, no matter how much you study, it's hard to become able to read. | Se não tiver uma meta, não importa o quanto estude, custará a tornar-se capaz de ler.
+> 日本[にほん]の~日本[にほん]~Japanese~japonês|マンガに~マンガ~in manga~pelo mangá|対[たい]する~対[たい]する~toward~em relação|*興味[きょうみ]が~興味[きょうみ]~interest (subject)~curiosidade (sujeito)|あれば、~ある~if (you) have,~caso tenha,|日本語[にほんご]の~日本語[にほんご]~Japanese~de japonês|学習[がくしゅう]を~学習[がくしゅう]~study (object)~estudo (objeto)|続[つづ]けることも~続[つづ]ける~continuing too~continuar também|それほど~not that~não tão|難[むずか]しくない。~難[むずか]しい~hard~difícil
+= If you're interested in Japanese manga, keeping up your Japanese study isn't that hard. | Caso tenha curiosidade pelo mangá japonês, continuar estudando japonês não será uma coisa tão difícil.
+> このように~like this~desta forma|日本語[にほんご]を~日本語[にほんご]~Japanese (object)~japonês (objeto)|学[まな]ぶ~学[まな]ぶ~learning~que estudam|人[ひと]が~人[ひと]~people (subject)~pessoas (sujeito)|増[ふ]えれば、~増[ふ]える~if (they) increase,~se aumentarem,
+= If more people learn Japanese this way, | Desta forma, se aumentarem as pessoas que estudam japonês,
+> *たとえ~even if~mesmo que|日本[にほん]の~日本[にほん]~Japanese~japonês|マンガや~マンガ~manga and~mangá e|アニメの~アニメ~anime's~anime|人気[にんき]が~人気[にんき]~popularity (subject)~popularidade (sujeito)|*下火[したび]になっても、~下火[したび]~dies down,~perder a intensidade,|日本[にほん]に~日本[にほん]~toward Japan~pelo Japão|対[たい]する~対[たい]する~toward~em relação|*関心[かんしん]が~関心[かんしん]~interest (subject)~interesse (sujeito)|*衰[おとろ]えることは~衰[おとろ]える~declining (topic)~diminuir (tópico)|ないだろう。~ない~probably won't~provavelmente não
+= even if manga and anime fade in popularity, interest in Japan probably won't decline. | mesmo que a popularidade do mangá ou anime japonês perca a intensidade, o interesse pelo Japão provavelmente não diminuirá.
+? ① goal // ① meta | 目標[もくひょう]
+? ② even if it dies down // ② mesmo que perca a intensidade | 下火[したび]になっても
+? ③ interest // ③ interesse | 関心[かんしん]
+? ④ decline // ④ diminuirá | 衰[おとろ]える
++ 目標[もくひょう]~goal~meta
++ 興味[きょうみ]~interest~interesse, curiosidade
+
+# I 12a
+@ 論理[ろんり]展開[てんかい] 2 | Logical sequence 2 | Sequência lógica 2
+* A それとも B: asks which of A or B is right. | A それとも B: usado para perguntar entre A e B, qual é o mais adequado.
+? Ex. 続[つづ]くだろう。→ or will it continue? // Ex. 続[つづ]くだろう。→ ou será que continuará? | それとも続[つづ]くだろうか。
+? ① 電車[でんしゃ]で行[い]こう。→ or shall we take the train? // ① 電車[でんしゃ]で行[い]こう。→ ou será que vamos de trem? | それとも電車[でんしゃ]で行[い]こうか。
+? ② ご飯[はん]がいいです。→ or would you prefer rice? // ② ご飯[はん]がいいです。→ ou prefere arroz? | それともご飯[はん]がいいですか。
+? ③ お茶[ちゃ]にします。→ or will you have tea? // ③ お茶[ちゃ]にします。→ ou quer chá? | それともお茶[ちゃ]にしますか。
+? ④ 映画[えいが]に行[い]きたいです。→ or do you want to go to the movies? // ④ 映画[えいが]に行[い]きたいです。→ ou quer ir ao cinema? | それとも映画[えいが]に行[い]きたいですか。
+
+# I 12b
+? ① Shall we go by car, or by train? // ① Vamos de carro ou será que vamos de trem? | 車[くるま]で行[い]こうか、それとも電車[でんしゃ]で行[い]こうか。
+? ② Would you prefer bread, or rice? // ② Prefere pão ou será que prefere arroz? | パンがいいですか、それともご飯[はん]がいいですか。
+? ③ Will you have coffee, or tea? // ③ Quer café ou será que quer chá? | コーヒーにしますか、それともお茶[ちゃ]にしますか。
+? ④ Do you want to go to the zoo, or to the movies? // ④ Quer ir ao zoológico ou ao cinema? | 動物園[どうぶつえん]に行[い]きたいですか、それとも映画[えいが]に行[い]きたいですか。
+
+# I 13a
+@ 論理[ろんり]展開[てんかい] 2 | Logical sequence 2 | Sequência lógica 2
+* なぜなら(ば)〜からだ: explains the reason for what was just said. | なぜなら(ば)〜からだ: usado para explicar as razões das informações apresentadas anteriormente.
+? Ex. 読[よ]みたい。→ it's because (I) want to read // Ex. 読[よ]みたい。→ é porque quer ler | 読[よ]みたいからだ。
+? ① 降[ふ]りそうだ。 | 降[ふ]りそうだからだ。
+? ② 中心地[ちゅうしんち]だ。 | 中心地[ちゅうしんち]だからだ。
+? ③ すいた。 | すいたからだ。
+? ④ 三十年[さんじゅうねん]も前[まえ]のことだ。 | 三十年[さんじゅうねん]も前[まえ]のことだからだ。
+
+# I 13b
+? ① I think it's better not to leave today. Because it looks like rain. → 今日[きょう]は出発[しゅっぱつ]しないほうがいいと思[おも]う。… // ① Acho que é melhor não partir hoje. É porque parece que choverá. | なぜなら、雨[あめ]が降[ふ]りそうだからだ。
+? ② Tokyo is populous. Because it's the center of politics and the economy. → 東京[とうきょう]は人口[じんこう]が多[おお]い。… // ② Em Tóquio a população é numerosa. É porque é o centro político e econômico. | なぜなら、政治[せいじ]や経済[けいざい]の中心地[ちゅうしんち]だからだ。
+? ③ He can't possibly remember. Because it was thirty years ago. → 彼[かれ]がそのことを覚[おぼ]えているはずがない。… // ③ Ele não deve se lembrar disso. É porque é um fato de trinta anos atrás. | なぜなら、三十年[さんじゅうねん]も前[まえ]のことだからだ。
+? ④ I want a snack. Because I'm hungry. → 私[わたし]はおやつが食[た]べたい。… // ④ Eu quero comer a merenda. É porque estou com fome. | なぜなら、おなかがすいたからだ。
++ 政治[せいじ]~politics~política
++ 経済[けいざい]~economy~economia
+
+# I 14a
+@ 論理[ろんり]展開[てんかい] 2 | Logical sequence 2 | Sequência lógica 2
+* いくら〜ても: no matter how much ~ (stresses degree; usually followed by a negative result). | いくら〜ても: usado para enfatizar o grau da situação; traz uma informação negativa.
+? Ex. 勉強[べんきょう]する → no matter how much (you) study // Ex. 勉強[べんきょう]する → não importa o quanto estude | いくら勉強[べんきょう]しても
+? ① 食[た]べる // ① comer | いくら食[た]べても
+? ② 練習[れんしゅう]する // ② praticar | いくら練習[れんしゅう]しても
+? ③ 説明[せつめい]を聞[き]く // ③ ouvir a explicação | いくら説明[せつめい]を聞[き]いても
+? ④ お金[かね]がある // ④ ter dinheiro | いくらお金[かね]があっても
+
+# I 14b
+? ① No matter how much I eat, I don't get fat. // ① Não importa o quanto coma, não engordo. | いくら食[た]べても、太[ふと]らない。
+? ② No matter how much I practice, I don't get better. // ② Não importa o quanto pratique, não melhoro. | いくら練習[れんしゅう]しても、上手[じょうず]にならない。
+? ③ No matter how much I listen to the explanation, I don't really understand. // ③ Não importa o quanto ouça a explicação, não entendo muito bem. | いくら説明[せつめい]を聞[き]いても、よくわからない。
+? ④ No matter how much money you have, it's meaningless if you get sick. // ④ Não importa o quanto tenha de dinheiro, não tem sentido se fico doente. | いくらお金[かね]があっても、病気[びょうき]になっては意味[いみ]がない。
+
+# I 15a
+@ 論理[ろんり]展開[てんかい] 2 | Logical sequence 2 | Sequência lógica 2
+* たとえ〜ても: even if ~ (presents a supposition). | たとえ〜ても: usado para apresentar uma suposição.
+? ① 失敗[しっぱい]する → even if (I) fail // ① 失敗[しっぱい]する → mesmo que falhe | たとえ失敗[しっぱい]しても
+? ② 試験[しけん]に落[お]ちる → even if (I) fail the exam // ② 試験[しけん]に落[お]ちる → mesmo que seja reprovado | たとえ試験[しけん]に落[お]ちても
+? ③ 難[むずか]しい → even if it's hard // ③ 難[むずか]しい → mesmo que seja difícil | たとえ難[むずか]しくても
+? ④ 時間[じかん]がある → even if (I) have time // ④ 時間[じかん]がある → mesmo que tenha tempo | たとえ時間[じかん]があっても
+
+# I 15b
+? ① Even if I fail, I won't give up. // ① Mesmo que falhe, não desistirei. | たとえ失敗[しっぱい]しても、あきらめない。
+? ② Even if I fail the exam, I plan to take it again next year. // ② Mesmo que seja reprovado no exame, pretendo prestar novamente no próximo ano. | たとえ試験[しけん]に落[お]ちても、来年[らいねん]またうけるつもりだ。
+? ③ Even if it's hard, you have to keep going to the end. // ③ Mesmo que seja difícil, é preciso se esforçar até o final. | たとえ難[むずか]しくても、最後[さいご]までがんばらなければならない。
+? ④ Even if I have time, it's boring without friends. // ④ Mesmo que tenha tempo, se não tiver amigos, é aborrecedor. | たとえ時間[じかん]があっても、友達[ともだち]がいないとつまらない。
+
+# I 16a
+! 下[した]から適切[てきせつ]な語[ご]を選[えら]んで、文[ぶん]を完成[かんせい]しなさい。(なぜなら / いくら / たとえ / それとも) | Choose the right word. | Escolha a palavra adequada.
+? ① このブームはすぐに終[お]わるだろうか、…続[つづ]くだろうか。 | それとも
+? ② マンガの好[す]きな人[ひと]たちは熱心[ねっしん]に日本語[にほんご]を学[まな]んでいる。…、日本[にほん]の作品[さくひん]を原文[げんぶん]で読[よ]みたいからだ。 | なぜなら
+? ③ …勉強[べんきょう]しても、なかなか話[はな]せるようにならない。 | いくら
+? ④ …日本[にほん]のマンガの人気[にんき]が下火[したび]になっても、日本[にほん]に対[たい]する関心[かんしん]が衰[おとろ]えることはないだろう。 | たとえ
+
+# I 16b
+! 下[した]から適切[てきせつ]なものを選[えら]んで、文[ぶん]を完成[かんせい]しなさい。 | Choose the right phrase to complete each sentence. | Escolha a frase adequada.
+? ① このブームはすぐに終[お]わるだろうか。… | それとも続[つづ]くだろうか。
+? ② マンガの好[す]きな人[ひと]たちは熱心[ねっしん]に日本語[にほんご]を学[まな]んでいる。… | なぜなら、日本[にほん]の作品[さくひん]を原文[げんぶん]で読[よ]みたいからだ。
+? ③ …なかなか話[はな]せるようにならない。 | いくら勉強[べんきょう]しても
+? ④ …日本[にほん]に対[たい]する関心[かんしん]が衰[おとろ]えることはないだろう。 | たとえ日本[にほん]のマンガやアニメの人気[にんき]が下火[したび]になっても
+
+# I 17a
+* Text: I 11a in the polite style. | Texto: I 11a no estilo formal.
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write in Japanese. | Escreva em japonês.
+? ① reputation // ① reputação | 評判[ひょうばん]
+? ② something temporary // ② algo temporário | 一時的[いちじてき]なもの
+? ③ eagerly // ③ com afinco | 熱心[ねっしん]に
+? ④ in the original // ④ na versão original | 原文[げんぶん]で
+
+# I 17b
+* Review: reading and translation of text I 11a (readings ひょうばん, いちじてき, ねっしん, さくひん; もくひょう, きょうみ, たんじゅん, おとろえる). | Revisão: leitura e tradução do texto I 11a (leituras ひょうばん, いちじてき, ねっしん, さくひん; もくひょう, きょうみ, たんじゅん, おとろえる).
+? ① Will this boom end as something temporary, or will it continue? // ① Será que este boom terminará sendo algo temporário ou continuará daqui para frente? | このブームは一時的[いちじてき]なもので終[お]わるでしょうか、それともこれからもずっと続[つづ]くでしょうか。
+? ② People who like manga are studying Japanese eagerly. // ② As pessoas que gostam de mangá estão estudando japonês com muito afinco. | マンガの好[す]きな人[ひと]たちはとても熱心[ねっしん]に日本語[にほんご]を学[まな]んでいます。
+? ③ Because they want to read Japanese works in the original. // ③ É porque querem ler as obras japonesas na versão original. | なぜなら、日本[にほん]の作品[さくひん]を原文[げんぶん]で読[よ]みたいからです。
+
+# I 18a
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write in Japanese. | Escreva em japonês.
+? ① goal // ① meta | 目標[もくひょう]
+? ② even if it loses intensity // ② mesmo que perca a intensidade | 下火[したび]になっても
+? ③ interest // ③ interesse | 関心[かんしん]
+? ④ to diminish // ④ diminuir | 衰[おとろ]える
+
+# I 18b
+? ① Without a goal, no matter how much you study, it's hard to become able to read. // ① Se não tiver uma meta, não importa o quanto estude, custará a tornar-se capaz de ler. | 目標[もくひょう]がないと、いくら勉強[べんきょう]してもなかなか読[よ]めるようになりません。
+? ② Even if manga and anime lose popularity, interest in Japan probably won't diminish. // ② Mesmo que a popularidade do mangá ou anime japonês perca a intensidade, o interesse pelo Japão provavelmente não diminuirá. | たとえ日本[にほん]のマンガやアニメの人気[にんき]が下火[したび]になっても、日本[にほん]に対[たい]する関心[かんしん]が衰[おとろ]えることはないでしょう。
+
+# I 19a
+* Complete text I 11a with それとも, なぜなら, いくら〜ても, たとえ〜ても. | Complete o texto I 11a com それとも, なぜなら, いくら〜ても, たとえ〜ても.
+
+# I 19b
+? ① 最近[さいきん]、世界中[せかいじゅう]で何[なに]の評判[ひょうばん]が高[たか]いですか。 | 日本[にほん]のマンガやアニメの評判[ひょうばん]が高[たか]いです。
+? ② 日本[にほん]のマンガに対[たい]する興味[きょうみ]があれば、何[なに]を続[つづ]けることもそれほど難[むずか]しくありませんか。 | 日本語[にほんご]の学習[がくしゅう]を続[つづ]けることもそれほど難[むずか]しくありません。
+
+# I 20a
+* Review: fill in the kanji of text I 11a (評判, 熱心, 目標, 興味, 関心, 下火). | Revisão: kanji do texto I 11a (評判, 熱心, 目標, 興味, 関心, 下火).

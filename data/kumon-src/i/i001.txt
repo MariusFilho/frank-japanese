@@ -1,0 +1,153 @@
+title: I 1–10 · Logical sequence 1 | I 1–10 · Sequência lógica 1
+description: Connectives (それに, すると, それで, そして, だから, しかし, たとえば, けれども, それから, ところが, なぜなら, さて) through a text on Japanese surnames. | Conjunções (それに, すると, それで, そして, だから, しかし, たとえば, けれども, それから, ところが, なぜなら, さて) num texto sobre sobrenomes japoneses.
+
+# I 1a
+@ 論理[ろんり]展開[てんかい] 1 | Logical sequence 1 | Sequência lógica 1
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e escreva em japonês as partes sublinhadas.
+> 「私[わたし]は~私[わたし]~I (topic)~eu (tópico)|*谷沢[やざわ]健太[けんた]と~谷沢[やざわ]健太[けんた]~Yazawa Kenta (quote)~Yazawa Kenta (citação)|*申[もう]します。」~申[もう]す~am called (humble)~me chamo (humilde)
+= "My name is Yazawa Kenta." | “Eu me chamo Yazawa Kenta.”
+> 日本人[にほんじん]は~日本人[にほんじん]~Japanese people (topic)~os japoneses (tópico)|名前[なまえ]を~名前[なまえ]~a name (object)~o nome (objeto)|言[い]うとき、~言[い]う~when saying,~quando dizem,|*姓[せい]を~姓[せい]~the surname (object)~o sobrenome (objeto)|先[さき]に~先[さき]~first~primeiro|言[い]う。~言[い]う~say~dizem
+= When Japanese people give their name, they say the surname first. | Os japoneses, quando dizem o nome, dizem primeiro o sobrenome.
+> それに~besides~além disso|姓[せい]は~姓[せい]~the surname (topic)~o sobrenome (tópico)|ひらがなや~ひらがな~hiragana or~hiragana ou|かたかなではなく、~かたかな~not katakana, but~não katakana, mas|漢字[かんじ]で~漢字[かんじ]~in kanji~em kanji|*書[か]き表[あらわ]す。~書[か]き表[あらわ]す~is written~é expresso
+= And the surname is written in kanji, not hiragana or katakana. | Além disso, o sobrenome é expresso em kanji e não em hiragana ou katakana.
+> 日本[にほん]の~日本[にほん]~Japanese~japonês|漢字[かんじ]は、~漢字[かんじ]~kanji (topic),~kanji (tópico),|一[ひと]つの~一[ひと]つ~a single~um único|漢字[かんじ]に~漢字[かんじ]~kanji~kanji|いろいろな~various~várias|*読[よ]み方[かた]が~読[よ]み方[かた]~readings (subject)~leituras (sujeito)|ある。~ある~there are~há
+= A single Japanese kanji has many readings. | O kanji japonês possui várias leituras para um único kanji.
+> 姓[せい]に~姓[せい]~in surnames~nos sobrenomes|使[つか]われる~使[つか]う~used~usado|漢字[かんじ]も~漢字[かんじ]~kanji too~o kanji também|そうだ。~is the same~é assim|だから、~so,~por isso,|日本人[にほんじん]の~日本人[にほんじん]~Japanese people's~dos japoneses|姓[せい]の~姓[せい]~surnames'~do sobrenome|読[よ]み方[かた]も~読[よ]み方[かた]~reading too~a leitura também|難[むずか]しい。~難[むずか]しい~is hard~é difícil
+= The kanji in surnames are the same, so Japanese surnames are hard to read too. | O mesmo acontece com o kanji usado no sobrenome. Por isso a leitura do sobrenome dos japoneses também é difícil.
+* 申します < 申す: humble form of 言う, used for one's own actions. なく = なくて. | 申します < 申す: forma respeitosa de 言う, usada para ações do próprio falante. なく = なくて.
+? ① Yazawa Kenta // ① Yazawa Kenta | 谷沢[やざわ]健太[けんた]
+? ② surname // ② sobrenome | 姓[せい]
+? ③ is written // ③ é expresso | 書[か]き表[あらわ]す
+? ④ readings // ④ leituras | 読[よ]み方[かた]
+
+# I 1b
+> たとえば、~for example,~por exemplo,|「谷沢[やざわ]」という~谷沢[やざわ]~called 谷沢~chamado 谷沢|姓[せい]は~姓[せい]~surname (topic)~sobrenome (tópico)|「やざわ」と~やざわ~as Yazawa~como Yazawa|読[よ]んだり、~読[よ]む~is read,~é lido,|「たにさわ」と~たにさわ~as Tanisawa~como Tanisawa|読[よ]んだりする。~読[よ]む~or read~ou lido
+= For example, the surname 谷沢 can be read Yazawa or Tanisawa. | Por exemplo, o sobrenome “Yazawa” pode ser lido como “Yazawa” ou como “Tanisawa”.
+> 「たにざわ」と~たにざわ~as Tanizawa~como Tanizawa|読[よ]む~読[よ]む~reading~ler|*場合[ばあい]も~場合[ばあい]~cases too~casos também|ある。~ある~there are~há
+= There are also cases where it's read Tanizawa. | Há também casos em que se lê “Tanizawa”.
+> 正[ただ]しい~正[ただ]しい~correct~correta|読[よ]み方[かた]は、~読[よ]み方[かた]~reading (topic),~leitura (tópico),|*本人[ほんにん]に~本人[ほんにん]~with the person themself~com a própria pessoa|*確[たし]かめるしかない。~確[たし]かめる~there's no way but to confirm~não há outra maneira senão confirmar
+= The only way to know the right reading is to ask the person. | Para saber a leitura correta, não há outra maneira senão confirmar com a própria pessoa.
+> さて、~now,~bem,|日本人[にほんじん]の~日本人[にほんじん]~Japanese~de japoneses|姓[せい]は~姓[せい]~surnames (topic)~sobrenomes (tópico)|いったい~exactly~afinal|いくつ~how many~quantos|あるのだろうか。~ある~are there, I wonder~existem
+= So how many Japanese surnames are there? | Bem, afinal quantos sobrenomes de japoneses existem?
+> *二十万[にじゅうまん]種類[しゅるい]以上[いじょう]~二十万[にじゅうまん]種類[しゅるい]以上[いじょう]~over 200,000 kinds~mais de duzentos mil tipos|存在[そんざい]するという~存在[そんざい]する~that exist~que existem|人[ひと]も~人[ひと]~people too~pessoas também|いる。~いる~there are~há
+= Some say there are over 200,000 kinds. | Há quem diga que existem mais de duzentos mil tipos.
+> 「*佐藤[さとう]」のような~佐藤[さとう]~like Sato~como Sato|二文字[ふたもじ]の~二文字[ふたもじ]~two-character~de duas letras|姓[せい]が~姓[せい]~surnames (subject)~sobrenomes (sujeito)|いちばん~most~mais|多[おお]いが、~多[おお]い~are common, but~comuns, mas
+= Two-character surnames like Sato are the most common, | Os mais comuns são os sobrenomes com duas letras como “Sato (佐藤)”,
+> 「林[はやし]」のような~林[はやし]~like Hayashi~como Hayashi|一文字[ひともじ]の~一文字[ひともじ]~one-character~de uma letra|姓[せい]、~姓[せい]~surnames,~sobrenomes,|「長谷川[はせがわ]」のような~長谷川[はせがわ]~like Hasegawa~como Hasegawa|*三文字[さんもじ]の~三文字[さんもじ]~three-character~de três letras|姓[せい]も~姓[せい]~surnames too~sobrenomes também|ある。~ある~exist~há
+= but there are also one-character names like Hayashi and three-character ones like Hasegawa. | mas há também sobrenomes com uma letra como “Hayashi (林)” ou com três letras como “Hasegawa (長谷川)”.
+? ① the person themself // ① própria pessoa | 本人[ほんにん]
+? ② over 200,000 kinds // ② mais de duzentos mil tipos | 二十万[にじゅうまん]種類[しゅるい]以上[いじょう]
+? ③ Sato // ③ Sato | 佐藤[さとう]
+? ④ three characters // ④ três letras | 三文字[さんもじ]
+
+# I 2a
+@ 論理[ろんり]展開[てんかい] 1 | Logical sequence 1 | Sequência lógica 1
+! 下[した]から適切[てきせつ]な語[ご]を選[えら]んで、文[ぶん]を完成[かんせい]しなさい。 | Choose the right word and complete the sentences. | Escolha as palavras adequadas e complete as frases.
+* それに: besides (adds another point). すると: then, upon that. それで: so, that's why. | それに: além disso. すると: então. それで: por isso é que.
+? ① This blouse is cute. Besides, it's cheap. → このブラウスはかわいい。…値段[ねだん]も安[やす]い。 // ① Esta blusa é graciosa. Além disso, o preço também é barato. | このブラウスはかわいい。それに値段[ねだん]も安[やす]い。
+? ② I pressed the button. Then the machine started. → ボタンを押[お]した。…機械[きかい]が動[うご]き始[はじ]めた。 // ② Apertei o botão. Então, a máquina começou a funcionar. | ボタンを押[お]した。すると機械[きかい]が動[うご]き始[はじ]めた。
+? ③ I drank too much. That's why my head hurts. → お酒[さけ]を飲[の]み過[す]ぎた。…頭[あたま]がいたい。 // ③ Bebi bebida alcoólica demais. Por isso é que a cabeça dói. | お酒[さけ]を飲[の]み過[す]ぎた。それで頭[あたま]がいたい。
+
+# I 2b
+? ① I pressed the blue button. Then the machine started. → 青[あお]いボタンを押[お]した。… // ① Apertei o botão azul. Então, a máquina começou a funcionar. | 青[あお]いボタンを押[お]した。すると機械[きかい]が動[うご]き始[はじ]めた。
+? ② That restaurant's food is good. Besides, it's cheap. → そのレストランの料理[りょうり]はおいしい。… // ② A comida desse restaurante é gostosa. Além disso, o preço também é barato. | そのレストランの料理[りょうり]はおいしい。それに値段[ねだん]も安[やす]い。
+? ③ Yesterday I drank too much at the year-end party. That's why my head hurts. → 昨日[きのう]、忘年会[ぼうねんかい]でお酒[さけ]を飲[の]み過[す]ぎた。… // ③ Ontem, bebi demais na festa de final de ano. Por isso é que a cabeça dói. | 昨日[きのう]、忘年会[ぼうねんかい]でお酒[さけ]を飲[の]み過[す]ぎた。それで頭[あたま]がいたい。
++ 忘年会[ぼうねんかい]~year-end party~festa de confraternização de final de ano
++ 〜過[す]ぎる~過[す]ぎる~too much~demais
+
+# I 3a
+@ 論理[ろんり]展開[てんかい] 1 | Logical sequence 1 | Sequência lógica 1
+* だから: so, therefore (cause → result). そして: and (then). しかし: but. | だから: por isso, assim (causa → resultado). そして: e. しかし: mas.
+? ① I got home at seven. And I ate at eight. → 七時[しちじ]に帰[かえ]って来[き]た。…八時[はちじ]にご飯[はん]を食[た]べた。 // ① Voltei às sete horas. E comi a refeição às oito horas. | 七時[しちじ]に帰[かえ]って来[き]た。そして八時[はちじ]にご飯[はん]を食[た]べた。
+? ② I made a lot. So have seconds, OK? → たくさん作[つく]ったよ。…おかわりしてね。 // ② Preparei bastante. Por isso repita, sim. | たくさん作[つく]ったよ。だからおかわりしてね。
+? ③ A giraffe's neck is long. But its tail is short. → きりんは首[くび]が長[なが]い。…しっぽは短[みじか]い。 // ③ A girafa tem o pescoço comprido. Mas tem o rabo curto. | きりんは首[くび]が長[なが]い。しかししっぽは短[みじか]い。
+? ④ My head hurts. Besides, I seem to have a slight fever. → 頭[あたま]がいたい。…熱[ねつ]も少[すこ]しあるようだ。 // ④ A cabeça dói. Além disso, parece que tenho também um pouco de febre. | 頭[あたま]がいたい。それに熱[ねつ]も少[すこ]しあるようだ。
+
+# I 3b
+? ① A rabbit's ears are long. But its tail is short. → うさぎは耳[みみ]が長[なが]い。… // ① O coelho tem as orelhas longas. Mas tem o rabo curto. | うさぎは耳[みみ]が長[なが]い。しかし、しっぽは短[みじか]い。
+? ② I made a lot of curry today. So have seconds, OK? → 今日[きょう]はカレーをたくさん作[つく]ったよ。… // ② Hoje preparei bastante curry. Por isso repita, sim. | 今日[きょう]はカレーをたくさん作[つく]ったよ。だから、おかわりしてね。
+? ③ I caught a cold and my throat hurts. Besides, I seem to have a slight fever. → 風邪[かぜ]をひいてのどがいたい。… // ③ Peguei um resfriado e a garganta dói. Além disso, parece que tenho um pouco de febre. | 風邪[かぜ]をひいてのどがいたい。それに熱[ねつ]も少[すこ]しあるようだ。
+? ④ Class ended and I got home at seven. And I ate at eight. → 授業[じゅぎょう]が終[お]わって、七時[しちじ]に家[いえ]に帰[かえ]って来[き]た。… // ④ A aula terminou e voltei para casa às sete. E comi às oito. | 授業[じゅぎょう]が終[お]わって、七時[しちじ]に家[いえ]に帰[かえ]って来[き]た。そして、八時[はちじ]にご飯[はん]を食[た]べた。
+
+# I 4a
+@ 論理[ろんり]展開[てんかい] 1 | Logical sequence 1 | Sequência lógica 1
+* たとえば: for example. けれども: however. それから: and then, after that. | たとえば: por exemplo. けれども: entretanto. それから: e depois.
+? ① There isn't much time. So please hurry. → 時間[じかん]があまりありません。…急[いそ]いでください。 // ① Não há muito tempo. Por isso apresse-se, por favor. | 時間[じかん]があまりありません。だから急[いそ]いでください。
+? ② I sent an e-mail last week. However, no reply has come yet. → 先週[せんしゅう]メールを送[おく]った。…まだ返事[へんじ]が来[こ]ない。 // ② Na semana passada enviei um e-mail. Entretanto, ainda não chegou a resposta. | 先週[せんしゅう]メールを送[おく]った。けれどもまだ返事[へんじ]が来[こ]ない。
+? ③ They sell drinks. For example, juice and coffee. → 飲[の]み物[もの]を売[う]っている。…ジュースやコーヒーなどだ。 // ③ Está vendendo bebidas. Por exemplo, sucos, cafés, etc. | 飲[の]み物[もの]を売[う]っている。たとえば、ジュースやコーヒーなどだ。
+? ④ I washed my face. And then I had breakfast. → 顔[かお]を洗[あら]った。…朝[あさ]ご飯[はん]を食[た]べた。 // ④ Lavei o rosto. E depois tomei o café da manhã. | 顔[かお]を洗[あら]った。それから朝[あさ]ご飯[はん]を食[た]べた。
+
+# I 4b
+? ① I got up and washed my face. Then I had breakfast. → 朝[あさ]起[お]きて顔[かお]を洗[あら]った。… // ① Levantei-me de manhã e lavei o rosto. E depois tomei o café da manhã. | 朝[あさ]起[お]きて顔[かお]を洗[あら]った。それから、朝[あさ]ご飯[はん]を食[た]べた。
+? ② Last week I e-mailed a friend in Japan. However, no reply yet. → 先週[せんしゅう]日本[にほん]にいる友達[ともだち]にメールを送[おく]った。… // ② Na semana passada enviei um e-mail a um amigo no Japão. Entretanto, ainda não chegou a resposta. | 先週[せんしゅう]日本[にほん]にいる友達[ともだち]にメールを送[おく]った。けれども、まだ返事[へんじ]が来[こ]ない。
+? ③ Only ten minutes until departure. So please hurry. → 出発[しゅっぱつ]まであと十分[じゅっぷん]しかありません。… // ③ Há somente dez minutos até a partida. Por isso apresse-se, por favor. | 出発[しゅっぱつ]まであと十分[じゅっぷん]しかありません。だから、急[いそ]いでください。
+? ④ I prepared drinks. For example, juice and coffee. → 飲[の]み物[もの]を用意[ようい]しておいた。… // ④ Deixei preparado a bebida. Por exemplo, sucos, cafés, etc. | 飲[の]み物[もの]を用意[ようい]しておいた。たとえば、ジュースやコーヒーなどだ。
+
+# I 5a
+@ 論理[ろんり]展開[てんかい] 1 | Logical sequence 1 | Sequência lógica 1
+* ところが: however (unexpectedly). なぜなら: because (the reason follows). さて: well, now (change of topic). | ところが: no entanto. なぜなら: porque. さて: bem (mudança de tema).
+? ① I was in England for two years. However, I can't speak English. → 二年間[にねんかん]イギリスにいた。…英語[えいご]はできない。 // ① Estive dois anos na Inglaterra. No entanto, não consigo falar inglês. | 二年間[にねんかん]イギリスにいた。ところが英語[えいご]はできない。
+? ② That ends my explanation. Now, any questions? → 説明[せつめい]を終[お]わります。…、質問[しつもん]はありませんか。 // ② Termino a explicação. Bem, não há perguntas? | 説明[せつめい]を終[お]わります。さて、質問[しつもん]はありませんか。
+? ③ I don't want to see Tanaka-san anymore. Because we fought. → もう田中[たなか]さんには会[あ]いたくない。…けんかしたからだ。 // ③ Não quero mais encontrar Tanaka-san. Porque brigamos. | もう田中[たなか]さんには会[あ]いたくない。なぜならけんかしたからだ。
+
+# I 5b
+? ① I don't want to talk to Tanaka-san anymore. Because we fought. → もう田中[たなか]さんとは話[はな]したくない。… // ① Não quero mais falar com Tanaka-san. Porque brigamos. | もう田中[たなか]さんとは話[はな]したくない。なぜなら、けんかしたからだ。
+? ② He studied in America. However, he can't speak English. → 彼[かれ]はアメリカに留学[りゅうがく]したことがある。… // ② Ele já foi estudar nos EUA. No entanto, não consegue falar inglês. | 彼[かれ]はアメリカに留学[りゅうがく]したことがある。ところが、英語[えいご]はできない。
+? ③ My explanation ends here. Now, any questions? → 私[わたし]の説明[せつめい]はこれで終[お]わります。… // ③ Minha explicação termina aqui. Bem, não há perguntas? | 私[わたし]の説明[せつめい]はこれで終[お]わります。さて、質問[しつもん]はありませんか。
+
+# I 6a
+@ 論理[ろんり]展開[てんかい] 1 | Logical sequence 1 | Sequência lógica 1
+? ① 姓[せい]を先[さき]に言[い]う。…姓[せい]はひらがなやかたかなではなく、漢字[かんじ]で書[か]き表[あらわ]す。 | それに
+? ② 一[ひと]つの漢字[かんじ]にいろいろな読[よ]み方[かた]がある。…、日本人[にほんじん]の姓[せい]の読[よ]み方[かた]も難[むずか]しい。 | だから
+? ③ 日本人[にほんじん]の姓[せい]はいろいろな読[よ]み方[かた]がある。…、「谷沢[やざわ]」という姓[せい]は「やざわ」と読[よ]んだり、「たにさわ」と読[よ]んだりする。 | たとえば
+? ④ 正[ただ]しい読[よ]み方[かた]は、本人[ほんにん]に確[たし]かめるしかない。…、日本人[にほんじん]の姓[せい]はいったいいくつあるのだろうか。 | さて
+
+# I 6b
+! 下[した]から適切[てきせつ]なものを選[えら]んで、文[ぶん]を完成[かんせい]しなさい。 | Choose the right sentence to continue each one. | Escolha a expressão adequada e complete as frases.
+? ① 日本人[にほんじん]の姓[せい]はいろいろな読[よ]み方[かた]がある。たとえば、… | たとえば、「谷沢[やざわ]」という姓[せい]は「やざわ」と読[よ]んだり、「たにさわ」と読[よ]んだりする。
+? ② 日本人[にほんじん]は名前[なまえ]を言[い]うとき、姓[せい]を先[さき]に言[い]う。それに、… | それに、姓[せい]はひらがなやかたかなではなく、漢字[かんじ]で書[か]き表[あらわ]す。
+? ③ 日本[にほん]の漢字[かんじ]は、一[ひと]つの漢字[かんじ]にいろいろな読[よ]み方[かた]がある。だから、… | だから、日本人[にほんじん]の姓[せい]の読[よ]み方[かた]も難[むずか]しい。
+? ④ 正[ただ]しい読[よ]み方[かた]は、本人[ほんにん]に確[たし]かめるしかない。さて、… | さて、日本人[にほんじん]の姓[せい]はいったいいくつあるのだろうか。
+
+# I 7a
+* Text: I 1a in the polite style (言います, 書き表します, あります, そうです, 難しいです). | Texto: I 1a no estilo formal (言います, 書き表します, あります, そうです, 難しいです).
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write in Japanese. | Escreva em japonês.
+? ① Yazawa Kenta // ① Yazawa Kenta | 谷沢[やざわ]健太[けんた]
+? ② surname // ② sobrenome | 姓[せい]
+? ③ is written // ③ é expresso | 書[か]き表[あらわ]します
+? ④ readings // ④ leituras | 読[よ]み方[かた]
+
+# I 7b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings in hiragana. | Escreva a leitura em hiragana.
+? 谷沢[やざわ]健太[けんた] / 申[もう]します / 書[か]き表[あらわ]します / 難[むずか]しい | やざわけんた / もうします / かきあらわします / むずかしい
+! 次[つぎ]の文[ぶん]を日本語[にほんご]にしなさい。 | Write in Japanese. | Escreva em japonês.
+? ① Besides, the surname is written in kanji, not hiragana or katakana. // ① Além disso, o sobrenome é expresso em kanji e não em hiragana ou katakana. | それに姓[せい]はひらがなやかたかなではなく、漢字[かんじ]で書[か]き表[あらわ]します。
+? ② A single Japanese kanji has many readings. // ② O kanji japonês possui várias leituras para um único kanji. | 日本[にほん]の漢字[かんじ]は、一[ひと]つの漢字[かんじ]にいろいろな読[よ]み方[かた]があります。
+? ③ So Japanese surnames are hard to read too. // ③ Por isso a leitura do sobrenome dos japoneses também é difícil. | だから、日本人[にほんじん]の姓[せい]の読[よ]み方[かた]も難[むずか]しいです。
+
+# I 8a
+* Text: I 1b in the polite style. | Texto: I 1b no estilo formal.
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write in Japanese. | Escreva em japonês.
+? ① confirm // ① confirmar | 確[たし]かめる
+? ② over 200,000 kinds // ② mais de duzentos mil tipos | 二十万[にじゅうまん]種類[しゅるい]以上[いじょう]
+? ③ Sato // ③ Sato | 佐藤[さとう]
+? ④ one character // ④ uma letra | 一文字[ひともじ]
+
+# I 8b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings in hiragana. | Escreva a leitura em hiragana.
+? 本人[ほんにん] / 存在[そんざい]する / 佐藤[さとう] / 長谷川[はせがわ] | ほんにん / そんざいする / さとう / はせがわ
+! 次[つぎ]の文[ぶん]を日本語[にほんご]にしなさい。 | Write in Japanese. | Escreva em japonês.
+? ① For example, 谷沢[やざわ] can be read Yazawa or Tanisawa. // ① Por exemplo, o sobrenome “Yazawa” pode ser lido como “Yazawa” ou “Tanisawa”. | たとえば、「谷沢[やざわ]」という姓[せい]は「やざわ」と読[よ]んだり、「たにさわ」と読[よ]んだりします。
+? ② The only way to know the right reading is to ask the person. // ② Para saber a leitura correta não há outra maneira senão confirmar com a própria pessoa. | 正[ただ]しい読[よ]み方[かた]は、本人[ほんにん]に確[たし]かめるしかありません。
+? ③ Now, how many Japanese surnames are there? // ③ Bem, afinal quantos sobrenomes de japoneses existem? | さて、日本人[にほんじん]の姓[せい]はいったいいくつあるのでしょうか。
+
+# I 9a
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text with それに, だから, たとえば, さて. | Complete o texto com それに, だから, たとえば, さて.
+? 姓[せい]を先[さき]に言[い]う。…姓[せい]はひらがなやかたかなではなく… / …日本人[にほんじん]の姓[せい]の読[よ]み方[かた]も難[むずか]しい。 / …「谷沢[やざわ]」という姓[せい]は… / …日本人[にほんじん]の姓[せい]はいったいいくつあるのだろうか。 | それに / だから / たとえば / さて
+
+# I 9b
+? ① 日本人[にほんじん]は姓[せい]をどのように書[か]き表[あらわ]しますか。 | ひらがなやかたかなではなく、漢字[かんじ]で書[か]き表[あらわ]します。 | How do Japanese people write their surnames? | Como os japoneses escrevem o sobrenome?
+? ② 日本人[にほんじん]の姓[せい]はいくつありますか。 | 二十万[にじゅうまん]種類[しゅるい]以上[いじょう]存在[そんざい]するという人[ひと]もいます。 | How many Japanese surnames are there? | Quantos sobrenomes japoneses existem?
+
+# I 10a
+* Full text of I 1a–1b to read aloud and time; the kanji in the final box (姓, 沢, 存, 在, 藤…) are writing practice. | Texto completo de I 1a–1b para ler em voz alta e cronometrar; os kanji do quadro final (姓, 沢, 存, 在, 藤…) são para praticar a escrita.
