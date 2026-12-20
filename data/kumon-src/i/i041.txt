@@ -1,0 +1,48 @@
+title: I 41–50 · Story 1: Greetings | I 41–50 · História 1: Cumprimentos
+description: ストーリー 1: texto sobre cumprimentos em japonês (あいさつ). | ストーリー 1: texto sobre cumprimentos em japonês.
+
+# I 41a
+@ ストーリー 1 | Story 1 | História 1
+> 日本語[にほんご]~Japanese~japonês|に~in~em|は~(topic)~(tópico)|さまざまな~various~diversos|あいさつ~greetings~cumprimentos|が~(subject)~(sujeito)|ある~there are~há|。~.~.
+= Japanese has a variety of greetings. | Em japonês, há diversos cumprimentos.
+> たとえば~for example~por exemplo|「~“~“|おはよう~good morning~bom dia|」~”~”|「~“~“|ありがとう~thank you~obrigado|」~”~”|「~“~“|いただきます~itadakimasu~itadakimasu|」~”~”|など~etc.~etc.|だ~is~é|。~.~.
+= For example, “ohayo”, “arigato” and “itadakimasu.” | Por exemplo, “ohayo (bom dia)”, “arigato (obrigado)”, “itadakimasu (antes das refeições)”, etc.
+> 日本語[にほんご]~Japanese~japonês|を~(object)~(objeto)|学習[がくしゅう]する~to study~estudar|なら~if~se|ば~(cond.)~(cond.)|、~,~,|漢字[かんじ]~kanji~kanji|や~and~e|文法[ぶんぽう]~grammar~gramática|を~(object)~(objeto)|覚[おぼ]える~to memorize~memorizar|よりも~rather than~antes de|先[さき]に~first~primeiro|、~,~,|あいさつ~greetings~cumprimentos|を~(object)~(objeto)|覚[おぼ]えた~覚[おぼ]える~memorize~aprender|ほうがいい~had better~é melhor|だろう~probably~provavelmente|。~.~.
+= If you study Japanese, it's probably better to learn greetings before kanji and grammar. | Se estudar japonês, provavelmente é melhor aprender os cumprimentos antes de aprender o kanji ou a gramática.
+> なぜなら~because~porque|、~,~,|あいさつ~greetings~cumprimentos|は~(topic)~(tópico)|日常[にちじょう]生活[せいかつ]~daily life~cotidiano|で~in~no|最[もっと]も~most~mais|よく~often~frequentemente|使[つか]われる~使[つか]う~are used~utilizados|言葉[ことば]~words~expressões|だから~because~pois|だ~is~são|。~.~.
+= Because greetings are the words most used in daily life. | Porque os cumprimentos são as expressões mais utilizadas no cotidiano.
+> 人[ひと]~people~pessoas|と~and~e|人[ひと]~people~pessoas|の~between~entre|つながり~connection~relacionamento|は~(topic)~(tópico)|、~,~,|まず~first~primeiro|あいさつ~greetings~cumprimento|から~from~de|始[はじ]まる~to begin~começa|。~.~.
+= Relationships between people begin with greetings. | O relacionamento entre as pessoas começa pelo cumprimento.
++ 日常[にちじょう]生活[せいかつ]~daily life~cotidiano
++ つながり~connection~relacionamento
++ 文法[ぶんぽう]~grammar~gramática
+
+# I 41b
+@ 本文[ほんぶん]の内容[ないよう]に合[あ]うものに✓をつけなさい。 | Mark the statements that match the text. | Marque as alternativas corretas segundo o texto.
+? ① たとえば「おはよう」は日本語[にほんご]のあいさつだ。 | 正[ただ]しい（○）
+? ② あいさつより日本語[にほんご]の文法[ぶんぽう]を先[さき]に覚[おぼ]えなければならない。 | 正[ただ]しくない（×）
+? ③ 日常[にちじょう]生活[せいかつ]で最[もっと]もよく使[つか]う言葉[ことば]はあいさつだ。 | 正[ただ]しい（○）
+
+# I 42a
+> 日本語[にほんご]~Japanese~japonês|を~(object)~(objeto)|上手[じょうず]に~skillfully~com perfeição|発音[はつおん]できても~発音[はつおん]する~even if one can pronounce~mesmo que consiga pronunciar|、~,~,|あいさつ~greetings~cumprimentos|を~(object)~(objeto)|知[し]らなければ~知[し]る~if one doesn't know~se não souber|日本語[にほんご]~Japanese~japonês|が~(subject)~(sujeito)|できる~can~dominar|とは~that~que|言[い]えない~言[い]う~can't say~não se pode dizer|。~.~.
+= Even if you pronounce Japanese well, you can't say you know Japanese if you don't know the greetings. | Mesmo que consiga pronunciar bem o japonês, se não souber os cumprimentos, não se pode dizer que domina o japonês.
+> それに~besides~além disso|、~,~,|いくら~no matter how much~não importa o quanto|日本語[にほんご]~Japanese~japonês|の~of~de|読[よ]み書[か]き~reading and writing~leitura e escrita|が~(subject)~(sujeito)|できても~できる~even if one can~mesmo que consiga|、~,~,|あいさつ~greetings~cumprimentar|が~(subject)~(sujeito)|できないと~できる~if one can't~se não conseguir|、~,~,|失礼[しつれい]な~rude~mal-educada|人[ひと]だ~person~pessoa|と~that~que|思[おも]われる~思[おも]う~be thought~ser considerada|かもしれない~may~talvez|。~.~.
+= Besides, no matter how well you read and write, if you can't greet people you may be thought rude. | Além disso, não importa o quanto consiga ler e escrever em japonês, se não conseguir cumprimentar, talvez passe a ser considerada uma pessoa mal-educada.
+> ところが~however~no entanto|、~,~,|あいさつ~greetings~cumprimento|さえ~just~só|できれば~できる~if one can~se conseguir|、~,~,|相手[あいて]~the other person~a outra pessoa|に~(indirect obj.)~(objeto indireto)|いい~good~boa|印象[いんしょう]~impression~impressão|を~(object)~(objeto)|持[も]ってもらえる~持[も]つ~can get~pode causar|。~.~.
+= However, if you can just greet people well, you'll give a good impression. | No entanto, só com o cumprimento, é possível passar uma boa impressão à outra pessoa.
++ 印象[いんしょう]~impression~impressão
++ 失礼[しつれい]な~rude~mal-educado
+
+# I 42b
+? ① 日本語[にほんご]にはどんなあいさつがありますか。 | 「おはよう」「ありがとう」「いただきます」などがあります。
+? ② 漢字[かんじ]や文法[ぶんぽう]より先[さき]に、何[なに]を覚[おぼ]えたほうがいいですか。 | あいさつを覚[おぼ]えたほうがいいです。
+? ③ あいさつは日常[にちじょう]生活[せいかつ]で何[なん]ですか。 | 最[もっと]もよく使[つか]われる言葉[ことば]です。
+
+# I 43a
+@ ストーリー 1 | Story 1 | História 1
+* Text: greetings in the morning (おはようございます / おはよう) depending on who you speak to. | Texto: cumprimentos de manhã (おはようございます / おはよう) conforme com quem se fala.
+> 日本人[にほんじん]~Japanese people~os japoneses|は~(topic)~(tópico)|朝[あさ]~morning~de manhã|会[あ]ったら~会[あ]う~when meeting~quando encontram|、~,~,|「~“~“|おはよう~good morning~bom dia|ございます~(polite)~(polite)|」~”~”|と~(quote)~(citação)|言[い]う~say~cumprimentam|。~.~.
+= When Japanese people meet in the morning, they say “ohayo gozaimasu.” | Os japoneses, quando se encontram de manhã, cumprimentam dizendo “ohayo gozaimasu”.
+> 目上[めうえ]~superior~superior|の~of~de|人[ひと]~person~pessoa|に~to~a|は~(topic)~(tópico)|「~“~“|おはよう~good morning~bom dia|ございます~(polite)~(polite)|」~”~”|と~(quote)~(citação)|言[い]い~言[い]う~say~diz|、~,~,|家族[かぞく]~family~familiares|や~and~ou|友達[ともだち]~friends~amigos|には~to~a|「~“~“|おはよう~good morning~bom dia|」~”~”|と~(quote)~(citação)|言[い]う~say~diz|。~.~.
+= To superiors you say “ohayo gozaimasu”; to family or friends you say “ohayo.” | A pessoas superiores, diz “ohayo gozaimasu”; para familiares e amigos, “ohayo”.
++ 目上[めうえ]~superior~superior (hierarquia)

@@ -71,3 +71,68 @@ description: 論理展開 4: 〜からには, 〜どころか, せっかく〜�
 ? ② 呼[よ]んでくれた → convidou-me, mas infelizmente // ② 呼[よ]んでくれた → invited me, but | せっかく呼[よ]んでくれたのに
 ? ③ 動詞[どうし]の活用[かつよう]を覚[おぼ]えた → memorizou a conjugação dos verbos, mas // ③ 動詞[どうし]の活用[かつよう]を覚[おぼ]えた → memorized the conjugations, but | せっかく動詞[どうし]の活用[かつよう]を覚[おぼ]えたのに
 ? ④ 時計[とけい]を買[か]ってあげた → comprou-lhe um relógio, mas // ④ 時計[とけい]を買[か]ってあげた → bought him a watch, but | せっかく時計[とけい]を買[か]ってあげたのに
+
+# I 34b
+? ① Came from far away, but unfortunately the shop was closed. // ① Veio de longe, mas infelizmente a loja estava fechada. | せっかく遠[とお]くから来[き]たのに、お店[みせ]が閉[し]まっていた。
+? ② Invited me, but unfortunately I couldn't go; sorry. // ② Convidou-me, mas infelizmente não pude ir; desculpe. | せっかく呼[よ]んでくれたのに、行[い]けなくてごめんね。
+? ③ Memorized the conjugations, but unfortunately didn't come up on the test. // ③ Memorizei a conjugação dos verbos, mas não caiu no teste. | せっかく動詞[どうし]の活用[かつよう]を覚[おぼ]えたのに、試験[しけん]に出[で]なかった。
+? ④ Bought him a watch, but he doesn't seem to like it. // ④ Comprei-lhe um relógio, mas parece que não gostou. | せっかく時計[とけい]を買[か]ってあげたのに、気[き]に入[い]らないようだ。
+
+# I 35a
+* 〜からといって: just because ~ (doesn't necessarily follow). | 〜からといって: só pelo fato de ~.
+? お金持[かねも]ち → só pelo fato de ser rico // お金持[かねも]ち → just because (he) is rich | お金持[かねも]ちだからといって
+? ① 安[やす]い → só pelo fato de ser barato // ① 安[やす]い → just because it's cheap | 安[やす]いからといって
+? ② 混[こ]んでいる → só pelo fato de estar cheio // ② 混[こ]んでいる → just because it's crowded | 混[こ]んでいるからといって
+? ③ 日本人[にほんじん]だ → só pelo fato de ser japonês // ③ 日本人[にほんじん]だ → just because (he) is Japanese | 日本人[にほんじん]だからといって
+
+# I 35b
+? ① Just because you're rich doesn't mean you're happy. // ① Só pelo fato de ser rico, não quer dizer que seja feliz. | お金持[かねも]ちだからといって、幸[しあわ]せだとは限[かぎ]らない。
+? ② Just because it's cheap, you don't need to buy so much. // ② Só pelo fato de ser barato, não é necessário comprar tanto assim. | 安[やす]いからといって、そんなにたくさん買[か]う必要[ひつよう]はない。
+? ③ Just because it's crowded, you shouldn't cut in line. // ③ Só pelo fato de estar cheio, não pode furar a fila. | 混[こ]んでいるからといって、割[わ]り込[こ]みをしてはいけない。
+? ④ Just because someone is Japanese doesn't mean they always use polite language correctly. // ④ Só pelo fato de ser japonês, não quer dizer que todos usem corretamente a linguagem de tratamento. | 日本人[にほんじん]だからといって、皆[みんな]が正[ただ]しい敬語[けいご]を使[つか]えるわけではない。
+
+# I 36a
+* Review of 〜からには, 〜どころか, せっかく〜のに, 〜からといって. | Revisão de 〜からには, 〜どころか, せっかく〜のに, 〜からといって.
+? 日本[にほん]に来[き]る → uma vez que veio ao Japão | 日本[にほん]に来[き]たからには
+? 注文[ちゅうもん]する → uma vez que fez o pedido | 注文[ちゅうもん]したからには
+? すいている → não estava vazio, em vez disso | すいているどころか
+? 楽[たの]しみにしていた → com tanta expectativa, mas | せっかく楽[たの]しみにしていたのに
+
+# I 36b
+? ① Far from being empty, it was full of children. // ① Não estava vazio, em vez disso estava cheio de crianças. | すいているどころか、子供[こども]たちでいっぱいだった。
+? ② Just because he's Japanese doesn't mean he's good at honorifics. // ② Não significa que todos conseguem usar corretamente a linguagem de tratamento só pelo fato de ser japonês. | 日本人[にほんじん]だからといって、皆[みんな]が正[ただ]しい敬語[けいご]を使[つか]えるわけではない。
+? ③ Since you placed the order, you must eat it. // ③ Uma vez que fez o pedido, é preciso comer tudo. | 注文[ちゅうもん]したからには、全部[ぜんぶ]食[た]べなければならない。
+? ④ Just because you want it, you shouldn't buy everything. // ④ Não pode comprar tudo só pelo fato de querer. | ほしいからといって、どれもこれも買[か]ってはいけない。
+? ⑤ I was looking forward to it, but it's crowded. // ⑤ Estava com expectativa, mas infelizmente estava lotado. | せっかく楽[たの]しみにしていたのに、すごく混[こ]んでいた。
+? ⑥ Far from cool, it's over thirty degrees. // ⑥ Não está fresco, a temperatura é de mais de trinta graus. | すずしいどころか、気温[きおん]は三十度[さんじゅうど]以上[いじょう]だ。
+? ⑦ Since we came to Japan, let's go to Disneyland. // ⑦ Uma vez que viemos ao Japão, vamos à Disneylândia. | 日本[にほん]に来[き]たからには、ディズニーランドに行[い]こう。
+
+# I 37a
+? ① weekday // ① dia de semana | 平日[へいじつ]
+? ② line // ② fila | 行列[ぎょうれつ]
+? ③ it was necessary to wait in line // ③ era necessário ficar na fila | 並[なら]ばなければならなかった
+
+# I 37b
+* Readings: へいじつ, ぎょうれつ, こうしん, ならばなければ. | Leituras: へいじつ, ぎょうれつ, ならばなければ.
+? ① Uma vez que viemos ao Japão, vamos à Disneylândia. // ① Since we came to Japan, let's go to Disneyland. | 日本[にほん]に来[き]たからには、ディズニーランドに行[い]こう。
+? ② É dia de semana, então certamente estará vazio. // ② It's a weekday, so surely it will be empty. | 平日[へいじつ]だから、きっとすいているでしょう。
+? ③ A Disneylândia não estava vazia; em vez disso estava cheia de crianças. // ③ Disneyland wasn't empty; it was full of children. | ディズニーランドはすいているどころか、子供[こども]たちでいっぱいでした。
+
+# I 38a
+? ① chapéu // ① hat | 帽子[ぼうし]
+? ② ficar entretido // ② to be absorbed | 夢中[むちゅう]になった
+? ③ as horas se passaram // ③ time passed | 時間[じかん]がたつ
+
+# I 38b
+? ① Estava com expectativa, mas infelizmente está bastante lotado, não é mesmo? // ① I was looking forward to it, but it's really crowded. | せっかく楽[たの]しみにしていたのに、すごく混[こ]んでいるね。
+? ② Se ficar comprando de tudo, só pelo fato de querer, vai ficar sem dinheiro. // ② If you buy everything just because you want it, you'll run out of money. | ほしいからといって、どれもこれも買[か]っていたら、お金[かね]がなくなっちゃうよ。
+
+# I 39a
+* Complete text I 31 with からには, せっかく, どころか, からといって. | Complete o texto I 31 com からには, せっかく, どころか, からといって.
+
+# I 39b
+? ① 二人[ふたり]は日本[にほん]のどこに行[い]きましたか。 | ディズニーランドに行[い]きました。
+? ② アトラクションの前[まえ]に、どこに入[はい]りましたか。 | お土産[みやげ]屋[や]さんに入[はい]りました。
+
+# I 40a
+* Review: kanji of text I 31 (平日, 行列, 帽子, 夢中, 時間, 買). | Revisão: kanji do texto I 31 (平日, 行列, 帽子, 夢中, 時間, 買).
