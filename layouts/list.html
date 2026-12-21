@@ -5,6 +5,7 @@
     <h1>{{ .Title }}</h1>
     {{ with .Description }}<p>{{ . }}</p>{{ end }}
   </header>
+  <div class="text-tools">{{ partial "furigana-switch.html" . }}</div>
   {{ with .Content }}<div class="reading">{{ . }}</div>{{ end }}
   {{ if eq .Section "stories" }}
     {{ $stories := .RegularPages }}
