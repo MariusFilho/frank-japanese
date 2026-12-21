@@ -248,7 +248,10 @@ class PublishedSite(unittest.TestCase):
                     self.assertEqual(hrefs["en"], BASE + path.parent.relative_to(PUBLIC).as_posix() + "/")
                     self.assertEqual(hrefs["pt-BR"], BASE + "pt-br/" + path.parent.relative_to(PUBLIC).as_posix() + "/")
                     self.assertEqual([a["hreflang"] for a in switch if a.get("aria-current") == "true"], [current])
-                    self.assertEqual(len([b for b in page.select("button") if "data-furigana-toggle" in b]), 1)
+                    toggles = [b for b in page.select("button") if "data-furigana-toggle" in b]
+                    # One in the header, plus a switch before the text of the page (and of each story card).
+                    self.assertEqual(len([b for b in toggles if "furigana-switch" not in b.get("class", "")]), 1)
+                    self.assertGreaterEqual(len([b for b in toggles if "furigana-switch" in b.get("class", "")]), 1)
 
     def test_story_reference_dialogs_offer_real_embeds(self):
         for path in (PUBLIC / "stories").glob("*/index.html"):
