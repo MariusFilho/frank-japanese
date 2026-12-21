@@ -167,6 +167,12 @@ other = "Página não encontrada"
 [frank-furigana]
 other = "Furigana"
 
+[frank-furigana-on]
+other = "Furigana: ligada"
+
+[frank-furigana-off]
+other = "Furigana: desligada"
+
 [frank-furigana-label]
 other = "Mostrar a leitura furigana sobre os kanji"
 

@@ -18,6 +18,7 @@
   <section class="spread">
     <figure class="spread-art"><img src="{{ partial "fingerprinted.html" (.Get 0) }}" alt="{{ .Get 1 }}" loading="lazy"></figure>
     <div class="spread-text">
+      <div class="text-tools">{{ partial "furigana-switch.html" . }}</div>
       <div class="passage-audio">
         <p>{{ T "frank-listen-passage" }}</p>
         <audio controls preload="none" src="{{ $audio | relURL }}" aria-label="{{ T "frank-listen-passage" }}" data-passage="{{ $script }}" data-passage-ruby="{{ delimit $ruby "\n" }}"></audio>

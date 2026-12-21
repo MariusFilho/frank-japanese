@@ -1425,3 +1425,17 @@ html[data-line-hints="on"] .line-hint {
 .spread-plain .passage-audio .audio {
   margin-left: 0;
 }
+
+/* A furigana switch sits before every text: at the top of each page and of each story or Renshū card. */
+.text-tools {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0 0 0.75rem;
+}
+.furigana-switch .furigana-off,
+html[data-furigana="off"] .furigana-switch .furigana-on {
+  display: none;
+}
+html[data-furigana="off"] .furigana-switch .furigana-off {
+  display: inline;
+}

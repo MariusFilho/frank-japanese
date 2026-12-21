@@ -18,6 +18,7 @@
   {{- $audio := printf "audio/passages/%s.mp3" (substr (sha256 $script) 0 20) -}}
   <section class="spread spread-plain">
     <div class="spread-text">
+      <div class="text-tools">{{ partial "furigana-switch.html" . }}</div>
       {{ range $i, $paragraph := $paragraphs }}<p class="japanese-line" lang="ja">{{ partial "japanese-line.html" $paragraph.tokens }}</p><p class="line-hint" data-line-pronunciation="{{ index $spoken $i }}"></p>{{ end }}
       <div class="passage-audio">
         <p>{{ T "frank-listen-text" }}</p>

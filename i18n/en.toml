@@ -161,6 +161,12 @@ other = "Page not found"
 [frank-furigana]
 other = "Furigana"
 
+[frank-furigana-on]
+other = "Furigana: on"
+
+[frank-furigana-off]
+other = "Furigana: off"
+
 [frank-furigana-label]
 other = "Show furigana readings above kanji"
 

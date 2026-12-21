@@ -16,6 +16,7 @@
     {{ if and (not $story) (ne .Section "vocabulary") (gt (len (findRE "<li>" .TableOfContents)) 2) }}
     <details class="lesson-toc"><summary>{{ T "frank-in-lesson" }}</summary>{{ .TableOfContents }}</details>
     {{ end }}
+    <div class="text-tools">{{ partial "furigana-switch.html" . }}</div>
     <div class="reading">{{ .Content }}</div>
     {{ if or (eq .Section "lessons") $story (eq .Section "renshu") }}
       {{ $series := .CurrentSection.RegularPages.ByWeight }}
