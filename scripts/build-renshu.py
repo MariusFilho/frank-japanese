@@ -37,6 +37,14 @@ INTRO = {
     "en": ("Renshū", "My study worksheets, transcribed: read each text through, tap any word, play the sentences and answer the exercises aloud."),
     "pt": ("Renshū", "Minhas folhas de estudo transcritas: leia o texto corrido, toque nas palavras, ouça as frases e responda os exercícios em voz alta."),
 }
+# Folders that are not worksheet levels: their own name, description and place (first in the list).
+SPECIAL = {
+    "classicos": {
+        "en": ("Classics", "Original Japanese classics, complete and unabridged: tap any word, listen to each passage, open the translation."),
+        "pt": ("Clássicos", "Clássicos japoneses no texto original, completos: toque nas palavras, ouça cada trecho e abra a tradução."),
+        "weight": 1,
+    },
+}
 LEVEL_DESC = {
     "en": "Japanese practice, level {L}, transcribed sheet by sheet.",
     "pt": "Prática de japonês, nível {L}, transcrito folha por folha.",
@@ -144,6 +152,14 @@ def convert(path):
         where = f"{path.relative_to(ROOT)}:{no}"
         s = line.strip()
         if not s or s.startswith(";"):
+            continue
+        if s.startswith("weight:"):
+            meta["weight"] = int(s.split(":", 1)[1])
+            continue
+        if s == "/":
+            # Paragraph break: the passage so far becomes its own card.
+            if passage:
+                flush_passage(passage, body)
             continue
         if s.startswith("title:") or s.startswith("description:"):
             k, v = s.split(":", 1)
@@ -287,11 +303,15 @@ def main():
         for L, out in OUT.items():
             d = out / lvl
             d.mkdir(parents=True, exist_ok=True)
-            (d / "_index.md").write_text(front(LEVEL_NAMES[L].format(L=LV), LEVEL_DESC[L].format(L=LV), order), encoding="utf-8")
+            if lvl in SPECIAL:
+                name, desc = SPECIAL[lvl][L]
+                (d / "_index.md").write_text(front(name, desc, SPECIAL[lvl]["weight"]), encoding="utf-8")
+            else:
+                (d / "_index.md").write_text(front(LEVEL_NAMES[L].format(L=LV), LEVEL_DESC[L].format(L=LV), order), encoding="utf-8")
         for src in sorted(lvl_dir.glob("*.txt")):
             meta, body = convert(src)
             m = re.search(r"(\d+)$", src.stem)
-            weight = int(m.group(1)) if m else 999
+            weight = meta.get("weight") or (int(m.group(1)) if m else 999)
             default_title = f"{LV} {weight}–{weight + 9}" if m else src.stem
             for i, L in enumerate(("en", "pt")):
                 title = (meta.get("title") or [default_title, default_title])[i] or default_title

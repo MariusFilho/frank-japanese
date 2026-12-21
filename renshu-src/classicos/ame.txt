@@ -1,0 +1,92 @@
+title: Ame ni mo makezu · Miyazawa Kenji | Ame ni mo makezu · Miyazawa Kenji
+description: 雨ニモマケズ (1931), the complete poem in its original katakana. | 雨ニモマケズ (1931), o poema completo no katakana original.
+weight: 3
+
+@ 雨[あめ]ニモマケズ · 宮沢[みやざわ]賢治[けんじ] | Unbeaten by the rain · Miyazawa Kenji | Sem se render à chuva · Miyazawa Kenji
+* Written in pencil in Kenji's notebook in November 1931 and found after his death. It uses old katakana spelling: サウ is read そう, ヰ is い, イヽ is いい, イヒ is いい, クヮ is か. [The original, set vertically (PDF)](/frank-japanese/pdf/tres-classicos-japoneses.pdf). | Escrito a lápis no caderno de Kenji em novembro de 1931 e encontrado depois da sua morte. Usa a grafia antiga em katakana: サウ se lê そう, ヰ é い, イヽ é いい, イヒ é いい, クヮ é か. [O original, em escrita vertical (PDF)](/frank-japanese/pdf/tres-classicos-japoneses.pdf).
++ マケズ~負[ま]ける~not giving in~sem se render
++ 丈夫[じょうぶ]ナ~丈夫[じょうぶ]~sturdy~forte, resistente
++ 慾[よく]~desire, greed~desejo, ambição
++ 玄米[げんまい]~brown rice~arroz integral
++ 看病[かんびょう]~nursing the sick~cuidar de um doente
++ デクノボー~a useless fool~um tonto, um inútil
+
+> 雨[あめ]ニモ~雨[あめ]~even to the rain~nem à chuva|マケズ~負[ま]ける~not giving in~sem se render
+= Unbeaten by the rain, | Sem me render à chuva,
+> 風[かぜ]ニモ~風[かぜ]~even to the wind~nem ao vento|マケズ~負[ま]ける~not giving in~sem se render
+= unbeaten by the wind, | sem me render ao vento,
+> 雪[ゆき]ニモ~雪[ゆき]~even to the snow~nem à neve|夏[なつ]ノ~夏[なつ]~of summer~do verão|暑[あつ]サニモ~暑[あつ]さ~even to the heat~nem ao calor|マケヌ~負[ま]ける~that does not give in~que não se rende
+= unbeaten by the snow or the summer heat, | sem me render à neve nem ao calor do verão,
+> 丈夫[じょうぶ]ナ~丈夫[じょうぶ]~sturdy~forte|カラダヲ~体[からだ]~a body (object)~um corpo (objeto)|モチ~持[も]つ~having~tendo
+= with a sturdy body, | com um corpo forte,
+> 慾[よく]ハ~慾[よく]~desire (topic)~desejo (tópico)|ナク~無[な]い~without~sem
+= without greed, | sem ambição,
+> 決[けっ]シテ~決[けっ]して~never~jamais|瞋[いか]ラズ~瞋[いか]る~getting angry~se zangar
+= never angry, | jamais me zangando,
+> イツモ~always~sempre|シヅカニ~静[しず]か~quietly~serenamente|ワラッテヰル~笑[わら]う~smiling~sorrindo
+= always quietly smiling, | sempre sorrindo serenamente,
+/
+> 一日[いちにち]ニ~一日[いちにち]~a day~por dia|玄米[げんまい]~brown rice~arroz integral|四合[よんごう]ト~四合[よんごう]~four gō and~quatro gō e
+= eating four gō of brown rice a day, | comendo por dia quatro gō de arroz integral,
+> 味噌[みそ]ト~味噌[みそ]~miso and~missô e|少[すこ]シノ~少[すこ]し~a little~um pouco de|野菜[やさい]ヲ~野菜[やさい]~vegetables (object)~verduras (objeto)|タベ~食[た]べる~eating~comendo
+= miso and a few vegetables, | missô e um pouco de verduras,
+> アラユル~every~todas as|コトヲ~事[こと]~things (object)~coisas (objeto)
+= in all things | em todas as coisas
+> ジブンヲ~自分[じぶん]~myself (object)~a mim mesmo (objeto)|カンジョウニ~勘定[かんじょう]~into the account~na conta|入[い]レズニ~入[い]れる~without putting~sem colocar
+= leaving myself out of the reckoning, | sem levar a mim mesmo em conta,
+> ヨク~well~bem|ミキキシ~見聞[みき]きする~seeing and hearing~vendo e ouvindo|ワカリ~分[わ]かる~understanding~entendendo
+= looking, listening and understanding well, | observando, escutando e entendendo bem,
+> ソシテ~and~e|ワスレズ~忘[わす]れる~not forgetting~sem esquecer
+= and not forgetting; | e sem esquecer;
+/
+> 野原[のはら]ノ~野原[のはら]~in the field~do campo|松[まつ]ノ~松[まつ]~of pines~de pinheiros|林[はやし]ノ~林[はやし]~of the grove~do bosque|䕃[かげ]ノ~䕃[かげ]~in the shade~à sombra
+= in the shade of a pine grove in the fields, | à sombra de um bosque de pinheiros no campo,
+> 小[ちい]サナ~小[ちい]さい~small~pequena|萓[かや]ブキノ~萓[かや]葺[ぶ]き~thatched~de telhado de palha|小屋[こや]ニ~小屋[こや]~in a hut~numa cabana|ヰテ~居[い]る~living~morando
+= living in a small thatched hut; | morando numa pequena cabana de palha;
+> 東[ひがし]ニ~東[ひがし]~in the east~no leste|病気[びょうき]ノ~病気[びょうき]~sick~doente|コドモ~子供[こども]~a child~uma criança|アレバ~有[あ]る~if there is~se houver
+= if there is a sick child in the east, | se houver uma criança doente no leste,
+> 行[い]ッテ~行[い]く~going~indo|看病[かんびょう]シテヤリ~看病[かんびょう]する~nursing it~cuidando dela
+= going to nurse it; | ir cuidar dela;
+> 西[にし]ニ~西[にし]~in the west~no oeste|ツカレタ~疲[つか]れる~tired~cansada|母[はは]~mother~mãe|アレバ~有[あ]る~if there is~se houver
+= if there is a tired mother in the west, | se houver uma mãe cansada no oeste,
+> 行[い]ッテ~行[い]く~going~indo|ソノ~her~seus|稲[いね]ノ~稲[いね]~of rice~de arroz|朿[たば]ヲ~朿[たば]~sheaves (object)~feixes (objeto)|負[お]ヒ~負[お]う~carrying on my back~carregando nas costas
+= going to carry her sheaves of rice; | ir carregar seus feixes de arroz;
+> 南[みなみ]ニ~南[みなみ]~in the south~no sul|死[し]ニサウナ~死[し]にそう~about to die~prestes a morrer|人[ひと]~person~pessoa|アレバ~有[あ]る~if there is~se houver
+= if there is someone dying in the south, | se houver alguém prestes a morrer no sul,
+> 行[い]ッテ~行[い]く~going~indo|コハガラナクテモ~怖[こわ]がる~you need not be afraid~mesmo sem ter medo|イヽト~いい~it's all right~está tudo bem|イヒ~言[い]う~saying~dizendo
+= going to tell them there is no need to be afraid; | ir dizer que não precisa ter medo;
+> 北[きた]ニ~北[きた]~in the north~no norte|ケンクヮヤ~喧嘩[けんか]~a quarrel or~uma briga ou|ソショウガ~訴訟[そしょう]~a lawsuit (subject)~um processo (sujeito)|アレバ~有[あ]る~if there is~se houver
+= if there is a quarrel or a lawsuit in the north, | se houver uma briga ou um processo no norte,
+> ツマラナイカラ~つまらない~because it's pointless~porque não vale a pena|ヤメロト~止[や]める~"stop it"~“parem”|イヒ~言[い]う~saying~dizendo
+= telling them to stop, because it is pointless; | dizer que parem, porque não vale a pena;
+/
+> ヒドリノ~日照[ひど]り~of drought~da seca|トキハ~時[とき]~in times (topic)~nos tempos (tópico)|ナミダヲ~涙[なみだ]~tears (object)~lágrimas (objeto)|ナガシ~流[なが]す~shedding~derramando
+= shedding tears in times of drought, | derramando lágrimas nos tempos de seca,
+> サムサノ~寒[さむ]さ~cold~frio|ナツハ~夏[なつ]~in a summer (topic)~num verão (tópico)|オロオロ~anxiously~aflito|アルキ~歩[ある]く~walking~andando
+= walking about anxiously in a cold summer, | andando aflito num verão frio,
+> ミンナニ~皆[みんな]~by everyone~por todos|デクノボート~木偶[でく]の坊[ぼう]~a useless fool~de tonto|ヨバレ~呼[よ]ぶ~being called~sendo chamado
+= called a useless fool by everyone, | chamado de tonto por todos,
+> ホメラレモ~褒[ほ]める~praised~elogiado|セズ~する~not even being~sem ser
+= not praised, | sem ser elogiado,
+> クニモ~苦[く]~a burden either~nem um fardo|サレズ~される~not being made~sem ser considerado
+= and not a burden to anyone: | e sem ser um fardo para ninguém:
+> サウイフ~そういう~that kind of~desse tipo|モノニ~者[もの]~a person~uma pessoa
+= that is the kind of person | é esse tipo de pessoa
+> ワタシハ~私[わたし]~I (topic)~eu (tópico)|ナリタイ~成[な]る~want to become~quero me tornar
+= I want to become. | que eu quero me tornar.
+/
+* Below the poem Kenji wrote a list of Buddhist invocations from the Lotus Sutra. | Abaixo do poema, Kenji escreveu uma lista de invocações budistas do Sutra do Lótus.
+> 南無[なむ]~praise to~louvor a|無辺行[むへんぎょう]~Muhengyō~Muhengyō|菩薩[ぼさつ]~bodhisattva~bodisatva
+= Praise to the bodhisattva Boundless Practice. | Louvor ao bodisatva Prática Sem Limites.
+> 南無[なむ]~praise to~louvor a|上行[じょうぎょう]~Jōgyō~Jōgyō|菩薩[ぼさつ]~bodhisattva~bodisatva
+= Praise to the bodhisattva Superior Practice. | Louvor ao bodisatva Prática Superior.
+> 南無[なむ]~praise to~louvor a|多宝[たほう]~Tahō~Tahō|如来[にょらい]~Buddha~Buda
+= Praise to the Buddha Many Treasures. | Louvor ao Buda Muitos Tesouros.
+> 南無[なむ]~praise to~louvor a|妙法蓮華経[みょうほうれんげきょう]~the Lotus Sutra~o Sutra do Lótus
+= Praise to the Lotus Sutra. | Louvor ao Sutra do Lótus.
+> 南無[なむ]~praise to~louvor a|釈迦牟尼仏[しゃかむにぶつ]~Shakyamuni Buddha~Buda Shakyamuni
+= Praise to Shakyamuni Buddha. | Louvor ao Buda Shakyamuni.
+> 南無[なむ]~praise to~louvor a|浄行[じょうぎょう]~Jōgyō~Jōgyō|菩薩[ぼさつ]~bodhisattva~bodisatva
+= Praise to the bodhisattva Pure Practice. | Louvor ao bodisatva Prática Pura.
+> 南無[なむ]~praise to~louvor a|安立行[あんりゅうぎょう]~Anryūgyō~Anryūgyō|菩薩[ぼさつ]~bodhisattva~bodisatva
+= Praise to the bodhisattva Firm Practice. | Louvor ao bodisatva Prática Firme.

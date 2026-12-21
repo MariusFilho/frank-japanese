@@ -1,0 +1,363 @@
+title: Gon the Fox · Niimi Nankichi | Gon, a raposa · Niimi Nankichi
+description: ごん狐 (1932), the complete original text. | ごん狐 (1932), o texto original completo.
+weight: 1
+
+@ ごん狐[ぎつね] · 新美[にいみ]南吉[なんきち] | Gon the Fox · Niimi Nankichi | Gon, a raposa · Niimi Nankichi
+* Niimi Nankichi published this story in 1932, at eighteen, in the magazine Akai Tori; it is read in every Japanese primary school. Villagers speak the old Chita dialect: おっ母 (mother), おれあ (I), わからん (don't know). A simpler retelling is in the stories: [Gon, the Little Fox](/stories/gongitsune.md). [The original, set vertically (PDF)](/frank-japanese/pdf/tres-classicos-japoneses.pdf). | Niimi Nankichi publicou esta história em 1932, aos dezoito anos, na revista Akai Tori; ela é lida em todas as escolas primárias do Japão. Os aldeões falam o antigo dialeto de Chita: おっ母 (mãe), おれあ (eu), わからん (não sei). Uma versão simplificada está nas histórias: [Gon, a raposinha](/stories/gongitsune.md). [O original, em escrita vertical (PDF)](/frank-japanese/pdf/tres-classicos-japoneses.pdf).
++ 狐[きつね]~fox~raposa
++ いたずら~mischief, prank~travessura
++ うなぎ~eel~enguia
++ 栗[くり]~chestnut~castanha
++ 一人[ひとり]ぼっち~all alone~sozinho no mundo
++ つぐない~making amends~reparação
+
+# 1 · 一
+> これは、~これ~this (topic)~isto (tópico)|私[わたし]が~私[わたし]~I (subject)~eu (sujeito)|小[ちい]さい~小[ちい]さい~small~pequeno|ときに、~時[とき]~when~quando|村[むら]の~村[むら]~of the village~da aldeia|茂平[もへい]という~茂平[もへい]~called Mohei~chamado Mohei|おじいさんから~おじいさん~from an old man~de um velhinho|きいた~聞[き]く~heard~ouvi|お話[はなし]です。~話[はなし]~is a story~é uma história
+= This is a story I heard when I was little from an old man in my village called Mohei. | Esta é uma história que ouvi, quando era pequeno, de um velhinho da minha aldeia chamado Mohei.
+> むかしは、~昔[むかし]~long ago~antigamente|私[わたし]たちの~私[わたし]たち~our~nossa|村[むら]の~村[むら]~village's~da aldeia|ちかくの、~近[ちか]く~near~perto|中山[なかやま]という~中山[なかやま]~called Nakayama~chamado Nakayama|ところに~所[ところ]~in a place~num lugar|小[ちい]さな~小[ちい]さい~small~pequeno|お城[しろ]が~城[しろ]~a castle (subject)~um castelo (sujeito)|あって、~ある~there was, and~havia, e|中山[なかやま]さまという~中山[なかやま]~called Lord Nakayama~chamado Senhor Nakayama|おとのさまが、~殿様[とのさま]~a lord (subject)~um senhor feudal (sujeito)|おられたそうです。~おる~it is said there lived~dizem que vivia
+= Long ago, they say, in a place called Nakayama near our village there was a small castle, where a lord called Lord Nakayama lived. | Dizem que antigamente, num lugar chamado Nakayama, perto da nossa aldeia, havia um pequeno castelo onde vivia um senhor chamado Senhor Nakayama.
+> その~that~esse|中山[なかやま]から、~中山[なかやま]~from Nakayama~de Nakayama|少[すこ]し~少[すこ]し~a little~um pouco|はなれた~離[はな]れる~away~afastado|山[やま]の~山[やま]~of the mountains~das montanhas|中[なか]に、~中[なか]~in~no meio|「ごん狐[ぎつね]」という~ごん狐[ぎつね]~called “Gon the fox”~chamada “Gon, a raposa”|狐[きつね]が~狐[きつね]~a fox (subject)~uma raposa (sujeito)|いました。~いる~there was~havia
+= In the mountains a little way from Nakayama there lived a fox called Gon the fox. | Nas montanhas, um pouco afastadas de Nakayama, vivia uma raposa chamada Gon.
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|一人[ひとり]ぼっちの~一人[ひとり]ぼっち~all alone~sozinha no mundo|小狐[こぎつね]で、~小狐[こぎつね]~a little fox, and~uma raposinha, e|しだの~羊歯[しだ]~of ferns~de samambaias|一[いっ]ぱい~一杯[いっぱい]~thickly~cheio|しげった~茂[しげ]る~overgrown~coberto|森[もり]の~森[もり]~of the forest~da floresta|中[なか]に~中[なか]~in~dentro|穴[あな]を~穴[あな]~a hole (object)~uma toca (objeto)|ほって~掘[ほ]る~digging~cavando|住[す]んでいました。~住[す]む~lived~morava
+= Gon was a little fox all on his own, who lived in a hole he had dug in a forest thick with ferns. | Gon era uma raposinha sozinha no mundo, que morava numa toca cavada numa floresta cheia de samambaias.
+> そして、~and~e|夜[よる]でも~夜[よる]~by night~de noite|昼[ひる]でも、~昼[ひる]~or by day~ou de dia|あたりの~辺[あた]り~nearby~vizinhas|村[むら]へ~村[むら]~to the villages~às aldeias|出[で]てきて、~出[で]る~coming out~saindo|いたずらばかり~悪戯[いたずら]~nothing but mischief~só travessuras|しました。~する~did~fazia
+= And night or day he would come out to the villages nearby and do nothing but mischief. | E, de noite ou de dia, saía para as aldeias vizinhas e só fazia travessuras.
+> はたけへ~畑[はたけ]~into the fields~nas plantações|入[はい]って~入[はい]る~going in~entrando|芋[いも]を~芋[いも]~potatoes (object)~batatas (objeto)|ほりちらしたり、~掘[ほ]り散[ち]らす~digging up and scattering~desenterrando e espalhando|菜種[なたね]がらの、~菜種[なたね]殻[がら]~rapeseed husks~palha de colza|ほしてあるのへ~干[ほ]す~that were drying~que secava|火[ひ]を~火[ひ]~fire (object)~fogo (objeto)|つけたり、~付[つ]ける~setting~ateando|百姓家[ひゃくしょうや]の~百姓家[ひゃくしょうや]~farmhouses'~das casas de lavradores|裏手[うらて]に~裏手[うらて]~behind~nos fundos|つるしてある~吊[つ]るす~hanging up~penduradas|とんがらしを~唐辛子[とうがらし]~chili peppers (object)~pimentas (objeto)|むしりとって、~毟[むし]り取[と]る~tearing off~arrancando|いったり、~行[い]く~going off with~levando|いろんな~various~vários|ことを~事[こと]~things (object)~coisas (objeto)|しました。~する~did~fazia
+= He would get into the fields and dig up the potatoes, set fire to rapeseed husks left to dry, and tear down the chili peppers hanging behind farmhouses and run off with them — all sorts of things. | Entrava nas plantações e desenterrava as batatas, ateava fogo na palha de colza posta para secar, arrancava as pimentas penduradas nos fundos das casas dos lavradores e fugia com elas — fazia todo tipo de coisa.
+/
+> 或[ある]~或[あ]る~a certain~certo|秋[あき]の~秋[あき]~autumn's~outono|ことでした。~事[こと]~it was~foi
+= It was one autumn. | Foi num certo outono.
+> 二[に]、三日[さんにち]~two or three days~dois ou três dias|雨[あめ]が~雨[あめ]~rain (subject)~chuva (sujeito)|ふりつづいた~降[ふ]り続[つづ]く~kept falling~continuou caindo|その~that~aquele|間[あいだ]、~間[あいだ]~during~durante|ごんは、~ごん~Gon (topic)~Gon (tópico)|外[そと]へも~外[そと]~even outside~nem para fora|出[で]られなくて~出[で]る~unable to go~sem poder sair|穴[あな]の~穴[あな]~of the hole~da toca|中[なか]に~中[なか]~inside~dentro|しゃがんでいました。~しゃがむ~was crouching~estava agachada
+= For the two or three days that the rain kept falling, Gon could not even go outside and stayed crouched in his hole. | Durante os dois ou três dias em que a chuva não parou, Gon não pôde nem sair e ficou agachada dentro da toca.
+> 雨[あめ]が~雨[あめ]~the rain (subject)~a chuva (sujeito)|あがると、~上[あ]がる~when it stopped~quando parou|ごんは、~ごん~Gon (topic)~Gon (tópico)|ほっとして~relieved~aliviada|穴[あな]から~穴[あな]~from the hole~da toca|はい出[で]ました。~這[は]い出[で]る~crawled out~saiu rastejando
+= When the rain stopped, Gon crawled out of his hole with relief. | Quando a chuva parou, Gon saiu da toca aliviada.
+> 空[そら]は~空[そら]~the sky (topic)~o céu (tópico)|からっと~crisply~límpido|晴[は]れていて、~晴[は]れる~was clear, and~estava claro, e|百舌鳥[もず]の~百舌鳥[もず]~shrikes'~dos picanços|声[こえ]が~声[こえ]~cries (subject)~gritos (sujeito)|きんきん、~shrilly~estridentes|ひびいていました。~響[ひび]く~were ringing out~ressoavam
+= The sky had cleared completely, and the shrill cries of shrikes rang out. | O céu estava totalmente limpo, e os gritos estridentes dos picanços ressoavam.
+/
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|村[むら]の~村[むら]~of the village~da aldeia|小川[おがわ]の~小川[おがわ]~of the stream~do riacho|堤[つつみ]まで~堤[つつみ]~to the bank~até o dique|出[で]て~出[で]る~coming out~saindo|来[き]ました。~来[く]る~came~veio
+= Gon came out as far as the bank of the village stream. | Gon foi até o dique do riacho da aldeia.
+> あたりの、~辺[あた]り~around~ao redor|すすきの~薄[すすき]~pampas grass's~do capim-dos-pampas|穂[ほ]には、~穂[ほ]~on the plumes~nas plumas|まだ~still~ainda|雨[あめ]の~雨[あめ]~rain~de chuva|しずくが~雫[しずく]~drops (subject)~gotas (sujeito)|光[ひか]っていました。~光[ひか]る~were shining~brilhavam
+= Raindrops were still glistening on the plumes of the pampas grass around. | Nas plumas do capim ao redor ainda brilhavam gotas de chuva.
+> 川[かわ]は、~川[かわ]~the river (topic)~o rio (tópico)|いつもは~always~normalmente|水[みず]が~水[みず]~water (subject)~água (sujeito)|少[すくな]いのですが、~少[すく]ない~is low, but~é pouca, mas|三日[みっか]もの~三日[みっか]~of a full three days~de três dias inteiros|雨[あめ]で、~雨[あめ]~because of the rain~por causa da chuva|水[みず]が、~水[みず]~the water (subject)~a água (sujeito)|どっと~all at once~de uma vez|ましていました。~増[ま]す~had risen~tinha subido
+= The river usually ran low, but after three whole days of rain the water had risen sharply. | O rio normalmente tinha pouca água, mas com três dias de chuva o nível tinha subido de repente.
+> ただの~mere~comuns|ときは~時[とき]~at times (topic)~nos tempos (tópico)|水[みず]に~水[みず]~in water~na água|つかる~浸[つ]かる~being submerged~ficar submersos|ことの~事[こと]~ever~nunca|ない、~無[な]い~not~não|川[かわ]べりの~川[かわ]べり~on the riverbank~da margem|すすきや、~薄[すすき]~pampas grass and~capim e|萩[はぎ]の~萩[はぎ]~bush clover's~de trevo-arbustivo|株[かぶ]が、~株[かぶ]~clumps (subject)~touceiras (sujeito)|黄[き]いろく~黄色[きいろ]い~yellowish~amarelada|にごった~濁[にご]る~muddy~turva|水[みず]に~水[みず]~in the water~na água|横[よこ]だおしに~横倒[よこだお]し~flattened sideways~tombados de lado|なって、~なる~becoming~ficando|もまれています。~揉[も]む~are being tossed~estão sendo sacudidos
+= The pampas grass and clumps of bush clover on the bank, which were never under water at ordinary times, lay flattened and tossed about in the muddy yellow water. | O capim e as touceiras de trevo-arbustivo da margem, que normalmente nunca ficavam submersos, estavam tombados e sendo sacudidos pela água amarelada e turva.
+> ごんは~ごん~Gon (topic)~Gon (tópico)|川下[かわしも]の~川下[かわしも]~downstream~rio abaixo|方[ほう]へと、~方[ほう]~toward~em direção|ぬかるみみちを~泥濘[ぬかるみ]道[みち]~along the muddy path~pelo caminho lamacento|歩[ある]いていきました。~歩[ある]く~walked on~foi andando
+= Gon walked downstream along the muddy path. | Gon foi andando rio abaixo pelo caminho lamacento.
+/
+> ふと~suddenly~de repente|見[み]ると、~見[み]る~looking~ao olhar|川[かわ]の~川[かわ]~of the river~do rio|中[なか]に~中[なか]~in~dentro|人[ひと]が~人[ひと]~a person (subject)~uma pessoa (sujeito)|いて、~いる~was there, and~estava, e|何[なに]か~何[なに]か~something~algo|やっています。~やる~is doing~está fazendo
+= Glancing over, he saw someone in the river doing something. | De repente, ele viu que havia alguém dentro do rio fazendo alguma coisa.
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|見[み]つからないように、~見[み]つかる~so as not to be seen~para não ser vista|そうっと~quietly~devagarinho|草[くさ]の~草[くさ]~grass~do capim|深[ふか]い~深[ふか]い~deep~alto|ところへ~所[ところ]~to a place~para um lugar|歩[ある]きよって、~歩[ある]き寄[よ]る~creeping over~aproximando-se|そこから~そこ~from there~dali|じっと~intently~fixamente|のぞいてみました。~覗[のぞ]く~peeked~espiou
+= Careful not to be seen, Gon crept quietly into the tall grass and peered out from there. | Para não ser vista, Gon foi devagarinho até o capim alto e espiou dali fixamente.
+> 「兵十[ひょうじゅう]だな」~兵十[ひょうじゅう]~“It's Hyōjū”~“É o Hyōjū”|と、~(quote)~(citação)|ごんは~ごん~Gon (topic)~Gon (tópico)|思[おも]いました。~思[おも]う~thought~pensou
+= “It's Hyōjū,” thought Gon. | “É o Hyōjū”, pensou Gon.
+> 兵十[ひょうじゅう]は~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|ぼろぼろの~ragged~esfarrapado|黒[くろ]い~黒[くろ]い~black~preto|きものを~着物[きもの]~kimono (object)~quimono (objeto)|まくし上[あ]げて、~捲[まく]し上[あ]げる~hitching up~arregaçando|腰[こし]の~腰[こし]~waist~cintura|ところまで~所[ところ]~up to~até|水[みず]に~水[みず]~in the water~na água|ひたりながら、~浸[ひた]る~while standing~mergulhado|魚[さかな]を~魚[さかな]~fish (object)~peixes (objeto)|とる、~取[と]る~catching~pegar|はりきりという、~張[は]り切[き]り~called a harikiri~chamada harikiri|網[あみ]を~網[あみ]~a net (object)~uma rede (objeto)|ゆすぶっていました。~揺[ゆ]すぶる~was shaking~sacudia
+= Hyōjū had hitched up his ragged black kimono and, standing in the water up to his waist, was shaking a fish net of the kind called a harikiri. | Hyōjū arregaçara o quimono preto esfarrapado e, com a água até a cintura, sacudia uma rede de pesca do tipo chamado harikiri.
+> はちまきを~鉢巻[はちまき]~a headband (object)~uma faixa na cabeça (objeto)|した~する~wearing~usando|顔[かお]の~顔[かお]~face's~do rosto|横[よこ]っちょうに、~横[よこ]~on the side~do lado|まるい~丸[まる]い~round~redonda|萩[はぎ]の~萩[はぎ]~bush clover~de trevo-arbustivo|葉[は]が~葉[は]~a leaf (subject)~uma folha (sujeito)|一[いち]まい、~一枚[いちまい]~one~uma|大[おお]きな~大[おお]きい~big~grande|黒子[ほくろ]~mole~pinta|みたいに~like~como|へばりついていました。~へばり付[つ]く~was stuck~estava grudada
+= On the side of his face, below the headband, a round bush-clover leaf was stuck like a big mole. | No lado do rosto, sob a faixa na cabeça, uma folha redonda de trevo-arbustivo estava grudada como uma grande pinta.
+/
+> しばらくすると、~しばらく~after a while~pouco depois|兵十[ひょうじゅう]は、~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|はりきり網[あみ]の~張[は]り切[き]り網[あみ]~of the harikiri net~da rede harikiri|一[いち]ばん~一番[いちばん]~the very~bem no|うしろの、~後[うし]ろ~back~fundo|袋[ふくろ]の~袋[ふくろ]~a bag~um saco|ように~like~como|なった~なる~that had become~que formava|ところを、~所[ところ]~the part (object)~a parte (objeto)|水[みず]の~水[みず]~of the water~da água|中[なか]から~中[なか]~out of~de dentro|もちあげました。~持[も]ち上[あ]げる~lifted up~levantou
+= After a while Hyōjū lifted out of the water the very back of the net, the part shaped like a bag. | Pouco depois Hyōjū levantou da água a parte do fundo da rede, que formava um saco.
+> その~that~esse|中[なか]には、~中[なか]~inside~dentro|芝[しば]の~芝[しば]~of turf~de grama|根[ね]や、~根[ね]~roots and~raízes e|草[くさ]の~草[くさ]~of grass~de capim|葉[は]や、~葉[は]~leaves and~folhas e|くさった~腐[くさ]る~rotten~podres|木[き]ぎれ~木[き]切[ぎ]れ~bits of wood~pedaços de madeira|などが、~など~and so on (subject)~etc. (sujeito)|ごちゃごちゃ~in a jumble~misturados|はいっていましたが、~入[はい]る~were inside, but~havia, mas|でも~still~mesmo assim|ところどころ、~所々[ところどころ]~here and there~aqui e ali|白[しろ]い~白[しろ]い~white~brancas|ものが~物[もの]~things (subject)~coisas (sujeito)|きらきら~glittering~cintilando|光[ひか]っています。~光[ひか]る~are shining~brilham
+= Inside was a jumble of grass roots, leaves, rotten bits of wood and the like, but here and there something white glittered. | Dentro havia uma mistura de raízes de grama, folhas, pedaços de madeira podre e coisas assim, mas aqui e ali algo branco cintilava.
+> それは、~それ~those (topic)~aquilo (tópico)|ふとい~太[ふと]い~fat~gorda|うなぎの~鰻[うなぎ]~eel's~de enguia|腹[はら]や、~腹[はら]~bellies and~barrigas e|大[おお]きな~大[おお]きい~big~grande|きすの~鱚[きす]~whiting's~de peixe-areia|腹[はら]でした。~腹[はら]~were the bellies~eram as barrigas
+= They were the bellies of a fat eel and some big whiting. | Eram a barriga de uma enguia gorda e de grandes peixes-areia.
+> 兵十[ひょうじゅう]は、~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|びくの~魚籠[びく]~of the fish basket~do cesto de peixes|中[なか]へ、~中[なか]~into~para dentro|その~those~essas|うなぎや~鰻[うなぎ]~eel and~enguia e|きすを、~鱚[きす]~whiting (object)~peixes-areia (objeto)|ごみと~ごみ~with the rubbish~com o lixo|一[いっ]しょに~一緒[いっしょ]~together~junto|ぶちこみました。~打[ぶ]ち込[こ]む~flung~jogou
+= Hyōjū flung the eel and the whiting into his fish basket, rubbish and all. | Hyōjū jogou a enguia e os peixes-areia no cesto de peixes, junto com o lixo.
+> そして、~and~e|また、~again~de novo|袋[ふくろ]の~袋[ふくろ]~the bag's~do saco|口[くち]を~口[くち]~mouth (object)~a boca (objeto)|しばって、~縛[しば]る~tying~amarrando|水[みず]の~水[みず]~of the water~da água|中[なか]へ~中[なか]~into~para dentro|入[い]れました。~入[い]れる~put~colocou
+= Then he tied the mouth of the bag again and put it back in the water. | Depois amarrou de novo a boca do saco e o colocou na água.
+/
+> 兵十[ひょうじゅう]は~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|それから、~after that~depois disso|びくを~魚籠[びく]~the basket (object)~o cesto (objeto)|もって~持[も]つ~carrying~levando|川[かわ]から~川[かわ]~from the river~do rio|上[あが]り~上[あ]がる~climbing out~saindo|びくを~魚籠[びく]~the basket (object)~o cesto (objeto)|土手[どて]に~土手[どて]~on the embankment~no barranco|おいといて、~置[お]いておく~leaving~deixando|何[なに]を~何[なに]~what (object)~o quê (objeto)|さがしにか、~探[さが]す~to look for~para procurar|川上[かわかみ]の~川上[かわかみ]~upstream~rio acima|方[ほう]へ~方[ほう]~toward~em direção|かけていきました。~駆[か]ける~ran off~saiu correndo
+= Then Hyōjū climbed out of the river with the basket, left it on the embankment, and ran off upstream to look for something or other. | Depois Hyōjū saiu do rio com o cesto, deixou-o no barranco e saiu correndo rio acima, procurando sabe-se lá o quê.
+/
+> 兵十[ひょうじゅう]が~兵十[ひょうじゅう]~Hyōjū (subject)~Hyōjū (sujeito)|いなくなると、~いなくなる~when he was gone~quando sumiu|ごんは、~ごん~Gon (topic)~Gon (tópico)|ぴょいと~with a hop~num pulo|草[くさ]の~草[くさ]~of the grass~do capim|中[なか]から~中[なか]~out from~de dentro|とび出[だ]して、~飛[と]び出[だ]す~jumping out~saltando|びくの~魚籠[びく]~the basket's~do cesto|そばへ~側[そば]~to the side~para perto|かけつけました。~駆[か]け付[つ]ける~rushed~correu
+= As soon as Hyōjū was gone, Gon hopped out of the grass and rushed over to the basket. | Assim que Hyōjū sumiu, Gon saltou do capim num pulo e correu até o cesto.
+> ちょいと、~a little~um pouquinho|いたずらが~悪戯[いたずら]~mischief (subject)~travessura (sujeito)|したく~する~wanting to do~vontade de fazer|なったのです。~なる~he got~ficou com
+= He felt like a little mischief. | Ficou com vontade de fazer uma travessura.
+> ごんは~ごん~Gon (topic)~Gon (tópico)|びくの~魚籠[びく]~of the basket~do cesto|中[なか]の~中[なか]~inside~de dentro|魚[さかな]を~魚[さかな]~the fish (object)~os peixes (objeto)|つかみ出[だ]しては、~掴[つか]み出[だ]す~grabbing out one by one~pegando um a um|はりきり網[あみ]の~張[は]り切[き]り網[あみ]~the harikiri net~a rede harikiri|かかっている~掛[か]かる~is set~está armada|ところより~所[ところ]~than where~do que onde|下手[しもて]の~下手[しもて]~downstream~mais abaixo|川[かわ]の~川[かわ]~of the river~do rio|中[なか]を~中[なか]~into~dentro|目[め]がけて、~目掛[めが]ける~aiming at~mirando|ぽんぽん~plop plop~plim plim|なげこみました。~投[な]げ込[こ]む~threw in~jogou
+= Gon grabbed the fish out of the basket one by one and tossed them, plop, plop, into the river downstream from where the net was set. | Gon pegava os peixes do cesto um a um e os jogava, plim, plim, no rio, mais abaixo de onde a rede estava armada.
+> どの~every~todos os|魚[さかな]も、~魚[さかな]~fish~peixes|「とぼん」と~“splosh”~“tchibum”|音[おと]を~音[おと]~a sound (object)~um som (objeto)|立[た]てながら、~立[た]てる~while making~fazendo|にごった~濁[にご]る~muddy~turva|水[みず]の~水[みず]~of the water~da água|中[なか]へ~中[なか]~into~para dentro|もぐりこみました。~潜[もぐ]り込[こ]む~dove~mergulharam
+= Every fish dove into the muddy water with a splosh. | Todos os peixes mergulharam na água turva fazendo “tchibum”.
+/
+> 一[いち]ばん~一番[いちばん]~the very~bem no|しまいに、~仕舞[しま]い~last~final|太[ふと]い~太[ふと]い~fat~gorda|うなぎを~鰻[うなぎ]~the eel (object)~a enguia (objeto)|つかみに~掴[つか]む~to grab~para pegar|かかりましたが、~掛[か]かる~set about, but~tentou, mas|何[なに]しろ~in any case~seja como for|ぬるぬると~slimily~escorregadia|すべりぬけるので、~滑[すべ]り抜[ぬ]ける~because it slipped away~porque escapava|手[て]では~手[て]~with his paws~com as patas|つかめません。~掴[つか]む~could not grab~não conseguia pegar
+= Last of all he went for the fat eel, but it was so slimy and slippery that he could not catch hold of it with his paws. | Por último, tentou pegar a enguia gorda, mas ela era tão escorregadia que escapava e não dava para pegá-la com as patas.
+> ごんは~ごん~Gon (topic)~Gon (tópico)|じれったく~焦[じ]れったい~impatient~impaciente|なって、~なる~becoming~ficando|頭[あたま]を~頭[あたま]~his head (object)~a cabeça (objeto)|びくの~魚籠[びく]~of the basket~do cesto|中[なか]に~中[なか]~into~dentro|つッこんで、~突[つ]っ込[こ]む~thrusting~enfiando|うなぎの~鰻[うなぎ]~the eel's~da enguia|頭[あたま]を~頭[あたま]~head (object)~cabeça (objeto)|口[くち]に~口[くち]~in his mouth~na boca|くわえました。~銜[くわ]える~held~abocanhou
+= Losing patience, Gon stuck his head into the basket and took the eel's head in his mouth. | Impaciente, Gon enfiou a cabeça no cesto e abocanhou a cabeça da enguia.
+> うなぎは、~鰻[うなぎ]~the eel (topic)~a enguia (tópico)|キュッと~with a squeak~com um guincho|言[い]って~言[い]う~going~fazendo|ごんの~ごん~Gon's~de Gon|首[くび]へ~首[くび]~around the neck~no pescoço|まきつきました。~巻[ま]き付[つ]く~coiled~enrolou-se
+= The eel gave a squeak and coiled itself around Gon's neck. | A enguia deu um guincho e se enrolou no pescoço de Gon.
+> その~that~naquele|とたんに~途端[とたん]~very instant~exato instante|兵十[ひょうじゅう]が、~兵十[ひょうじゅう]~Hyōjū (subject)~Hyōjū (sujeito)|向[むこ]うから、~向[む]こう~from over there~lá de longe|「うわア~“Hey,~“Ei,|ぬすと狐[ぎつね]め」~盗人[ぬすっと]狐[ぎつね]~you thieving fox!”~sua raposa ladra!”|と、~(quote)~(citação)|どなりたてました。~怒鳴[どな]り立[た]てる~bellowed~berrou
+= At that very instant Hyōjū shouted from over there, “Hey, you thieving fox!” | Naquele exato instante, Hyōjū berrou lá de longe: “Ei, sua raposa ladra!”
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|びっくりして~startled~assustada|とびあがりました。~飛[と]び上[あ]がる~jumped up~deu um pulo
+= Gon jumped in fright. | Gon deu um pulo de susto.
+> うなぎを~鰻[うなぎ]~the eel (object)~a enguia (objeto)|ふりすてて~振[ふ]り捨[す]てる~shaking off~sacudindo fora|にげようと~逃[に]げる~to flee~fugir|しましたが、~する~tried, but~tentou, mas|うなぎは、~鰻[うなぎ]~the eel (topic)~a enguia (tópico)|ごんの~ごん~Gon's~de Gon|首[くび]に~首[くび]~around the neck~no pescoço|まきついた~巻[ま]き付[つ]く~coiled~enrolada|まま~まま~still~ainda|はなれません。~離[はな]れる~would not come off~não se soltava
+= He tried to shake off the eel and run, but it stayed coiled around his neck and would not let go. | Tentou sacudir a enguia e fugir, mas ela continuava enrolada no seu pescoço e não se soltava.
+> ごんは~ごん~Gon (topic)~Gon (tópico)|そのまま~just as he was~do jeito que estava|横[よこ]っとびに~横[よこ]っ飛[と]び~leaping sideways~num salto de lado|とび出[だ]して~飛[と]び出[だ]す~dashing out~disparando|一[いっ]しょうけんめいに、~一生懸命[いっしょうけんめい]~with all his might~com todas as forças|にげていきました。~逃[に]げる~ran away~fugiu
+= Just as he was, Gon leapt sideways and ran away as fast as he could. | Do jeito que estava, Gon deu um salto de lado e fugiu com todas as forças.
+/
+> ほら穴[あな]の~洞穴[ほらあな]~of his den~da toca|近[ちか]くの、~近[ちか]く~near~perto|はんの~榛[はん]の木[き]~alder~amieiro|木[き]の~木[き]~tree's~da árvore|下[した]で~下[した]~under~debaixo|ふりかえって~振[ふ]り返[かえ]る~turning around~virando-se|見[み]ましたが、~見[み]る~looked, but~olhou, mas|兵十[ひょうじゅう]は~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|追[お]っかけては~追[お]っかける~chasing~perseguindo|来[き]ませんでした。~来[く]る~did not come~não veio
+= Under an alder tree near his den he turned to look back, but Hyōjū had not come after him. | Debaixo de um amieiro perto da toca, olhou para trás, mas Hyōjū não o tinha seguido.
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|ほっとして、~relieved~aliviada|うなぎの~鰻[うなぎ]~the eel's~da enguia|頭[あたま]を~頭[あたま]~head (object)~cabeça (objeto)|かみくだき、~噛[か]み砕[くだ]く~crunching~triturando com os dentes|やっと~at last~finalmente|はずして~外[はず]す~getting it off~soltando|穴[あな]の~穴[あな]~of the den~da toca|そとの、~外[そと]~outside~do lado de fora|草[くさ]の~草[くさ]~grass~de capim|葉[は]の~葉[は]~leaves'~das folhas|上[うえ]に~上[うえ]~on~em cima|のせておきました。~載[の]せる~laid it~colocou
+= Relieved, Gon bit through the eel's head, finally got it off, and laid it on the grass outside his den. | Aliviada, Gon mordeu a cabeça da enguia até triturá-la, finalmente conseguiu soltá-la e a deixou sobre o capim do lado de fora da toca.
+
+# 2 · 二
+> 十日[とおか]ほど~十日[とおか]~about ten days~uns dez dias|たって、~経[た]つ~passing~passados|ごんが、~ごん~Gon (subject)~Gon (sujeito)|弥助[やすけ]という~弥助[やすけ]~called Yasuke~chamado Yasuke|お百姓[ひゃくしょう]の~百姓[ひゃくしょう]~farmer's~do lavrador|家[いえ]の~家[いえ]~house's~da casa|裏[うら]を~裏[うら]~the back (object)~os fundos (objeto)|通[とお]りかかりますと、~通[とお]り掛[か]かる~as he passed by~quando passava|そこの、~そこ~there~ali|いちじくの~無花果[いちじく]~fig~figueira|木[き]の~木[き]~tree's~da árvore|かげで、~陰[かげ]~in the shade~à sombra|弥助[やすけ]の~弥助[やすけ]~Yasuke's~de Yasuke|家内[かない]が、~家内[かない]~wife (subject)~esposa (sujeito)|おはぐろを~お歯黒[はぐろ]~tooth blackening (object)~tintura de dentes (objeto)|つけていました。~付[つ]ける~was putting on~passava
+= About ten days later, as Gon passed behind the house of a farmer named Yasuke, Yasuke's wife was blackening her teeth in the shade of the fig tree there. | Uns dez dias depois, quando Gon passava pelos fundos da casa de um lavrador chamado Yasuke, a esposa de Yasuke tingia os dentes de preto à sombra da figueira.
+> 鍛冶屋[かじや]の~鍛冶屋[かじや]~the blacksmith~do ferreiro|新兵衛[しんべえ]の~新兵衛[しんべえ]~Shinbei's~Shinbei|家[いえ]の~家[いえ]~house's~da casa|うらを~裏[うら]~the back (object)~os fundos (objeto)|通[とお]ると、~通[とお]る~when he passed~quando passou|新兵衛[しんべえ]の~新兵衛[しんべえ]~Shinbei's~de Shinbei|家内[かない]が~家内[かない]~wife (subject)~esposa (sujeito)|髪[かみ]を~髪[かみ]~her hair (object)~o cabelo (objeto)|すいていました。~梳[す]く~was combing~penteava
+= When he passed behind the house of Shinbei the blacksmith, Shinbei's wife was combing her hair. | Quando passou pelos fundos da casa do ferreiro Shinbei, a esposa de Shinbei penteava o cabelo.
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|「ふふん、~“Hmm,~“Hum,|村[むら]に~村[むら]~in the village~na aldeia|何[なに]か~何[なに]か~something~alguma coisa|あるんだな」~ある~is happening”~está acontecendo”|と、~(quote)~(citação)|思[おも]いました。~思[おも]う~thought~pensou
+= “Hmm, something's going on in the village,” Gon thought. | Gon pensou: “Hum, está acontecendo alguma coisa na aldeia.”
+> 「何[なん]だろう、~何[なん]~“What could it be?~“O que será?|秋祭[あきまつり]かな。~秋祭[あきまつり]~the autumn festival?~a festa de outono?
+= “What could it be? The autumn festival? | “O que será? A festa de outono?
+> 祭[まつり]なら、~祭[まつり]~if it's a festival~se for festa|太鼓[たいこ]や~太鼓[たいこ]~drums and~tambores e|笛[ふえ]の~笛[ふえ]~flutes'~das flautas|音[おと]が~音[おと]~sound (subject)~som (sujeito)|しそうな~する~likely to be heard~deveria se ouvir|ものだ。~もの~surely~com certeza
+= If it were a festival, you'd hear drums and flutes. | Se fosse festa, devia se ouvir o som de tambores e flautas.
+> それに~besides~além disso|第一[だいいち]、~第一[だいいち]~first of all~antes de tudo|お宮[みや]に~宮[みや]~at the shrine~no santuário|のぼりが~幟[のぼり]~banners (subject)~estandartes (sujeito)|立[た]つ~立[た]つ~to stand~serem erguidos|はずだが」~筈[はず]~ought to, but…”~deveriam, mas…”
+= And above all, there would be banners up at the shrine…” | E, antes de tudo, haveria estandartes erguidos no santuário…”
+/
+> こんな~such~tais|ことを~事[こと]~things (object)~coisas (objeto)|考[かんが]えながら~考[かんが]える~while thinking~pensando|やって来[き]ますと、~やって来[く]る~as he came along~quando chegou|いつの間[ま]にか、~いつの間[ま]にか~before he knew it~sem perceber|表[おもて]に~表[おもて]~in front~na frente|赤[あか]い~赤[あか]い~red~vermelho|井戸[いど]の~井戸[いど]~a well~um poço|ある、~ある~that has~que tem|兵十[ひょうじゅう]の~兵十[ひょうじゅう]~Hyōjū's~de Hyōjū|家[いえ]の~家[いえ]~house's~da casa|前[まえ]へ~前[まえ]~to the front~à frente|来[き]ました。~来[く]る~came~chegou
+= Thinking such things, he found he had come, without noticing, to the front of Hyōjū's house, the one with the red well in front. | Pensando nessas coisas, sem perceber chegou em frente à casa de Hyōjū, a que tem um poço vermelho na frente.
+> その~that~aquela|小[ちい]さな、~小[ちい]さい~small~pequena|こわれかけた~壊[こわ]れ掛[か]ける~half-ruined~quase em ruínas|家[いえ]の~家[いえ]~house's~da casa|中[なか]には、~中[なか]~inside~dentro|大勢[おおぜい]の~大勢[おおぜい]~many~muitas|人[ひと]が~人[ひと]~people (subject)~pessoas (sujeito)|あつまっていました。~集[あつ]まる~had gathered~estavam reunidas
+= Inside that small, half-ruined house a crowd of people had gathered. | Dentro daquela casinha quase em ruínas havia muita gente reunida.
+> よそいきの~よそ行[い]き~best~de sair|着物[きもの]を~着物[きもの]~kimonos (object)~quimonos (objeto)|着[き]て、~着[き]る~wearing~vestindo|腰[こし]に~腰[こし]~at the waist~na cintura|手拭[てぬぐい]を~手拭[てぬぐい]~hand towels (object)~toalhinhas (objeto)|さげたりした~下[さ]げる~hanging~penduradas|女[おんな]たちが、~女[おんな]~women (subject)~mulheres (sujeito)|表[おもて]の~表[おもて]~out front~da frente|かまどで~竈[かまど]~at the stove~no fogão a lenha|火[ひ]を~火[ひ]~fire (object)~fogo (objeto)|たいています。~焚[た]く~are making~acendem
+= Women in their best kimonos, with hand towels hanging at their waists, were making a fire in the stove out front. | Mulheres com quimonos de sair e toalhinhas penduradas na cintura acendiam o fogo no fogão a lenha da frente.
+> 大[おお]きな~大[おお]きい~big~grande|鍋[なべ]の~鍋[なべ]~of a pot~de uma panela|中[なか]では、~中[なか]~inside~dentro|何[なに]か~何[なに]か~something~algo|ぐずぐず~bubbling~borbulhando|煮[に]えていました。~煮[に]える~was simmering~cozinhava
+= Something was bubbling away in a big pot. | Numa panela grande, alguma coisa cozinhava borbulhando.
+> 「ああ、~“Ah,~“Ah,|葬式[そうしき]だ」~葬式[そうしき]~it's a funeral”~é um funeral”|と、~(quote)~(citação)|ごんは~ごん~Gon (topic)~Gon (tópico)|思[おも]いました。~思[おも]う~thought~pensou
+= “Ah, it's a funeral,” thought Gon. | “Ah, é um funeral”, pensou Gon.
+> 「兵十[ひょうじゅう]の~兵十[ひょうじゅう]~“Hyōjū's~“Da família|家[いえ]の~家[いえ]~family's~de Hyōjū,|だれが~誰[だれ]~who (subject)~quem (sujeito)|死[し]んだんだろう」~死[し]ぬ~could have died?”~será que morreu?”
+= “Who in Hyōjū's family could have died?” | “Quem da família de Hyōjū será que morreu?”
+/
+> お午[ひる]が~午[ひる]~noon (subject)~meio-dia (sujeito)|すぎると、~過[す]ぎる~when it passed~quando passou|ごんは、~ごん~Gon (topic)~Gon (tópico)|村[むら]の~村[むら]~of the village~da aldeia|墓地[ぼち]へ~墓地[ぼち]~to the cemetery~ao cemitério|行[い]って、~行[い]く~going~indo|六地蔵[ろくじぞう]さんの~六地蔵[ろくじぞう]~the Six Jizō statues'~das seis estátuas de Jizō|かげに~陰[かげ]~behind~atrás|かくれていました。~隠[かく]れる~was hiding~ficou escondida
+= After noon Gon went to the village cemetery and hid behind the six Jizō statues. | Passado o meio-dia, Gon foi ao cemitério da aldeia e se escondeu atrás das seis estátuas de Jizō.
+> いい~good~bom|お天気[てんき]で、~天気[てんき]~weather, and~tempo, e|遠[とお]く~遠[とお]く~far~longe|向[むこ]うには、~向[む]こう~over there~lá|お城[しろ]の~城[しろ]~the castle's~do castelo|屋根瓦[やねがわら]が~屋根瓦[やねがわら]~roof tiles (subject)~telhas (sujeito)|光[ひか]っています。~光[ひか]る~are shining~brilham
+= The weather was fine, and far off the castle's roof tiles were gleaming. | O tempo estava bom, e ao longe brilhavam as telhas do castelo.
+> 墓地[ぼち]には、~墓地[ぼち]~in the cemetery~no cemitério|ひがん花[ばな]が、~彼岸花[ひがんばな]~red spider lilies (subject)~lírios-aranha (sujeito)|赤[あか]い~赤[あか]い~red~vermelho|布[きれ]の~布[きれ]~cloth~pano|ように~like~como|さきつづいていました。~咲[さ]き続[つづ]く~were blooming on and on~floresciam sem fim
+= In the cemetery red spider lilies bloomed on and on like a red cloth. | No cemitério, lírios-aranha floresciam sem fim, como um pano vermelho.
+> と、~then~então|村[むら]の~村[むら]~of the village~da aldeia|方[ほう]から、~方[ほう]~from the direction~da direção|カーン、~clang~blém|カーン、~clang~blém|と、~(quote)~(citação)|鐘[かね]が~鐘[かね]~a bell (subject)~um sino (sujeito)|鳴[な]って~鳴[な]る~ringing~tocando|来[き]ました。~来[く]る~came~veio
+= Then from the village came the sound of a bell: clang, clang. | Então, da direção da aldeia, veio o som de um sino: blém, blém.
+> 葬式[そうしき]の~葬式[そうしき]~of the funeral~do funeral|出[で]る~出[で]る~setting out~partir|合図[あいず]です。~合図[あいず]~is the signal~é o sinal
+= It was the signal that the funeral procession was setting out. | Era o sinal de que o cortejo fúnebre ia partir.
+/
+> やがて、~soon~logo|白[しろ]い~白[しろ]い~white~brancos|着物[きもの]を~着物[きもの]~kimonos (object)~quimonos (objeto)|着[き]た~着[き]る~wearing~vestindo|葬列[そうれつ]の~葬列[そうれつ]~of the funeral procession~do cortejo|ものたちが~者[もの]~people (subject)~pessoas (sujeito)|やって来[く]るのが~やって来[く]る~coming~vindo|ちらちら~in glimpses~de relance|見[み]えはじめました。~見[み]える~began to be visible~começaram a aparecer
+= Soon he began to catch glimpses of the funeral procession in white kimonos coming toward him. | Logo começou a ver de relance as pessoas do cortejo, de quimono branco, se aproximando.
+> 話声[はなしごえ]も~話声[はなしごえ]~voices too~as vozes também|近[ちか]く~近[ちか]い~near~perto|なりました。~なる~became~ficaram
+= The voices came closer too. | As vozes também ficaram mais próximas.
+> 葬列[そうれつ]は~葬列[そうれつ]~the procession (topic)~o cortejo (tópico)|墓地[ぼち]へ~墓地[ぼち]~into the cemetery~no cemitério|はいって~入[はい]る~entering~entrando|来[き]ました。~来[く]る~came~veio
+= The procession entered the cemetery. | O cortejo entrou no cemitério.
+> 人々[ひとびと]が~人々[ひとびと]~the people (subject)~as pessoas (sujeito)|通[とお]った~通[とお]る~passed~passaram|あとには、~後[あと]~after~por onde|ひがん花[ばな]が、~彼岸花[ひがんばな]~the spider lilies (subject)~os lírios-aranha (sujeito)|ふみおられていました。~踏[ふ]み折[お]る~had been trampled~tinham sido pisoteados
+= Where the people had passed, the spider lilies lay trampled. | Por onde as pessoas passaram, os lírios-aranha ficaram pisoteados.
+/
+> ごんは~ごん~Gon (topic)~Gon (tópico)|のびあがって~伸[の]び上[あ]がる~stretching up~esticando-se|見[み]ました。~見[み]る~looked~olhou
+= Gon stretched up to look. | Gon se esticou para olhar.
+> 兵十[ひょうじゅう]が、~兵十[ひょうじゅう]~Hyōjū (subject)~Hyōjū (sujeito)|白[しろ]い~白[しろ]い~white~branco|かみしもを~裃[かみしも]~ceremonial dress (object)~traje cerimonial (objeto)|つけて、~着[つ]ける~wearing~usando|位牌[いはい]を~位牌[いはい]~the memorial tablet (object)~a tabuleta memorial (objeto)|ささげています。~捧[ささ]げる~is holding up~segura erguida
+= Hyōjū, in white ceremonial dress, was holding up the memorial tablet. | Hyōjū, com traje cerimonial branco, segurava erguida a tabuleta memorial.
+> いつもは、~always~normalmente|赤[あか]い~赤[あか]い~red~vermelha|さつま芋[いも]~薩摩芋[さつまいも]~sweet potato~batata-doce|みたいな~like~como|元気[げんき]の~元気[げんき]~lively~cheio de vida|いい~good~bom|顔[かお]が、~顔[かお]~face (subject)~rosto (sujeito)|きょうは~今日[きょう]~today~hoje|何[なん]だか~何[なん]だか~somehow~de algum modo|しおれていました。~萎[しお]れる~was drooping~estava abatido
+= His face, usually lively and red as a sweet potato, looked somehow wilted today. | O rosto dele, normalmente cheio de vida e vermelho como uma batata-doce, hoje parecia abatido.
+> 「ははん、~“Aha,~“Ahá,|死[し]んだのは~死[し]ぬ~the one who died~quem morreu|兵十[ひょうじゅう]の~兵十[ひょうじゅう]~Hyōjū's~de Hyōjū|おっ母[かあ]だ」~おっ母[かあ]~is his mother”~foi a mãe”
+= “Aha — it's Hyōjū's mother who died.” | “Ahá, quem morreu foi a mãe do Hyōjū.”
+> ごんは~ごん~Gon (topic)~Gon (tópico)|そう~so~assim|思[おも]いながら、~思[おも]う~while thinking~pensando|頭[あたま]を~頭[あたま]~his head (object)~a cabeça (objeto)|ひっこめました。~引[ひ]っ込[こ]める~pulled in~recolheu
+= Thinking so, Gon pulled his head back in. | Pensando assim, Gon recolheu a cabeça.
+/
+> その~that~naquela|晩[ばん]、~晩[ばん]~night~noite|ごんは、~ごん~Gon (topic)~Gon (tópico)|穴[あな]の~穴[あな]~of his den~da toca|中[なか]で~中[なか]~inside~dentro|考[かんが]えました。~考[かんが]える~thought~pensou
+= That night Gon lay thinking in his den. | Naquela noite, Gon ficou pensando dentro da toca.
+> 「兵十[ひょうじゅう]の~兵十[ひょうじゅう]~“Hyōjū's~“A mãe|おっ母[かあ]は、~おっ母[かあ]~mother (topic)~do Hyōjū (tópico)|床[とこ]に~床[とこ]~in bed~na cama|ついていて、~就[つ]く~was lying~estava de cama|うなぎが~鰻[うなぎ]~eel~enguia|食[た]べたいと~食[た]べる~that she wanted to eat~que queria comer|言[い]ったに~言[い]う~said~disse|ちがいない。~違[ちが]いない~must have~com certeza
+= “Hyōjū's mother must have been lying sick in bed and said she wanted to eat eel. | “A mãe do Hyōjū devia estar de cama e disse que queria comer enguia.
+> それで~so~por isso|兵十[ひょうじゅう]が~兵十[ひょうじゅう]~Hyōjū (subject)~Hyōjū (sujeito)|はりきり網[あみ]を~張[は]り切[き]り網[あみ]~the harikiri net (object)~a rede harikiri (objeto)|もち出[だ]したんだ。~持[も]ち出[だ]す~took out~levou
+= That's why Hyōjū took out his net. | Por isso o Hyōjū levou a rede.
+> ところが、~but~mas|わしが~わし~I (subject)~eu (sujeito)|いたずらを~悪戯[いたずら]~mischief (object)~travessura (objeto)|して、~する~doing~fazendo|うなぎを~鰻[うなぎ]~the eel (object)~a enguia (objeto)|とって~取[と]る~taking~pegando|来[き]てしまった。~来[く]る~went and~acabei vindo
+= But I played my trick and went off with the eel. | Mas eu fiz a minha travessura e fui embora com a enguia.
+> だから~so~por isso|兵十[ひょうじゅう]は、~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|おっ母[かあ]に~おっ母[かあ]~to his mother~à mãe|うなぎを~鰻[うなぎ]~eel (object)~enguia (objeto)|食[た]べさせる~食[た]べる~to let eat~dar de comer|ことが~事[こと]~(subject)~(sujeito)|できなかった。~出来[でき]る~could not~não pôde
+= So Hyōjū could not give his mother any eel. | Por isso o Hyōjū não pôde dar enguia para a mãe.
+> そのまま~just like that~assim mesmo|おっ母[かあ]は、~おっ母[かあ]~his mother (topic)~a mãe (tópico)|死[し]んじゃったに~死[し]ぬ~died~morreu|ちがいない。~違[ちが]いない~must have~com certeza
+= And his mother must have died just like that. | E a mãe dele deve ter morrido assim mesmo.
+> ああ、~ah~ah|うなぎが~鰻[うなぎ]~eel~enguia|食[た]べたい、~食[た]べる~I want to eat~quero comer|うなぎが~鰻[うなぎ]~eel~enguia|食[た]べたいと~食[た]べる~I want to eat~quero comer|おもいながら、~思[おも]う~while thinking~pensando|死[し]んだんだろう。~死[し]ぬ~she must have died~deve ter morrido
+= She must have died thinking, ‘Oh, I want eel, I want eel.’ | Ela deve ter morrido pensando: ‘Ah, quero comer enguia, quero comer enguia.’
+> ちょッ、~tsk~tsc|あんな~that kind of~aquela|いたずらを~悪戯[いたずら]~mischief (object)~travessura (objeto)|しなけりゃ~する~if I hadn't done~se não tivesse feito|よかった。」~良[よ]い~it would have been better~teria sido melhor
+= Tsk — I wish I'd never played that trick.” | Tsc, eu não devia ter feito aquela travessura.”
+
+# 3 · 三
+> 兵十[ひょうじゅう]が、~兵十[ひょうじゅう]~Hyōjū (subject)~Hyōjū (sujeito)|赤[あか]い~赤[あか]い~red~vermelho|井戸[いど]の~井戸[いど]~by the well~do poço|ところで、~所[ところ]~at the place~no lugar|麦[むぎ]を~麦[むぎ]~barley (object)~cevada (objeto)|といでいました。~研[と]ぐ~was washing~lavava
+= Hyōjū was washing barley at the red well. | Hyōjū lavava cevada junto ao poço vermelho.
+> 兵十[ひょうじゅう]は~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|今[いま]まで、~今[いま]まで~until now~até agora|おっ母[かあ]と~おっ母[かあ]~with his mother~com a mãe|二人[ふたり]きりで、~二人[ふたり]~just the two~só os dois|貧[まず]しい~貧[まず]しい~poor~pobre|くらしを~暮[く]らし~a life (object)~uma vida (objeto)|していた~する~had been living~vinha levando|もので、~もの~so~então|おっ母[かあ]が~おっ母[かあ]~his mother (subject)~a mãe (sujeito)|死[し]んでしまっては、~死[し]ぬ~now that she had died~agora que morreu|もう~now~agora|一人[ひとり]ぼっちでした。~一人[ひとり]ぼっち~was all alone~estava sozinho
+= Until then Hyōjū had lived a poor life with only his mother, so now that she was dead he was all alone. | Até então Hyōjū vivia pobremente só com a mãe; agora que ela morrera, estava sozinho no mundo.
+> 「おれと~俺[おれ]~“Like me,~“Sozinho|同[おな]じ~同[おな]じ~the same~igual|一人[ひとり]ぼっちの~一人[ひとり]ぼっち~all alone~sozinho no mundo|兵十[ひょうじゅう]か」~兵十[ひょうじゅう]~Hyōjū too, then”~como eu, o Hyōjū”
+= “So Hyōjū is all alone, just like me.” | “O Hyōjū ficou sozinho no mundo, igual a mim.”
+> こちらの~こちら~over here~deste lado|物置[ものおき]の~物置[ものおき]~the shed's~do galpão|後[うしろ]から~後[うし]ろ~from behind~de trás|見[み]ていた~見[み]る~who was watching~que observava|ごんは、~ごん~Gon (topic)~Gon (tópico)|そう~so~assim|思[おも]いました。~思[おも]う~thought~pensou
+= So thought Gon, watching from behind the shed. | Assim pensou Gon, que observava de trás do galpão.
+/
+> ごんは~ごん~Gon (topic)~Gon (tópico)|物置[ものおき]の~物置[ものおき]~the shed~do galpão|そばを~側[そば]~side (object)~lado (objeto)|はなれて、~離[はな]れる~leaving~afastando-se|向[むこ]うへ~向[む]こう~away~para lá|いきかけますと、~行[い]き掛[か]ける~as he started to go~quando ia indo|どこかで、~何処[どこ]か~somewhere~em algum lugar|いわしを~鰯[いわし]~sardines (object)~sardinhas (objeto)|売[う]る~売[う]る~selling~vendendo|声[こえ]が~声[こえ]~a voice (subject)~uma voz (sujeito)|します。~する~is heard~se ouve
+= As Gon left the shed and started off, he heard someone somewhere calling out sardines for sale. | Quando Gon se afastou do galpão e ia indo embora, ouviu em algum lugar uma voz vendendo sardinhas.
+> 「いわしの~鰯[いわし]~“Sardines~“Sardinha|やすうりだアい。~安売[やすう]り~on sale!~em promoção!|いきの~生[い]き~fresh~fresquinha|いい~good~boa|いわしだアい」~鰯[いわし]~sardines!”~sardinha!”
+= “Sardines, cheap! Nice fresh sardines!” | “Sardinha em promoção! Sardinha fresquinha!”
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|その、~that~aquela|いせいの~威勢[いせい]~spirited~animada|いい~good~boa|声[こえ]の~声[こえ]~voice~voz|する~する~coming from~vem|方[ほう]へ~方[ほう]~toward~em direção|走[はし]っていきました。~走[はし]る~ran~correu
+= Gon ran toward the lively voice. | Gon correu na direção daquela voz animada.
+> と、~then~então|弥助[やすけ]の~弥助[やすけ]~Yasuke's~de Yasuke|おかみさんが、~お上[かみ]さん~wife (subject)~esposa (sujeito)|裏戸口[うらとぐち]から、~裏戸口[うらとぐち]~from the back door~da porta dos fundos|「いわしを~鰯[いわし]~“Sardines~“Me dá|おくれ。」~くれる~please”~sardinha”|と~(quote)~(citação)|言[い]いました。~言[い]う~said~disse
+= Then Yasuke's wife called from the back door, “Some sardines, please.” | Então a esposa de Yasuke disse da porta dos fundos: “Me dá umas sardinhas.”
+> いわし売[うり]は、~鰯[いわし]売[う]り~the sardine seller (topic)~o vendedor de sardinhas (tópico)|いわしの~鰯[いわし]~of sardines~de sardinhas|かごを~籠[かご]~baskets (object)~cestos (objeto)|つんだ~積[つ]む~loaded with~carregada de|車[くるま]を、~車[くるま]~the cart (object)~a carroça (objeto)|道[みち]ばたに~道端[みちばた]~at the roadside~na beira da rua|おいて、~置[お]く~leaving~deixando|ぴかぴか~glittering~reluzentes|光[ひか]る~光[ひか]る~shining~brilhantes|いわしを~鰯[いわし]~sardines (object)~sardinhas (objeto)|両手[りょうて]で~両手[りょうて]~with both hands~com as duas mãos|つかんで、~掴[つか]む~grabbing~pegando|弥助[やすけ]の~弥助[やすけ]~Yasuke's~de Yasuke|家[いえ]の~家[いえ]~house's~da casa|中[なか]へ~中[なか]~inside~para dentro|もって~持[も]つ~carrying~levando|はいりました。~入[はい]る~went in~entrou
+= The sardine seller left his cart loaded with baskets at the roadside, grabbed two handfuls of glittering sardines and carried them into Yasuke's house. | O vendedor deixou a carroça carregada de cestos na beira da rua, pegou com as duas mãos sardinhas reluzentes e entrou com elas na casa de Yasuke.
+> ごんは~ごん~Gon (topic)~Gon (tópico)|その~that~aquela|すきまに、~隙間[すきま]~in the gap~na brecha|かごの~籠[かご]~of the basket~do cesto|中[なか]から、~中[なか]~from inside~de dentro|五[ご]、~五[ご]~five~cinco|六[ろっ]ぴきの~六匹[ろっぴき]~or six~ou seis|いわしを~鰯[いわし]~sardines (object)~sardinhas (objeto)|つかみ出[だ]して、~掴[つか]み出[だ]す~grabbing out~pegando|もと~元[もと]~where~de onde|来[き]た~来[く]る~he came from~veio|方[ほう]へ~方[ほう]~toward~em direção|かけだしました。~駆[か]け出[だ]す~dashed off~saiu correndo
+= In that moment Gon grabbed five or six sardines from the basket and dashed back the way he had come. | Aproveitando a brecha, Gon pegou cinco ou seis sardinhas do cesto e saiu correndo de volta por onde viera.
+> そして、~and~e|兵十[ひょうじゅう]の~兵十[ひょうじゅう]~Hyōjū's~de Hyōjū|家[いえ]の~家[いえ]~house's~da casa|裏口[うらぐち]から、~裏口[うらぐち]~through the back door~pela porta dos fundos|家[いえ]の~家[いえ]~the house's~da casa|中[なか]へ~中[なか]~inside~para dentro|いわしを~鰯[いわし]~the sardines (object)~as sardinhas (objeto)|投[な]げこんで、~投[な]げ込[こ]む~throwing in~jogando|穴[あな]へ~穴[あな]~to his den~para a toca|向[むか]って~向[む]かう~heading~em direção|かけもどりました。~駆[か]け戻[もど]る~ran back~voltou correndo
+= He threw the sardines into Hyōjū's house through the back door and ran back toward his den. | Jogou as sardinhas dentro da casa de Hyōjū pela porta dos fundos e voltou correndo para a toca.
+> 途中[とちゅう]の~途中[とちゅう]~on the way~no caminho|坂[さか]の~坂[さか]~of the slope~da ladeira|上[うえ]で~上[うえ]~at the top~no alto|ふりかえって~振[ふ]り返[かえ]る~turning around~virando-se|見[み]ますと、~見[み]る~looking~ao olhar|兵十[ひょうじゅう]が~兵十[ひょうじゅう]~Hyōjū (subject)~Hyōjū (sujeito)|まだ、~still~ainda|井戸[いど]の~井戸[いど]~by the well~do poço|ところで~所[ところ]~at the place~no lugar|麦[むぎ]を~麦[むぎ]~barley (object)~cevada (objeto)|といでいるのが~研[と]ぐ~washing~lavando|小[ちい]さく~小[ちい]さい~small~pequeno|見[み]えました。~見[み]える~could be seen~se via
+= Looking back from the top of the slope on the way, he saw Hyōjū, tiny in the distance, still washing barley at the well. | Ao olhar para trás do alto da ladeira, viu Hyōjū, pequenininho ao longe, ainda lavando cevada no poço.
+/
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|うなぎの~鰻[うなぎ]~for the eel~pela enguia|つぐないに、~償[つぐな]い~as amends~como reparação|まず~first~para começar|一[ひと]つ、~一[ひと]つ~one~uma|いい~good~boa|ことを~事[こと]~thing (object)~coisa (objeto)|したと~する~that he had done~que tinha feito|思[おも]いました。~思[おも]う~thought~pensou
+= Gon felt he had done one good thing, to begin with, to make up for the eel. | Gon achou que, para começar, tinha feito uma boa ação como reparação pela enguia.
+/
+> つぎの~次[つぎ]~next~seguinte|日[ひ]には、~日[ひ]~day~dia|ごんは~ごん~Gon (topic)~Gon (tópico)|山[やま]で~山[やま]~in the mountains~nas montanhas|栗[くり]を~栗[くり]~chestnuts (object)~castanhas (objeto)|どっさり~loads of~um monte de|ひろって、~拾[ひろ]う~gathering~catando|それを~それ~them (object)~elas (objeto)|かかえて、~抱[かか]える~holding~carregando|兵十[ひょうじゅう]の~兵十[ひょうじゅう]~Hyōjū's~de Hyōjū|家[いえ]へ~家[いえ]~to the house~para a casa|いきました。~行[い]く~went~foi
+= The next day Gon gathered a big pile of chestnuts in the mountains and carried them to Hyōjū's house. | No dia seguinte, Gon catou um monte de castanhas nas montanhas e as levou à casa de Hyōjū.
+> 裏口[うらぐち]から~裏口[うらぐち]~through the back door~pela porta dos fundos|のぞいて~覗[のぞ]く~peeking~espiando|見[み]ますと、~見[み]る~looking~ao olhar|兵十[ひょうじゅう]は、~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|午飯[ひるめし]を~昼飯[ひるめし]~lunch (object)~o almoço (objeto)|たべかけて、~食[た]べ掛[か]ける~in the middle of eating~no meio de comer|茶椀[ちゃわん]を~茶碗[ちゃわん]~his bowl (object)~a tigela (objeto)|もった~持[も]つ~holding~segurando|まま、~まま~still~ainda|ぼんやりと~absently~distraído|考[かんが]えこんでいました。~考[かんが]え込[こ]む~was lost in thought~estava pensativo
+= Peeking in through the back door, he saw Hyōjū sitting lost in thought in the middle of his lunch, still holding his bowl. | Espiando pela porta dos fundos, viu Hyōjū no meio do almoço, segurando a tigela, perdido em pensamentos.
+> へんな~変[へん]~strange~estranha|ことには~事[こと]~thing to say~coisa|兵十[ひょうじゅう]の~兵十[ひょうじゅう]~Hyōjū's~de Hyōjū|頬[ほっ]ぺたに、~頬[ほっ]ぺた~on the cheek~na bochecha|かすり傷[きず]が~掠[かす]り傷[きず]~a scratch (subject)~um arranhão (sujeito)|ついています。~付[つ]く~is there~tem
+= Strangely, there was a scratch on Hyōjū's cheek. | Estranhamente, havia um arranhão na bochecha de Hyōjū.
+> どうしたんだろうと、~どうする~what could have happened~o que será que houve|ごんが~ごん~Gon (subject)~Gon (sujeito)|思[おも]っていますと、~思[おも]う~as he wondered~enquanto pensava|兵十[ひょうじゅう]が~兵十[ひょうじゅう]~Hyōjū (subject)~Hyōjū (sujeito)|ひとりごとを~独[ひと]り言[ごと]~to himself (object)~sozinho (objeto)|いいました。~言[い]う~said~falou
+= As Gon wondered what had happened, Hyōjū spoke to himself. | Enquanto Gon se perguntava o que teria acontecido, Hyōjū falou sozinho.
+> 「一[いっ]たい~一体[いったい]~“Who on earth~“Quem diabos|だれが、~誰[だれ]~(subject)~(sujeito)|いわしなんかを~鰯[いわし]~sardines of all things (object)~logo sardinhas (objeto)|おれの~俺[おれ]~my~minha|家[うち]へ~家[うち]~into the house~para dentro de casa|ほうりこんで~放[ほう]り込[こ]む~throwing in~jogando|いったんだろう。~行[い]く~went and did it?~foi fazer isso?
+= “Who on earth threw sardines into my house? | “Quem diabos foi que jogou sardinhas dentro da minha casa?
+> おかげで~thanks to that~por causa disso|おれは、~俺[おれ]~I (topic)~eu (tópico)|盗人[ぬすびと]と~盗人[ぬすびと]~a thief~um ladrão|思[おも]われて、~思[おも]う~being taken for~sendo tomado por|いわし屋[や]の~鰯[いわし]屋[や]~of the sardine seller~do vendedor de sardinhas|やつに、~奴[やつ]~by that guy~por aquele sujeito|ひどい~酷[ひど]い~terrible~horrível|目[め]に~目[め]~treatment~tratamento|あわされた」~遭[あ]う~was made to suffer~sofri|と、~(quote)~(citação)|ぶつぶつ~muttering~resmungando|言[い]っています。~言[い]う~is saying~está dizendo
+= Because of it I was taken for a thief and that sardine man gave me a terrible time,” he was muttering. | Por causa disso me tomaram por ladrão e aquele vendedor de sardinhas me deu uma surra”, resmungava.
+/
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|これは~これ~this (topic)~isto (tópico)|しまったと~しまった~“oh no”~“ai, não”|思[おも]いました。~思[おも]う~thought~pensou
+= Gon thought, “Oh no.” | Gon pensou: “Ai, não.”
+> かわいそうに~可哀想[かわいそう]~poor~coitado|兵十[ひょうじゅう]は、~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|いわし屋[や]に~鰯[いわし]屋[や]~by the sardine seller~pelo vendedor|ぶんなぐられて、~ぶん殴[なぐ]る~beaten up~espancado|あんな~that kind of~aquele|傷[きず]まで~傷[きず]~even a wound~até um ferimento|つけられたのか。~付[つ]ける~was given?~ganhou?
+= Poor Hyōjū — beaten by the sardine seller and even left with that wound. | Coitado do Hyōjū: espancado pelo vendedor de sardinhas e ainda ficou com aquele ferimento.
+> ごんは~ごん~Gon (topic)~Gon (tópico)|こう~thus~assim|おもいながら、~思[おも]う~while thinking~pensando|そっと~quietly~de mansinho|物置[ものおき]の~物置[ものおき]~the shed's~do galpão|方[ほう]へ~方[ほう]~toward~para o lado|まわって~回[まわ]る~going around~dando a volta|その~its~sua|入口[いりぐち]に、~入口[いりぐち]~at the entrance~na entrada|栗[くり]を~栗[くり]~the chestnuts (object)~as castanhas (objeto)|おいて~置[お]く~leaving~deixando|かえりました。~帰[かえ]る~went home~voltou
+= Thinking this, Gon slipped around to the shed, left the chestnuts at its entrance, and went home. | Pensando assim, Gon deu a volta de mansinho até o galpão, deixou as castanhas na entrada e foi embora.
+> つぎの~次[つぎ]~next~seguinte|日[ひ]も、~日[ひ]~day too~dia também|その~that~aquele|つぎの~次[つぎ]~next~seguinte|日[ひ]も~日[ひ]~day too~dia também|ごんは、~ごん~Gon (topic)~Gon (tópico)|栗[くり]を~栗[くり]~chestnuts (object)~castanhas (objeto)|ひろっては、~拾[ひろ]う~gathering~catando|兵十[ひょうじゅう]の~兵十[ひょうじゅう]~Hyōjū's~de Hyōjū|家[いえ]へ~家[いえ]~to the house~para a casa|もって~持[も]つ~bringing~levando|来[き]てやりました。~来[く]る~came (for him)~veio (por ele)
+= The next day, and the day after, Gon gathered chestnuts and brought them to Hyōjū's house. | No dia seguinte, e no outro também, Gon catou castanhas e as levou à casa de Hyōjū.
+> その~that~aquele|つぎの~次[つぎ]~next~seguinte|日[ひ]には、~日[ひ]~day~dia|栗[くり]ばかりでなく、~栗[くり]~not only chestnuts~não só castanhas|まつたけも~松茸[まつたけ]~matsutake mushrooms too~cogumelos matsutake também|二[に]、~二[に]~two~dois|三[さん]ぼん~三本[さんぼん]~or three~ou três|もっていきました。~持[も]って行[い]く~took~levou
+= The day after that he brought not only chestnuts but two or three matsutake mushrooms as well. | No dia seguinte, levou não só castanhas, mas também dois ou três cogumelos matsutake.
+
+# 4 · 四
+> 月[つき]の~月[つき]~moon~lua|いい~good~bonita|晩[ばん]でした。~晩[ばん]~it was a night~era uma noite
+= It was a fine moonlit night. | Era uma noite de lua bonita.
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|ぶらぶら~idly~à toa|あそびに~遊[あそ]ぶ~to play~passear|出[で]かけました。~出掛[でか]ける~went out~saiu
+= Gon went out to wander about. | Gon saiu para passear à toa.
+> 中山[なかやま]さまの~中山[なかやま]~Lord Nakayama's~do Senhor Nakayama|お城[しろ]の~城[しろ]~castle's~do castelo|下[した]を~下[した]~below (object)~por baixo (objeto)|通[とお]って~通[とお]る~passing~passando|すこし~少[すこ]し~a little~um pouco|いくと、~行[い]く~going on~indo adiante|細[ほそ]い~細[ほそ]い~narrow~estreita|道[みち]の~道[みち]~road's~da estrada|向[むこ]うから、~向[む]こう~from the far end~do outro lado|だれか~誰[だれ]か~someone~alguém|来[く]るようです。~来[く]る~seems to be coming~parece vir
+= Passing below Lord Nakayama's castle and going on a little, he seemed to hear someone coming from the far end of the narrow road. | Passando por baixo do castelo do Senhor Nakayama e seguindo um pouco, parecia vir alguém do outro lado da estradinha estreita.
+> 話声[はなしごえ]が~話声[はなしごえ]~voices (subject)~vozes (sujeito)|聞[きこ]えます。~聞[きこ]える~can be heard~se ouvem
+= Voices could be heard. | Ouviam-se vozes.
+> チンチロリン、~chinchirorin~chinchirorin|チンチロリンと~chinchirorin~chinchirorin|松虫[まつむし]が~松虫[まつむし]~pine crickets (subject)~grilos (sujeito)|鳴[な]いています。~鳴[な]く~are chirping~cantam
+= Pine crickets were chirping: chinchirorin, chinchirorin. | Os grilos cantavam: chinchirorin, chinchirorin.
+/
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|道[みち]の~道[みち]~of the road~da estrada|片[かた]がわに~片側[かたがわ]~at one side~num lado|かくれて、~隠[かく]れる~hiding~escondendo-se|じっとしていました。~じっとする~kept still~ficou imóvel
+= Gon hid at the side of the road and kept still. | Gon se escondeu num lado da estrada e ficou imóvel.
+> 話声[はなしごえ]は~話声[はなしごえ]~the voices (topic)~as vozes (tópico)|だんだん~gradually~aos poucos|近[ちか]く~近[ちか]い~near~perto|なりました。~なる~became~ficaram
+= The voices came gradually nearer. | As vozes foram se aproximando aos poucos.
+> それは、~それ~it (topic)~eram (tópico)|兵十[ひょうじゅう]と~兵十[ひょうじゅう]~Hyōjū and~Hyōjū e|加助[かすけ]という~加助[かすけ]~called Kasuke~chamado Kasuke|お百姓[ひゃくしょう]でした。~百姓[ひゃくしょう]~a farmer~um lavrador
+= It was Hyōjū and a farmer called Kasuke. | Eram Hyōjū e um lavrador chamado Kasuke.
+/
+> 「そうそう、~そうそう~“Oh yes,~“Ah, é,|なあ~hey~ei|加助[かすけ]」~加助[かすけ]~Kasuke”~Kasuke”|と、~(quote)~(citação)|兵十[ひょうじゅう]が~兵十[ひょうじゅう]~Hyōjū (subject)~Hyōjū (sujeito)|いいました。~言[い]う~said~disse
+= “Oh yes, hey, Kasuke,” said Hyōjū. | “Ah, é, ei, Kasuke”, disse Hyōjū.
+> 「ああん？」~“Hm?”~“Hã?”
+= “Hm?” | “Hã?”
+> 「おれあ、~俺[おれ]~“I~“Eu|このごろ、~この頃[ごろ]~lately~ultimamente|とても~very~muito|ふしぎな~不思議[ふしぎ]~strange~estranha|ことが~事[こと]~thing (subject)~coisa (sujeito)|あるんだ」~ある~there is”~tem acontecido”
+= “Something really strange has been happening to me lately.” | “Ultimamente tem me acontecido uma coisa muito estranha.”
+> 「何[なに]が？」~何[なに]~“What?”~“O quê?”
+= “What?” | “O quê?”
+> 「おっ母[かあ]が~おっ母[かあ]~“My mother (subject)~“A minha mãe (sujeito)|死[し]んでからは、~死[し]ぬ~since she died~desde que morreu|だれだか~誰[だれ]~who it is~quem é|知[し]らんが、~知[し]る~I don't know, but~não sei, mas|おれに~俺[おれ]~to me~para mim|栗[くり]や~栗[くり]~chestnuts and~castanhas e|まつたけなんかを、~松茸[まつたけ]~matsutake and such (object)~matsutake e tal (objeto)|まいにち~毎日[まいにち]~every day~todo dia|まいにち~毎日[まいにち]~every day~todo dia|くれるんだよ」~くれる~someone gives”~alguém me dá”
+= “Ever since my mother died, somebody — I don't know who — has been giving me chestnuts and matsutake and such, every single day.” | “Desde que a minha mãe morreu, alguém — não sei quem — tem me dado castanhas, matsutake e tal, todo santo dia.”
+> 「ふうん、~“Huh,~“Hum,|だれが？」~誰[だれ]~who?”~quem?”
+= “Huh. Who?” | “Hum. Quem?”
+> 「それが~それ~“That (subject)~“É isso|わからんのだよ。~分[わ]かる~I don't know.~que eu não sei.
+= “That's just it, I don't know. | “É isso que eu não sei.
+> おれの~俺[おれ]~my~meu|知[し]らん~知[し]る~not knowing~sem saber|うちに、~内[うち]~while~enquanto|おいていくんだ」~置[お]いて行[い]く~it gets left”~deixam”
+= It gets left there without my knowing.” | Deixam lá sem eu perceber.”
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|ふたりの~二人[ふたり]~the two's~dos dois|あとを~後[あと]~behind (object)~atrás (objeto)|つけていきました。~付[つ]ける~followed~foi seguindo
+= Gon followed behind the two of them. | Gon foi seguindo os dois.
+> 「ほんとかい？」~本当[ほんとう]~“Really?”~“É mesmo?”
+= “Really?” | “É mesmo?”
+> 「ほんとだとも。~本当[ほんとう]~“Of course it's true.~“Claro que é.|うそと~嘘[うそ]~a lie~mentira|思[おも]うなら、~思[おも]う~if you think~se acha que é|あした~明日[あした]~tomorrow~amanhã|見[み]に~見[み]る~to see~ver|来[こ]いよ。~来[く]る~come~vem|その~those~essas|栗[くり]を~栗[くり]~chestnuts (object)~castanhas (objeto)|見[み]せてやるよ」~見[み]せる~I'll show you”~eu te mostro”
+= “Of course it's true. If you think I'm lying, come and see tomorrow. I'll show you the chestnuts.” | “Claro que é. Se acha que é mentira, vem ver amanhã. Eu te mostro as castanhas.”
+> 「へえ、~“Well,~“Puxa,|へんな~変[へん]~strange~estranhas|ことも~事[こと]~things too~coisas também|あるもんだなア」~ある~do happen”~acontecem”
+= “Well, strange things do happen.” | “Puxa, acontecem coisas estranhas mesmo.”
+/
+> それなり、~after that~depois disso|二人[ふたり]は~二人[ふたり]~the two (topic)~os dois (tópico)|だまって~黙[だま]る~in silence~calados|歩[ある]いていきました。~歩[ある]く~walked on~seguiram andando
+= After that the two walked on in silence. | Depois disso os dois seguiram andando calados.
+> 加助[かすけ]が~加助[かすけ]~Kasuke (subject)~Kasuke (sujeito)|ひょいと、~suddenly~de repente|後[うしろ]を~後[うし]ろ~behind (object)~para trás (objeto)|見[み]ました。~見[み]る~looked~olhou
+= Kasuke suddenly looked behind him. | Kasuke de repente olhou para trás.
+> ごんは~ごん~Gon (topic)~Gon (tópico)|びくっとして、~with a start~num sobressalto|小[ちい]さく~小[ちい]さい~small~pequena|なって~なる~making himself~ficando|たちどまりました。~立[た]ち止[ど]まる~stopped~parou
+= Gon gave a start, made himself small and stood still. | Gon levou um susto, encolheu-se e parou.
+> 加助[かすけ]は、~加助[かすけ]~Kasuke (topic)~Kasuke (tópico)|ごんには~ごん~Gon~em Gon|気[き]が~気[き]~notice (subject)~percepção (sujeito)|つかないで、~付[つ]く~without noticing~sem perceber|そのまま~just so~assim mesmo|さっさと~briskly~depressa|あるきました。~歩[ある]く~walked~andou
+= Kasuke didn't notice Gon and walked briskly on. | Kasuke não percebeu Gon e seguiu andando depressa.
+> 吉兵衛[きちべえ]という~吉兵衛[きちべえ]~called Kichibei~chamado Kichibei|お百姓[ひゃくしょう]の~百姓[ひゃくしょう]~farmer's~do lavrador|家[いえ]まで~家[いえ]~up to the house~até a casa|来[く]ると、~来[く]る~when they came~quando chegaram|二人[ふたり]は~二人[ふたり]~the two (topic)~os dois (tópico)|そこへ~そこ~there~ali|はいっていきました。~入[はい]って行[い]く~went in~entraram
+= When they reached the house of a farmer called Kichibei, the two went inside. | Quando chegaram à casa de um lavrador chamado Kichibei, os dois entraram.
+> ポンポンポンポンと~pon pon pon pon~pom pom pom pom|木魚[もくぎょ]の~木魚[もくぎょ]~wooden fish drum's~do tambor de madeira|音[おと]が~音[おと]~sound (subject)~som (sujeito)|しています。~する~is heard~se ouve
+= The wooden temple drum was going pon, pon, pon, pon. | Ouvia-se o tambor de madeira do templo: pom, pom, pom, pom.
+> 窓[まど]の~窓[まど]~window's~da janela|障子[しょうじ]に~障子[しょうじ]~on the paper screen~na tela de papel|あかりが~明[あ]かり~light (subject)~luz (sujeito)|さしていて、~差[さ]す~was shining, and~brilhava, e|大[おお]きな~大[おお]きい~big~grande|坊主頭[ぼうずあたま]が~坊主頭[ぼうずあたま]~shaved head (subject)~cabeça raspada (sujeito)|うつって~映[うつ]る~reflected~projetada|動[うご]いていました。~動[うご]く~was moving~se mexia
+= Light shone on the paper screen of the window, and the shadow of a big shaved head moved across it. | A luz batia na tela de papel da janela, e a sombra de uma grande cabeça raspada se mexia nela.
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|「おねんぶつが~念仏[ねんぶつ]~“A prayer gathering~“Uma reza|あるんだな」~ある~is on”~está acontecendo”|と~(quote)~(citação)|思[おも]いながら~思[おも]う~while thinking~pensando|井戸[いど]の~井戸[いど]~the well's~do poço|そばに~側[そば]~beside~ao lado|しゃがんでいました。~しゃがむ~was crouching~ficou agachada
+= Thinking, “They're having a prayer gathering,” Gon crouched beside the well. | Pensando “está havendo uma reza”, Gon ficou agachada ao lado do poço.
+> しばらくすると、~しばらく~after a while~pouco depois|また~again~de novo|三人[さんにん]ほど、~三人[さんにん]~about three~umas três|人[ひと]が~人[ひと]~people (subject)~pessoas (sujeito)|つれだって~連[つ]れ立[だ]つ~together~juntas|吉兵衛[きちべえ]の~吉兵衛[きちべえ]~Kichibei's~de Kichibei|家[いえ]へ~家[いえ]~into the house~na casa|はいっていきました。~入[はい]って行[い]く~went in~entraram
+= After a while about three more people went into Kichibei's house together. | Pouco depois, mais umas três pessoas entraram juntas na casa de Kichibei.
+> お経[きょう]を~経[きょう]~sutras (object)~sutras (objeto)|読[よ]む~読[よ]む~reading~recitando|声[こえ]が~声[こえ]~voices (subject)~vozes (sujeito)|きこえて~聞[き]こえる~audible~audíveis|来[き]ました。~来[く]る~came~vieram
+= The sound of sutra chanting drifted out. | Ouvia-se o som de vozes recitando sutras.
+
+# 5 · 五
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|おねんぶつが~念仏[ねんぶつ]~the prayers (subject)~a reza (sujeito)|すむまで、~済[す]む~until they ended~até terminar|井戸[いど]の~井戸[いど]~the well's~do poço|そばに~側[そば]~beside~ao lado|しゃがんでいました。~しゃがむ~stayed crouching~ficou agachada
+= Gon stayed crouched by the well until the prayers were over. | Gon ficou agachada ao lado do poço até a reza terminar.
+> 兵十[ひょうじゅう]と~兵十[ひょうじゅう]~Hyōjū and~Hyōjū e|加助[かすけ]は、~加助[かすけ]~Kasuke (topic)~Kasuke (tópico)|また~again~de novo|一[いっ]しょに~一緒[いっしょ]~together~juntos|かえっていきます。~帰[かえ]る~go home~voltam
+= Hyōjū and Kasuke set off home together again. | Hyōjū e Kasuke voltaram juntos de novo.
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|二人[ふたり]の~二人[ふたり]~the two's~dos dois|話[はなし]を~話[はなし]~talk (object)~conversa (objeto)|きこうと~聞[き]く~to hear~ouvir|思[おも]って、~思[おも]う~wanting~querendo|ついていきました。~付[つ]いて行[い]く~followed~foi atrás
+= Gon followed them, wanting to hear what they said. | Gon foi atrás deles, querendo ouvir a conversa.
+> 兵十[ひょうじゅう]の~兵十[ひょうじゅう]~Hyōjū's~de Hyōjū|影法師[かげぼうし]を~影法師[かげぼうし]~shadow (object)~sombra (objeto)|ふみふみ~踏[ふ]む~stepping on and on~pisando e pisando|いきました。~行[い]く~went~foi
+= He went along treading on Hyōjū's shadow. | Foi andando pisando na sombra de Hyōjū.
+/
+> お城[しろ]の~城[しろ]~the castle's~do castelo|前[まえ]まで~前[まえ]~up to the front~até a frente|来[き]た~来[く]る~came~chegaram|とき、~時[とき]~when~quando|加助[かすけ]が~加助[かすけ]~Kasuke (subject)~Kasuke (sujeito)|言[い]い出[だ]しました。~言[い]い出[だ]す~began to say~começou a dizer
+= When they reached the front of the castle, Kasuke spoke up. | Quando chegaram em frente ao castelo, Kasuke começou a falar.
+> 「さっきの~さっき~“What you said~“Aquilo que|話[はなし]は、~話[はなし]~earlier (topic)~você disse (tópico)|きっと、~surely~com certeza|そりゃあ、~それは~that~isso|神[かみ]さまの~神[かみ]~a god's~de um deus|しわざだぞ」~仕業[しわざ]~is the doing”~é obra”
+= “That thing you told me — it must be the work of the gods.” | “Aquilo que você me contou, com certeza é obra de um deus.”
+> 「えっ？」~“What?”~“Hã?”|と、~(quote)~(citação)|兵十[ひょうじゅう]は~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|びっくりして、~surprised~surpreso|加助[かすけ]の~加助[かすけ]~Kasuke's~de Kasuke|顔[かお]を~顔[かお]~face (object)~rosto (objeto)|見[み]ました。~見[み]る~looked at~olhou
+= “Eh?” said Hyōjū, looking at Kasuke's face in surprise. | “Hã?”, disse Hyōjū, olhando surpreso para o rosto de Kasuke.
+> 「おれは、~俺[おれ]~“I (topic)~“Eu (tópico)|あれから~あれ~since then~desde então|ずっと~all along~o tempo todo|考[かんが]えていたが、~考[かんが]える~have been thinking, and~estive pensando, e|どうも、~somehow~parece mesmo|そりゃ、~それは~that~isso|人間[にんげん]じゃない、~人間[にんげん]~is not a human~não é gente|神[かみ]さまだ、~神[かみ]~it's a god~é um deus|神[かみ]さまが、~神[かみ]~a god (subject)~um deus (sujeito)|お前[まえ]が~お前[まえ]~you (subject)~você (sujeito)|たった~only~apenas|一人[ひとり]に~一人[ひとり]~alone~sozinho|なったのを~なる~having become~ter ficado|あわれに~哀[あわ]れ~pitiful~com pena|思[おも]わっしゃって、~思[おも]う~feeling (honorific)~sentindo|いろんな~various~várias|ものを~物[もの]~things (object)~coisas (objeto)|めぐんで~恵[めぐ]む~bestowing~dando de graça|下[くだ]さるんだよ」~下[くだ]さる~kindly gives”~concede”
+= “I've been thinking about it ever since, and it seems it's not a person — it's a god. A god has taken pity on you for being left all alone and is giving you all these things.” | “Fiquei pensando nisso desde então, e parece mesmo que não é gente, é um deus. Um deus ficou com pena de você por ter ficado sozinho e está te dando todas essas coisas.”
+> 「そうかなあ」~そう~“I wonder”~“Será?”
+= “You think so?” | “Será?”
+> 「そうだとも。~そう~“Of course.~“Claro que é.|だから、~so~por isso|まいにち~毎日[まいにち]~every day~todo dia|神[かみ]さまに~神[かみ]~to the god~ao deus|お礼[れい]を~礼[れい]~thanks (object)~agradecimento (objeto)|言[い]うが~言[い]う~to say~dizer|いいよ」~良[よ]い~you should”~é bom”
+= “Of course. So you should thank the god every day.” | “Claro. Por isso, é bom agradecer ao deus todo dia.”
+> 「うん」~“Yeah”~“Tá”
+= “All right.” | “Tá.”
+/
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|へえ、~huh~ué|こいつは~此奴[こいつ]~this (topic)~isso (tópico)|つまらないなと~詰[つ]まらない~is no fun~é chato|思[おも]いました。~思[おも]う~thought~pensou
+= Gon thought, “Huh, that's no good.” | Gon pensou: “Ué, assim não tem graça.”
+> おれが、~俺[おれ]~I (subject)~eu (sujeito)|栗[くり]や~栗[くり]~chestnuts and~castanhas e|松[まつ]たけを~松茸[まつたけ]~matsutake (object)~matsutake (objeto)|持[も]っていって~持[も]って行[い]く~taking~levando|やるのに、~やる~even though I give~mesmo eu dando|その~that very~esse|おれには~俺[おれ]~to me~a mim|お礼[れい]を~礼[れい]~thanks (object)~agradecimento (objeto)|いわないで、~言[い]う~without saying~sem dizer|神[かみ]さまに~神[かみ]~to the god~ao deus|お礼[れい]を~礼[れい]~thanks (object)~agradecimento (objeto)|いうんじゃア、~言[い]う~if he says~se diz|おれは、~俺[おれ]~I (topic)~eu (tópico)|引[ひ]き合[あ]わないなあ。~引[ひ]き合[あ]う~it doesn't pay~não compensa
+= I'm the one bringing him chestnuts and matsutake, and he thanks the god instead of me — that's not fair to me at all. | Sou eu que levo castanhas e matsutake para ele, e ele agradece ao deus em vez de me agradecer — assim não compensa para mim.
+
+# 6 · 六
+> その~that~aquele|あくる日[ひ]も~明[あ]くる日[ひ]~next day too~dia seguinte também|ごんは、~ごん~Gon (topic)~Gon (tópico)|栗[くり]を~栗[くり]~chestnuts (object)~castanhas (objeto)|もって、~持[も]つ~carrying~levando|兵十[ひょうじゅう]の~兵十[ひょうじゅう]~Hyōjū's~de Hyōjū|家[いえ]へ~家[いえ]~to the house~para a casa|出[で]かけました。~出掛[でか]ける~set out~saiu
+= The next day too, Gon set out for Hyōjū's house with chestnuts. | No dia seguinte, Gon saiu de novo para a casa de Hyōjū levando castanhas.
+> 兵十[ひょうじゅう]は~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|物置[ものおき]で~物置[ものおき]~in the shed~no galpão|縄[なわ]を~縄[なわ]~rope (object)~corda (objeto)|なっていました。~綯[な]う~was twisting~trançava
+= Hyōjū was in the shed twisting rope. | Hyōjū estava no galpão trançando corda.
+> それで~so~então|ごんは~ごん~Gon (topic)~Gon (tópico)|家[いえ]の~家[いえ]~the house's~da casa|裏口[うらぐち]から、~裏口[うらぐち]~through the back door~pela porta dos fundos|こっそり~stealthily~escondida|中[なか]へ~中[なか]~inside~para dentro|はいりました。~入[はい]る~went in~entrou
+= So Gon slipped quietly into the house through the back door. | Então Gon entrou escondida na casa pela porta dos fundos.
+/
+> その~that~naquele|とき~時[とき]~moment~momento|兵十[ひょうじゅう]は、~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|ふと~suddenly~de repente|顔[かお]を~顔[かお]~his face (object)~o rosto (objeto)|あげました。~上[あ]げる~raised~levantou
+= Just then Hyōjū happened to look up. | Naquele momento Hyōjū levantou o rosto por acaso.
+> と~and~e|狐[きつね]が~狐[きつね]~a fox (subject)~uma raposa (sujeito)|家[いえ]の~家[いえ]~the house's~da casa|中[なか]へ~中[なか]~inside~para dentro|はいったでは~入[はい]る~went in~entrou|ありませんか。~ある~did it not~não é que
+= And what did he see but a fox going into the house! | E não é que uma raposa entrava na casa!
+> こないだ~この間[あいだ]~the other day~outro dia|うなぎを~鰻[うなぎ]~the eel (object)~a enguia (objeto)|ぬすみやがった~盗[ぬす]む~stole (rudely)~roubou (rude)|あの~that~aquela|ごん狐[ぎつね]めが、~ごん狐[ぎつね]~damned Gon fox (subject)~maldita raposa Gon (sujeito)|また~again~de novo|いたずらを~悪戯[いたずら]~mischief (object)~travessura (objeto)|しに~する~to do~fazer|来[き]たな。~来[く]る~has come~veio
+= That damned fox Gon, who stole my eel the other day, has come to make trouble again! | Aquela maldita raposa Gon, que outro dia roubou a enguia, veio fazer travessura de novo!
+> 「ようし。」~よし~“Right!”~“Pois bem!”
+= “Right!” | “Pois bem!”
+> 兵十[ひょうじゅう]は~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|立[た]ちあがって、~立[た]ち上[あ]がる~standing up~levantando-se|納屋[なや]に~納屋[なや]~in the barn~no celeiro|かけてある~掛[か]ける~hanging~pendurada|火縄銃[ひなわじゅう]を~火縄銃[ひなわじゅう]~matchlock gun (object)~espingarda de mecha (objeto)|とって、~取[と]る~taking~pegando|火薬[かやく]を~火薬[かやく]~gunpowder (object)~pólvora (objeto)|つめました。~詰[つ]める~packed~carregou
+= Hyōjū stood up, took down the matchlock gun hanging in the barn, and loaded it with powder. | Hyōjū se levantou, pegou a espingarda de mecha pendurada no celeiro e a carregou com pólvora.
+/
+> そして~and~e|足音[あしおと]を~足音[あしおと]~footsteps (object)~passos (objeto)|しのばせて~忍[しの]ばせる~muffling~abafando|ちかよって、~近寄[ちかよ]る~drawing near~aproximando-se|今[いま]~今[いま]~just now~agora mesmo|戸口[とぐち]を~戸口[とぐち]~the doorway (object)~a porta (objeto)|出[で]ようと~出[で]る~to go out~sair|する~する~trying~tentando|ごんを、~ごん~Gon (object)~Gon (objeto)|ドンと、~bang~bum|うちました。~撃[う]つ~shot~atirou
+= Creeping up softly, he shot Gon — bang! — just as he was about to go out the door. | Aproximando-se em silêncio, atirou em Gon — bum! — bem quando ela ia saindo pela porta.
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|ばたりと~with a thud~com um baque|たおれました。~倒[たお]れる~fell~caiu
+= Gon fell with a thud. | Gon caiu com um baque.
+> 兵十[ひょうじゅう]は~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|かけよって~駆[か]け寄[よ]る~running up~correndo|来[き]ました。~来[く]る~came~veio
+= Hyōjū ran up. | Hyōjū veio correndo.
+> 家[いえ]の~家[いえ]~the house's~da casa|中[なか]を~中[なか]~inside (object)~o interior (objeto)|見[み]ると、~見[み]る~looking~ao olhar|土間[どま]に~土間[どま]~on the earthen floor~no chão de terra|栗[くり]が、~栗[くり]~chestnuts (subject)~castanhas (sujeito)|かためて~固[かた]める~in a heap~amontoadas|おいてあるのが~置[お]く~that had been left~deixadas|目[め]に~目[め]~his eye~os olhos|つきました。~付[つ]く~caught~chamaram
+= Looking inside the house, he noticed chestnuts left in a heap on the earthen floor. | Ao olhar dentro da casa, viu castanhas deixadas amontoadas no chão de terra.
+> 「おや」~“Oh?”~“Ué”|と~(quote)~(citação)|兵十[ひょうじゅう]は、~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|びっくりして~startled~espantado|ごんに~ごん~at Gon~para Gon|目[め]を~目[め]~his eyes (object)~os olhos (objeto)|落[おと]しました。~落[お]とす~lowered~baixou
+= “Oh?” said Hyōjū, and looked down at Gon in shock. | “Ué?”, disse Hyōjū, e baixou os olhos espantado para Gon.
+> 「ごん、~ごん~“Gon,~“Gon,|お前[まい]だったのか。~お前[まえ]~was it you?~era você?|いつも~always~sempre|栗[くり]を~栗[くり]~chestnuts (object)~castanhas (objeto)|くれたのは」~くれる~who gave me”~que me dava”
+= “Gon — was it you, who always brought me chestnuts?” | “Gon, era você que sempre me trazia as castanhas?”
+> ごんは、~ごん~Gon (topic)~Gon (tópico)|ぐったりと~limply~sem forças|目[め]を~目[め]~eyes (object)~olhos (objeto)|つぶった~瞑[つぶ]る~closed~fechados|まま、~まま~still~ainda|うなずきました。~頷[うなず]く~nodded~acenou com a cabeça
+= Gon, limp, with his eyes still closed, nodded. | Gon, sem forças e ainda de olhos fechados, acenou que sim.
+/
+> 兵十[ひょうじゅう]は~兵十[ひょうじゅう]~Hyōjū (topic)~Hyōjū (tópico)|火縄銃[ひなわじゅう]を~火縄銃[ひなわじゅう]~the matchlock (object)~a espingarda (objeto)|ばたりと、~with a clatter~com estrondo|とり落[おと]しました。~取[と]り落[お]とす~let fall~deixou cair
+= Hyōjū let the matchlock fall with a clatter. | Hyōjū deixou a espingarda cair com estrondo.
+> 青[あお]い~青[あお]い~blue~azul|煙[けむり]が、~煙[けむり]~smoke (subject)~fumaça (sujeito)|まだ~still~ainda|筒口[つつぐち]から~筒口[つつぐち]~from the muzzle~do cano|細[ほそ]く~細[ほそ]い~thinly~fininha|出[で]ていました。~出[で]る~was coming out~saía
+= A thin wisp of blue smoke was still rising from the muzzle. | Uma fumaça azul ainda saía fininha do cano.

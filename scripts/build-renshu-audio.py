@@ -29,9 +29,21 @@ speech = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(speech)
 
 
+# Old katakana spelling (as in 雨ニモマケズ) is spoken in modern kana.
+HISTORICAL = [("サウ", "ソウ"), ("ヰ", "イ"), ("イヽ", "イイ"), ("トイヒ", "トイイ"), ("負[お]ヒ", "負[お]イ"), ("負ヒ", "負イ"),
+              ("コハガ", "コワガ"), ("クヮ", "カ"), ("シヅカ", "シズカ")]
+
+
+def modern(text):
+    for old, new in HISTORICAL:
+        text = text.replace(old, new)
+    return text
+
+
 def read_line(item):
     """Like build-speech's analyze, but a line VOICEVOX cannot match is read from its furigana alone."""
     text, ruby = item
+    text, ruby = modern(text), modern(ruby)
     result, error = speech.analyze(text, ruby)
     if result:
         return text, result, None
@@ -60,7 +72,9 @@ def main():
     print(f"{len(page.passages)} passages, {len(lines)} lines")
 
     with ThreadPoolExecutor(args.workers) as pool:
-        results = {text: (result, error) for text, result, error in pool.map(read_line, lines.items())}
+        # Keyed by the line as written on the page, even when it was read in modern kana.
+        results = {original: (result, error)
+                   for original, (text, result, error) in zip(lines, pool.map(read_line, lines.items()))}
     notes = sorted(error for _, error in results.values() if error)
     review = ROOT / ".cache/renshu-reading-review.txt"
     review.parent.mkdir(parents=True, exist_ok=True)
