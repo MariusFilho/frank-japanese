@@ -1,0 +1,78 @@
+title: C 41–50 · Particles 4: に (time, place, destination) | C 41–50 · Partículas 4: に (tempo, lugar, destino)
+description: じょし 4–5: に for time, place, frequency and destination. | じょし 4–5: に para tempo, lugar, frequência e destino.
+
+# C 41a
+@ じょし4 | Particles 4 | Partículas 4
+> 家[いえ]~house, home~casa|の~'s~de|近[ちか]く~nearby~perto|に~(to/at)~(a/em)|本[ほん]や~bookstore~livraria|が~(subject)~(sujeito)|あります~ある~to exist, have~haver, ter|。~.~.
+= There's a bookstore near my house. | Perto de casa, há uma livraria.
+> わたし~I~eu|は~(topic)~(tópico)|日[にち]よう日[び]~Sunday~domingo|に~(to/at)~(a/em)|小[しょう]せつ~novel~romance|を~(object)~(objeto)|買[か]いました~買[か]う~to buy~comprar|。~.~.
+= I bought a novel on Sunday. | Eu comprei um romance no domingo.
+> 一日[いちにち]~one day; the 1st~um dia; dia 1º|に~(to/at)~(a/em)|三十[さんじゅっ]ページ~thirty pages~trinta páginas|読[よ]みました~読[よ]む~to read~ler|。~.~.
+= I read thirty pages in a day. | Li trinta páginas em um dia.
+
+# C 41b
+* に marks time or place (日[にち]よう日[び]に…, 家[いえ]の近[ちか]くに…) and frequency or rate (一週間[いっしゅうかん]に三[さん]かい…). | に indica tempo ou lugar (日[にち]よう日[び]に…, 家[いえ]の近[ちか]くに…) e frequência ou proporção (一週間[いっしゅうかん]に三[さん]かい…).
+> 一週間[いっしゅうかん]~one week~uma semana|に~(to/at)~(a/em)|三[さん]かい~three times~três vezes|英語[えいご]~English~inglês|を~(object)~(objeto)|ならいます~ならう~to learn~aprender|。~.~.
+= I take English lessons three times a week. | Aprendo inglês três vezes por semana.
+* Kanji: 近 (ちかい, near) · 週 (week) | Kanji: 近 (ちかい, perto) · 週 (semana)
+
+# C 42a
+! ○にじょしを入[い]れて読[よ]みなさい。 | Put in the particle and read. | Inclua a partícula e leia.
+? Ex. 家[いえ]の　近[ちか]く○　本[ほん]やが　あります。 | 家[いえ]の　近[ちか]くに　本[ほん]やが　あります。
+? ① 家[いえ]の　前[まえ]○　くすりやが　あります。 | 家[いえ]の　前[まえ]に　くすりやが　あります。
+? ② へやの　中[なか]○　人[ひと]が　います。 | へやの　中[なか]に　人[ひと]が　います。
+? ③ 学校[がっこう]の　となり○　教[きょう]かいが　あります。 | 学校[がっこう]の　となりに　教[きょう]かいが　あります。
+
+# C 43a
+? Ex. わたしは　日[にち]よう日[び]○　小[しょう]せつを　買[か]いました。 | わたしは　日[にち]よう日[び]に　小[しょう]せつを　買[か]いました。
+? ① スミスさんは　四月[しがつ]○　りょ行[こう]を　しました。 | スミスさんは　四月[しがつ]に　りょ行[こう]を　しました。
+? ② わたしたちは　月[げつ]よう日[び]○　えいがを　見[み]ました。 | わたしたちは　月[げつ]よう日[び]に　えいがを　見[み]ました。
+
+# C 44a
+? Ex. 本[ほん]を　一日[いちにち]○　三十[さんじゅっ]ページ　読[よ]みました。 | 本[ほん]を　一日[いちにち]に　三十[さんじゅっ]ページ　読[よ]みました。
+? ① 兄[あに]は　一[いっ]か月[げつ]○　二[に]かい　学校[がっこう]を　休[やす]みました。 | 兄[あに]は　一[いっ]か月[げつ]に　二[に]かい　学校[がっこう]を　休[やす]みました。
+? ② じゅぎょうは　一日[いちにち]○　四時間[よじかん]　あります。 | じゅぎょうは　一日[いちにち]に　四時間[よじかん]　あります。
+
+# C 45a
++ 小[しょう]せつ~novel~romance
++ ページ~page~página
++ 教[きょう]かい~church~igreja
++ くすりや~pharmacy~farmácia
++ 日[にち]よう日[び]~Sunday~domingo
++ びじゅつかん~art museum~museu de artes
+
+# C 46a
+@ じょし5 | Particles 5 | Partículas 5
+> 兄[あに]~older brother~irmão mais velho|が~(subject)~(sujeito)|日本[にっぽん]~Japan~Japão|に~(to/at)~(a/em)|行[い]きます~行[い]く~to go~ir|。~.~.
+= My older brother is going to Japan. | Meu irmão mais velho vai ao Japão.
+> 明日[あした]~tomorrow~amanhã|ひ行[こう]き~airplane~avião|に~(to/at)~(a/em)|のります~のる~to ride, get on~pegar (transporte)|。~.~.
+= Tomorrow he gets on a plane. | Amanhã pega o avião.
+> 兄[あに]~older brother~irmão mais velho|は~(topic)~(tópico)|日本[にっぽん]~Japan~Japão|の~'s~de|大学[だいがく]~university~universidade|に~(to/at)~(a/em)|通[かよ]います~通[かよ]う~to attend, commute~frequentar|。~.~.
+= My brother will attend a Japanese university. | Meu irmão mais velho frequenta uma universidade japonesa.
+
+# C 46b
+* に marks the destination or the point an action arrives at: ひ行[こう]きにのります · 日本[にっぽん]に行[い]きます · 小学校[しょうがっこう]に通[かよ]います. | に indica o destino ou o ponto de chegada de uma ação: ひ行[こう]きにのります · 日本[にっぽん]に行[い]きます · 小学校[しょうがっこう]に通[かよ]います.
+* Kanji: 通 (通います, to commute) · 弟 (younger brother) | Kanji: 通 (通います, frequentar) · 弟 (irmão mais novo)
+
+# C 47a
+? Ex. 兄[あに]が　日本[にほん]○　行[い]きます。 | 兄[あに]が　日本[にほん]に　行[い]きます。
+? ① わたしは　去年[きょねん]　北海[ほっかい]どう○　行[い]きました。 | わたしは　去年[きょねん]　北海[ほっかい]どうに　行[い]きました。
+? ② ひ行[こう]きが　空[くう]こう○　着[つ]きます。 | ひ行[こう]きが　空[くう]こうに　着[つ]きます。
+? ③ 田中[たなか]さんが　トイレ○　入[はい]りました。 | 田中[たなか]さんが　トイレに　入[はい]りました。
+
+# C 48a
+? Ex. 兄[あに]が　ひ行[こう]き○　のります。 | 兄[あに]が　ひ行[こう]きに　のります。
+? ① わたしは　三時[さんじ]の　バス○　のります。 | わたしは　三時[さんじ]の　バスに　のります。
+? ② 先生[せんせい]が　いす○　すわりました。 | 先生[せんせい]が　いすに　すわりました。
+
+# C 49a
+? Ex. 兄[あに]は　日本[にほん]の　大学[だいがく]○　通[かよ]います。 | 兄[あに]は　日本[にほん]の　大学[だいがく]に　通[かよ]います。
+? ① 父[ちち]は　かいしゃ○　つとめます。 | 父[ちち]は　かいしゃに　つとめます。
+? ② あねは　東[とう]きょうの　かいしゃ○　つとめます。 | あねは　東[とう]きょうの　かいしゃに　つとめます。
+? ③ 弟[おとうと]は　まい日[にち]　学校[がっこう]○　通[かよ]います。 | 弟[おとうと]は　まい日[にち]　学校[がっこう]に　通[かよ]います。
+
+# C 50a
++ 明日[あした]~tomorrow~amanhã
++ のる~to ride, get on~pegar (transporte)
++ ゆか~floor~assoalho
++ 去年[きょねん]~last year~ano passado

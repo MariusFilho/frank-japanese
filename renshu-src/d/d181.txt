@@ -1,0 +1,81 @@
+title: D 181–190 · Story 2: New Year, a cold | D 181–190 · História 2: o Ano-Novo, um resfriado
+description: ストーリー2: how Japan celebrates the New Year, and a day off school with a cold; read aloud in under two minutes. | ストーリー2: como o Japão comemora o Ano-Novo e um dia de folga da escola por causa de um resfriado; leia em voz alta em até dois minutos.
+
+# D 185b
+@ ストーリー2　お正月[しょうがつ] | Story 2: New Year | História 2: o Ano-Novo
+! 文[ぶん]を声[こえ]に出[だ]して読[よ]みなさい。(二分[にふん]いない) | Read the text aloud (within two minutes). | Leia o texto em voz alta (em até dois minutos).
+> 日本[にっぽん]~Japan~Japão|の~'s~de|お正月[しょうがつ]~New Year~Ano-Novo|は~(topic)~(tópico)|一月[いちがつ]~January~janeiro|一日[ついたち]だ~one day; the 1st~um dia; dia 1º|。~.~.
+= New Year in Japan is January 1. | O Ano-Novo no Japão é em 1º de janeiro.
+> 年末年始[ねんまつねんし]~New Year holidays~virada do ano|は~(topic)~(tópico)|学校[がっこう]~school~escola|が~(subject)~(sujeito)|冬休[ふゆやす]み~winter holidays~férias de inverno|で~at, by, with~em, com|、~,~,|会社[かいしゃ]~company~empresa|も~also, even~também, até|休[やす]みだ~holiday, break~folga, férias|。~.~.
+= Over the New Year, schools have winter holidays and companies close too. | Na virada do ano, as escolas estão em férias de inverno e as empresas também folgam.
+> 年末[ねんまつ]~year's end~fim do ano|は~(topic)~(tópico)|どの~which~qual|家[いえ]~house, home~casa|で~at, by, with~em, com|も~also, even~também, até|そうじ~seems; so~parece; assim|を~(object)~(objeto)|する~to do~fazer|。~.~.
+= At year's end every household cleans. | No fim do ano, todas as casas fazem faxina.
+> 大[おお]みそか~New Year's Eve~véspera de Ano-Novo|の~'s~de|夜[よる]~night~noite|は~(topic)~(tópico)|家[か]ぞく~family~família|全員[ぜんいん]~everyone~todos|が~(subject)~(sujeito)|年[とし]こしそば~toshikoshi soba (New Year's Eve noodles)~toshikoshi soba (macarrão da virada)|を~(object)~(objeto)|食[た]べる~to eat~comer|。~.~.
+= On New Year's Eve the whole family eats toshikoshi soba. | Na noite de 31 de dezembro, a família toda come toshikoshi soba.
+> 日本人[にっぽんじん]~Japanese (person)~japonês|は~(topic)~(tópico)|クリスマスカード~Christmas card~cartão de Natal|を~(object)~(objeto)|あまり~(not) much~(não) muito|出[だ]さない~出[だ]す~to serve, put out~servir|。~.~.
+= Japanese people don't send many Christmas cards. | Os japoneses quase não mandam cartões de Natal.
+> その~that~esse|かわり~instead~em vez disso|年[ねん]が状[じょう]~New Year card~cartão de Ano-Novo|を~(object)~(objeto)|出[だ]す~to serve, put out~servir|。~.~.
+= Instead, they send New Year cards. | Em vez disso, mandam cartões de Ano-Novo.
+> 「~“~“|明[あ]けまして~明[あ]ける~to begin (new year)~começar (o ano)|おめでとうございます~congratulations~parabéns|。~.~.|今年[ことし]~this year~este ano|も~also, even~também, até|よろしく~nice to meet you~prazer|おねがいします~おねがいする~to ask~pedir|。~.~.|」~”~”
+= “Happy New Year. I look forward to your kindness this year too.” | “Feliz Ano-Novo. Conto com você também neste ano.”
+> みんな~everyone~todos|新年[しんねん]~New Year~Ano-Novo|の~'s~de|あいさつ~greeting~cumprimento|を~(object)~(objeto)|する~to do~fazer|。~.~.
+= Everyone exchanges New Year greetings. | Todos trocam cumprimentos de Ano-Novo.
+/
+> お正月[しょうがつ]~New Year~Ano-Novo|に~(to/at)~(a/em)|は~(topic)~(tópico)|特[とく]べつ~special~especial|な~(emphasis)~(ênfase)|りょう理[り]~cooking, food~comida|を~(object)~(objeto)|作[つく]る~to make~fazer, preparar|。~.~.
+= Special food is made for New Year. | No Ano-Novo, prepara-se uma comida especial.
+> それ~that~isso|が~(subject)~(sujeito)|おせちりょう理[り]だ~osechi (New Year food)~osechi (comida de Ano-Novo)|。~.~.
+= That is osechi ryōri. | É a osechi ryōri.
+> おもち~rice cake~mochi|を~(object)~(objeto)|やいて~やく~to grill~assar|、~,~,|おぞうに~ozōni (New Year soup)~ozōni (sopa de Ano-Novo)|を~(object)~(objeto)|作[つく]る~to make~fazer, preparar|。~.~.
+= We grill rice cakes and make ozōni soup. | Assamos o mochi e fazemos o ozōni.
+> 大人[おとな]たち~adults~adultos|は~(topic)~(tópico)|おさけ~sake~saquê|を~(object)~(objeto)|飲[の]む~to drink~beber|。~.~.
+= The adults drink sake. | Os adultos bebem saquê.
+> 子[こ]どもたち~children~crianças|は~(topic)~(tópico)|お年[とし]だま~New Year money~dinheiro de Ano-Novo|を~(object)~(objeto)|もらう~to receive~receber|。~.~.
+= The children receive New Year money. | As crianças ganham otoshidama (dinheiro de Ano-Novo).
+> 私[わたし]たち~we~nós|は~(topic)~(tópico)|去年[きょねん]~last year~ano passado|の~'s~de|年末年始[ねんまつねんし]~New Year holidays~virada do ano|に~(to/at)~(a/em)|海外[かいがい]~overseas~exterior|旅行[りょこう]~trip~viagem|を~(object)~(objeto)|した~する~to do~fazer|。~.~.
+= Last New Year we traveled abroad. | Na virada do ano passado, nós viajamos para o exterior.
+> それで~so~assim|お正月[しょうがつ]~New Year~Ano-Novo|は~(topic)~(tópico)|日本[にっぽん]~Japan~Japão|に~(to/at)~(a/em)|いなかった~いる~to be, exist~estar, haver|。~.~.
+= So we weren't in Japan for New Year. | Por isso, no Ano-Novo não estávamos no Japão.
+> 今年[ことし]~this year~este ano|は~(topic)~(tópico)|旅行[りょこう]しなかった~旅行[りょこう]する~(to do) trip~(fazer) viagem|。~.~.
+= This year we didn't travel. | Este ano não viajamos.
+> みんな~everyone~todos|で~at, by, with~em, com|近[ちか]く~nearby~perto|の~'s~de|じん社[じゃ]~shrine~santuário|に~(to/at)~(a/em)|行[い]って~行[い]く~to go~ir|、~,~,|今年[ことし]~this year~este ano|一[いち]年[ねん]~one year~um ano|の~'s~de|家[か]ぞく~family~família|の~'s~de|幸[しあわ]せ~happiness~felicidade|を~(object)~(objeto)|いのった~いのる~to pray~rezar|。~.~.
+= We all went to the nearby shrine and prayed for the family's happiness this year. | Fomos todos ao santuário perto de casa e rezamos pela felicidade da família neste ano.
+
+# D 190b
+@ ストーリー2　かぜ | Story 2: A cold | História 2: o resfriado
+> 今朝[けさ]~this morning~hoje de manhã|、~,~,|頭[あたま]~head~cabeça|が~(subject)~(sujeito)|とても~very~muito|いたかった~いたい~painful~dolorido|。~.~.
+= This morning my head hurt badly. | Hoje de manhã, minha cabeça doía muito.
+> 体温[たいおん]けい~thermometer~termômetro|で~at/by~em/com|熱[ねつ]~fever~febre|を~(object)~(objeto)|はかった~はかる~to measure~medir|。~.~.
+= I took my temperature with a thermometer. | Medi a febre com o termômetro.
+> 熱[ねつ]~fever~febre|が~(subject)~(sujeito)|三十八度[さんじゅうはちど]~38 degrees~38 graus|も~also, even~também, até|あった~ある~to exist, have~haver, ter|。~.~.
+= I had a fever of 38 degrees. | A febre chegou a 38 graus.
+> せき~cough~tosse|は~(topic)~(tópico)|出[で]なかった~出[で]る~to go out~sair|。~.~.|しかし~however~porém|のど~throat~garganta|はいたかった~yes~sim|。~.~.
+= I didn't cough. But my throat hurt. | Não tive tosse. Mas a garganta doía.
+> それで~so~assim|私[わたし]~I~eu|は~(topic)~(tópico)|学校[がっこう]~school~escola|を~(object)~(objeto)|休[やす]んだ~休[やす]む~to rest~descansar|。~.~.
+= So I stayed home from school. | Por isso faltei à escola.
+> 十時[じゅうじ]~ten o'clock~dez horas|ごろ~around~por volta de|母[はは]~mother~mãe|と~and~e|いっしょ~together~junto|に~(to/at)~(a/em)|病院[びょういん]~hospital~hospital|へ~to~para|行[い]った~行[い]く~to go~ir|。~.~.
+= Around ten I went to the clinic with my mother. | Por volta das dez, fui ao hospital com minha mãe.
+> 病院[びょういん]~hospital~hospital|は~(topic)~(tópico)|それほど~that much~tanto|大[おお]きくなかった~大[おお]きい~big~grande|。~.~.
+= The clinic wasn't very big. | O hospital não era tão grande.
+> おいしゃさん~doctor~médico|が~(subject)~(sujeito)|一[いち]人[にん]~one person~uma pessoa|、~,~,|かんご師[し]さん~nurse~enfermeira|が~(subject)~(sujeito)|二[に]人[にん]~two people~duas pessoas|いた~いる~to be, exist~estar, haver|。~.~.
+= There was one doctor and two nurses. | Havia um médico e duas enfermeiras.
+> かんご師[し]さん~nurse~enfermeira|は~(topic)~(tópico)|とても~very~muito|親切[しんせつ]で~kind~atencioso|優[やさ]しかった~優[やさ]しい~gentle~gentil|。~.~.
+= The nurses were very kind and gentle. | As enfermeiras eram muito atenciosas e gentis.
+/
+> おいしゃさん~doctor~médico|が~(subject)~(sujeito)|私[わたし]~I~eu|を~(object)~(objeto)|しんさつ~medical examination~consulta, exame|した~する~to do~fazer|。~.~.
+= The doctor examined me. | O médico me examinou.
+> のど~throat~garganta|を~(object)~(objeto)|見[み]て~見[み]る~to see, watch~ver|「~“~“|かぜだ~cold (illness)~resfriado|ね~right?~né?|。~.~.|」~”~”|と~with; (quote)~com; (citação)|言[い]った~言[い]う~to say~dizer|。~.~.
+= He looked at my throat and said, “It's a cold.” | Olhou minha garganta e disse: “É um resfriado.”
+> 注射[ちゅうしゃ]~injection~injeção|は~(topic)~(tópico)|しなかった~する~to do~fazer|。~.~.|よかった~よい~good~bom|。~.~.
+= No injection. What a relief. | Não tomei injeção. Que bom.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|注射[ちゅうしゃ]~injection~injeção|が~(subject)~(sujeito)|大[だい]きらいだ~hate~detestar|。~.~.
+= I hate injections. | Eu detesto injeção.
+> 病院[びょういん]~hospital~hospital|の~'s~de|となり~next to~ao lado|の~'s~de|やっ局[きょく]~pharmacy~farmácia|で~at/by~em/com|くすり~medicine~remédio|を~(object)~(objeto)|もらった~もらう~to receive~receber|。~.~.
+= I got medicine at the pharmacy next to the clinic. | Peguei o remédio na farmácia ao lado do hospital.
+> 家[いえ]~house, home~casa|に~(to/at)~(a/em)|帰[かえ]って~帰[かえ]る~to go home~voltar para casa|、~,~,|くすり~medicine~remédio|を~(object)~(objeto)|飲[の]んだ~飲[の]む~to drink~beber|。~.~.
+= I went home and took the medicine. | Voltei para casa e tomei o remédio.
+> 一[いち]日[にち]中[ちゅう]~all day~o dia todo|しずか~quiet~quieto|に~(to/at)~(a/em)|ねた~ねる~to sleep~dormir|。~.~.
+= I slept quietly all day. | Dormi quietinho o dia inteiro.
+> テレビ~TV~televisão|も~also, even~também, até|見[み]なかった~見[み]る~to see, watch~ver|。~.~.
+= I didn't even watch TV. | Nem vi televisão.
+> 明日[あした]~tomorrow~amanhã|は~(topic)~(tópico)|学校[がっこう]~school~escola|を~(object)~(objeto)|休[やす]まない~休[やす]む~to rest~descansar|。~.~.
+= Tomorrow I won't miss school. | Amanhã não vou faltar à escola.

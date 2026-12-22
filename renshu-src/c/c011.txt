@@ -1,0 +1,88 @@
+title: C 11–20 · Particles 1: が and は | C 11–20 · Partículas 1: が e は
+description: じょし 1: が marks the subject, は the topic; が with すき, きらい, じょうず. | じょし 1: が indica o sujeito, は o assunto; が com すき, きらい, じょうず.
+
+# C 11a
+@ じょし1 | Particles 1 | Partículas 1
+! 文[ぶん]を読[よ]んで、ことばを日本語[にほんご]で書[か]きなさい。 | Read the text and write the words in Japanese. | Leia o texto e escreva as palavras em japonês.
+> じゅぎょう~class, lesson~aula|が~(subject)~(sujeito)|始[はじ]まります~始[はじ]まる~to begin~começar|。~.~.
+= Class is starting. | A aula começa.
+> あの~that (over there)~aquele|先生[せんせい]~teacher~professor|が~(subject)~(sujeito)|わたしたち~we~nós|の~'s~de|先生[せんせい]です~teacher~professor|。~.~.
+= That teacher is our teacher. | Aquele professor é o nosso professor.
+> わたしたち~we~nós|の~'s~de|先生[せんせい]~teacher~professor|は~(topic)~(tópico)|きびしいです~strict~severo|。~.~.
+= Our teacher is strict. | O nosso professor é que é severo.
+? ① class // ① aula | じゅぎょう
+? ② teacher // ② professor | 先生[せんせい]
+? ③ is strict // ③ é severo | きびしい
+
+# C 11b
+* が marks the subject of the sentence. は marks what the speaker wants to talk about (the topic). | が indica o sujeito da frase. は indica o assunto que o falante deseja destacar.
+> じ書[しょ]~dictionary~dicionário|が~(subject)~(sujeito)|つくえ~desk~mesa|の~'s~de|上[うえ]~on top~em cima|に~(to/at)~(a/em)|あります~ある~to exist, have~haver, ter|。~.~.
+= The dictionary is on the desk. (plain fact) | O dicionário está sobre a mesa. (simples fato)
+> じ書[しょ]~dictionary~dicionário|は~(topic)~(tópico)|つくえ~desk~mesa|の~'s~de|上[うえ]~on top~em cima|に~(to/at)~(a/em)|あります~ある~to exist, have~haver, ter|。~.~.
+= As for the dictionary, it's on the desk. (topic) | O dicionário é que está sobre a mesa. (assunto)
+* Kanji: 始 (始まります, to begin) · 終 (終わります, to end) | Kanji: 始 (始まります, começar) · 終 (終わります, terminar)
+
+# C 12a
+! ○にじょしを入[い]れて読[よ]みなさい。 | Put in the particle and read. | Inclua a partícula e leia.
+? Ex. じゅぎょう○　始[はじ]まります。 | じゅぎょうが　始[はじ]まります。
+? ① じゅぎょう○　九時[くじ]に　始[はじ]まります。 | じゅぎょうが　九時[くじ]に　始[はじ]まります。
+? ② 先生[せんせい]○　えい語[ご]を　おしえます。 | 先生[せんせい]が　えい語[ご]を　おしえます。
+
+# C 13a
+? Ex. あの　先生[せんせい]○　わたしたちの　先生[せんせい]です。 | あの　先生[せんせい]が　わたしたちの　先生[せんせい]です。
+? ① あれ○　ふじ山[さん]です。 | あれが　ふじ山[さん]です。
+? ② あの　人[ひと]○　日本語[にほんご]の　先生[せんせい]です。 | あの　人[ひと]が　日本語[にほんご]の　先生[せんせい]です。
+? ③ ここ○　わたしの　へやです。 | ここが　わたしの　へやです。
+
+# C 14a
+? Ex. まちの　人[ひと]たち○　あつまりました。 | まちの　人[ひと]たちは　あつまりました。
+? ① 生[せい]とたち○　べんきょうします。 | 生[せい]とたちは　べんきょうします。
+? ② 子[こ]どもたち○　こうえんで　あそびます。 | 子[こ]どもたちは　こうえんで　あそびます。
+
+# C 15a
++ きびしい~strict~severo
++ せん手[しゅ]~athlete~atleta
++ えいが~movie~filme
++ へや~room~quarto
++ グランド~sports field~campo
++ れんしゅうする~to practice~treinar
+
+# C 16a
+> 木村[きむら]さん~Mr. Kimura~Kimura-san|は~(topic)~(tópico)|カレー~curry~curry|が~(subject)~(sujeito)|すきです~liked~gostar|。~.~.
+= Mr. Kimura likes curry. | Kimura-san gosta de curry.
+> あまい~sweet~doce|もの~thing~coisa|が~(subject)~(sujeito)|あまり~(not) much~(não) muito|すき~liked~gostar|で~at, by, with~em, com|は~(topic)~(tópico)|ありません~ある~to exist, have~haver, ter|。~.~.
+= He doesn't much like sweets. | Não gosta tanto de doces.
+> 木村[きむら]さん~Mr. Kimura~Kimura-san|は~(topic)~(tópico)|歌[うた]~song, singing~canção, canto|が~(subject)~(sujeito)|とても~very~muito|じょうずです~skillful~hábil|。~.~.
+= Mr. Kimura is a very good singer. | Kimura-san canta muito bem.
+? ① likes // ① gosta | すき
+? ② sweets // ② doces | あまいもの
+? ③ good at // ③ bem (hábil) | じょうず
+
+# C 16b
+* が goes with words of ability, liking or dislike (すき, きらい, じょうず, へた); を is not used. Pattern: 〜は〜が〜です. | が acompanha palavras de capacidade, gosto ou aversão (すき, きらい, じょうず, へた); não se usa を. Estrutura: 〜は〜が〜です.
+> 兄[あに]~older brother~irmão mais velho|は~(topic)~(tópico)|英語[えいご]~English~inglês|が~(subject)~(sujeito)|へたです~bad at~ruim em|。~.~.
+= My older brother is bad at English. | Meu irmão mais velho não é bom em inglês.
+* Kanji: 歌 (うた, song) · 英 (英語, English) | Kanji: 歌 (うた, canção) · 英 (英語, inglês)
+
+# C 17a
+? Ex. 木村[きむら]さんは　カレー○　すきです。 | 木村[きむら]さんは　カレーが　すきです。
+? ① 山田[やまだ]さんは　ラーメン○　すきです。 | 山田[やまだ]さんは　ラーメンが　すきです。
+? ② 母[はは]は　たまねぎ○　あまり　すきでは　ありません。 | 母[はは]は　たまねぎが　あまり　すきでは　ありません。
+
+# C 18a
+? Ex. 木村[きむら]さんは　あまいもの○　きらいです。 | 木村[きむら]さんは　あまいものが　きらいです。
+? ① 子[こ]どもたちは　からいもの○　きらいです。 | 子[こ]どもたちは　からいものが　きらいです。
+? ② 妹[いもうと]は　数学[すうがく]○　きらいです。 | 妹[いもうと]は　数学[すうがく]が　きらいです。
+? ③ おとうとは　べんきょう○　きらいでは　ありません。 | おとうとは　べんきょうが　きらいでは　ありません。
+
+# C 19a
+? Ex. 木村[きむら]さんは　歌[うた]○　とても　じょうずです。 | 木村[きむら]さんは　歌[うた]が　とても　じょうずです。
+? ① あねは　りょうり○　とても　じょうずです。 | あねは　りょうりが　とても　じょうずです。
+? ② わたしは　おどり○　じょうずでは　ありません。 | わたしは　おどりが　じょうずでは　ありません。
+
+# C 20a
++ カレー~curry~curry
++ すき~liked~gostar
++ じょうず~skillful~hábil
++ ラーメン~ramen~lámen
++ あまいもの~sweets~doces

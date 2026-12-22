@@ -1,0 +1,70 @@
+title: C 61–70 · Particles 6: の and と | C 61–70 · Partículas 6: の e と
+description: じょし 6: の (possession, kind), と (and; with; the same as / different from). | じょし 6: の (posse, tipo), と (e; com; igual a / diferente de).
+
+# C 61a
+@ じょし6 | Particles 6 | Partículas 6
+> 日本語[にほんご]~Japanese (language)~japonês (língua)|の~'s~de|先生[せんせい]~teacher~professor|の~'s~de|名前[なまえ]~name~nome|は~(topic)~(tópico)|田中[たなか]です~Tanaka~Tanaka|。~.~.
+= The Japanese teacher's name is Tanaka. | O nome da professora de japonês é Tanaka.
+> 田中[たなか]~Tanaka~Tanaka|先生[せんせい]~teacher~professor|は~(topic)~(tópico)|フランス語[ご]と~French~francês|英語[えいご]~English~inglês|を~(object)~(objeto)|話[はな]します~話[はな]す~to speak~falar|。~.~.
+= Ms. Tanaka speaks French and English. | A professora Tanaka fala francês e inglês.
+> 英語[えいご]~English~inglês|が~(subject)~(sujeito)|とても~very~muito|じょうずです~skillful~hábil|。~.~.
+= Her English is very good. | Fala inglês muito bem.
+
+# C 61b
+* の links nouns (possession, kind): わたしのかばん · 先生[せんせい]の名前[なまえ] · 日本語[にほんご]の先生[せんせい]. と joins two nouns: “and”: 姉[あね]のしゅみは読書[どくしょ]とテニスです. | の liga substantivos (posse, tipo): わたしのかばん · 先生[せんせい]の名前[なまえ] · 日本語[にほんご]の先生[せんせい]. と une dois substantivos, “e”: 姉[あね]のしゅみは読書[どくしょ]とテニスです.
+
+# C 62a
+! ○にじょしを入[い]れて読[よ]みなさい。 | Put in the particle and read. | Inclua a partícula e leia.
+? Ex. 先生[せんせい]○　名前[なまえ]は　田中[たなか]です。 | 先生[せんせい]の　名前[なまえ]は　田中[たなか]です。
+? ① 田中[たなか]先生[せんせい]は　日本語[にほんご]○　先生[せんせい]です。 | 田中[たなか]先生[せんせい]は　日本語[にほんご]の　先生[せんせい]です。
+? ② 山下[やました]くんは　日本人[にほんじん]○　友[とも]だちです。 | 山下[やました]くんは　日本人[にほんじん]の　友[とも]だちです。
+? ③ わたしの　父[ちち]は　会[かい]しゃ○　しゃ長[ちょう]です。 | わたしの　父[ちち]は　会[かい]しゃの　しゃ長[ちょう]です。
+
+# C 63a
+? Ex. 田中[たなか]先生[せんせい]は　フランス語[ご]○　英語[えいご]を　話[はな]します。 | 田中[たなか]先生[せんせい]は　フランス語[ご]と　英語[えいご]を　話[はな]します。
+? ① わたしは　英語[えいご]○　日本語[にほんご]を　ならいます。 | わたしは　英語[えいご]と　日本語[にほんご]を　ならいます。
+? ② しお○　しょうゆを　少[すこ]し　入[い]れました。 | しおと　しょうゆを　少[すこ]し　入[い]れました。
+
+# C 64a
+? Ex. 姉[あね]○　しゅみは　読書[どくしょ]○　テニスです。 | 姉[あね]の　しゅみは　読書[どくしょ]と　テニスです。
+? ① 田中[たなか]さん○　しゅみは　読書[どくしょ]○　サッカーです。 | 田中[たなか]さんの　しゅみは　読書[どくしょ]と　サッカーです。
+
+# C 65a
++ しお~salt~sal
++ しょうゆ~soy sauce~molho de soja
++ 話[はな]す~to speak~falar
+
+# C 66a
+> 日本人[にっぽんじん]~Japanese (person)~japonês|の~'s~de|友[とも]だち~friend~amigo|と~with; (quote)~com; (citação)|食事[しょくじ]~meal~refeição|を~(object)~(objeto)|しました~する~to do~fazer|。~.~.
+= I had a meal with a Japanese friend. | Fiz uma refeição com uma amiga japonesa.
+> 日本[にっぽん]~Japan~Japão|の~'s~de|ごはん~rice~arroz|は~(topic)~(tópico)|かん国[こく]~Korea~Coreia|の~'s~de|ごはんと~rice~arroz|おなじです~same~igual|。~.~.
+= Japanese rice is the same as Korean rice. | O arroz japonês é igual ao arroz coreano.
+> でも~even~mesmo|、~,~,|はし~bridge~ponte|は~(topic)~(tópico)|少[すこ]し~a little~um pouco|ちがいます~ちがう~to differ~diferir|。~.~.
+= But the chopsticks are a little different. | Mas, os pauzinhos diferem um pouco.
+
+# C 66b
+* と marks the person you do something with (often 〜といっしょに), and the standard of comparison: 日本[にっぽん]のごはんはかん国[こく]のごはんとおなじです. | と indica a pessoa com quem se faz algo (muitas vezes 〜といっしょに) e o critério de comparação: 日本[にっぽん]のごはんはかん国[こく]のごはんとおなじです.
+> 母[はは]~mother~mãe|と~and~e|いっしょ~together~junto|に~(to/at)~(a/em)|おん楽[がく]~music~música|を~(object)~(objeto)|ききました~きく~to listen~ouvir|。~.~.
+= I listened to music with my mother. | Ouvi músicas junto com a minha mãe.
+
+# C 67a
+? Ex. 日本人[にほんじん]の　友[とも]だち○　食事[しょくじ]を　しました。 | 日本人[にほんじん]の　友[とも]だちと　食事[しょくじ]を　しました。
+? ① ご後[ご]　親友[しんゆう]○　あそびました。 | ご後[ご]　親友[しんゆう]と　あそびました。
+? ② 母[はは]○　いっしょに　おん楽[がく]を　ききました。 | 母[はは]と　いっしょに　おん楽[がく]を　ききました。
+? ③ 父[ちち]○　いっしょに　さん歩[ぽ]を　します。 | 父[ちち]と　いっしょに　さん歩[ぽ]を　します。
+
+# C 68a
+? Ex. 日本[にほん]の　ごはんは　かん国[こく]の　ごはん○　おなじです。 | 日本[にほん]の　ごはんは　かん国[こく]の　ごはんと　おなじです。
+? ① 田中[たなか]さんの　としは　わたしの　とし○　おなじです。 | 田中[たなか]さんの　としは　わたしの　としと　おなじです。
+? ② この　ふくは　あの　ふく○　おなじです。 | この　ふくは　あの　ふくと　おなじです。
+
+# C 69a
+? Ex. この　本[ほん]は　あの　本[ほん]○　ねだんが　おなじです。 | この　本[ほん]は　あの　本[ほん]と　ねだんが　おなじです。
+? ① 木村[きむら]くんは　わたし○　クラスが　ちがいます。 | 木村[きむら]くんは　わたしと　クラスが　ちがいます。
+? ② わたしの　とけいは　妹[いもうと]の　とけい○　いろが　ちがいます。 | わたしの　とけいは　妹[いもうと]の　とけいと　いろが　ちがいます。
+
+# C 70a
++ かん国[こく]~Korea~Coreia
++ ごはん~rice~arroz
++ ちがう~to differ~diferir
++ おなじ~same~igual

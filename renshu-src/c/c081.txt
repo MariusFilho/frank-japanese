@@ -1,0 +1,75 @@
+title: C 81–90 · Particles 8: から and まで | C 81–90 · Partículas 8: から e まで
+description: じょし 8–9: から (from: place and time), まで (until, as far as), 〜から〜まで. | じょし 8–9: から (de: lugar e tempo), まで (até), 〜から〜まで.
+
+# C 81a
+@ じょし8 | Particles 8 | Partículas 8
+> ブラウンさん~Mr. Brown~Brown-san|が~(subject)~(sujeito)|ひ行[こう]き~airplane~avião|から~from~de, desde|おりました~おりる~to get off~descer|。~.~.
+= Mr. Brown got off the plane. | Brown-san desceu do avião.
+> ブラウンさん~Mr. Brown~Brown-san|は~(topic)~(tópico)|アメリカ~America~Estados Unidos|から~from~de, desde|来[き]ました~来[く]る~to come~vir|。~.~.
+= Mr. Brown came from America. | Brown-san veio dos EUA.
+> 空[くう]こう~airport~aeroporto|から~from~de, desde|バス~bus~ônibus|に~(to/at)~(a/em)|乗[の]りました~乗[の]る~to ride, get on~pegar (transporte)|。~.~.
+= From the airport he took a bus. | Pegou um ônibus do aeroporto.
+? ① airplane // ① avião | ひ行[こう]き
+? ② got off // ② desceu | おりました
+? ③ airport // ③ aeroporto | 空[くう]こう
+
+# C 81b
+* から marks the starting point of an action: 風[かぜ]がまどからへやの中[なか]に入[はい]ります. | から indica o ponto de início de uma ação: 風[かぜ]がまどからへやの中[なか]に入[はい]ります.
+* Kanji: 乗 (乗ります, to ride) · 風 (かぜ, wind; たいふう, typhoon) | Kanji: 乗 (乗ります, pegar transporte) · 風 (かぜ, vento; たいふう, tufão)
+
+# C 82a
+! ○にじょしを入[い]れて読[よ]みなさい。 | Put in the particle and read. | Inclua a partícula e leia.
+? Ex. ブラウンさんが　ひ行[こう]き○○　おりました。 | ブラウンさんが　ひ行[こう]きから　おりました。
+? ① 母[はは]が　バス○○　おります。 | 母[はは]が　バスから　おります。
+? ② 会[かい]しゃ○○　電話[でんわ]が　ありました。 | 会[かい]しゃから　電話[でんわ]が　ありました。
+
+# C 83a
+? Ex. ブラウンさんは　アメリカ○○　来[き]ました。 | ブラウンさんは　アメリカから　来[き]ました。
+? ① 木村[きむら]さんは　大[おお]さか○○　来[き]ました。 | 木村[きむら]さんは　大[おお]さかから　来[き]ました。
+? ② 森[もり]さんは　空[くう]こう○○　バスで　来[き]ました。 | 森[もり]さんは　空[くう]こうから　バスで　来[き]ました。
+? ③ アメリカ○○　手[て]がみが　来[き]ました。 | アメリカから　手[て]がみが　来[き]ました。
+
+# C 84a
+? Ex. 後[うし]ろの　ドア○○　外[そと]に　出[で]ます。 | 後[うし]ろの　ドアから　外[そと]に　出[で]ます。
+? ① 前[まえ]の　ドア○○　バスに　乗[の]ります。 | 前[まえ]の　ドアから　バスに　乗[の]ります。
+? ② まど○○　風[かぜ]が　入[はい]ります。 | まどから　風[かぜ]が　入[はい]ります。
+
+# C 85a
++ 空[す]こう~airport~aeroporto
++ 乗[の]る~to ride, get on~pegar (transporte)
++ アメリカ~America~EUA
+
+# C 86a
+@ じょし9 | Particles 9 | Partículas 9
+> 夏休[なつやす]み~summer holidays~férias de verão|は~(topic)~(tópico)|八月二十五日[はちがつにじゅうごにち]~August 25~25 de agosto|まで~until~até|でした~is~é|。~.~.
+= The summer holidays lasted until August 25. | As férias de verão foram até o dia 25 de agosto.
+> わたし~I~eu|は~(topic)~(tópico)|夏休[なつやす]み~summer holidays~férias de verão|に~(to/at)~(a/em)|日本[にっぽん]~Japan~Japão|へ~to~para|行[い]きました~行[い]く~to go~ir|。~.~.
+= I went to Japan in the summer holidays. | Eu fui ao Japão nas férias de verão.
+> 九[きゅう]しゅう~Kyushu~Kyushu|から~from~de, desde|北海道[ほっかいどう]~Hokkaido~Hokkaido|まで~until~até|りょ行[こう]~trip~viagem|しました~する~to do~fazer|。~.~.
+= I traveled from Kyushu to Hokkaido. | Viajei de Kyushu a Hokkaido.
+? ① summer holidays // ① férias de verão | 夏休[なつやす]み
+? ② August // ② agosto | 八月[はちがつ]
+? ③ traveled // ③ viajei | りょ行[こう]しました
+
+# C 86b
+* から also marks when something starts (しあいは夜八時[はちじ]から始[はじ]まります). まで marks a limit in time or place, often as 〜から〜まで. | から também indica quando algo começa (しあいは夜八時[はちじ]から始[はじ]まります). まで indica o limite no tempo ou no espaço, muitas vezes como 〜から〜まで.
+
+# C 87a
+? Ex. 学校[がっこう]は　あさって○○　始[はじ]まります。 | 学校[がっこう]は　あさってから　始[はじ]まります。
+? ① しあいは　夜[よる]　八時[はちじ]○○です。 | しあいは　夜[よる]　八時[はちじ]からです。
+? ② 雨[あめ]が　夕方[ゆうがた]○○　ゆきに　かわりました。 | 雨[あめ]が　夕方[ゆうがた]から　ゆきに　かわりました。
+
+# C 88a
+? Ex. 夏休[なつやす]みは　八月二十五日[はちがつにじゅうごにち]○○でした。 | 夏休[なつやす]みは　八月二十五日[はちがつにじゅうごにち]まででした。
+? ① この　デパートは　ご後[ご]　八時[はちじ]○○です。 | この　デパートは　ご後[ご]　八時[はちじ]までです。
+? ② 来週[らいしゅう]の　火[か]よう日[び]○○　東[とう]きょうに　います。 | 来週[らいしゅう]の　火[か]よう日[び]まで　東[とう]きょうに　います。
+? ③ この　本[ほん]を　五十[ごじゅっ]ページ○○　読[よ]みました。 | この　本[ほん]を　五十[ごじゅっ]ページまで　読[よ]みました。
+
+# C 89a
+? Ex. 九[きゅう]しゅう○○　北海道[ほっかいどう]○○　りょ行[こう]しました。 | 九[きゅう]しゅうから　北海道[ほっかいどう]まで　りょ行[こう]しました。
+? ① 東[とう]きょう○○　きょうと○○　りょ行[こう]しました。 | 東[とう]きょうから　きょうとまで　りょ行[こう]しました。
+
+# C 90a
++ 夏休[なつやす]み~summer holidays~férias de verão
++ ゆき~snow~neve
++ あさって~the day after tomorrow~depois de amanhã

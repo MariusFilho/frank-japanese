@@ -1,0 +1,87 @@
+title: C 1–10 · Word order and noun modifiers | C 1–10 · Ordem das palavras e modificadores
+description: ごじゅん: adjectives, この／その／あの and noun + の before a noun; free word order before 〜ます. | ごじゅん: adjetivos, この／その／あの e substantivo + の antes do substantivo; ordem livre antes de 〜ます.
+
+# C 1a
+@ ごじゅん | Word order | Ordem das palavras
+! 文[ぶん]を読[よ]んで、ことばを日本語[にほんご]で書[か]きなさい。 | Read the text and write the words in Japanese. | Leia o texto e escreva as palavras em japonês.
+> ここ~here~aqui|は~(topic)~(tópico)|東[とう]きょう~Tokyo~Tóquio|の~'s~de|どうぶつえんです~zoo~zoológico|。~.~.
+= This is the Tokyo zoo. | Aqui é o zoológico de Tóquio.
+> 大[おお]きな~big~grande|パンダ~panda~panda|が~(subject)~(sujeito)|います~いる~to be, exist~estar, haver|。~.~.
+= There is a big panda. | Há um panda grande.
+> 長[なが]い~long~longo|竹[たけ]~bamboo~bambu|を~(object)~(objeto)|食[た]べます~食[た]べる~to eat~comer|。~.~.
+= It eats long bamboo. | Come bambus longos.
+* 大[おお]きな means the same as 大[おお]きい; it is another way to modify a noun. | 大[おお]きな tem o mesmo sentido de 大[おお]きい; é outra forma de modificar o substantivo.
+? ① zoo // ① zoológico | どうぶつえん
+? ② panda // ② panda | パンダ
+? ③ eats // ③ come | 食[た]べます
+
+# C 1b
+* Words placed before a noun modify it: adjectives (やわらかい草[くさ]), この／その／あの (この水[みず]), and noun + の (東[とう]きょうのどうぶつえん). | Palavras antes do substantivo o modificam: adjetivos (やわらかい草[くさ]), この／その／あの (この水[みず]), e substantivo + の (東[とう]きょうのどうぶつえん).
+> 牛[うし]~cow~boi|が~(subject)~(sujeito)|やわらかい~soft~macio|草[くさ]~grass~capim|を~(object)~(objeto)|食[た]べます~食[た]べる~to eat~comer|。~.~.
+= The cow eats soft grass. | O boi come capim macio.
+> この~this~este|水[みず]~water~água|は~(topic)~(tópico)|きれいです~pretty~bonito|。~.~.
+= This water is clean. | Esta água é limpa.
+
+# C 2a
+! 〈　〉のことばを入[い]れて読[よ]みなさい。 | Add the word in 〈 〉 and read. | Encaixe a palavra entre 〈 〉 e leia.
+? Ex. 草[くさ]を　食[た]べます。〈やわらかい〉 | やわらかい　草[くさ]を　食[た]べます。
+? ① パンダが　います。〈大[おお]きな〉 | 大[おお]きな　パンダが　います。
+? ② 竹[たけ]を　食[た]べます。〈長[なが]い〉 | 長[なが]い　竹[たけ]を　食[た]べます。
+
+# C 3a
+? Ex. 水[みず]は　きれいです。〈この〉 | この　水[みず]は　きれいです。
+? ① 土[つち]は　きたないです。〈その〉 | その　土[つち]は　きたないです。
+? ② とけいは　古[ふる]く　ありません。〈あの〉 | あの　とけいは　古[ふる]く　ありません。
+? ③ へやは　しずかでは　ありません。〈この〉 | この　へやは　しずかでは　ありません。
+
+# C 4a
+? Ex. どうぶつえんに　います。〈東[とう]きょうの〉 | 東[とう]きょうの　どうぶつえんに　います。
+? ① 家[いえ]は　あたらしいです。〈となりの〉 | となりの　家[いえ]は　あたらしいです。
+? ② 空気[くうき]は　きれいです。〈外[そと]の〉 | 外[そと]の　空気[くうき]は　きれいです。
+
+# C 5a
++ 土[ど]~soil~terra
++ どうぶつえん~zoo~zoológico
++ 食[た]べもの~food~comida
++ きたない~dirty~sujo
+
+# C 6a
+> 村[むら]~village~vila|の~'s~de|店[みせ]~shop~loja|に~(to/at)~(a/em)|おいしい~tasty~gostoso|くだもの~fruit~fruta|が~(subject)~(sujeito)|あります~ある~to exist, have~haver, ter|。~.~.
+= There's delicious fruit at the village shop. | Há frutas deliciosas na loja da vila.
+> 赤[あか]い~red~vermelho|りんごと~apple~maçã|きいろい~yellow~amarelo|バナナです~banana~banana|。~.~.
+= Red apples and yellow bananas. | São maçãs vermelhas e bananas amarelas.
+> りんご~apple~maçã|を~(object)~(objeto)|おきゃくさん~customer~freguês|が~(subject)~(sujeito)|買[か]いました~買[か]う~to buy~comprar|。~.~.
+= A customer bought the apples. | A freguesa comprou maçãs.
+? ① delicious // ① deliciosas | おいしい
+? ② fruit // ② frutas | くだもの
+? ③ customer // ③ freguesa | おきゃくさん
+
+# C 6b
+* 〜ます／〜です come at the end of the sentence. Apart from “modifier + noun,” word order is fairly free. | 〜ます／〜です vêm no final da frase. Fora “modificador + substantivo”, a ordem das palavras é relativamente livre.
+? おきゃくさんが　赤[あか]い　りんごを　買[か]いました。 | 赤[あか]い　りんごを　おきゃくさんが　買[か]いました。
+? 小[ちい]さな　虫[むし]が　まどから　入[はい]りました。 | まどから　小[ちい]さな　虫[むし]が　入[はい]りました。
+
+# C 7a
+! 意味[いみ]をかえないで、ことばの順番[じゅんばん]をかえて読[よ]みなさい。 | Change the word order without changing the meaning. | Mude a ordem das palavras sem alterar o sentido.
+? Ex. 今日[きょう]　赤[あか]ちゃんが　生[う]まれました。 | 赤[あか]ちゃんが　今日[きょう]　生[う]まれました。
+? ① ご後[ご]　四時[よじ]に　家[いえ]に　帰[かえ]りました。 | 家[いえ]に　ご後[ご]　四時[よじ]に　帰[かえ]りました。
+? ② あした　ひ行[こう]きに　のります。 | ひ行[こう]きに　あした　のります。
+? ③ おととい　この　木[き]を　うえました。 | この　木[き]を　おととい　うえました。
+
+# C 8a
+? Ex. おきゃくさんが　りんごを　買[か]いました。 | りんごを　おきゃくさんが　買[か]いました。
+? ① 父[ちち]が　パスタを　作[つく]りました。 | パスタを　父[ちち]が　作[つく]りました。
+
+# C 9a
+? Ex. おいしい　くだものが　店[みせ]に　あります。 | 店[みせ]に　おいしい　くだものが　あります。
+? ① 大[おお]きな　たてものが　村[むら]に　あります。 | 村[むら]に　大[おお]きな　たてものが　あります。
+? ② 小[ちい]さな　虫[むし]が　まどから　入[はい]りました。 | まどから　小[ちい]さな　虫[むし]が　入[はい]りました。
+
+# C 10a
++ 赤[あか]い~red~vermelho
++ りんご~apple~maçã
++ バナナ~banana~banana
++ くだもの~fruit~fruta
++ おきゃくさん~customer~freguês
++ おいしい~delicious~delicioso
++ きいろい~yellow~amarelo

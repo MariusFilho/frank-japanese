@@ -1,0 +1,76 @@
+title: C 51–60 · Particles 5: に (person, result of change) | C 51–60 · Partículas 5: に (pessoa, resultado de mudança)
+description: じょし 5–6: に for the person an action is aimed at, the giver with もらう／ならう, and the result with なる／かわる. | じょし 5–6: に para a pessoa alvo da ação, quem dá com もらう／ならう, e o resultado com なる／かわる.
+
+# C 51a
+@ じょし5 | Particles 5 | Partículas 5
+> いなか~countryside~interior|の~'s~de|そ母[ぼ]~(my) grandmother~(minha) avó|に~(to/at)~(a/em)|会[あ]いました~会[あ]う~to meet~encontrar|。~.~.
+= I met my grandmother from the countryside. | Encontrei com a minha avó do interior.
+> そ母[ぼ]~(my) grandmother~(minha) avó|に~(to/at)~(a/em)|たん生日[じょうび]~birthday~aniversário|プレゼント~present~presente|を~(object)~(objeto)|もらいました~もらう~to receive~receber|。~.~.
+= I got a birthday present from my grandmother. | Ganhei um presente de aniversário da minha avó.
+> あと~more, remaining~mais, restante|で~at, by, with~em, com|おれい~thanks~agradecimento|の~'s~de|手[て]がみ~letter~carta|を~(object)~(objeto)|書[か]きました~書[か]く~to write~escrever|。~.~.
+= Later I wrote a thank-you letter. | Depois, escrevi uma carta de agradecimento.
+* そ父[ふ], そ母[ぼ]: one's own grandfather and grandmother. | そ父[ふ], そ母[ぼ]: o próprio avô e a própria avó.
+
+# C 51b
+* に marks the person an action is aimed at (そ母[ぼ]に会[あ]いました, 先生[せんせい]にしつもんをしました). With もらいます or ならいます, に marks the giver or teacher (そ母[ぼ]にプレゼントをもらいました). | に indica a pessoa alvo da ação (そ母[ぼ]に会[あ]いました, 先生[せんせい]にしつもんをしました). Com もらいます ou ならいます, に indica quem dá ou ensina (そ母[ぼ]にプレゼントをもらいました).
+* Kanji: 会 (あいます, to meet) · 絵 (picture) | Kanji: 会 (あいます, encontrar) · 絵 (pintura)
+
+# C 52a
+! ○にじょしを入[い]れて読[よ]みなさい。 | Put in the particle and read. | Inclua a partícula e leia.
+? Ex. いなかの　そ母[ぼ]○　会[あ]いました。 | いなかの　そ母[ぼ]に　会[あ]いました。
+? ① ご後[ご]　三時[さんじ]に　山田[やまだ]さん○　会[あ]います。 | ご後[ご]　三時[さんじ]に　山田[やまだ]さんに　会[あ]います。
+? ② あさって　日本人[にほんじん]の　友[とも]だち○　会[あ]います。 | あさって　日本人[にほんじん]の　友[とも]だちに　会[あ]います。
+
+# C 53a
+? Ex. そ母[ぼ]○　おれいの　手[て]がみを　書[か]きました。 | そ母[ぼ]に　おれいの　手[て]がみを　書[か]きました。
+? ① 友[とも]だち○　じ書[しょ]を　あげました。 | 友[とも]だちに　じ書[しょ]を　あげました。
+? ② いなかの　そ父[ふ]○　絵[え]はがきを　おくります。 | いなかの　そ父[ふ]に　絵[え]はがきを　おくります。
+
+# C 54a
+? Ex. そ母[ぼ]○　プレゼントを　もらいました。 | そ母[ぼ]に　プレゼントを　もらいました。
+? ① 山口[やまぐち]さん○　おんがく会[かい]の　チケットを　もらいました。 | 山口[やまぐち]さんに　おんがく会[かい]の　チケットを　もらいました。
+? ② 父[ちち]○　おこづかいを　もらいました。 | 父[ちち]に　おこづかいを　もらいました。
+? ③ 母[はは]○　ピアノを　ならいました。 | 母[はは]に　ピアノを　ならいました。
+
+# C 55a
++ いなか~countryside~interior
++ おれい~thanks~agradecimento
++ あとで~later~depois
++ そ母[はは]~(my) grandmother~(minha) avó
++ たん生[せい]日[び]~birthday~aniversário
+
+# C 56a
+> 春[はる]~spring~primavera|に~(to/at)~(a/em)|なりました~なる~to become~ficar, tornar-se|。~.~.
+= Spring has come. | A primavera chegou.
+> 四月[しがつ]~April~abril|から~from~de, desde|むすこ~son~filho|は~(topic)~(tópico)|中学生[ちゅうがくせい]です~junior high student~aluno do fundamental II|。~.~.
+= From April my son is a junior high school student. | A partir de abril, meu filho será estudante do fundamental II.
+> むすこ~son~filho|は~(topic)~(tópico)|今年[ことし]~this year~este ano|十三才[じゅうさんさい]~thirteen years old~treze anos|に~(to/at)~(a/em)|なります~なる~to become~ficar, tornar-se|。~.~.
+= My son turns thirteen this year. | Meu filho completará treze anos este ano.
+* から marks when an action starts. | から indica o momento em que se inicia uma ação.
+
+# C 56b
+* With なります and かわります, に marks the result of a change: 春[はる]になりました · しんごうが赤[あか]にかわりました. Ages: 一才[いっさい], 二才[にさい], 三才[さんさい]… 十才[じっさい], 二十才[はたち]. | Com なります e かわります, に indica o resultado de uma mudança: 春[はる]になりました · しんごうが赤[あか]にかわりました. Idades: 一才[いっさい], 二才[にさい], 三才[さんさい]… 十才[じっさい], 二十才[はたち].
+* Kanji: 春 (はる, spring) · 才 (years old) | Kanji: 春 (はる, primavera) · 才 (anos de idade)
+
+# C 57a
+? Ex. 春[はる]○　なりました。 | 春[はる]に　なりました。
+? ① むすこは　今年[ことし]　中学生[ちゅうがくせい]○　なりました。 | むすこは　今年[ことし]　中学生[ちゅうがくせい]に　なりました。
+? ② 兄[あに]は　来年[らいねん]　会[かい]しゃいん○　なります。 | 兄[あに]は　来年[らいねん]　会[かい]しゃいんに　なります。
+
+# C 58a
+? Ex. むすこは　今年[ことし]　十三才[じゅうさんさい]○　なります。 | むすこは　今年[ことし]　十三才[じゅうさんさい]に　なります。
+? ① 田中[たなか]さんは　来年[らいねん]　はたち○　なります。 | 田中[たなか]さんは　来年[らいねん]　はたちに　なります。
+? ② そ父[ふ]は　去年[きょねん]　六十才[ろくじっさい]○　なりました。 | そ父[ふ]は　去年[きょねん]　六十才[ろくじっさい]に　なりました。
+
+# C 59a
+? Ex. しんごうが　青[あお]○　かわります。 | しんごうが　青[あお]に　かわります。
+? ① しんごうが　きいろ○　かわりました。 | しんごうが　きいろに　かわりました。
+? ② もうすぐ　しんごうが　赤[あか]○　かわります。 | もうすぐ　しんごうが　赤[あか]に　かわります。
+? ③ 雨[あめ]が　ゆき○　かわりました。 | 雨[あめ]が　ゆきに　かわりました。
+
+# C 60a
++ 今年[ことし]~this year~este ano
++ 来年[らいねん]~next year~próximo ano
++ むすこ~son~filho
++ しあい~match~jogo
++ もうすぐ~soon~em breve

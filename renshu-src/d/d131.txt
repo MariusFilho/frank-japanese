@@ -1,0 +1,83 @@
+title: D 131–140 · Story 1: Japan, baseball | D 131–140 · História 1: o Japão, o beisebol
+description: ストーリー1: a map of Japan, and a Giants–Tigers game; read aloud in under two minutes. | ストーリー1: o mapa do Japão e um jogo Giants contra Tigers; leia em voz alta em até dois minutos.
+
+# D 135b
+@ ストーリー1　日本[にっぽん] | Story 1: Japan | História 1: o Japão
+! 文[ぶん]を声[こえ]に出[だ]して読[よ]みなさい。(二分[にふん]いない) | Read the text aloud (within two minutes). | Leia o texto em voz alta (em até dois minutos).
+> これ~this~isto|は~(topic)~(tópico)|日本[にっぽん]~Japan~Japão|地図[ちず]だ~map~mapa|。~.~.
+= This is a map of Japan. | Isto é o mapa do Japão.
+> 日本[にっぽん]~Japan~Japão|は~(topic)~(tópico)|アジア~Asia~Ásia|で~at, by, with~em, com|もっとも~most~o mais|東[ひがし]~east~leste|に~(to/at)~(a/em)|ある~to exist, have~haver, ter|。~.~.
+= Japan lies farthest east in Asia. | O Japão se localiza no extremo leste da Ásia.
+> 日本[にっぽん]~Japan~Japão|に~(to/at)~(a/em)|は~(topic)~(tópico)|四[よっ]つ~four~quatro|の~'s~de|大[おお]きな~big~grande|島[しま]~island~ilha|が~(subject)~(sujeito)|ある~to exist, have~haver, ter|。~.~.
+= Japan has four large islands. | No Japão, há quatro grandes ilhas.
+> 北海道[ほっかいどう]~Hokkaido~Hokkaido|、~,~,|本州[ほんしゅう]~Honshu~Honshu|、~,~,|四国[しこく]~Shikoku~Shikoku|、~,~,|九州[きゅうしゅう]だ~Kyushu~Kyushu|。~.~.
+= Hokkaido, Honshu, Shikoku and Kyushu. | São Hokkaido, Honshu, Shikoku e Kyushu.
+> その~that~esse|まわり~surroundings~redor|は~(topic)~(tópico)|海[うみ]だ~sea~mar|。~.~.
+= Around them is the sea. | A seu redor é mar.
+> 日本[にっぽん]~Japan~Japão|は~(topic)~(tópico)|南北[なんぼく]~north and south~norte e sul|に~(to/at)~(a/em)|長[なが]い~long~longo|国[くに]だ~country~país|。~.~.
+= Japan is a country long from north to south. | O Japão é um país comprido de norte a sul.
+> 北海道[ほっかいどう]~Hokkaido~Hokkaido|の~'s~de|冬[ふゆ]~winter~inverno|は~(topic)~(tópico)|とても~very~muito|寒[さむ]い~cold~frio|。~.~.
+= Winter in Hokkaido is very cold. | O inverno de Hokkaido é muito frio.
+> 雪[ゆき]~snow~neve|も~also, even~também, até|たくさん~a lot~muito|降[ふ]る~to fall (rain)~chover, cair|。~.~.
+= It snows a lot, too. | Também neva muito.
+> 南[みなみ]~south~sul|の~'s~de|九州[きゅうしゅう]~Kyushu~Kyushu|や~and~e|四国[しこく]~Shikoku~Shikoku|は~(topic)~(tópico)|暖[あたた]かい~warm~quente, quentinho|。~.~.
+= Kyushu and Shikoku in the south are warm. | Kyushu e Shikoku, no sul, são quentes.
+> 夏[なつ]~summer~verão|は~(topic)~(tópico)|台風[たいふう]~typhoon~tufão|が~(subject)~(sujeito)|よく~often, well~muitas vezes, bem|来[く]る~to come~vir|。~.~.
+= Typhoons often come in summer. | No verão, vêm muitos tufões.
+/
+> 日本[にっぽん]~Japan~Japão|に~(to/at)~(a/em)|は~(topic)~(tópico)|火山[かざん]~volcano~vulcão|が~(subject)~(sujeito)|多[おお]い~many~muitos|。~.~.
+= Japan has many volcanoes. | O Japão tem muitos vulcões.
+> だから~so~por isso|地[じ]しん~earthquake~terremoto|も~also, even~também, até|よく~often, well~muitas vezes, bem|おきる~to happen~acontecer|。~.~.
+= So earthquakes happen often too. | Por isso também há muitos terremotos.
+> 火山[かざん]~volcano~vulcão|の~'s~de|そば~near; soba noodles~perto; macarrão soba|に~(to/at)~(a/em)|は~(topic)~(tópico)|温[おん]せん~hot spring~fonte termal|が~(subject)~(sujeito)|ある~to exist, have~haver, ter|。~.~.
+= Near the volcanoes there are hot springs. | Perto dos vulcões há fontes termais.
+> 日本人[にっぽんじん]~Japanese (person)~japonês|は~(topic)~(tópico)|温[おん]せん~hot spring~fonte termal|が~(subject)~(sujeito)|大好[だいす]きだ~love~adorar|。~.~.
+= The Japanese love hot springs. | Os japoneses adoram fontes termais.
+> 日本[にっぽん]~Japan~Japão|の~'s~de|首都[しゅと]~capital~capital|は~(topic)~(tópico)|東京[とうきょう]だ~Tokyo~Tóquio|。~.~.
+= The capital of Japan is Tokyo. | A capital do Japão é Tóquio.
+> 東京[とうきょう]~Tokyo~Tóquio|は~(topic)~(tópico)|人[ひと]~person~pessoa|も~also, even~também, até|車[くるま]~car~carro|も~also, even~também, até|たいへん~very~muito|多[おお]い~many~muitos|。~.~.
+= Tokyo has a great many people and cars. | Em Tóquio, há muitas pessoas e também muitos carros.
+> 京都[きょうと]~Kyoto~Quioto|は~(topic)~(tópico)|古[ふる]い~old~velho|まち~town~cidade|で~at, by, with~em, com|、~,~,|てら~temple~templo|が~(subject)~(sujeito)|たくさん~a lot~muito|ある~to exist, have~haver, ter|。~.~.
+= Kyoto is an old city with many temples. | Quioto é uma cidade antiga e há muitos templos.
+> たくさん~a lot~muito|の~'s~de|観[かん]こう客[きゃく]~tourist~turista|が~(subject)~(sujeito)|京都[きょうと]~Kyoto~Quioto|を~(object)~(objeto)|おとずれる~to visit~visitar|。~.~.
+= Many tourists visit Kyoto. | Muitos turistas visitam Quioto.
+
+# D 140b
+@ ストーリー1　野球[やきゅう] | Story 1: Baseball | História 1: o beisebol
+> 田中[たなか]さん~Tanaka-san~Tanaka-san|に~(to/at)~(a/em)|野球[やきゅう]~baseball~beisebol|の~'s~de|チケット~ticket~ingresso|を~(object)~(objeto)|もらった~もらう~to receive~receber|。~.~.
+= Mr. Tanaka gave me a baseball ticket. | Ganhei um ingresso de beisebol de Tanaka-san.
+> 野球[やきゅう]~baseball~beisebol|は~(topic)~(tópico)|日本[にっぽん]~Japan~Japão|で~at, by, with~em, com|とても~very~muito|人気[にんき]~popularity~popularidade|が~(subject)~(sujeito)|ある~to exist, have~haver, ter|。~.~.
+= Baseball is very popular in Japan. | O beisebol é muito popular no Japão.
+> サッカー~soccer~futebol|や~and~e|すもう~sumo~sumô|より~than~que|も~also, even~também, até|ファン~fan~fã|が~(subject)~(sujeito)|多[おお]い~many~muitos|。~.~.
+= It has more fans than soccer or sumo. | Tem mais fãs do que futebol ou sumô.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|田中[たなか]さん~Tanaka-san~Tanaka-san|と~with; (quote)~com; (citação)|いっしょ~together~junto|に~(to/at)~(a/em)|野球場[やきゅうじょう]~ballpark~campo de beisebol|へ~to~para|行[い]った~行[い]く~to go~ir|。~.~.
+= I went to the ballpark with Mr. Tanaka. | Eu fui com Tanaka-san ao campo de beisebol.
+> 今日[きょう]~today~hoje|の~'s~de|試[し]あい~game~jogo|は~(topic)~(tópico)|ジャイアンツ~Giants~Giants|たい~versus~contra|タイガースだ~Tigers~Tigers|。~.~.
+= Today's game is the Giants against the Tigers. | O jogo de hoje é Giants contra Tigers.
+> 野球場[やきゅうじょう]~ballpark~campo de beisebol|まで~until~até|自動車[じどうしゃ]~car~carro|を~(object)~(objeto)|運転[うんてん]した~運転[うんてん]する~(to do) driving~(fazer) direção|。~.~.
+= I drove a car to the ballpark. | Fui dirigindo até o campo de beisebol.
+> 野球場[やきゅうじょう]~ballpark~campo de beisebol|は~(topic)~(tópico)|とても~very~muito|広[ひろ]くて~広[ひろ]い~wide~amplo|明[あか]るかった~明[あか]るい~bright~claro, iluminado|。~.~.
+= The ballpark was very big and bright. | O campo era muito amplo e iluminado.
+> 私[わたし]たち~we~nós|は~(topic)~(tópico)|ポップコーン~popcorn~pipoca|を~(object)~(objeto)|食[た]べて~食[た]べる~to eat~comer|、~,~,|コーラ~cola~refrigerante de cola|を~(object)~(objeto)|飲[の]んだ~飲[の]む~to drink~beber|。~.~.
+= We ate popcorn and drank cola. | Nós comemos pipoca e tomamos refrigerante de cola.
+> 試[し]あい~game~jogo|は~(topic)~(tópico)|六時半[ろくじはん]~six thirty~seis e meia|に~(to/at)~(a/em)|始[はじ]まる~to begin~começar|。~.~.
+= The game starts at six thirty. | O jogo começa às seis e meia.
+> いよいよ~more and more~cada vez mais|試[し]あい~game~jogo|が~(subject)~(sujeito)|始[はじ]まった~始[はじ]まる~to begin~começar|。~.~.
+= At last the game began. | Finalmente o jogo começou.
+/
+> タイガース~Tigers~Tigers|の~'s~de|せん手[しゅ]~player~jogador|が~(subject)~(sujeito)|ボール~ball~bola|を~(object)~(objeto)|なげた~なげる~to throw~arremessar|。~.~.
+= The Tigers player threw the ball. | O jogador dos Tigers arremessou a bola.
+> ジャイアンツ~Giants~Giants|の~'s~de|打[だ]しゃ~batter~rebatedor|が~(subject)~(sujeito)|打[う]った~打[う]つ~to hit~rebater|。~.~.
+= The Giants batter hit it. | O rebatedor dos Giants rebateu.
+> 走[はし]った~走[はし]る~to run~correr|。~.~.|セーフ~safe~salvo|。~.~.|ヒットだ~hit~rebatida|。~.~.
+= He ran. Safe. A hit! | Correu. Salvo. É uma rebatida!
+> 観客席[かんきゃくせき]~stands~arquibancada|の~'s~de|ファン~fan~fã|が~(subject)~(sujeito)|よろこんだ~よろこぶ~to be glad~vibrar, alegrar-se|。~.~.
+= The fans in the stands cheered. | Os fãs na arquibancada vibraram.
+> 田中[たなか]さん~Tanaka-san~Tanaka-san|は~(topic)~(tópico)|ジャイアンツファンだ~Giants fan~torcedor dos Giants|。~.~.
+= Mr. Tanaka is a Giants fan. | Tanaka-san é torcedor dos Giants.
+> ジャイアンツ~Giants~Giants|は~(topic)~(tópico)|強[つよ]い~strong~forte|チームだ~team~time|。~.~.
+= The Giants are a strong team. | Os Giants são um time forte.
+> 今[いま]~now~agora|まで~until~até|たくさん~a lot~muito|優勝[ゆうしょう]した~優勝[ゆうしょう]する~(to do) championship~(fazer) campeonato|。~.~.
+= They've won many championships so far. | Até hoje foram campeões muitas vezes.
+> 九回[きゅうかい]~ninth inning~nono turno|ジャイアンツ~Giants~Giants|の~'s~de|打[だ]しゃ~batter~rebatedor|が~(subject)~(sujeito)|ホームラン~home run~home run|を~(object)~(objeto)|打[う]って~打[う]つ~to hit~rebater|、~,~,|五[ご]~five~cinco|たい~versus~contra|二[に]~two~dois|で~at/by~em/com|ジャイアンツ~Giants~Giants|が~(subject)~(sujeito)|勝[か]った~勝[か]つ~can win~poder ganhar|。~.~.
+= In the ninth inning a Giants batter hit a home run, and the Giants won 5 to 2. | No nono turno, o rebatedor dos Giants fez um home run e os Giants venceram por 5 a 2.

@@ -1,0 +1,85 @@
+title: C 21–30 · Particles 2: more uses of は | C 21–30 · Partículas 2: mais usos de は
+description: じょし 2–3: は for time, place and objects as topic; は for known information and contrast. | じょし 2–3: は para tempo, lugar e objeto como assunto; は para informação conhecida e contraste.
+
+# C 21a
+@ じょし2 | Particles 2 | Partículas 2
+> 今日[きょう]~today~hoje|は~(topic)~(tópico)|フランス語[ご]~French~francês|の~'s~de|テストです~test~exame|。~.~.
+= Today is the French test. | Hoje é o exame de francês.
+> わたし~I~eu|は~(topic)~(tópico)|日本語[にほんご]~Japanese (language)~japonês (língua)|の~'s~de|もんだい~question, problem~exercício|を~(object)~(objeto)|読[よ]みます~読[よ]む~to read~ler|。~.~.
+= I read the questions in Japanese. | Eu leio os exercícios de japonês.
+> 答[こた]え~answer~resposta|は~(topic)~(tópico)|フランス語[ご]~French~francês|で~at/by~em/com|書[か]きます~書[か]く~to write~escrever|。~.~.
+= I write the answers in French. | Quanto à resposta, escrevo em francês.
+? ① today // ① hoje | 今日[きょう]
+? ② French // ② francês | フランス語[ご]
+? ③ read // ③ leio | 読[よ]みます
+
+# C 21b
+* は can make a time or place the topic: 去年[きょねん]は三[さん]年生[ねんせい]でした. は marks the topic of the whole sentence, which may have its own subject: 兄[あに]は手[て]が大[おお]きいです. An object can become the topic: を → は, usually at the start. | は pode tornar tempo ou lugar o assunto: 去年[きょねん]は三[さん]年生[ねんせい]でした. は indica o assunto da frase toda, que pode ter seu próprio sujeito: 兄[あに]は手[て]が大[おお]きいです. O objeto pode virar assunto: を → は, geralmente no início.
+> 前田[まえだ]~Maeda~Maeda|先生[せんせい]~teacher~professor|が~(subject)~(sujeito)|ドイツ語[ご]~German~alemão|を~(object)~(objeto)|教[おし]えます~教[おし]える~to teach~ensinar|。~.~.
+= Mr. Maeda teaches German. | O professor Maeda ensina alemão.
+> ドイツ語[ご]~German~alemão|は~(topic)~(tópico)|前田[まえだ]~Maeda~Maeda|先生[せんせい]~teacher~professor|が~(subject)~(sujeito)|教[おし]えます~教[おし]える~to teach~ensinar|。~.~.
+= As for German, Mr. Maeda teaches it. | Quanto ao alemão, o professor Maeda ensina.
+
+# C 22a
+! ○にじょしを入[い]れて読[よ]みなさい。 | Put in the particle and read. | Inclua a partícula e leia.
+? Ex. 去年[きょねん]○　三年生[さんねんせい]でした。 | 去年[きょねん]は　三年生[さんねんせい]でした。
+? ① 今日[きょう]○　コーヒーを　飲[の]みます。 | 今日[きょう]は　コーヒーを　飲[の]みます。
+? ② 大[おお]さか○　あつかったです。 | 大[おお]さかは　あつかったです。
+
+# C 23a
+? Ex. 兄[あに]○　手[て]が　大[おお]きいです。 | 兄[あに]は　手[て]が　大[おお]きいです。
+? ① あの　大学[だいがく]○　入学[にゅうがく]しけんが　むずかしいです。 | あの　大学[だいがく]は　入学[にゅうがく]しけんが　むずかしいです。
+? ② この　かいしゃ○　しゃ長[ちょう]が　女[じょ]せいです。 | この　かいしゃは　しゃ長[ちょう]が　女[じょ]せいです。
+? ③ この　もんだい○　答[こた]えが　三[みっ]つ　あります。 | この　もんだいは　答[こた]えが　三[みっ]つ　あります。
+
+# C 24a
+? Ex. 前田[まえだ]先生[せんせい]が　ドイツ語[ご]を　教[おし]えます。 | ドイツ語[ご]は　前田[まえだ]先生[せんせい]が　教[おし]えます。
+? ① フランス語[ご]で　答[こた]えを　書[か]きます。 | 答[こた]えは　フランス語[ご]で　書[か]きます。
+? ② ケースに　めがねを　入[い]れました。 | めがねは　ケースに　入[い]れました。
+
+# C 25a
++ テスト~test~exame
++ もんだい~question, problem~exercício
++ しゃ長[ちょう]~company president~presidente de empresa
++ 女[おんな]せい~woman~mulher
+
+# C 26a
+@ じょし3 | Particles 3 | Partículas 3
+> ここ~here~aqui|に~(to/at)~(a/em)|ひも~string~barbante|が~(subject)~(sujeito)|あります~ある~to exist, have~haver, ter|。~.~.
+= Here is a string. | Aqui há um barbante.
+> この~this~este|ひも~string~barbante|は~(topic)~(tópico)|細[ほそ]いです~thin~fino|。~.~.
+= This string is thin. | Este barbante é fino.
+> あそこ~over there~lá|に~(to/at)~(a/em)|はさみ~scissors~tesoura|が~(subject)~(sujeito)|あります~ある~to exist, have~haver, ter|。~.~.
+= Over there are scissors. | Lá há uma tesoura.
+? ① here // ① aqui | ここ
+? ② string // ② barbante | ひも
+? ③ scissors // ③ tesoura | はさみ
+
+# C 26b
+* が introduces new information; は can mark something already known: 月[つき]が出[で]ました。今[いま]やの月[つき]は明[あか]るいです. は also stresses contrast: えんぴつがありません。ボールペンはあります. は highlights what follows it; が highlights what comes before it. | が introduz informação nova; は pode indicar algo já conhecido: 月[つき]が出[で]ました。今[いま]やの月[つき]は明[あか]るいです. は também enfatiza contraste: えんぴつがありません。ボールペンはあります. は destaca o que vem depois; が destaca o que vem antes.
+> わたし~I~eu|は~(topic)~(tópico)|学生[がくせい]です~student~estudante|。~.~.
+= I am a student (not an office worker). | Eu sou estudante (e não funcionário).
+> わたし~I~eu|が~(subject)~(sujeito)|学生[がくせい]です~student~estudante|。~.~.
+= I am the student (not someone else). | Eu (e não outra pessoa) sou o estudante.
+
+# C 27a
+? Ex. ひもが　あります。この　ひも○　細[ほそ]いです。 | この　ひもは　細[ほそ]いです。
+? ① 車[くるま]が　来[き]ます。あの　車[くるま]○　タクシーです。 | あの　車[くるま]は　タクシーです。
+? ② 月[つき]が　出[で]ました。今[こん]やの　月[つき]○　明[あか]るいです。 | 今[こん]やの　月[つき]は　明[あか]るいです。
+
+# C 28a
+? Ex. えんぴつが　ありません。ボールペン○　あります。 | ボールペンは　あります。
+? ① 父[ちち]が　行[い]きました。母[はは]○　行[い]きませんでした。 | 母[はは]は　行[い]きませんでした。
+? ② きのう　雨[あめ]が　ふりました。ゆき○　ふりませんでした。 | ゆきは　ふりませんでした。
+? ③ すしを　食[た]べます。うめぼし○　食[た]べません。 | うめぼしは　食[た]べません。
+
+# C 29a
+? Ex.「あなたは　かいしゃいんですか。」「いいえ、わたし○　学生[がくせい]です。」 | 「いいえ、わたしは　学生[がくせい]です。」
+? Ex.「だれが　学生[がくせい]ですか。」「わたし○　学生[がくせい]です。」 | 「わたしが　学生[がくせい]です。」
+? ①「あなたは　何[なに]を　作[つく]りますか。」「わたし○　ケーキを　作[つく]ります。」 | 「わたしは　ケーキを　作[つく]ります。」
+
+# C 30a
++ ここに~here~aqui
++ 細[ほそ]い~thin~fino
++ あそこに~over there~lá
++ はさみ~scissors~tesoura

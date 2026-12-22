@@ -1,0 +1,107 @@
+title: C 101–110 · Particles 10: には, からは, にも, でも | C 101–110 · Partículas 10: には, からは, にも, でも
+description: じょし 10: は and も combined with other particles (contrast and “also”), plus a vocabulary review. | じょし 10: は e も combinadas com outras partículas (contraste e “também”), mais uma revisão de vocabulário.
+
+# C 101a
+@ じょし10 | Particles 10 | Partículas 10
+> 母[はは]~mother~mãe|は~(topic)~(tópico)|ゆうびんきょく~post office~correio|に~(to/at)~(a/em)|行[い]きました~行[い]く~to go~ir|。~.~.
+= My mother went to the post office. | Minha mãe foi ao correio.
+> 銀行[ぎんこう]~bank~banco|に~(to/at)~(a/em)|は~(topic)~(tópico)|行[い]きませんでした~行[い]く~to go~ir|。~.~.
+= She didn't go to the bank. | Ao banco, (ela) não foi.
+> ゆうびんきょく~post office~correio|は~(topic)~(tópico)|人[ひと]~person~pessoa|が~(subject)~(sujeito)|たくさん~a lot~muito|いました~いる~to be, exist~estar, haver|。~.~.
+= There were lots of people at the post office. | No correio, havia muitas pessoas.
+? ① post office // ① correio | ゆうびんきょく
+? ② people // ② pessoas | 人[ひと]
+? ③ many // ③ muita | たくさん
+
+# C 101b
+* は stresses contrast and can combine with other particles: には, からは, とは, よりは, までは. | は enfatiza o contraste e pode se combinar com outras partículas: には, からは, とは, よりは, までは.
+> うんどうじょう~sports ground~quadra esportiva|に~(to/at)~(a/em)|生[せい]とたち~students~alunos|が~(subject)~(sujeito)|いました~いる~to be, exist~estar, haver|。~.~.|教室[きょうしつ]~classroom~sala de aula|に~(to/at)~(a/em)|は~(topic)~(tópico)|だれ~who~quem|も~also, even~também, até|いませんでした~いる~to be, exist~estar, haver|。~.~.
+= The students were on the sports ground. There was no one in the classroom. | Os alunos estavam na quadra. Na sala de aula, não havia ninguém.
+
+# C 102a
+! ○にじょしを入[い]れて読[よ]みなさい。 | Put in the particles and read. | Inclua as partículas e leia.
+? Ex. 母[はは]は　ゆうびんきょくに　行[い]きました。銀行[ぎんこう]○○　行[い]きませんでした。 | 銀行[ぎんこう]には
+? ① わたしは　海[うみ]に　行[い]きました。川[かわ]○○　行[い]きませんでした。 | 川[かわ]には
+
+# C 103a
+? Ex. アメリカから　手[て]がみが　来[き]ました。ドイツ○○○　来[き]ませんでした。 | ドイツからは
+? Ex. 今日[きょう]は　弟[おとうと]と　あそびました。妹[いもうと]○○　あそびませんでした。 | 妹[いもうと]とは
+? ① 母[はは]と　食事[しょくじ]を　しました。姉[あね]○○　しませんでした。 | 姉[あね]とは
+? ② かん国[こく]から　電話[でんわ]が　ありました。日本[にほん]○○○　ありませんでした。 | 日本[にほん]からは
+
+# C 104a
+? Ex. なしは　すいかより　小[ちい]さいです。みかん○○○　大[おお]きいです。 | みかんよりは　大[おお]きいです。
+? Ex. この　バスは　駅[えき]まで　行[い]きます。病院[びょういん]○○○　行[い]きません。 | 病院[びょういん]までは　行[い]きません。
+
+# C 105a
++ ゆうびんきょく~post office~correio
++ たくさん~many, a lot~muito
++ 病院[びょういん]~hospital~hospital
++ 海[うみ]~sea, beach~mar, praia
++ みかん~mandarin orange~tangerina
+
+# C 106a
+> 木村[きむら]さん~Mr. Kimura~Kimura-san|に~(to/at)~(a/em)|手紙[てがみ]~letter~carta|を~(object)~(objeto)|出[だ]しました~出[だ]す~to serve, put out~servir|。~.~.
+= I sent a letter to Mr. Kimura. | Enviei uma carta a Kimura-san.
+> 山口[やまぐち]さん~Mr. Yamaguchi~Yamaguchi-san|に~(to/at)~(a/em)|も~also, even~também, até|出[だ]しました~出[だ]す~to serve, put out~servir|。~.~.
+= I sent one to Mr. Yamaguchi too. | Enviei também a Yamaguchi-san.
+> 木村[きむら]さん~Mr. Kimura~Kimura-san|と~with; (quote)~com; (citação)|は~(topic)~(tópico)|電話[でんわ]~telephone~telefone|で~at, by, with~em, com|も~also, even~também, até|話[はな]しました~話[はな]す~to speak~falar|。~.~.
+= With Mr. Kimura I also spoke on the phone. | Com Kimura-san conversei também por telefone.
+? ① Mr. Kimura // ① Kimura-san | 木村[きむら]さん
+? ② sent // ② enviei | 出[だ]しました
+? ③ talked // ③ conversei | 話[はな]しました
+
+# C 106b
+* も (“also”) can combine with other particles: にも, からも, とも, でも. | も (“também”) pode se combinar com outras partículas: にも, からも, とも, でも.
+> ホテル~hotel~hotel|は~(topic)~(tópico)|駅[えき]~station~estação|から~from~de, desde|近[ちか]いです~near~perto|。~.~.|会社[かいしゃ]~company~empresa|から~from~de, desde|も~also, even~também, até|近[ちか]いです~near~perto|。~.~.
+= The hotel is close to the station. It's close to the office too. | O hotel fica perto da estação. Fica perto também da empresa.
+
+# C 107a
+? Ex. 木村[きむら]さんに　手紙[てがみ]を　出[だ]しました。山口[やまぐち]さん○○　出[だ]しました。 | 山口[やまぐち]さんにも
+? ① ドイツに　行[い]きました。ブラジル○○　行[い]きました。 | ブラジルにも
+? ② さくらは　日本[にほん]に　あります。中国[ちゅうごく]○○　あります。 | 中国[ちゅうごく]にも
+
+# C 108a
+? Ex. たん語[ご]を　じ書[しょ]で　しらべます。日本語[にほんご]の　本[ほん]○○　しらべます。 | 本[ほん]でも
+? ① 手紙[てがみ]を　日本語[にほんご]で　書[か]きます。英語[えいご]○○　書[か]きます。 | 英語[えいご]でも
+? ② この　歌手[かしゅ]は　かん国[こく]で　有名[ゆうめい]です。中国[ちゅうごく]○○　有名[ゆうめい]です。 | 中国[ちゅうごく]でも
+? ③ この　えいがは　アメリカで　人気[にんき]が　あります。日本[にほん]○○　人気[にんき]が　あります。 | 日本[にほん]でも
+
+# C 109a
+? Ex. ホテルは　駅[えき]から　近[ちか]いです。会社[かいしゃ]○○○　近[ちか]いです。 | 会社[かいしゃ]からも
+? Ex. 山田[やまだ]さんと　電話[でんわ]で　話[はな]しました。田中[たなか]さん○○　話[はな]しました。 | 田中[たなか]さんとも
+
+# C 110a
++ さくら~cherry blossom~cerejeira
++ 友[とも]だち~friend~amigo
++ 中国[ちゅうごく]~China~China
++ 有名[ゆうめい]~famous~famoso
+
+# C 191a
+@ ことばのまとめ | Vocabulary review | Revisão de palavras
++ おじいさん~grandfather~avô
++ おばあさん~grandmother~avó
++ そ父[ちち]~(my) grandfather~(meu) avô
++ 男[おとこ]せい~man~homem
++ しごと~work~trabalho
++ しゅるい~kind, type~espécie
++ 三[さん]年生[ねんせい]~third-year student~aluno do 3º ano
++ たん語[ご]~word~palavra
++ かいだん~stairs~escada
++ まど~window~janela
++ 空気[くうき]~air~ar
++ 買[か]いもの~shopping~compras
++ ねだん~price~preço
++ 一[いち]か月[げつ]~one month~um mês
++ 来週[らいしゅう]~next week~próxima semana
++ おぼえる~to memorize~memorizar
++ しらべる~to look up~consultar
++ かわる~to change~mudar
++ なくす~to lose~perder
++ 止[と]まる~to stop~parar
++ とまる~to stay (overnight)~hospedar-se
++ 明[あか]るい~bright~iluminado
++ あたたかい~warm~quentinho
++ すばらしい~wonderful~maravilhoso
++ 一[いち]ばん~the most~o mais
++ すでに~already~já

@@ -1,0 +1,69 @@
+title: C 71–80 · Particles 7: で | C 71–80 · Partículas 7: で
+description: じょし 7–8: で for where an action happens, the means, and the cause. | じょし 7–8: で para onde a ação acontece, o meio e a causa.
+
+# C 71a
+@ じょし7 | Particles 7 | Partículas 7
+> わたし~I~eu|は~(topic)~(tópico)|駅[えき]~station~estação|で~at, by, with~em, com|林[はやし]さん~Mr. Hayashi~Hayashi-san|を~(object)~(objeto)|待[ま]ちました~待[ま]つ~to wait~esperar|。~.~.
+= I waited for Mr. Hayashi at the station. | Eu esperei Hayashi-san na estação.
+> わたしたち~we~nós|は~(topic)~(tópico)|レストラン~restaurant~restaurante|で~at/by~em/com|食事[しょくじ]~meal~refeição|を~(object)~(objeto)|しました~する~to do~fazer|。~.~.
+= We had a meal at a restaurant. | Nós fizemos uma refeição no restaurante.
+> そして~and then~e então|、~,~,|美[び]じゅつかん~art museum~museu de artes|の~'s~de|前[まえ]~before, front~antes, frente|で~at, by, with~em, com|しゃしん~photo~foto|を~(object)~(objeto)|とりました~とる~to take~consumir, tomar|。~.~.
+= Then we took photos in front of the art museum. | E tiramos fotos em frente ao museu de artes.
+
+# C 71b
+* で marks the place where an action happens: 東[とう]きょう駅[えき]で林[はやし]さんを待[ま]ちます. | で indica o lugar onde ocorre uma ação: 東[とう]きょう駅[えき]で林[はやし]さんを待[ま]ちます.
+* Kanji: 待 (待ちます, to wait) · 美 (美[び]じゅつかん, art museum) | Kanji: 待 (待ちます, esperar) · 美 (美[び]じゅつかん, museu de artes)
+
+# C 72a
+! ○にじょしを入[い]れて読[よ]みなさい。 | Put in the particle and read. | Inclua a partícula e leia.
+? Ex. わたしは　駅[えき]○　林[はやし]さんを　待[ま]ちました。 | わたしは　駅[えき]で　林[はやし]さんを　待[ま]ちました。
+? ① わたしは　駅[えき]○　林[はやし]さんに　会[あ]いました。 | わたしは　駅[えき]で　林[はやし]さんに　会[あ]いました。
+? ② わたしは　スーパー○　さとうを　買[か]いました。 | わたしは　スーパーで　さとうを　買[か]いました。
+? ③ 母[はは]は　中学校[ちゅうがっこう]○　英語[えいご]を　教[おし]えます。 | 母[はは]は　中学校[ちゅうがっこう]で　英語[えいご]を　教[おし]えます。
+
+# C 73a
+? Ex. わたしたちは　レストラン○　食事[しょくじ]を　しました。 | わたしたちは　レストランで　食事[しょくじ]を　しました。
+? ① 母[はは]が　デパート○　買[か]いものを　しました。 | 母[はは]が　デパートで　買[か]いものを　しました。
+
+# C 75a
++ さとう~sugar~açúcar
++ かさ~umbrella~guarda-chuva
++ 教[おし]える~to teach~ensinar
+
+# C 76a
+@ じょし8 | Particles 8 | Partículas 8
+> 田中[たなか]さん~Tanaka-san~Tanaka-san|は~(topic)~(tópico)|かぜ~cold (illness)~resfriado|で~at/by~em/com|学校[がっこう]~school~escola|を~(object)~(objeto)|休[やす]みました~休[やす]む~to rest~descansar|。~.~.
+= Mr. Tanaka was off school with a cold. | Tanaka-san faltou à escola por causa de um resfriado.
+> タクシー~taxi~táxi|で~at/by~em/com|病院[びょういん]~hospital~hospital|に~(to/at)~(a/em)|行[い]きました~行[い]く~to go~ir|。~.~.
+= He went to the hospital by taxi. | Foi ao hospital de táxi.
+> 病院[びょういん]~hospital~hospital|で~at, by, with~em, com|かぜ~cold (illness)~resfriado|の~'s~de|くすり~medicine~remédio|を~(object)~(objeto)|もらいました~もらう~to receive~receber|。~.~.
+= At the hospital he got cold medicine. | No hospital, recebeu remédio para o resfriado.
+? ① cold // ① resfriado | かぜ
+? ② taxi // ② táxi | タクシー
+? ③ medicine // ③ remédio | くすり
+
+# C 76b
+* で also marks the means or method (電車[でんしゃ]で行[い]きます, じ書[しょ]でしらべます) and the cause (かぜで休[やす]みます). | で também indica o meio (電車[でんしゃ]で行[い]きます, じ書[しょ]でしらべます) e a causa (かぜで休[やす]みます).
+* Kanji: 病 (病気, illness) · 院 (病院, hospital) | Kanji: 病 (病気, doença) · 院 (病院, hospital)
+
+# C 77a
+? Ex. 田中[たなか]さんは　タクシー○　病院[びょういん]に　行[い]きました。 | 田中[たなか]さんは　タクシーで　病院[びょういん]に　行[い]きました。
+? ① 兄[あに]は　バス○　高校[こうこう]に　通[かよ]います。 | 兄[あに]は　バスで　高校[こうこう]に　通[かよ]います。
+
+# C 78a
+? Ex. 日本人[にほんじん]は　はし○　ごはんを　食[た]べます。 | 日本人[にほんじん]は　はしで　ごはんを　食[た]べます。
+? ① 弟[おとうと]が　はさみ○　かみを　切[き]りました。 | 弟[おとうと]が　はさみで　かみを　切[き]りました。
+? ② 男[おとこ]の　子[こ]が　せっけん○　手[て]を　あらいました。 | 男[おとこ]の　子[こ]が　せっけんで　手[て]を　あらいました。
+? ③ 学生[がくせい]が　じ書[しょ]○　たん語[ご]を　しらべます。 | 学生[がくせい]が　じ書[しょ]で　たん語[ご]を　しらべます。
+
+# C 79a
+? Ex. 田中[たなか]さんは　かぜ○　学校[がっこう]を　休[やす]みました。 | 田中[たなか]さんは　かぜで　学校[がっこう]を　休[やす]みました。
+? ① 林[はやし]さんは　病気[びょうき]○　会[かい]しゃを　休[やす]みました。 | 林[はやし]さんは　病気[びょうき]で　会[かい]しゃを　休[やす]みました。
+? ② たいふう○　電車[でんしゃ]が　とまりました。 | たいふうで　電車[でんしゃ]が　とまりました。
+
+# C 80a
++ かぜ~cold (illness)~resfriado
++ 高校[こうこう]~high school~ensino médio
++ くすり~medicine~remédio
++ タクシー~taxi~táxi
++ たいふう~typhoon~tufão
