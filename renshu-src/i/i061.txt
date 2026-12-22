@@ -180,3 +180,10 @@ description: Staying healthy; …べきだ / べきではない (should / should
 ? けんこう ／ たもつ ／ むり ／ てきど | 健康[けんこう] ／ 保[たも]つ ／ 無理[むり] ／ 適度[てきど]
 ? かいしょう ／ こうか ／ ぜったい ／ きほん | 解消[かいしょう] ／ 効果[こうか] ／ 絶対[ぜったい] ／ 基本[きほん]
 * Kanji: 度 · 保 · 絶 · 無 · 基 · 消 · 効 · 康 | Kanji: 度 · 保 · 絶 · 無 · 基 · 消 · 効 · 康
+
+# I 70b
+! 訳[わけ]を見[み]て、文章[ぶんしょう]を日本語[にほんご]にしなさい。 | Write the text in Japanese from the translation. | Passe o texto para o japonês a partir da tradução.
+? Recently, interest in health has been growing. To stay healthy, we should pay attention to the following. // Ultimamente, o interesse pela saúde tem aumentado. Para manter a saúde, devemos prestar atenção nos seguintes pontos. | 最近[さいきん]、健康[けんこう]への関心[かんしん]が高[たか]まっている。健康[けんこう]を保[たも]つためには、次[つぎ]のことに注意[ちゅうい]するべきだ。
+? First, overeating is not good. Even so, we shouldn't go on extreme diets. // Primeiro, comer demais não é bom. Mas nem por isso devemos fazer dietas forçadas. | まず、食[た]べ過[す]ぎはよくない。だからといって、無理[むり]なダイエットをするべきではない。
+? That's why keeping the body healthy also leads to a healthy mind. // Por isso é que manter o corpo saudável contribui também para a saúde mental. | 体[からだ]を健康[けんこう]に保[たも]つことが、心[こころ]の健康[けんこう]にもつながるわけだ。
+? Diet and exercise. It's not that if you watch just these, you'll never get sick. // Alimentação e atividade física. Não é que cuidando só disso, não ficará doente de jeito nenhum. | 食事[しょくじ]と運動[うんどう]。これさえ注意[ちゅうい]すれば、絶対[ぜったい]に病気[びょうき]にならないというわけではない。

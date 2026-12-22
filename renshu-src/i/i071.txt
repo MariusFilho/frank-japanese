@@ -173,3 +173,10 @@ description: Learning a foreign language; …ものだ (it's natural / how I use
 ? ひょうげん ／ みにつかない ／ すむ ／ だれにでも | 表現[ひょうげん] ／ 身[み]につかない ／ 住[す]む ／ 誰[だれ]にでも
 ? きょうざい ／ ほうふ ／ どりょく | 教材[きょうざい] ／ 豊富[ほうふ] ／ 努力[どりょく]
 * Kanji: 富 · 住 · 誰 · 材 · 豊 · 現 · 努 · 身 | Kanji: 富 · 住 · 誰 · 材 · 豊 · 現 · 努 · 身
+
+# I 80b
+! 訳[わけ]を見[み]て、文章[ぶんしょう]を日本語[にほんご]にしなさい。 | Write the text in Japanese from the translation. | Passe o texto para o japonês a partir da tradução.
+? Learning a foreign language while staying in your own country is naturally hard. // Estudar uma língua estrangeira estando no seu próprio país é mesmo difícil. | 自分[じぶん]の国[くに]にいながら外国[がいこく]語[ご]を学[まな]ぶのは、難[むずか]しいものだ。
+? If you want to speak like a native, you'd better go to that country and live there for some years. // Se quer falar como o estrangeiro, é melhor ir a esse país e morar por alguns anos. | 外国[がいこく]人[じん]と同[おな]じように話[はな]せるようになりたいなら、その国[くに]に行[い]って、何[なん]年[ねん]か住[す]むことだ。
+? In the old days we used to make pen pals and write letters. // Antigamente costumava fazer amigos por correspondência e como trocávamos cartas! | 昔[むかし]はよくペンフレンドを作[つく]って文通[ぶんつう]したものだ。
+? So there's no real need to study abroad. // Por isso não há necessariamente motivo para estudar no exterior. | だから必[かなら]ずしも、留学[りゅうがく]することはない。

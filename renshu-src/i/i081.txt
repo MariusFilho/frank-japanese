@@ -186,3 +186,9 @@ description: Japan's aging society; …ということだ (they say), …に過�
 ? じょせい ／ こうれいか ／ ろくじゅうごさい ／ ひりつ | 女性[じょせい] ／ 高齢[こうれい]化[か] ／ 六十五歳[ろくじゅうごさい] ／ 比率[ひりつ]
 ? へる ／ ともばたらき ／ げんいん ／ ほけんりょう | 減[へ]る ／ 共働[ともばたら]き ／ 原因[げんいん] ／ 保険[ほけん]料[りょう]
 * Kanji: 減 · 因 · 働 · 歳 · 齢 · 率 · 料 · 性 | Kanji: 減 · 因 · 働 · 歳 · 齢 · 率 · 料 · 性
+
+# I 90b
+! 訳[わけ]を見[み]て、文章[ぶんしょう]を日本語[にほんご]にしなさい。 | Write the text in Japanese from the translation. | Passe o texto para o japonês a partir da tradução.
+? Women in particular, they say, have been first in the world for more than 25 years straight since 1986. // Principalmente as mulheres, desde 1986, há mais de 25 anos consecutivos, dizem que é o primeiro no mundo. | 特[とく]に女性[じょせい]は、一九八六年[せんきゅうひゃくはちじゅうろくねん]から二十五年[にじゅうごねん]以上[いじょう]連続[れんぞく]で世界一[せかいいち]だということだ。
+? In 1970, the share of people aged 65 and over was no more than 7%. // Em 1970, a proporção da população com mais de 65 anos não passava de 7%. | 一九七〇年[せんきゅうひゃくななじゅうねん]、六十五歳[ろくじゅうごさい]以上[いじょう]の人口[じんこう]の比率[ひりつ]は七[なな]%に過[す]ぎなかった。
+? On the other hand, the number of children just keeps falling. The aging population and falling birthrate are causing all kinds of social problems. // Por outro lado, o número de crianças só diminui. O envelhecimento e o declínio da natalidade têm causado vários problemas sociais. | 反対[はんたい]に、子供[こども]の数[かず]は減[へ]る一方[いっぽう]だ。高齢[こうれい]化[か]と少子[しょうし]化[か]は、さまざまな社会[しゃかい]問題[もんだい]を引[ひ]き起[お]こしつつある。
