@@ -22,3 +22,47 @@ description: 動詞のない形: the ない-form of group I, group II and irregu
 ? 勉強[べんきょう]する | 勉強[べんきょう]しない
 ? 運動[うんどう]する | 運動[うんどう]しない
 ? さん歩[ぽ]する | さん歩[ぽ]しない
+
+# D 61b
+@ 動詞[どうし]のない形[かたち] | The ない-form | Forma ない
+* The negative of the formal style “Vません” becomes “Vない” in the informal style: the “ない-form”. Group I: replace the final [u] of the infinitive with [a] and add ない (書[か]く → 書[か]かない). Verbs ending in う change う to わない (買[か]う → 買[か]わない). Every verb whose infinitive does not end in る is group I. | A forma negativa do estilo formal “Vません”, no estilo informal, passa para “Vない”: a “forma ない”. Grupo I: substituímos o final [u] do infinitivo por [a] e acrescentamos ない (書[か]く → 書[か]かない). Os verbos que terminam em う trocam う por わない (買[か]う → 買[か]わない). Exceto os verbos cujo infinitivo termina em る, os demais são do grupo I.
+? 書[か]きます — to write // 書[か]きます — escrever | 書[か]く · 書[か]かない
+? 買[か]います — to buy // 買[か]います — comprar | 買[か]う · 買[か]わない
+* Group II: replace the final る with ない (見[み]る → 見[み]ない). Group II infinitives end in [ru], and when [ru] follows [i] or [e] the verb is almost always group II, but there are exceptions: 帰[かえ]る, 走[はし]る, 入[はい]る, 切[き]る are group I. | Grupo II: substituímos o final る por ない (見[み]る → 見[み]ない). O infinitivo do grupo II termina em [ru]; quando [ru] vem depois de [i] ou [e], praticamente todos são do grupo II, mas há exceções: 帰[かえ]る, 走[はし]る, 入[はい]る, 切[き]る pertencem ao grupo I.
+? 見[み]ます — to see // 見[み]ます — ver | 見[み]る · 見[み]ない
+? 食[た]べます — to eat // 食[た]べます — comer | 食[た]べる · 食[た]べない
+
+# D 64b
+! 表[ひょう]を完成[かんせい]させなさい。 | Complete the table. | Complete a tabela.
+? 運動[うんどう]します — to exercise // 運動[うんどう]します — fazer exercício físico | 運動[うんどう]する · 運動[うんどう]しない
+? さん歩[ぽ]します — to take a walk // さん歩[ぽ]します — passear | さん歩[ぽ]する · さん歩[ぽ]しない
+? 勉強[べんきょう]します — to study // 勉強[べんきょう]します — estudar | 勉強[べんきょう]する · 勉強[べんきょう]しない
+* There are only two irregular verbs, 来[き]ます and します. “Noun + します” is very common: 運動[うんどう]します／運動[うんどう]をします, さん歩[ぽ]します／さん歩[ぽ]をします, 勉強[べんきょう]します／勉強[べんきょう]をします, 旅行[りょこう]します／旅行[りょこう]をします. They conjugate like します; with を before the noun (“noun + をします”) the same rule applies. | Os verbos irregulares são apenas dois, 来[き]ます e します. A forma “substantivo + します” é muito utilizada: 運動[うんどう]します／運動[うんどう]をします, さん歩[ぽ]します／さん歩[ぽ]をします, 勉強[べんきょう]します／勉強[べんきょう]をします, 旅行[りょこう]します／旅行[りょこう]をします. A conjugação é a mesma de します; com a partícula を antes do substantivo (“substantivo + をします”), conjuga-se pela mesma regra.
+! 下線[かせん]の動詞[どうし]をない形[けい]にしなさい。 | Put the underlined verbs in the ない-form. | Escreva os verbos sublinhados na forma ない.
+? ① 兄[あに]は　まい日[にち]　運動[うんどう]を　する。 | しない
+? ② ブラジルから　友[とも]だちが　来[く]る。 | 来[こ]ない
+
+# D 65a
+! ことばと意味[いみ]を合[あ]わせなさい。 | Match each word to its meaning. | Escreva o número da palavra correspondente em português.
+? to wait // esperar | 待[ま]つ
+? to exercise // fazer exercício físico | 運動[うんどう]する
+? to come // vir | 来[く]る
+? to write // escrever | 書[か]く
+? to study // estudar | 勉強[べんきょう]する
+? to speak // falar | 話[はな]す
+? to go back // voltar | 帰[かえ]る
+? to put on (clothes) // vestir | 着[き]る
+? to buy // comprar | 買[か]う
+? to take a walk // passear | さん歩[ぽ]する
+
+# D 70a
+! □に漢字[かんじ]を書[か]きなさい。 | Write the kanji in the box, using the options. | Escreva o kanji nos □ utilizando o quadro de opções.
+* Options: 所[ところ] 公[おおやけ] 数[かず] 日[ひ] 勉[つとむ] 語[かたり] 社[しゃ] 名[な] | Opções: 所[ところ] 公[おおやけ] 数[かず] 日[ひ] 勉[つとむ] 語[かたり] 社[しゃ] 名[な]
+? ① 会[かい]＿ (しゃ) — company // empresa | 会社[かいしゃ]
+? ② 外国[がいこく]＿ (ご) — foreign language // língua estrangeira | 外国語[がいこくご]
+? ③ ＿園[えん] (こう) — park // parque | 公園[こうえん]
+? ④ たん生[じょう]＿ (び) — birthday // aniversário | たん生日[じょうび]
+? ⑤ ＿強[きょう] (べん) — study // estudo | 勉強[べんきょう]
+? ⑥ ＿学[がく] (すう) — mathematics // matemática | 数学[すうがく]
+? ⑦ 近[きん]＿ (じょ) — neighbourhood // vizinhança | 近所[きんじょ]
+? ⑧ ＿前[まえ] (な) — name // nome | 名前[なまえ]

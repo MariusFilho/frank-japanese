@@ -17,3 +17,28 @@ description: 動詞のた形とて形 4: group I verbs ending in む, ぶ, ぬ (
 ? ならぶ — line up // ならぶ — fazer fila | ならびます ・ ならんだ ・ ならんで
 ? えらぶ — choose // えらぶ — escolher | えらびます ・ えらんだ ・ えらんで
 ? 死[し]ぬ — die // 死[し]ぬ — morrer | 死[し]にます ・ 死[し]んだ ・ 死[し]んで
+
+# D 115a
+! ことばと意味[いみ]を合[あ]わせなさい。 | Match each word to its meaning. | Escreva o número da palavra correspondente em português.
+? to eat // comer | 食[た]べる
+? to die // morrer | 死[し]ぬ
+? to drink // beber | 飲[の]む
+? to play // brincar | 遊[あそ]ぶ
+? to call // chamar | 呼[よ]ぶ
+? outside // fora | 外[そと]
+? to read // ler | 読[よ]む
+? to rest // descansar | 休[やす]む
+? to fly // voar | 飛[と]ぶ
+? to carry // carregar | 運[はこ]ぶ
+
+# D 120a
+! □に漢字[かんじ]を書[か]きなさい。 | Write the kanji in the box, using the options. | Escreva o kanji nos □ utilizando o quadro de opções.
+* Options: 飛[ひ] 病[やまい] 休[きゅう] 入[いり] 飲[いん] 遊 呼[こ] 屋[や] | Opções: 飛[ひ] 病[やまい] 休[きゅう] 入[いり] 飲[いん] 遊 呼[こ] 屋[や]
+? ① 友[とも]だちを＿ぶ。 (よ) — to call a friend // chamar um amigo | 友[とも]だちを呼[よ]ぶ。
+? ② ＿り口[ぐち] (い) — entrance // entrada | 入[い]り口[ぐち]
+? ③ 空[そら]を＿ぶ。 (と) — to fly in the sky // voar pelo céu | 空[そら]を飛[と]ぶ。
+? ④ ジュースを＿む。 (の) — to drink juice // beber suco | ジュースを飲[の]む。
+? ⑤ 電気[でんき]＿さん (や) — electrical shop // loja de eletrodomésticos | 電気屋[でんきや]さん
+? ⑥ ＿気[き] (びょう) — illness // doença | 病気[びょうき]
+? ⑦ 外[そと]で＿ぶ。 (あそ) — to play outside // brincar lá fora | 外[そと]で遊[あそ]ぶ。
+? ⑧ 学校[がっこう]を＿む。 (やす) — to miss school // faltar à escola | 学校[がっこう]を休[やす]む。

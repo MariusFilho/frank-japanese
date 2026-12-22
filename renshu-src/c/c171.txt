@@ -1,0 +1,89 @@
+title: C 171–179 · Kanji | C 171–179 · Kanji
+description: Kanji sheets: reading, meaning and example words, plus a reading exercise. | Folhas de kanji: leitura, significado e palavras de exemplo, com um exercício de leitura.
+
+# C 171a
+@ かんじ | Kanji | Kanji
+* 右[みぎ] (みぎ; ウ・ユウ) right · 左[ひだり] (ひだり; サ) left | 右[みぎ] (みぎ; ウ・ユウ) direita · 左[ひだり] (ひだり; サ) esquerda
++ 右[みぎ]の足[あし]~right leg~perna direita
++ 右[う]せつします~to turn right~virar à direita
++ 左[ひだり]の耳[みみ]~left ear~orelha esquerda
++ 前後左右[ぜんごさゆう]~front, back, left and right~frente, atrás, esquerdo e direito
+
+# C 172a
+* 生[なま] (いきる・うまれる; セイ・ジョウ) to live, to be born · 大[だい] (おおきい; ダイ・タイ) big | 生[なま] (いきる・うまれる; セイ・ジョウ) viver, nascer · 大[だい] (おおきい; ダイ・タイ) grande
++ 海[うみ]の生[い]きもの~sea creature~ser que vive no mar
++ 赤[あか]ちゃんが生[う]まれました~the baby was born~o bebê nasceu
++ 三年生[さんねんせい]~third-year student~estudante do 3º ano
++ 大[おお]きなパンダ~big panda~panda grande
++ 大学生[だいがくせい]~university student~universitário
++ 大切[たいせつ]なしゃしん~precious photo~foto preciosa
+
+# C 173a
+* 音[おと] (おと; オン) sound · 強[つよ] (つよい; キョウ) strong | 音[おと] (おと; オン) som · 強[つよ] (つよい; キョウ) forte
++ 大[おお]きな音[おと]~loud noise~som estrondoso
++ 音楽[おんがく]~music~música
++ 強[つよ]いせん手[しゅ]~strong athlete~atleta forte
++ 勉強[べんきょう]~study~estudo
+
+# C 174a
+* 夜[よる] (よる; ヤ) night · 明[あきら] (あかるい; メイ) bright. ★明日[あした] tomorrow (special reading). | 夜[よる] (よる; ヤ) noite · 明[あきら] (あかるい; メイ) iluminado. ★明日[あした] amanhã (leitura especial).
++ 朝[あさ]と昼[ひる]と夜[よる]~morning, afternoon and night~manhã, tarde e noite
++ しん夜[や]~late night~madrugada
++ 明[あか]るい月[つき]~bright moon~lua iluminada
++ せつ明[めい]~explanation~explicação
++ 明日[あした]~tomorrow~amanhã
+
+# C 175a
+! （　）の中[なか]から漢字[かんじ]の読[よ]み方[かた]をえらびなさい：い・おと・きょう・さゆう・たい・めい・や | Choose the kanji reading from the options: い・おと・きょう・さゆう・たい・めい・や | Escolha a leitura do kanji entre as opções: い・おと・きょう・さゆう・たい・めい・や
+? ① わたしは　しん夜[・・]まで　勉強[べん・・]しました。 | や · きょう — しん夜[や]まで勉強[べんきょう]しました。
+? ② 前後左右[ぜんご・・]を　見[み]ます。 | さゆう — 前後左右[ぜんごさゆう]を見[み]ます。
+? ③ この　かいは　海[うみ]の　生[・・]きものです。 | い — 海[うみ]の生[い]きものです。
+? ④ 家[いえ]も　お金[かね]も　大切[・・せつ]です。 | たい — 家[いえ]もお金[かね]も大切[たいせつ]です。
+? ⑤ この　楽[がっ]きは　あれと　音[・・]が　ちがいます。 | おと — この楽[がっ]きはあれと音[おと]がちがいます。
+? ⑥ 今[いま]から　かんたんな　せつ明[・・]を　します。 | めい — 今[いま]からかんたんなせつ明[めい]をします。
+> わたし~I~eu|は~(topic)~(tópico)|しん夜[や]~late night~madrugada|まで~until~até|勉強[べんきょう]しました~勉強[べんきょう]する~to study~estudar|。~.~.
+= I studied until late at night. | Eu estudei até de madrugada.
+> この~this~este|かい~shellfish~marisco|は~(topic)~(tópico)|海[うみ]~sea~mar|の~'s~de|生[い]きものです~living creature~ser vivo|。~.~.
+= This shellfish is a sea creature. | Este marisco é um ser que vive no mar.
+> 家[いえ]~house, home~casa|も~also, even~também, até|お金[かね]~money~dinheiro|も~also, even~também, até|大切[たいせつ]です~important~importante|。~.~.
+= Both the house and the money are important. | Tanto a casa como o dinheiro são importantes.
+> この~this~este|楽[がっ]き~musical instrument~instrumento musical|は~(topic)~(tópico)|あれ~that (over there)~aquilo|と~and~e|音[おと]~sound~som|が~(subject)~(sujeito)|ちがいます~ちがう~to differ~diferir|。~.~.
+= This instrument sounds different from that one. | Este instrumento musical tem um som diferente daquele.
+> 今[いま]~now~agora|から~from~de, desde|かんたん~simple~simples|な~(emphasis)~(ênfase)|せつ明[めい]~explanation~explicação|を~(object)~(objeto)|します~する~to do~fazer|。~.~.
+= Now I'll give a short explanation. | A partir de agora, vou dar uma breve explicação.
+
+# C 176a
+* 図[ず] (ズ・ト) figure · 港[みなと] (みなと; コウ) port | 図[ず] (ズ・ト) figura · 港[みなと] (みなと; コウ) porto
++ ち図[ず]~map~mapa
++ 図書[としょ]かん~library~biblioteca
++ 港[みなと]~port~porto
++ 空港[くうこう]~airport~aeroporto
+
+# C 177a
+* 乗[の] (のる; ジョウ) to ride, to get on · 着[ちゃく] (きる・つく; チャク) to wear; to arrive | 乗[の] (のる; ジョウ) pegar, subir · 着[ちゃく] (きる・つく; チャク) vestir, chegar
++ 乗車[じょうしゃ]~boarding~embarque
+> バス~bus~ônibus|に~(to/at)~(a/em)|乗[の]ります~乗[の]る~to ride, get on~pegar (transporte)|。~.~.
+= I take the bus. | Pego o ônibus.
+> ドレス~dress~vestido de gala|を~(object)~(objeto)|着[き]ます~着[き]る~to wear~vestir|。~.~.
+= I put on an evening dress. | Visto um vestido de gala.
+> 空港[くうこう]~airport~aeroporto|に~(to/at)~(a/em)|着[つ]きます~着[つ]く~to arrive~chegar|。~.~.
+= I arrive at the airport. | Chego ao aeroporto.
+> 何時[なんじ]~what time~que horas|に~(to/at)~(a/em)|とう着[ちゃく]~arrival~chegada|しました~する~to do~fazer|か~(question)~(pergunta)|。~.~.
+= What time did you arrive? | A que horas chegou?
+
+# C 178a
+* 近[ちか] (ちかい; キン) near · 通[つう] (かよう・とおる; ツウ) to commute, to pass | 近[ちか] (ちかい; キン) perto · 通[つう] (かよう・とおる; ツウ) frequentar, passar
++ 近[ちか]くの本屋[ほんや]~a nearby bookshop~livraria próxima
++ 近[きん]じょの病院[びょういん]~neighbourhood hospital~hospital da vizinhança
++ こう通事[つうじ]こ~traffic accident~acidente de trânsito
+> 大学[だいがく]~university~universidade|に~(to/at)~(a/em)|通[かよ]います~通[かよ]う~to attend, commute~frequentar|。~.~.
+= I attend university. | Frequento a universidade.
+> バス~bus~ônibus|が~(subject)~(sujeito)|通[とお]ります~通[とお]る~to pass~passar|。~.~.
+= The bus goes by. | O ônibus passa.
+
+# C 179a
+* 時[とき] (とき; ジ) time, moment · 事[こと] (こと; ジ) thing, fact | 時[とき] (とき; ジ) hora, momento · 事[こと] (こと; ジ) fato
++ 病気[びょうき]の時[とき]~when one is ill~quando está enfermo
++ 午後[ごご]四時[よじ]~four in the afternoon~quatro horas da tarde
++ 父[ちち]のし事[ごと]~my father's work~trabalho do meu pai
++ 食事[しょくじ]~meal~refeição

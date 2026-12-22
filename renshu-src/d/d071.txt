@@ -1,0 +1,91 @@
+title: D 71–79 · Kanji 2 | D 71–79 · Kanji 2
+description: 漢字 2: new kanji with readings, meanings and example words. | 漢字 2: kanji novos com leituras, significados e palavras de exemplo.
+
+# D 71a
+@ 漢字[かんじ]2 | Kanji 2 | Kanji 2
+* 勝[かち] (かつ; ショウ) to win · 負[まけ] (まける; ブ・フ) to lose · 置 (おく; チ) to put · 荷[に] (に; カ) load | 勝[かち] (かつ; ショウ) vencer, exceder · 負[まけ] (まける; ブ・フ) perder, sofrer · 置 (おく; チ) colocar · 荷[に] (に; カ) carga
++ サッカーのしあいに勝[か]つ~to win the football match~vencemos o jogo de futebol
++ 野球[やきゅう]のしあいに負[ま]ける~to lose the baseball game~perdemos o jogo de beisebol
++ 勝負[しょうぶ]~contest~disputa
++ かばんを置[お]く~to put the bag down~coloco a mala
++ 置[お]き場[ば]~storage place~depósito
++ 荷物[にもつ]~luggage~bagagem
+
+# D 72a
+* 曲[きょく] (まがる; キョク) to bend; piece of music · 飛[ひ] (とぶ; ヒ) to fly · 機[き] (はた; キ) machine; opportunity · 械 (カイ) mechanism | 曲[きょく] (まがる; キョク) curva; composição musical · 飛[ひ] (とぶ; ヒ) voar · 機[き] (はた; キ) máquina; oportunidade · 械 (カイ) dispositivo mecânico
++ 左[ひだり]に曲[ま]がる~to turn left~viro à esquerda
++ 歌[か]よう曲[きょく]~popular song~música popular
++ 空[そら]を飛[と]ぶ~to fly in the sky~voa pelo céu
++ 機会[きかい]~opportunity~oportunidade
++ 飛行機[ひこうき]~airplane~avião
++ 機械[きかい]~machine~máquina
+
+# D 73a
+* 降[くだ] (ふる・おりる; コウ) to fall; to get off · 雪[ゆき] (ゆき; セツ) snow · 暖[だん] (あたたかい; ダン) warm · 結[ゆい] (むすぶ; ケツ) to tie; to conclude | 降[くだ] (ふる・おりる; コウ) descer · 雪[ゆき] (ゆき; セツ) neve · 暖[だん] (あたたかい; ダン) quente · 結[ゆい] (むすぶ; ケツ) amarrar; concluir
++ 雨[あめ]が降[ふ]る~it rains~chove
++ バスを降[お]りる~to get off the bus~desço do ônibus
++ 雪[ゆき]が降[ふ]る~it snows~neva
++ 降雪[こうせつ]~snowfall~queda de neve
++ 暖[あたた]かい服[ふく]~warm clothes~roupa quente
++ 暖[だん]ぼう~heater~aquecedor
++ リボンを結[むす]ぶ~to tie a ribbon~amarro um laço
++ 結[けっ]こんする~to get married~casaremos
+
+# D 74a
+* 正[ただし] (ただしい; セイ・ショウ) correct · 仕[つかまつ] (つかえる; シ) to serve · 打[だ] (うつ; ダ) to hit · 顔[かお] (かお; ガン) face | 正[ただし] (ただしい; セイ・ショウ) correto · 仕[つかまつ] (つかえる; シ) servir · 打[だ] (うつ; ダ) acertar · 顔[かお] (かお; ガン) face
++ 正[ただ]しい~correct~correto
++ 正[せい]かく~precise~preciso
++ お正月[しょうがつ]~New Year~Ano-Novo
++ 社長[しゃちょう]に仕[つか]える~to serve the company president~sirvo o presidente
++ 仕事[しごと]~work~trabalho
++ 球[たま]を打[う]つ~to hit the ball~bato a bola
++ 打[だ]しゃ~batter~rebatedor
++ 顔[かお]~face~rosto
++ せん顔[がん]~washing the face~limpeza facial; lavagem do rosto
+* 球[たま] is also read ボール. | 球[たま] também se diz “ボール”.
+
+# D 76a
+* 泳 (およぐ; エイ) to swim · 漢[かん] (カン) China; fellow · 消[しょう] (けす・きえる; ショウ) to put out; to use up · 遊 (あそぶ; ユウ) to play | 泳 (およぐ; エイ) nadar · 漢[かん] (カン) chinês; companheiro · 消[しょう] (けす・きえる; ショウ) extinguir; gastar · 遊 (あそぶ; ユウ) brincar
++ 泳[およ]ぐ~to swim~nadar
++ 水泳[すいえい]~swimming~natação
++ 漢字[かんじ]~kanji~kanji
++ 消[け]す~to switch off, to erase~apagar
++ 消[け]しゴム~eraser~borracha
++ 消[しょう]ぼう車[しゃ]~fire engine~carro de bombeiros
++ 遊[あそ]ぶ~to play~brincar
++ 遊園地[ゆうえんち]~amusement park~parque de diversões
+
+# D 77a
+* 理[り] (リ) reason · 習 (ならう; シュウ) to learn · 練[ねり] (ねる; レン) to knead; training · 呼[こ] (よぶ; コ) to call; to invite | 理[り] (リ) razão · 習 (ならう; シュウ) aprender · 練[ねり] (ねる; レン) treino · 呼[こ] (よぶ; コ) chamar; convidar
++ りょう理[り]~cooking, cuisine~cozinha, culinária
++ 地理[ちり]~geography~geografia
++ ピアノを習[なら]う~to learn the piano~aprendo piano
++ 学習[がくしゅう]する~to study~estudo
++ 土[つち]を練[ね]る~to knead clay~amasso a argila
++ 練習[れんしゅう]をする~to practise~pratico
++ 友[とも]だちを家[いえ]に呼[よ]ぶ~to invite friends home~convido os amigos para vir em casa
+
+# D 78a
+* 死[し] (しぬ; シ) to die · 体[からだ] (からだ; タイ・テイ) body · 持[じ] (もつ; ジ) to hold · 熱[ねつ] (あつい; ネツ) hot | 死[し] (しぬ; シ) morrer · 体[からだ] (からだ; タイ・テイ) corpo · 持[じ] (もつ; ジ) segurar · 熱[ねつ] (あつい; ネツ) quente
++ 病気[びょうき]で死[し]ぬ~to die of illness~morre de doença
++ 事故死[じこし]~accidental death~morte acidental
++ 体[からだ]を動[うご]かす~to move the body~movo o corpo
++ 死体[したい]~corpse~cadáver
++ はしを持[も]つ~to hold chopsticks~seguro os pauzinhos
++ 気持[きも]ち~feeling~sentimento
++ お金持[かねも]ち~rich person~rico
++ 熱[あつ]いおゆ~hot water~água quente
++ 熱[ねつ]がある~to have a fever~tenho febre
+
+# D 79a
+* 内[うち] (うち; ナイ) inside · 案[あん] (アン) proposal · 回[かい] (まわる; カイ) to turn · 毎[まい] (マイ) every | 内[うち] (うち; ナイ) dentro · 案[あん] (アン) proposta · 回[かい] (まわる; カイ) dar a volta · 毎[まい] (マイ) todos
++ 内[うち]と外[そと]~inside and outside~dentro e fora
++ 家内[かない]~my wife~minha esposa
++ 案内[あんない]する~to show around, to guide~mostrar, guiar
++ 地球[ちきゅう]は回[まわ]る~the Earth turns~a Terra gira
++ 三回[さんかい]~three times~três vezes
++ 今回[こんかい]~this time~esta vez
++ 毎日[まいにち]~every day~todos os dias
++ 毎年[まいとし]~every year~todos os anos
++ 毎回[まいかい]~every time~todas as vezes
+* 家内[かない] can also be said つま. | “家内[かない]” também se diz “つま”.

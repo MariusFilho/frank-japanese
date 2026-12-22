@@ -19,3 +19,28 @@ description: 動詞のた形とて形 1: group II verbs. | 動詞のた形とて
 ? 答[こた]える — answer // 答[こた]える — responder | 答[こた]えます ・ 答[こた]えた ・ 答[こた]えて
 ? 教[おし]える — teach // 教[おし]える — ensinar | 教[おし]えます ・ 教[おし]えた ・ 教[おし]えて
 ? 考[かんが]える — think // 考[かんが]える — pensar | 考[かんが]えます ・ 考[かんが]えた ・ 考[かんが]えて
+
+# D 85a
+! ことばと意味[いみ]を合[あ]わせなさい。 | Match each word to its meaning. | Escreva o número da palavra correspondente em português.
+? to lose // perder | 負[ま]ける
+? to see, to watch // ver, assistir | 見[み]る
+? to go out // sair | 出[で]る
+? to open // abrir | 開[あ]ける
+? to think // pensar | 考[かんが]える
+? to get off // descer | 降[お]りる
+? to put on (clothes) // vestir | 着[き]る
+? to eat // comer | 食[た]べる
+? to close // fechar | 閉[し]める
+? to teach // ensinar | 教[おし]える
+
+# D 90a
+! □に漢字[かんじ]を書[か]きなさい。 | Write the kanji in the box, using the options. | Escreva o kanji nos □ utilizando o quadro de opções.
+* Options: 同[どう] 電[でん] 昨[さく] 夕[ゆう] 回[かい] 十[じゅう] 考[こう] 来[き] | Opções: 同[どう] 電[でん] 昨[さく] 夕[ゆう] 回[かい] 十[じゅう] 考[こう] 来[き]
+? ① ＿時[じ] (じゅう) — ten o'clock // dez horas | 十時[じゅうじ]
+? ② ＿はん (ゆう) — dinner // jantar | 夕[ゆう]はん
+? ③ ＿週[しゅう] (らい) — next week // semana que vem | 来週[らいしゅう]
+? ④ ＿日[う] (きの) — yesterday // ontem | 昨日[きのう]
+? ⑤ 二[に]＿ (かい) — twice // duas vezes | 二回[にかい]
+? ⑥ ＿気[き] (でん) — electricity, light // eletricidade, luz | 電気[でんき]
+? ⑦ よく＿える (かんが) — to think carefully // pensar bem | よく考[かんが]える
+? ⑧ ＿じチーム (おな) — the same team // o mesmo time | 同[おな]じチーム

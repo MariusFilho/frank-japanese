@@ -1,0 +1,179 @@
+title: C 121–166 · こそあど, question words and adverbs | C 121–166 · こそあど, interrogativas e advérbios
+description: The explanation pages (b sides): これ／それ／あれ／どれ, この／その／あの／どの, ここ／そこ／あそこ／どこ, こちら／そちら／あちら／どちら, question words, and adverbs of quantity, frequency, degree and more, with the new kanji. | As páginas de explicação (verso b): これ／それ／あれ／どれ, この／その／あの／どの, ここ／そこ／あそこ／どこ, こちら／そちら／あちら／どちら, interrogativas e advérbios de quantidade, frequência, grau e outros, com os kanji novos.
+
+# C 121b
+@ こそあど1 | こそあど 1 | “こそあど” 1
+* これ points to something near the speaker; それ to something nearer the listener than the speaker; あれ to something far from both; どれ is used when the speaker cannot tell which one among several options. | これ aponta algo próximo ao falante; それ, algo mais próximo do ouvinte do que do falante; あれ, algo distante tanto do falante como do ouvinte; どれ é usado quando o falante não consegue identificar um elemento entre várias opções.
+> これ~this~isto|は~(topic)~(tópico)|空港行[くうこうゆ]き~bound for the airport~com destino ao aeroporto|の~'s~de|バスです~bus~ônibus|か~(question)~(pergunta)|。~.~.
+= Is this the bus to the airport? | Isto é o ônibus com destino ao aeroporto?
+> それ~that~isso|は~(topic)~(tópico)|五千円[ごせんえん]です~5,000 yen~5.000 ienes|。~.~.
+= That is 5,000 yen. | Isso são 5.000 ienes.
+> あれ~that (over there)~aquilo|が~(subject)~(sujeito)|東京[とうきょう]タワーです~Tokyo Tower~Torre de Tóquio|。~.~.
+= That over there is Tokyo Tower. | Aquilo é a Torre de Tóquio.
+> どれ~which~qual|を~(object)~(objeto)|買[か]います~買[か]う~to buy~comprar|か~(question)~(pergunta)|。~.~.
+= Which one will you buy? | Qual (você) compra?
+* Kanji: 京 (キョウ) capital · 港 (コウ) port · 行 (ゆき・いきます; コウ) to go | Kanji: 京 (キョウ) capital · 港 (コウ) porto · 行 (ゆき・いきます; コウ) ir
++ 東京[とうきょう]~Tokyo~Tóquio
++ 空港[くうこう]~airport~aeroporto
++ 行[い]きます~to go~ir
++ 京[きょう]と行[ゆ]き~bound for Kyoto~destino a Quioto
++ 旅行[りょこう]~trip~viagem
+
+# C 126b
+@ こそあど2 | こそあど 2 | “こそあど” 2
+* この points to objects or people near the speaker; その to objects or people nearer the listener than the speaker; あの to objects or people far from both; どの is used when the speaker asks about something or someone they don't know, among several options. | この aponta objetos ou pessoas próximos ao falante; その, objetos ou pessoas mais próximos do ouvinte do que do falante; あの, objetos ou pessoas distantes tanto do falante como do ouvinte; どの é usado quando o falante pergunta sobre algo ou alguém que desconhece, entre várias opções.
+> この~this~este|シャツ~shirt~camisa|を~(object)~(objeto)|買[か]います~買[か]う~to buy~comprar|。~.~.
+= I'll buy this shirt. | Compro esta camisa.
+> その~that~esse|スカーフ~scarf~lenço|は~(topic)~(tópico)|いくらです~how much~quanto|か~(question)~(pergunta)|。~.~.
+= How much is that scarf? | Quanto é esse lenço?
+> あの~that (over there)~aquele|車[くるま]~car~carro|は~(topic)~(tópico)|しんごう~traffic light~semáforo|で~at, by, with~em, com|止[と]まりました~止[と]まる~to stop~parar|。~.~.
+= That car stopped at the traffic light. | Aquele carro parou no semáforo.
+> どの~which~qual|服[ふく]~clothes~roupa|を~(object)~(objeto)|買[か]います~買[か]う~to buy~comprar|か~(question)~(pergunta)|。~.~.
+= Which clothes will you buy? | Qual roupa (você) compra?
+* Kanji: 服 (フク) clothes · 止 (とまります; シ) to stop · 方 (かた; ホウ) person; direction | Kanji: 服 (フク) roupa · 止 (とまります; シ) parar · 方 (かた; ホウ) pessoa; direção
++ 服[ふく]~clothes~roupa
++ 止[と]まります~to stop~parar
++ 中止[ちゅうし]になります~to be cancelled~ser cancelado
++ どの方[かた]~which person (polite)~qual pessoa
++ 西[にし]の方[ほう]~toward the west~sentido oeste
+
+# C 131b
+@ こそあど3 | こそあど 3 | “こそあど” 3
+* ここ points to a place near the speaker; そこ to a place nearer the listener than the speaker; あそこ to a place far from both; どこ is used when the speaker asks about an unknown place. | ここ aponta um lugar próximo ao falante; そこ, um lugar mais próximo do ouvinte do que do falante; あそこ, um lugar distante tanto do falante quanto do ouvinte; どこ é usado quando o falante pergunta sobre um local desconhecido.
+> ここ~here~aqui|が~(subject)~(sujeito)|わたしたち~we~nós|の~'s~de|大学[だいがく]です~university~universidade|。~.~.
+= This is our university. | Aqui é a nossa universidade.
+> そこ~there~aí|に~(to/at)~(a/em)|は~(topic)~(tópico)|だれ~who~quem|も~also, even~também, até|いませんでした~いる~to be, exist~estar, haver|。~.~.
+= There was nobody there. | Aí não havia ninguém.
+> あそこ~over there~lá|に~(to/at)~(a/em)|図書[としょ]かん~library~biblioteca|が~(subject)~(sujeito)|あります~ある~to exist, have~haver, ter|。~.~.
+= There is a library over there. | Lá há uma biblioteca.
+> 家[か]ぐ~furniture~móveis|売[う]りば~sales section~seção de vendas|は~(topic)~(tópico)|どこです~where~onde|か~(question)~(pergunta)|。~.~.
+= Where is the furniture section? | Onde fica a seção de vendas de móveis?
+* Kanji: 図 (ト) figure · 売 (うります; バイ) to sell · 遠 (とおい; エン) far | Kanji: 図 (ト) figura · 売 (うります; バイ) vender · 遠 (とおい; エン) longe
++ 図書[としょ]かん~library~biblioteca
++ 売[う]りば~sales section~seção de vendas
++ 売店[ばいてん]~kiosk, stall~loja, quiosque, banca, barraca
++ 遠[とお]い~far~longe
++ 遠足[えんそく]~school outing~excursão
+
+# C 136b
+@ こそあど4 | こそあど 4 | “こそあど” 4
+* こちら points to a direction or place near the speaker; そちら to one nearer the listener than the speaker; あちら to one far from both; どちら is used to ask about a direction or place the speaker doesn't know. They are also used as polite forms of ここ, そこ, あそこ, どこ. | こちら aponta uma direção ou lugar próximo ao falante; そちら, mais próximo do ouvinte do que do falante; あちら, distante tanto do falante quanto do ouvinte; どちら é usado para perguntar sobre uma direção ou lugar desconhecido pelo falante. São usados também como formas polidas de ここ, そこ, あそこ, どこ.
+> トイレ~toilet~banheiro|は~(topic)~(tópico)|こちらです~here, this way~aqui, por aqui|か~(question)~(pergunta)|。~.~.
+= Is the toilet this way? | O banheiro é nesta direção?
+> いいえ~no~não|、~,~,|そちら~that way (near you)~nessa direção|では~well then~então|ありません~ある~to exist, have~haver, ter|。~.~.
+= No, it's not that way. | Não, não é nessa direção.
+> かばん~bag~mala, bolsa|を~(object)~(objeto)|あちら~that way (over there)~naquela direção|に~(to/at)~(a/em)|おきました~おく~to put, leave~deixar|。~.~.
+= I put the bag over there. | Coloquei a mala naquela direção.
+> タクシー~taxi~táxi|は~(topic)~(tópico)|どちら~which way; where~que direção; onde|に~(to/at)~(a/em)|行[い]きました~行[い]く~to go~ir|か~(question)~(pergunta)|。~.~.
+= Which way did the taxi go? | Em que direção foi o táxi?
+> どちら~which way; where~que direção; onde|で~at/by~em/com|日本語[にほんご]~Japanese (language)~japonês (língua)|を~(object)~(objeto)|勉強[べんきょう]しました~勉強[べんきょう]する~to study~estudar|か~(question)~(pergunta)|。~.~.
+= Where did you study Japanese? | Onde estudou japonês?
+* Kanji: 勉 (ベン) effort · 強 (キョウ) strong · 出 (でます・だします; シュツ) to go out; to send | Kanji: 勉 (ベン) esforço · 強 (キョウ) forte · 出 (でます・だします; シュツ) sair; enviar
++ 勉強[べんきょう]~study~estudo
++ 出口[でぐち]~exit~saída
++ 手紙[てがみ]を出[だ]します~to send a letter~enviar uma carta
++ 出[しゅっ]ぱつします~to depart~partir
+
+# C 141b
+@ ぎもんのことば1 | Question words review 1 | Revisão de expressões interrogativas 1
+* だれ asks about people; 何[なに] asks about subjects or facts. いつ asks about time; for more precise answers you can also ask 何[なん] + 月[つき]／日[ひ]／時[とき]／よう日[ひ]. | だれ é usado para perguntar sobre pessoas; 何[なに], sobre assuntos ou fatos. Para perguntar sobre o tempo usa-se いつ; é possível também usar 何[なん] + 月[つき]／日[ひ]／時[とき]／よう日[ひ] para informações mais precisas sobre o tempo.
+> だれ~who~quem|に~(to/at)~(a/em)|聞[き]きました~聞[き]く~to hear, ask~ouvir, perguntar|か~(question)~(pergunta)|。~.~.
+= Whom did you ask? | A quem perguntou?
+> 何[なに]~what~o quê|を~(object)~(objeto)|ちゅう文[もん]~order~pedido|しました~する~to do~fazer|か~(question)~(pergunta)|。~.~.
+= What did you order? | O que pediu?
+> 国[くに]~country~país|に~(to/at)~(a/em)|いつ~いる~when~quando|帰[かえ]ります~帰[かえ]る~to go home~voltar para casa|か~(question)~(pergunta)|。~.~.
+= When will you go back to your country? | Quando volta ao país?
+> 午後[ごご]~afternoon~tarde|何時[なんじ]~what time~que horas|に~(to/at)~(a/em)|着[つ]きました~着[つ]く~to arrive~chegar|か~(question)~(pergunta)|。~.~.
+= What time in the afternoon did you arrive? | A que horas da tarde chegou?
+> 何[なん]よう日[び]~which day of the week~que dia da semana|が~(subject)~(sujeito)|休[やす]みです~holiday, break~folga, férias|か~(question)~(pergunta)|。~.~.
+= Which day of the week is your day off? | Que dia da semana é o dia de descanso?
+* Kanji: 聞 (ききます; ブン) to hear · 午 (ゴ) noon · 国 (くに; コク) country | Kanji: 聞 (ききます; ブン) ouvir · 午 (ゴ) meio-dia · 国 (くに; コク) país
++ 聞[き]きます~to hear; to ask~ouvir
++ 新聞[しんぶん]~newspaper~jornal
++ 午後[ごご]~afternoon (after noon)~tarde (após o meio-dia)
++ 国[くに]~country~país
++ 外国[がいこく]~foreign country~exterior
+
+# C 146b
+@ ぎもんのことば2 | Question words review 2 | Revisão de expressões interrogativas 2
+* いくつ asks the number of objects; いくら asks price, amount or proportion; 何人[なんにん] asks the number of people and 何才[なんさい] asks age. | いくつ é usado para perguntar a quantidade de objetos; いくら, o preço, a quantidade ou a proporção; 何人[なんにん], o número de pessoas, e 何才[なんさい], a idade.
+> いくつ~how many~quantos|注文[ちゅうもん]~order~pedido|しました~する~to do~fazer|か~(question)~(pergunta)|。~.~.
+= How many did you order? | Quantos pediu?
+> その~that~esse|人形[にんぎょう]~doll~boneco|は~(topic)~(tópico)|いくらです~how much~quanto|か~(question)~(pergunta)|。~.~.
+= How much is that doll? | Quanto é essa boneca?
+> 女[おんな]の子[こ]~girl~menina|は~(topic)~(tópico)|何人[なんにん]~how many people~quantas pessoas|いました~いる~to be, exist~estar, haver|か~(question)~(pergunta)|。~.~.
+= How many girls were there? | Quantas meninas havia?
+> 今年[ことし]~this year~este ano|何才[なんさい]~how old~quantos anos|に~(to/at)~(a/em)|なります~なる~to become~ficar, tornar-se|か~(question)~(pergunta)|。~.~.
+= How old will you be this year? | Quantos anos completará este ano?
+* Kanji: 形 (かたち; ギョウ) shape · 注 (チュウ) to pour · 文 (モン・ブン) writing | Kanji: 形 (かたち; ギョウ) formato · 注 (チュウ) encher · 文 (モン・ブン) texto
++ 人形[にんぎょう]~doll~boneca
++ 形[かたち]~shape~formato
++ 注文[ちゅうもん]します~to order~pedir
++ 作文[さくぶん]~composition (school essay)~redação
+
+# C 151b
+@ りょうのふくし | Adverbs of quantity | Advérbios que indicam quantidade
+* いろいろ various · たくさん a lot (for quantity) · 少[すこ]し a little · 〜しか only (used with the negative form) | いろいろ vários · たくさん muito (para quantidade) · 少[すこ]し pouco · 〜しか só (usado junto com a forma negativa)
+> この~this~este|肉屋[にくや]~butcher's~açougue|に~(to/at)~(a/em)|は~(topic)~(tópico)|いろいろ~various~vários|肉[にく]~meat~carne|が~(subject)~(sujeito)|あります~ある~to exist, have~haver, ter|。~.~.
+= This butcher's has various kinds of meat. | Neste açougue, há várias carnes.
+> わたし~I~eu|は~(topic)~(tópico)|牛肉[ぎゅうにく]~beef~carne de vaca|を~(object)~(objeto)|たくさん~a lot~muito|買[か]いました~買[か]う~to buy~comprar|。~.~.
+= I bought a lot of beef. | Eu comprei muita carne de vaca.
+> わたし~I~eu|は~(topic)~(tópico)|水[みず]~water~água|を~(object)~(objeto)|少[すこ]し~a little~um pouco|飲[の]みました~飲[の]む~to drink~beber|。~.~.
+= I drank a little water. | Eu bebi um pouco de água.
+> 店[みせ]~shop~loja|に~(to/at)~(a/em)|は~(topic)~(tópico)|おきゃくさん~customer~freguês|が~(subject)~(sujeito)|一人[ひとり]~one person~uma pessoa|しか~only~só|いませんでした~いる~to be, exist~estar, haver|。~.~.
+= There was only one customer in the shop. | Na loja, havia só um cliente.
+* Kanji: 肉 (ニク) meat · 屋 (や) shop · 姉 (あね; シ) older sister | Kanji: 肉 (ニク) carne · 屋 (や) loja (indica estabelecimento comercial) · 姉 (あね; シ) irmã mais velha
++ 牛肉[ぎゅうにく]~beef~carne de vaca
++ 本屋[ほんや]~bookshop~livraria
++ 姉[あね]~my older sister~minha irmã mais velha
++ 姉妹[しまい]~sisters~irmãs
++ お姉[ねえ]さん~older sister~irmã mais velha
+
+# C 156b
+@ ひんどのふくし | Adverbs of frequency | Advérbios que indicam frequência
+* いつも always · よく often · ときどき sometimes. いつも is more frequent than よく, and よく more than ときどき. | いつも sempre · よく com frequência · ときどき às vezes. いつも é mais frequente que よく, e よく mais que ときどき.
+> むかし~the old days~antigamente|は~(topic)~(tópico)|よく~often, well~muitas vezes, bem|やきゅう~baseball~beisebol|を~(object)~(objeto)|しました~する~to do~fazer|。~.~.
+= We often played baseball in the old days. | Antigamente jogávamos beisebol com frequência.
+> いつも~always~sempre|同[おな]じ~same~mesmo|ホテル~hotel~hotel|に~(to/at)~(a/em)|とまります~とまる~to stop, be caught~parar, prender|。~.~.
+= I always stay at the same hotel. | Hospedo-me sempre no mesmo hotel.
+> わたし~I~eu|は~(topic)~(tópico)|いつも~always~sempre|六時半[ろくじはん]~six thirty~seis e meia|に~(to/at)~(a/em)|おきます~おく~to put, leave~deixar|。~.~.
+= I always get up at half past six. | Eu sempre acordo às seis e meia.
+> わたし~I~eu|は~(topic)~(tópico)|ときどき~sometimes~às vezes|母[はは]~mother~mãe|を~(object)~(objeto)|手[て]つだいます~手[て]つだう~to help~ajudar|。~.~.
+= I sometimes help my mother. | Eu ajudo a minha mãe às vezes.
+* Kanji: 同 (おなじ) same · 半 (ハン) half · 兄 (あに) older brother | Kanji: 同 (おなじ) igual · 半 (ハン) metade · 兄 (あに) irmão mais velho
++ 同[おな]じ~same~igual, mesmo
++ 六時半[ろくじはん]~half past six~seis e meia
++ 兄[あに]~my older brother~meu irmão mais velho
++ お兄[にい]さん~older brother~irmão mais velho
+
+# C 161b
+@ ていどのふくし | Adverbs of degree | Advérbios que indicam grau
+* もっと more · 一[いち]ばん the most · とても very (for intensity) | もっと mais · 一[いち]ばん a mais · とても bem, muito (para intensidade)
+> もっと~more~mais|大[おお]きい~big~grande|セーター~sweater~suéter|は~(topic)~(tópico)|ありません~ある~to exist, have~haver, ter|か~(question)~(pergunta)|。~.~.
+= Don't you have a bigger sweater? | Não há um suéter maior?
+> この~this~este|きょく~song, piece of music~música|が~(subject)~(sujeito)|一[いち]ばん~the most~o mais|短[みじか]いです~short~curto|。~.~.
+= This song is the shortest. | Esta música é a mais curta.
+> 朝[あさ]~morning~manhã|とても~very~muito|早[はや]い~early~cedo|時間[じかん]~time, hours~tempo, horas|に~(to/at)~(a/em)|おきました~おく~to put, leave~deixar|。~.~.
+= In the morning I got up very early. | De manhã acordei bem cedo.
+* Kanji: 短 (みじかい) short · 早 (はやい) early · 美 (うつくしい; ビ) beautiful | Kanji: 短 (みじかい) curto · 早 (はやい) cedo · 美 (うつくしい; ビ) belo
++ 短[みじか]い~short~curto
++ 早[はや]い~early~cedo
++ 美[うつく]しい~beautiful~belo
++ 美[び]じゅつかん~art museum~museu de artes
+
+# C 166b
+@ いろいろなふくし | Various adverbs | Vários advérbios
+* もう already · まだ still, not yet · あまり (not) much: used with negative expressions. | もう já · まだ ainda · あまり (não) tanto: é usado com expressões que indicam negação.
+> もう~already~já|全[ぜん]いん~everyone~todos|が~(subject)~(sujeito)|あつまりました~あつまる~to gather~reunir-se|か~(question)~(pergunta)|。~.~.
+= Has everyone gathered already? | Todos já se reuniram?
+> まだ~still, not yet~ainda|金子[かねこ]さん~Kaneko-san~Kaneko-san|が~(subject)~(sujeito)|来[き]ません~来[く]る~to come~vir|。~.~.
+= Kaneko-san hasn't come yet. | Kaneko-san ainda não vem.
+> 三月[さんがつ]~March~março|は~(topic)~(tópico)|まだ~still, not yet~ainda|さむいです~cold~frio|。~.~.
+= March is still cold. | Março ainda é frio.
+> 出発[しゅっぱつ]~departure~partida|まで~until~até|あまり~(not) much~(não) muito|時間[じかん]~time, hours~tempo, horas|が~(subject)~(sujeito)|ありません~ある~to exist, have~haver, ter|。~.~.
+= There isn't much time before departure. | Não há tanto tempo até a partida.
+* Kanji: 発 (ハツ) to depart · 全 (ゼン) all · 見 (みます; ケン) to see | Kanji: 発 (ハツ) partir · 全 (ゼン) todo · 見 (みます; ケン) ver
++ 出発[しゅっぱつ]します~to depart~partir
++ 全[ぜん]いん~everyone~todos
++ 見[み]ます~to see~ver
++ 見学[けんがく]します~to visit (to learn)~visitar

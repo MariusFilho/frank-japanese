@@ -19,3 +19,28 @@ description: 動詞のた形とて形 3: group I verbs ending in く, ぐ (い�
 ? 行[い]く — go // 行[い]く — ir | 行[い]きます ・ 行[い]った ・ 行[い]って
 ? ぬぐ — take off // ぬぐ — tirar | ぬぎます ・ ぬいだ ・ ぬいで
 ? 泳[およ]ぐ — swim // 泳[およ]ぐ — nadar | 泳[およ]ぎます ・ 泳[およ]いだ ・ 泳[およ]いで
+
+# D 105a
+! ことばと意味[いみ]を合[あ]わせなさい。 | Match each word to its meaning. | Escreva o número da palavra correspondente em português.
+? this week // esta semana | 今週[こんしゅう]
+? river // rio | 川[かわ]
+? to write // escrever | 書[か]く
+? to walk // andar | 歩[ある]く
+? to swim // nadar | 泳[およ]ぐ
+? younger brother // irmão mais novo | 弟[おとうと]
+? to move // mover-se | 動[うご]く
+? to go // ir | 行[い]く
+? to arrive // chegar | 着[つ]く
+? to hear // ouvir | 聞[き]く
+
+# D 110a
+! □に漢字[かんじ]を書[か]きなさい。 | Write the kanji in the box, using the options. | Escreva o kanji nos □ utilizando o quadro de opções.
+* Options: 置 着[ちゃく] 社[しゃ] 泳 員[いん] 外[そと] 人[ひと] 歩[ふ] | Opções: 置 着[ちゃく] 社[しゃ] 泳 員[いん] 外[そと] 人[ひと] 歩[ふ]
+? ① ぼうえき会[がい]＿ (しゃ) — trading company // empresa de comércio exterior | ぼうえき会社[がいしゃ]
+? ② ＿形[ぎょう] (にん) — doll // boneca | 人形[にんぎょう]
+? ③ 川[かわ]に＿いた。 (つ) — (I) reached the river // cheguei ao rio | 川[かわ]に着[つ]いた。
+? ④ 海[かい]＿ (がい) — overseas // exterior | 海外[かいがい]
+? ⑤ 全[ぜん]＿ (いん) — everyone // todos | 全員[ぜんいん]
+? ⑥ プールで＿ぐ。 (およ) — to swim in the pool // nadar na piscina | プールで泳[およ]ぐ。
+? ⑦ 駅[えき]まで＿く。 (ある) — to walk to the station // andar até a estação | 駅[えき]まで歩[ある]く。
+? ⑧ テーブルの上[うえ]に＿く。 (お) — to put on the table // pôr sobre a mesa | テーブルの上[うえ]に置[お]く。

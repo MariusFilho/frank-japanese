@@ -9,3 +9,13 @@ description: 動詞の否定 3: group I verbs (う, つ, る, す); う → わ�
 ? 持[も]つ — hold, carry // 持[も]つ — segurar, levar | 持[も]たない ・ 持[も]った ・ 持[も]たなかった ／ 持[も]ちます ・ 持[も]ちません ・ 持[も]ちました ・ 持[も]ちませんでした
 ? 帰[かえ]る — go home // 帰[かえ]る — voltar | 帰[かえ]らない ・ 帰[かえ]った ・ 帰[かえ]らなかった ／ 帰[かえ]ります ・ 帰[かえ]りません ・ 帰[かえ]りました ・ 帰[かえ]りませんでした
 ? 出[だ]す — send, take out // 出[だ]す — enviar, tirar | 出[だ]さない ・ 出[だ]した ・ 出[だ]さなかった ／ 出[だ]します ・ 出[だ]しません ・ 出[だ]しました ・ 出[だ]しませんでした
+
+# D 161b
+@ 動詞[どうし]の否定[ひてい] | Negative 2 (group I) | Forma negativa dos verbos do grupo I 2
+* ① The ない-form of group I: replace the last vowel [u] of the infinitive with [a] and add ない. ② Verbs ending in う／つ／る make the た-form with 〜った; verbs ending in す with 〜した. ③ The past negative replaces 〜ない with 〜なかった, as in group II. | ① A forma ない do grupo I: substitui-se a última vogal [u] do infinitivo por [a] e acrescenta-se ない. ② Os verbos terminados em う／つ／る, na forma た, passam para 〜った; os terminados em す, para 〜した. ③ O pretérito negativo substitui 〜ない por 〜なかった, como no grupo II.
+? 買[か]う — to buy // 買[か]う — comprar | 買[か]わない · 買[か]った · 買[か]わなかった
+? 持[も]つ — to carry // 持[も]つ — levar | 持[も]たない · 持[も]った · 持[も]たなかった
+? 帰[かえ]る — to go back // 帰[かえ]る — voltar | 帰[かえ]らない · 帰[かえ]った · 帰[かえ]らなかった
+? 出[だ]す — to send (e-mail) // 出[だ]す — enviar (e-mail) | 出[だ]さない · 出[だ]した · 出[だ]さなかった
+* ある is irregular in the negative: not あらない but ない; past negative なかった. | O negativo de ある não é あらない e sim ない; o pretérito negativo é なかった.
+? ある — to be, to have // ある — ter | ない · あった · なかった

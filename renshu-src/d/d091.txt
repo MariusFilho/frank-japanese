@@ -19,3 +19,28 @@ description: 動詞のた形とて形 2: group I verbs ending in う, つ, る (
 ? 始[はじ]まる — begin // 始[はじ]まる — começar | 始[はじ]まります ・ 始[はじ]まった ・ 始[はじ]まって
 ? 終[お]わる — end // 終[お]わる — terminar | 終[お]わります ・ 終[お]わった ・ 終[お]わって
 ? わかる — understand // わかる — entender | わかります ・ わかった ・ わかって
+
+# D 95a
+! ことばと意味[いみ]を合[あ]わせなさい。 | Match each word to its meaning. | Escreva o número da palavra correspondente em português.
+? baseball // beisebol | 野球[やきゅう]
+? to hit // bater | 打[う]つ
+? to wait // esperar | 待[ま]つ
+? to buy // comprar | 買[か]う
+? to begin // começar | 始[はじ]まる
+? to ride (transport) // tomar, subir (meio de transporte) | 乗[の]る
+? to win // vencer | 勝[か]つ
+? to meet // encontrar | 会[あ]う
+? to go back // voltar | 帰[かえ]る
+? to end // terminar | 終[お]わる
+
+# D 100a
+! □に漢字[かんじ]を書[か]きなさい。 | Write the kanji in the box, using the options. | Escreva o kanji nos □ utilizando o quadro de opções.
+* Options: 会[かい] 勝[かち] 食[しょく] 終[おわり] 帰[き] 乗[の] 後[のち] 打[だ] | Opções: 会[かい] 勝[かち] 食[しょく] 終[おわり] 帰[き] 乗[の] 後[のち] 打[だ]
+? ① 午[ご]＿七時[しちじ] (ご) — 7 p.m. // sete horas da tarde | 午後[ごご]七時[しちじ]
+? ② バスに＿る。 (の) — to take the bus // pegar o ônibus | バスに乗[の]る。
+? ③ 友[とも]だちに＿う。 (あ) — to meet a friend // encontrar um amigo | 友[とも]だちに会[あ]う。
+? ④ しあいに＿つ。 (か) — to win the match // vencer o jogo | しあいに勝[か]つ。
+? ⑤ ＿りょうひん (しょく) — groceries // gêneros alimentícios | 食[しょく]りょうひん
+? ⑥ 家[いえ]に＿る。 (かえ) — to go home // voltar para casa | 家[いえ]に帰[かえ]る。
+? ⑦ コンサートが＿わる。 (お) — the concert ends // o concerto termina | コンサートが終[お]わる。
+? ⑧ ホームランを＿つ。 (う) — to hit a home run // rebater um home run | ホームランを打[う]つ。
