@@ -60,7 +60,7 @@ description: 漢字 2: new kanji with readings, meanings and example words. | �
 + りょう理[り]~cooking, cuisine~cozinha, culinária
 + 地理[ちり]~geography~geografia
 + ピアノを習[なら]う~to learn the piano~aprendo piano
-+ 学習[がくしゅう]する~to study~estudo
++ 学習[がくしゅう]する~to study~estudar
 + 土[つち]を練[ね]る~to knead clay~amasso a argila
 + 練習[れんしゅう]をする~to practise~pratico
 + 友[とも]だちを家[いえ]に呼[よ]ぶ~to invite friends home~convido os amigos para vir em casa
