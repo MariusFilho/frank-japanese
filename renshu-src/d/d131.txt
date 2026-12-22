@@ -2,19 +2,19 @@ title: D 131–140 · Story 1: Japan, baseball | D 131–140 · História 1: o J
 description: ストーリー1: a map of Japan, and a Giants–Tigers game; read aloud in under two minutes. | ストーリー1: o mapa do Japão e um jogo Giants contra Tigers; leia em voz alta em até dois minutos.
 
 # D 135b
-@ ストーリー1　日本[にっぽん] | Story 1: Japan | História 1: o Japão
+@ ストーリー1　日本[にほん] | Story 1: Japan | História 1: o Japão
 ! 文[ぶん]を声[こえ]に出[だ]して読[よ]みなさい。(二分[にふん]いない) | Read the text aloud (within two minutes). | Leia o texto em voz alta (em até dois minutos).
-> これ~this~isto|は~(topic)~(tópico)|日本[にっぽん]~Japan~Japão|地図[ちず]だ~map~mapa|。~.~.
+> これ~this~isto|は~(topic)~(tópico)|日本[にほん]~Japan~Japão|地図[ちず]だ~map~mapa|。~.~.
 = This is a map of Japan. | Isto é o mapa do Japão.
-> 日本[にっぽん]~Japan~Japão|は~(topic)~(tópico)|アジア~Asia~Ásia|で~at, by, with~em, com|もっとも~most~o mais|東[ひがし]~east~leste|に~(to/at)~(a/em)|ある~to exist, have~haver, ter|。~.~.
+> 日本[にほん]~Japan~Japão|は~(topic)~(tópico)|アジア~Asia~Ásia|で~at, by, with~em, com|もっとも~most~o mais|東[ひがし]~east~leste|に~(to/at)~(a/em)|ある~to exist, have~haver, ter|。~.~.
 = Japan lies farthest east in Asia. | O Japão se localiza no extremo leste da Ásia.
-> 日本[にっぽん]~Japan~Japão|に~(to/at)~(a/em)|は~(topic)~(tópico)|四[よっ]つ~four~quatro|の~'s~de|大[おお]きな~big~grande|島[しま]~island~ilha|が~(subject)~(sujeito)|ある~to exist, have~haver, ter|。~.~.
+> 日本[にほん]~Japan~Japão|に~(to/at)~(a/em)|は~(topic)~(tópico)|四[よっ]つ~four~quatro|の~'s~de|大[おお]きな~big~grande|島[しま]~island~ilha|が~(subject)~(sujeito)|ある~to exist, have~haver, ter|。~.~.
 = Japan has four large islands. | No Japão, há quatro grandes ilhas.
 > 北海道[ほっかいどう]~Hokkaido~Hokkaido|、~,~,|本州[ほんしゅう]~Honshu~Honshu|、~,~,|四国[しこく]~Shikoku~Shikoku|、~,~,|九州[きゅうしゅう]だ~Kyushu~Kyushu|。~.~.
 = Hokkaido, Honshu, Shikoku and Kyushu. | São Hokkaido, Honshu, Shikoku e Kyushu.
 > その~that~esse|まわり~surroundings~redor|は~(topic)~(tópico)|海[うみ]だ~sea~mar|。~.~.
 = Around them is the sea. | A seu redor é mar.
-> 日本[にっぽん]~Japan~Japão|は~(topic)~(tópico)|南北[なんぼく]~north and south~norte e sul|に~(to/at)~(a/em)|長[なが]い~long~longo|国[くに]だ~country~país|。~.~.
+> 日本[にほん]~Japan~Japão|は~(topic)~(tópico)|南北[なんぼく]~north and south~norte e sul|に~(to/at)~(a/em)|長[なが]い~long~longo|国[くに]だ~country~país|。~.~.
 = Japan is a country long from north to south. | O Japão é um país comprido de norte a sul.
 > 北海道[ほっかいどう]~Hokkaido~Hokkaido|の~'s~de|冬[ふゆ]~winter~inverno|は~(topic)~(tópico)|とても~very~muito|寒[さむ]い~cold~frio|。~.~.
 = Winter in Hokkaido is very cold. | O inverno de Hokkaido é muito frio.
@@ -25,15 +25,15 @@ description: ストーリー1: a map of Japan, and a Giants–Tigers game; read 
 > 夏[なつ]~summer~verão|は~(topic)~(tópico)|台風[たいふう]~typhoon~tufão|が~(subject)~(sujeito)|よく~often, well~muitas vezes, bem|来[く]る~to come~vir|。~.~.
 = Typhoons often come in summer. | No verão, vêm muitos tufões.
 /
-> 日本[にっぽん]~Japan~Japão|に~(to/at)~(a/em)|は~(topic)~(tópico)|火山[かざん]~volcano~vulcão|が~(subject)~(sujeito)|多[おお]い~many~muitos|。~.~.
+> 日本[にほん]~Japan~Japão|に~(to/at)~(a/em)|は~(topic)~(tópico)|火山[かざん]~volcano~vulcão|が~(subject)~(sujeito)|多[おお]い~many~muitos|。~.~.
 = Japan has many volcanoes. | O Japão tem muitos vulcões.
 > だから~so~por isso|地[じ]しん~earthquake~terremoto|も~also, even~também, até|よく~often, well~muitas vezes, bem|おきる~to happen~acontecer|。~.~.
 = So earthquakes happen often too. | Por isso também há muitos terremotos.
 > 火山[かざん]~volcano~vulcão|の~'s~de|そば~near; soba noodles~perto; macarrão soba|に~(to/at)~(a/em)|は~(topic)~(tópico)|温[おん]せん~hot spring~fonte termal|が~(subject)~(sujeito)|ある~to exist, have~haver, ter|。~.~.
 = Near the volcanoes there are hot springs. | Perto dos vulcões há fontes termais.
-> 日本人[にっぽんじん]~Japanese (person)~japonês|は~(topic)~(tópico)|温[おん]せん~hot spring~fonte termal|が~(subject)~(sujeito)|大好[だいす]きだ~love~adorar|。~.~.
+> 日本人[にほんじん]~Japanese (person)~japonês|は~(topic)~(tópico)|温[おん]せん~hot spring~fonte termal|が~(subject)~(sujeito)|大好[だいす]きだ~love~adorar|。~.~.
 = The Japanese love hot springs. | Os japoneses adoram fontes termais.
-> 日本[にっぽん]~Japan~Japão|の~'s~de|首都[しゅと]~capital~capital|は~(topic)~(tópico)|東京[とうきょう]だ~Tokyo~Tóquio|。~.~.
+> 日本[にほん]~Japan~Japão|の~'s~de|首都[しゅと]~capital~capital|は~(topic)~(tópico)|東京[とうきょう]だ~Tokyo~Tóquio|。~.~.
 = The capital of Japan is Tokyo. | A capital do Japão é Tóquio.
 > 東京[とうきょう]~Tokyo~Tóquio|は~(topic)~(tópico)|人[ひと]~person~pessoa|も~also, even~também, até|車[くるま]~car~carro|も~also, even~também, até|たいへん~very~muito|多[おお]い~many~muitos|。~.~.
 = Tokyo has a great many people and cars. | Em Tóquio, há muitas pessoas e também muitos carros.
@@ -46,7 +46,7 @@ description: ストーリー1: a map of Japan, and a Giants–Tigers game; read 
 @ ストーリー1　野球[やきゅう] | Story 1: Baseball | História 1: o beisebol
 > 田中[たなか]さん~Tanaka-san~Tanaka-san|に~(to/at)~(a/em)|野球[やきゅう]~baseball~beisebol|の~'s~de|チケット~ticket~ingresso|を~(object)~(objeto)|もらった~もらう~to receive~receber|。~.~.
 = Mr. Tanaka gave me a baseball ticket. | Ganhei um ingresso de beisebol de Tanaka-san.
-> 野球[やきゅう]~baseball~beisebol|は~(topic)~(tópico)|日本[にっぽん]~Japan~Japão|で~at, by, with~em, com|とても~very~muito|人気[にんき]~popularity~popularidade|が~(subject)~(sujeito)|ある~to exist, have~haver, ter|。~.~.
+> 野球[やきゅう]~baseball~beisebol|は~(topic)~(tópico)|日本[にほん]~Japan~Japão|で~at, by, with~em, com|とても~very~muito|人気[にんき]~popularity~popularidade|が~(subject)~(sujeito)|ある~to exist, have~haver, ter|。~.~.
 = Baseball is very popular in Japan. | O beisebol é muito popular no Japão.
 > サッカー~soccer~futebol|や~and~e|すもう~sumo~sumô|より~than~que|も~also, even~também, até|ファン~fan~fã|が~(subject)~(sujeito)|多[おお]い~many~muitos|。~.~.
 = It has more fans than soccer or sumo. | Tem mais fãs do que futebol ou sumô.

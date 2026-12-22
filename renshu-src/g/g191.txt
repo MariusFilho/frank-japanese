@@ -8,12 +8,12 @@ description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a 
 = “Would you like to go on a trip together this Golden Week?” | “Que tal viajarmos juntos no próximo Golden Week?”
 > 同[おな]じ~same~mesmo|会社[かいしゃ]~company~empresa|で~at, by, with~em, com|働[はたら]く~to work~trabalhar|山田[やまだ]さん~Mr. Yamada~Yamada-san|が~(subject)~(sujeito)|旅行[りょこう]~trip~viagem|に~(to/at)~(a/em)|誘[さそ]ってくれました~誘[さそ]う~to invite~convidar|。~.~.
 = Ms. Yamada, who works at my company, invited me on a trip. | Yamada-san, que trabalha na mesma empresa, me convidou para uma viagem.
-> 私[わたし]~I~eu|は~(topic)~(tópico)|、~,~,|日本[にっぽん]~Japan~Japão|を~(object)~(objeto)|旅行[りょこう]するの~旅行[りょこう]する~(to do) trip~(fazer) viagem|は~(topic)~(tópico)|今回[こんかい]~this time~desta vez|が~(subject)~(sujeito)|初[はじ]めてです~for the first time~pela primeira vez|。~.~.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|、~,~,|日本[にほん]~Japan~Japão|を~(object)~(objeto)|旅行[りょこう]するの~旅行[りょこう]する~(to do) trip~(fazer) viagem|は~(topic)~(tópico)|今回[こんかい]~this time~desta vez|が~(subject)~(sujeito)|初[はじ]めてです~for the first time~pela primeira vez|。~.~.
 = This is my first time traveling around Japan. | Esta é a primeira vez que eu viajo pelo Japão.
 > 山田[やまだ]さん~Mr. Yamada~Yamada-san|と~with; (quote)~com; (citação)|いっしょ~together~junto|に~(to/at)~(a/em)|旅行[りょこう]~trip~viagem|を~(object)~(objeto)|するの~to do~fazer|は~(topic)~(tópico)|、~,~,|とても~very~muito|楽[たの]し~楽[たの]しい~fun~divertido|そうです~seems; so~parece; assim|。~.~.
 = Traveling with Ms. Yamada looks like it will be great fun. | Viajar junto com Yamada-san parece ser muito divertido.
 ? 私[わたし]は、山田[やまだ]さんと同[おな]じ会社[かいしゃ]で働[はたら]いている。 | ✓ 合[あ]う
-? 私[わたし]は、日本[にっぽん]を旅行[りょこう]するのは初[はじ]めてだ。 | ✓ 合[あ]う
+? 私[わたし]は、日本[にほん]を旅行[りょこう]するのは初[はじ]めてだ。 | ✓ 合[あ]う
 ? 私[わたし]が山田[やまだ]さんを旅行[りょこう]に誘[さそ]った。 | × 合[あ]わない
 
 # G 191b
@@ -21,7 +21,7 @@ description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a 
 ? ② Traveling with Ms. Yamada looks like it will be great fun. // ② Viajar com Yamada-san parece ser muito divertido. | 山田[やまだ]さんといっしょに旅行[りょこう]をするのは、とても楽[たの]しそうです。
 
 # G 192a
-> 四月二十九日[しがつにじゅうくにち]~April 29~29 de abril|、~,~,|五月三日[ごがつみっか]~May 3~3 de maio|・~·~·|四日[よっか]~the 4th~dia 4|・~·~·|五日[いつか]~the 5th~dia 5|は~(topic)~(tópico)|日本[にっぽん]~Japan~Japão|の~'s~de|祝日[しゅくじつ]です~national holiday~feriado|。~.~.
+> 四月二十九日[しがつにじゅうくにち]~April 29~29 de abril|、~,~,|五月三日[ごがつみっか]~May 3~3 de maio|・~·~·|四日[よっか]~the 4th~dia 4|・~·~·|五日[いつか]~the 5th~dia 5|は~(topic)~(tópico)|日本[にほん]~Japan~Japão|の~'s~de|祝日[しゅくじつ]です~national holiday~feriado|。~.~.
 = April 29 and May 3, 4 and 5 are national holidays in Japan. | 29 de abril, 3, 4 e 5 de maio são feriados no Japão.
 > 土曜日[どようび]~Saturday~sábado|、~,~,|日曜日[にちようび]~Sunday~domingo|と~with; (quote)~com; (citação)|合[あ]わせて~合[あ]わせる~to match~ajustar, combinar|、~,~,|一[いち]週間[しゅうかん]~one week~uma semana|前後[ぜんご]~about~aproximadamente|の~'s~de|休[やす]み~holiday, break~folga, férias|に~(to/at)~(a/em)|なる~to become~ficar, tornar-se|こと~thing, matter~coisa, fato|も~also, even~também, até|あります~ある~to exist, have~haver, ter|。~.~.
 = Together with Saturdays and Sundays, it can make a break of about a week. | Somando o sábado e o domingo, por vezes, chega a ser um descanso de aproximadamente uma semana.
@@ -30,7 +30,7 @@ description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a 
 > 学校[がっこう]~school~escola|も~also, even~também, até|休[やす]み~holiday, break~folga, férias|に~(to/at)~(a/em)|なる~to become~ficar, tornar-se|ので~so, because~por isso|、~,~,|子供[こども]たち~children~crianças|も~also, even~também, até|うれし~うれしい~happy~feliz|そうな~seems; so~parece; assim|顔[かお]~face~rosto|を~(object)~(objeto)|しています~する~to do~fazer|。~.~.
 = Schools close too, so the children look happy as well. | Como as escolas também entram em férias, as crianças também parecem ficar com o rosto radiante.
 + 祝日[しゅくじつ]~national holiday~feriado
-? 五月[ごがつ]二[に]日[にち]は日本[にっぽん]の祝日[しゅくじつ]だ。 | × 合[あ]わない
+? 五月[ごがつ]二[に]日[にち]は日本[にほん]の祝日[しゅくじつ]だ。 | × 合[あ]わない
 ? ゴールデン・ウィークは学校[がっこう]も休[やす]みになる。 | ✓ 合[あ]う
 ? ゴールデン・ウィークは土曜日[どようび]と日曜日[にちようび]だ。 | × 合[あ]わない
 
@@ -85,7 +85,7 @@ description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a 
 ? 私[わたし]は山[やま]の写真[しゃしん]を初[はじ]めて見[み]た。 | × 合[あ]わない
 
 # G 196a
-> 「~“~“|それ~that~isso|は~(topic)~(tópico)|富士山[ふじさん]です~Mount Fuji~monte Fuji|。~.~.|富士山[ふじさん]~Mount Fuji~monte Fuji|は~(topic)~(tópico)|日本[にっぽん]~Japan~Japão|で~at, by, with~em, com|いちばん~most~o mais|高[たか]い~high, expensive~alto, caro|山[やま]です~mountain~montanha|よ~(emphasis)~(ênfase)|。~.~.|」~”~”
+> 「~“~“|それ~that~isso|は~(topic)~(tópico)|富士山[ふじさん]です~Mount Fuji~monte Fuji|。~.~.|富士山[ふじさん]~Mount Fuji~monte Fuji|は~(topic)~(tópico)|日本[にほん]~Japan~Japão|で~at, by, with~em, com|いちばん~most~o mais|高[たか]い~high, expensive~alto, caro|山[やま]です~mountain~montanha|よ~(emphasis)~(ênfase)|。~.~.|」~”~”
 = “That's Mount Fuji. It's the highest mountain in Japan.” | “Esse é o Monte Fuji. O Monte Fuji é a montanha mais alta do Japão.”
 > 「~“~“|富士山[ふじさん]~Mount Fuji~monte Fuji|に~(to/at)~(a/em)|登[のぼ]る~to climb~escalar|こと~thing, matter~coisa, fato|は~(topic)~(tópico)|できます~できる~can, be able~poder, conseguir|か~(question)~(pergunta)|。~.~.|」~”~”
 = “Can you climb Mount Fuji?” | “É possível escalar o Monte Fuji?”
@@ -94,7 +94,7 @@ description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a 
 > 今[いま]~now~agora|の~'s~de|時期[じき]~time, period~época|は~(topic)~(tópico)|、~,~,|まだ~still, not yet~ainda|無理[むり]~forced, unreasonable~forçado, impossível|かも~maybe~talvez|しれません~しれる~(かもしれない: may)~(かもしれない: pode ser)|。~.~.|」~”~”
 = At this time of year, it may still be impossible.” | Nesta época, talvez ainda seja impossível.”
 + 時期[じき]~time, period~época
-? 日本[にっぽん]でいちばん高[たか]い山[やま]は富士山[ふじさん]だ。 | ✓ 合[あ]う
+? 日本[にほん]でいちばん高[たか]い山[やま]は富士山[ふじさん]だ。 | ✓ 合[あ]う
 ? 富士山[ふじさん]の上[うえ]の方[ほう]はかなり寒[さむ]い。 | ✓ 合[あ]う
 ? 今[いま]の時期[じき]は、富士山[ふじさん]にはまだ登[のぼ]れないかもしれない。 | ✓ 合[あ]う
 
@@ -134,7 +134,7 @@ description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a 
 = “There's one more thing we have to do.” | “Há mais uma coisa que devemos fazer.”
 > 旅行[りょこう]~trip~viagem|の~'s~de|前日[ぜんじつ]~the day before~dia anterior|、~,~,|山田[やまだ]さん~Mr. Yamada~Yamada-san|は~(topic)~(tópico)|白[しろ]い~white~branco|布[ぬの]~cloth~pano|で~at, by, with~em, com|人形[にんぎょう]~doll~boneco|を~(object)~(objeto)|作[つく]りました~作[つく]る~to make~fazer, preparar|。~.~.
 = The day before the trip, Ms. Yamada made a doll out of white cloth. | No dia anterior à viagem, Yamada-san fez um bonequinho de pano branco.
-> 「~“~“|これ~this~isto|は~(topic)~(tópico)|てるてる坊主[ぼうず]~teru teru bōzu (weather doll)~teru teru bozu (boneco do tempo)|と~with; (quote)~com; (citação)|言[い]って~言[い]う~to say~dizer|、~,~,|日本[にっぽん]~Japan~Japão|の~'s~de|おまじないです~charm, spell~crendice|。~.~.
+> 「~“~“|これ~this~isto|は~(topic)~(tópico)|てるてる坊主[ぼうず]~teru teru bōzu (weather doll)~teru teru bozu (boneco do tempo)|と~with; (quote)~com; (citação)|言[い]って~言[い]う~to say~dizer|、~,~,|日本[にほん]~Japan~Japão|の~'s~de|おまじないです~charm, spell~crendice|。~.~.
 = “This is called a teru teru bōzu, a Japanese good-luck charm. | “Isto se chama teru teru bozu, e é uma crendice japonesa.
 > 軒下[のきした]~under the eaves~sob o beiral|に~(to/at)~(a/em)|つるして~つるす~to hang~pendurar|、~,~,|晴[は]れ~fine weather~tempo bom|を~(object)~(objeto)|祈[いの]るのです~to pray~rezar|。~.~.|」~”~”
 = You hang it under the eaves and pray for fine weather.” | Penduramos em um lugar coberto e oramos para que faça sol.”
@@ -145,7 +145,7 @@ description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a 
 + つるす~to hang~pendurar
 ? 山田[やまだ]さんはてるてる坊主[ぼうず]を作[つく]った。 | ✓ 合[あ]う
 ? てるてる坊主[ぼうず]は白[しろ]い布[ぬの]の人形[にんぎょう]だ。 | ✓ 合[あ]う
-? てるてる坊主[ぼうず]は日本[にっぽん]のおまじないではない。 | × 合[あ]わない
+? てるてる坊主[ぼうず]は日本[にほん]のおまじないではない。 | × 合[あ]わない
 
 # G 200a
 * Full text (541 characters): G 191a–199a, read through and time yourself. | Texto completo (541 caracteres): G 191a–199a; leia e marque o tempo.

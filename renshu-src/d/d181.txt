@@ -4,7 +4,7 @@ description: ストーリー2: how Japan celebrates the New Year, and a day off 
 # D 185b
 @ ストーリー2　お正月[しょうがつ] | Story 2: New Year | História 2: o Ano-Novo
 ! 文[ぶん]を声[こえ]に出[だ]して読[よ]みなさい。(二分[にふん]いない) | Read the text aloud (within two minutes). | Leia o texto em voz alta (em até dois minutos).
-> 日本[にっぽん]~Japan~Japão|の~'s~de|お正月[しょうがつ]~New Year~Ano-Novo|は~(topic)~(tópico)|一月[いちがつ]~January~janeiro|一日[ついたち]だ~one day; the 1st~um dia; dia 1º|。~.~.
+> 日本[にほん]~Japan~Japão|の~'s~de|お正月[しょうがつ]~New Year~Ano-Novo|は~(topic)~(tópico)|一月[いちがつ]~January~janeiro|一日[ついたち]だ~one day; the 1st~um dia; dia 1º|。~.~.
 = New Year in Japan is January 1. | O Ano-Novo no Japão é em 1º de janeiro.
 > 年末年始[ねんまつねんし]~New Year holidays~virada do ano|は~(topic)~(tópico)|学校[がっこう]~school~escola|が~(subject)~(sujeito)|冬休[ふゆやす]み~winter holidays~férias de inverno|で~at, by, with~em, com|、~,~,|会社[かいしゃ]~company~empresa|も~also, even~também, até|休[やす]みだ~holiday, break~folga, férias|。~.~.
 = Over the New Year, schools have winter holidays and companies close too. | Na virada do ano, as escolas estão em férias de inverno e as empresas também folgam.
@@ -12,7 +12,7 @@ description: ストーリー2: how Japan celebrates the New Year, and a day off 
 = At year's end every household cleans. | No fim do ano, todas as casas fazem faxina.
 > 大[おお]みそか~New Year's Eve~véspera de Ano-Novo|の~'s~de|夜[よる]~night~noite|は~(topic)~(tópico)|家[か]ぞく~family~família|全員[ぜんいん]~everyone~todos|が~(subject)~(sujeito)|年[とし]こしそば~toshikoshi soba (New Year's Eve noodles)~toshikoshi soba (macarrão da virada)|を~(object)~(objeto)|食[た]べる~to eat~comer|。~.~.
 = On New Year's Eve the whole family eats toshikoshi soba. | Na noite de 31 de dezembro, a família toda come toshikoshi soba.
-> 日本人[にっぽんじん]~Japanese (person)~japonês|は~(topic)~(tópico)|クリスマスカード~Christmas card~cartão de Natal|を~(object)~(objeto)|あまり~(not) much~(não) muito|出[だ]さない~出[だ]す~to serve, put out~servir|。~.~.
+> 日本人[にほんじん]~Japanese (person)~japonês|は~(topic)~(tópico)|クリスマスカード~Christmas card~cartão de Natal|を~(object)~(objeto)|あまり~(not) much~(não) muito|出[だ]さない~出[だ]す~to serve, put out~servir|。~.~.
 = Japanese people don't send many Christmas cards. | Os japoneses quase não mandam cartões de Natal.
 > その~that~esse|かわり~instead~em vez disso|年[ねん]が状[じょう]~New Year card~cartão de Ano-Novo|を~(object)~(objeto)|出[だ]す~to serve, put out~servir|。~.~.
 = Instead, they send New Year cards. | Em vez disso, mandam cartões de Ano-Novo.
@@ -33,7 +33,7 @@ description: ストーリー2: how Japan celebrates the New Year, and a day off 
 = The children receive New Year money. | As crianças ganham otoshidama (dinheiro de Ano-Novo).
 > 私[わたし]たち~we~nós|は~(topic)~(tópico)|去年[きょねん]~last year~ano passado|の~'s~de|年末年始[ねんまつねんし]~New Year holidays~virada do ano|に~(to/at)~(a/em)|海外[かいがい]~overseas~exterior|旅行[りょこう]~trip~viagem|を~(object)~(objeto)|した~する~to do~fazer|。~.~.
 = Last New Year we traveled abroad. | Na virada do ano passado, nós viajamos para o exterior.
-> それで~so~assim|お正月[しょうがつ]~New Year~Ano-Novo|は~(topic)~(tópico)|日本[にっぽん]~Japan~Japão|に~(to/at)~(a/em)|いなかった~いる~to be, exist~estar, haver|。~.~.
+> それで~so~assim|お正月[しょうがつ]~New Year~Ano-Novo|は~(topic)~(tópico)|日本[にほん]~Japan~Japão|に~(to/at)~(a/em)|いなかった~いる~to be, exist~estar, haver|。~.~.
 = So we weren't in Japan for New Year. | Por isso, no Ano-Novo não estávamos no Japão.
 > 今年[ことし]~this year~este ano|は~(topic)~(tópico)|旅行[りょこう]しなかった~旅行[りょこう]する~(to do) trip~(fazer) viagem|。~.~.
 = This year we didn't travel. | Este ano não viajamos.

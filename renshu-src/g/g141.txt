@@ -4,7 +4,7 @@ description: ストーリー3 名前の呼び方 — Ichiro, surnames, さん an
 # G 141a
 @ ストーリー3　名前[なまえ]の呼[よ]び方[かた] | Story 3: How to call people by name | História 3: Maneiras de chamar nomes
 ! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の問題[もんだい]に答[こた]えなさい。本文[ほんぶん]に合[あ]うものは「合[あ]う」、合[あ]わないものは「合[あ]わない」。 | Read the text and answer: does each statement match the text (合う) or not (合わない)? | Leia o texto e responda: a frase confere com o texto (合う) ou não (合わない)?
-> イチロー~Ichiro~Ichiro|という~called, that~chamado, que|日本人[にっぽんじん]~Japanese (person)~japonês|を~(object)~(objeto)|知[し]っています~知[し]る~to know~saber, conhecer|か~(question)~(pergunta)|。~.~.
+> イチロー~Ichiro~Ichiro|という~called, that~chamado, que|日本人[にほんじん]~Japanese (person)~japonês|を~(object)~(objeto)|知[し]っています~知[し]る~to know~saber, conhecer|か~(question)~(pergunta)|。~.~.
 = Do you know a Japanese man called Ichiro? | Conhecem um japonês chamado Ichiro?
 > 大[だい]リーグ~Major League (baseball)~Major League (beisebol)|で~at, by, with~em, com|活躍[かつやく]している~活躍[かつやく]する~to be active, shine~atuar, destacar-se|野球[やきゅう]~baseball~beisebol|選手[せんしゅ]です~player~jogador|。~.~.
 = He's a baseball player active in the Major Leagues. | É um jogador de beisebol que atua na Major League.
@@ -24,22 +24,22 @@ description: ストーリー3 名前の呼び方 — Ichiro, surnames, さん an
 ? 漢字[かんじ]では「イチロー」と書[か]く。 | × 合[あ]わない
 
 # G 141b
-? ① Do you know a Japanese man called Ichiro? // ① Conhecem um japonês chamado Ichiro? | イチローという日本人[にっぽんじん]を知[し]っていますか。
+? ① Do you know a Japanese man called Ichiro? // ① Conhecem um japonês chamado Ichiro? | イチローという日本人[にほんじん]を知[し]っていますか。
 ? ② Even in writing, it's written “イチロー” in katakana. // ② Quando se escreve também, se escreve “イチロー” em katakana. | 書[か]くときも、かたかなで「イチロー」と書[か]きます。
 
 # G 142a
-> 日本[にっぽん]~Japan~Japão|に~(to/at)~(a/em)|は~(topic)~(tópico)|たくさん~a lot~muito|の~'s~de|姓[せい]~surname~sobrenome|が~(subject)~(sujeito)|あります~ある~to exist, have~haver, ter|。~.~.
+> 日本[にほん]~Japan~Japão|に~(to/at)~(a/em)|は~(topic)~(tópico)|たくさん~a lot~muito|の~'s~de|姓[せい]~surname~sobrenome|が~(subject)~(sujeito)|あります~ある~to exist, have~haver, ter|。~.~.
 = There are many surnames in Japan. | No Japão há vários sobrenomes.
 > 全部[ぜんぶ]~all~tudo|合[あ]わせる~to match~ajustar, combinar|と~when, if~quando, se|、~,~,|二十万[にじゅうまん]~200,000~duzentos mil|種類[しゅるい]~kind~tipo, variedade|以上[いじょう]~or more~ou mais|に~(to/at)~(a/em)|なります~なる~to become~ficar, tornar-se|。~.~.
 = All together, there are over 200,000. | Juntando todos, são mais de duzentos mil tipos.
 > その~that~esse|中[なか]~inside~dentro|で~at, by, with~em, com|、~,~,|「~“~“|鈴木[すずき]~Suzuki~Suzuki|」~”~”|という~called, that~chamado, que|姓[せい]~surname~sobrenome|は~(topic)~(tópico)|、~,~,|「~“~“|佐藤[さとう]~Sato~Sato|」~”~”|、~,~,|「~“~“|高橋[たかはし]~Takahashi~Takahashi|」~”~”|と~with; (quote)~com; (citação)|並[なら]んで~並[なら]ぶ~to line up~ficar na fila|、~,~,|最[もっと]も~most~o mais|多[おお]い~many~muitos|姓[せい]~surname~sobrenome|の~'s~de|一[ひと]つです~one~um|。~.~.
 = Among them, Suzuki, along with Sato and Takahashi, is one of the most common. | Entre eles, o sobrenome “Suzuki” é um dos sobrenomes mais comuns, ao lado de “Sato” e “Takahashi”.
-> 日本[にっぽん]~Japan~Japão|の~'s~de|野球[やきゅう]~baseball~beisebol|選手[せんしゅ]~player~jogador|の~'s~de|中[なか]~inside~dentro|に~(to/at)~(a/em)|も~also, even~também, até|、~,~,|「~“~“|鈴木[すずき]~Suzuki~Suzuki|」~”~”|という~called, that~chamado, que|姓[せい]~surname~sobrenome|の~'s~de|選手[せんしゅ]~player~jogador|が~(subject)~(sujeito)|たくさん~a lot~muito|います~いる~to be, exist~estar, haver|。~.~.
+> 日本[にほん]~Japan~Japão|の~'s~de|野球[やきゅう]~baseball~beisebol|選手[せんしゅ]~player~jogador|の~'s~de|中[なか]~inside~dentro|に~(to/at)~(a/em)|も~also, even~também, até|、~,~,|「~“~“|鈴木[すずき]~Suzuki~Suzuki|」~”~”|という~called, that~chamado, que|姓[せい]~surname~sobrenome|の~'s~de|選手[せんしゅ]~player~jogador|が~(subject)~(sujeito)|たくさん~a lot~muito|います~いる~to be, exist~estar, haver|。~.~.
 = Among Japanese baseball players, too, there are many named Suzuki. | Mesmo entre os jogadores de beisebol do Japão, há muitos jogadores com o sobrenome “Suzuki”.
 + 姓[せい]~surname~sobrenome
-? 日本人[にっぽんじん]の姓[せい]は少[すく]ない。 | × 合[あ]わない
+? 日本人[にほんじん]の姓[せい]は少[すく]ない。 | × 合[あ]わない
 ? 「鈴木[すずき]」という姓[せい]は、最[もっと]も多[おお]い姓[せい]の一[ひと]つだ。 | ✓ 合[あ]う
-? 日本[にっぽん]の野球[やきゅう]選手[せんしゅ]の中[なか]に、「鈴木[すずき]」という姓[せい]の選手[せんしゅ]がたくさんいる。 | ✓ 合[あ]う
+? 日本[にほん]の野球[やきゅう]選手[せんしゅ]の中[なか]に、「鈴木[すずき]」という姓[せい]の選手[せんしゅ]がたくさんいる。 | ✓ 合[あ]う
 
 # G 143a
 > 「~“~“|鈴木[すずき]さん~Mr./Ms. Suzuki~Suzuki-san|」~”~”|が~(subject)~(sujeito)|多[おお]いの~many~muitos|は~(topic)~(tópico)|、~,~,|野球[やきゅう]~baseball~beisebol|選手[せんしゅ]~player~jogador|だけ~only~só|で~is~é|は~(topic)~(tópico)|ありません~ある~to exist, have~haver, ter|。~.~.
@@ -85,7 +85,7 @@ description: ストーリー3 名前の呼び方 — Ichiro, surnames, さん an
 # G 146a
 > イチロー~Ichiro~Ichiro|選手[せんしゅ]~player~jogador|は~(topic)~(tópico)|とても~very~muito|特別[とくべつ]な~special~especial|例[れい]です~example~exemplo|。~.~.
 = Ichiro is a very special case. | O jogador Ichiro é um exemplo muito especial.
-> 多[おお]く~many~muitos|の~'s~de|場合[ばあい]~case~caso|、~,~,|日本人[にっぽんじん]~Japanese (person)~japonês|は~(topic)~(tópico)|相手[あいて]~the other person~o outro, interlocutor|の~'s~de|姓[せい]~surname~sobrenome|を~(object)~(objeto)|呼[よ]びます~呼[よ]ぶ~to call~chamar|。~.~.
+> 多[おお]く~many~muitos|の~'s~de|場合[ばあい]~case~caso|、~,~,|日本人[にほんじん]~Japanese (person)~japonês|は~(topic)~(tópico)|相手[あいて]~the other person~o outro, interlocutor|の~'s~de|姓[せい]~surname~sobrenome|を~(object)~(objeto)|呼[よ]びます~呼[よ]ぶ~to call~chamar|。~.~.
 = In most cases, Japanese people call others by their surname. | Na maioria dos casos, os japoneses chamam as pessoas pelo sobrenome.
 > この~this~este|とき~when, time~quando|も~also, even~também, até|、~,~,|「~“~“|さん~-san (Mr./Ms.)~-san (sr./sra.)|」~”~”|や~and~e|「~“~“|くん~-kun (for boys)~-kun (para rapazes)|」~”~”|を~(object)~(objeto)|つけない~つける~to turn on~ligar|と~when, if~quando, se|、~,~,|失礼[しつれい]だ~rude~descortês|と~with; (quote)~com; (citação)|思[おも]われる~思[おも]う~to think~pensar|こと~thing, matter~coisa, fato|が~(subject)~(sujeito)|あります~ある~to exist, have~haver, ter|。~.~.
 = Even then, without “san” or “kun,” it may be thought rude. | Nestes casos também, se não usar “san” ou “kun” pode ocorrer de acharem que está sendo descortês.
@@ -94,7 +94,7 @@ description: ストーリー3 名前の呼び方 — Ichiro, surnames, さん an
 + 失礼[しつれい]~rude~descortês
 + 親[した]しい~close, intimate~próximo, íntimo
 ? イチローは特別[とくべつ]な例[れい]ではない。 | × 合[あ]わない
-? 日本人[にっぽんじん]は相手[あいて]の名前[なまえ]を呼[よ]ぶことが多[おお]い。 | × 合[あ]わない
+? 日本人[にほんじん]は相手[あいて]の名前[なまえ]を呼[よ]ぶことが多[おお]い。 | × 合[あ]わない
 ? 姓[せい]を呼[よ]ぶとき「さん」や「くん」をつけることがある。 | ✓ 合[あ]う
 
 # G 147a
@@ -116,17 +116,17 @@ description: ストーリー3 名前の呼び方 — Ichiro, surnames, さん an
 = “San” is used for both men and women. | “San” é usado tanto para homens como para mulheres.
 > 「~“~“|くん~-kun (for boys)~-kun (para rapazes)|」~”~”|は~(topic)~(tópico)|女[おんな]~woman~mulher|の~'s~de|人[ひと]~person~pessoa|に~(to/at)~(a/em)|は~(topic)~(tópico)|あまり~(not) much~(não) muito|使[つか]いません~使[つか]う~to use~usar|。~.~.
 = “Kun” is rarely used for women. | “Kun” não é muito usado para mulheres.
-> 日本人[にっぽんじん]~Japanese (person)~japonês|は~(topic)~(tópico)|「~“~“|田中[たなか]くん~Tanaka-kun~Tanaka-kun|」~”~”|と~with; (quote)~com; (citação)|聞[き]く~to hear, ask~ouvir, perguntar|と~when, if~quando, se|、~,~,|男[おとこ]~man~homem|の~'s~de|人[ひと]だ~person~pessoa|と~with; (quote)~com; (citação)|考[かんが]えます~考[かんが]える~to think~pensar|。~.~.
+> 日本人[にほんじん]~Japanese (person)~japonês|は~(topic)~(tópico)|「~“~“|田中[たなか]くん~Tanaka-kun~Tanaka-kun|」~”~”|と~with; (quote)~com; (citação)|聞[き]く~to hear, ask~ouvir, perguntar|と~when, if~quando, se|、~,~,|男[おとこ]~man~homem|の~'s~de|人[ひと]だ~person~pessoa|と~with; (quote)~com; (citação)|考[かんが]えます~考[かんが]える~to think~pensar|。~.~.
 = When Japanese people hear “Tanaka-kun,” they assume it's a man. | Os japoneses, ao ouvir “Tanaka-kun”, pensam tratar-se de um homem.
 > 女[おんな]~woman~mulher|の~'s~de|人[ひと]~person~pessoa|の~'s~de|こと~thing, matter~coisa, fato|を~(object)~(objeto)|「~“~“|くん~-kun (for boys)~-kun (para rapazes)|」~”~”|と~with; (quote)~com; (citação)|呼[よ]んでいる~呼[よ]ぶ~to call~chamar|と~when, if~quando, se|、~,~,|少[すこ]し~a little~um pouco|おかしな~strange~estranho|感[かん]じ~feeling~sensação|が~(subject)~(sujeito)|する~to do~fazer|か~(question)~(pergunta)|も~also, even~também, até|しれません~しれる~(かもしれない: may)~(かもしれない: pode ser)|。~.~.
 = Calling a woman “kun” may sound a little odd. | Chamar uma mulher de “kun” pode soar um pouco estranho.
 + かもしれない~may, might~pode ser que
 ? 「くん」は男[おとこ]の人[ひと]にはあまり使[つか]わない。 | × 合[あ]わない
-? 日本人[にっぽんじん]は「田中[たなか]くん」は男[おとこ]の人[ひと]だと考[かんが]える。 | ✓ 合[あ]う
+? 日本人[にほんじん]は「田中[たなか]くん」は男[おとこ]の人[ひと]だと考[かんが]える。 | ✓ 合[あ]う
 ? 「さん」は女[おんな]の人[ひと]にも使[つか]う。 | ✓ 合[あ]う
 
 # G 149a
-> 日本人[にっぽんじん]~Japanese (person)~japonês|と~with; (quote)~com; (citação)|もっと~more~mais|親[した]しく~親[した]しい~close, intimate~próximo, íntimo|なろう~なる~to become~ficar, tornar-se|と~with; (quote)~com; (citação)|思[おも]うなら~to think~pensar|、~,~,|自分[じぶん]~oneself~si mesmo|の~'s~de|名前[なまえ]~name~nome|を~(object)~(objeto)|呼[よ]んでほしい~呼[よ]ぶ~to call~chamar|と~with; (quote)~com; (citação)|頼[たの]んでみましょう~頼[たの]む~to ask, request~pedir|。~.~.
+> 日本人[にほんじん]~Japanese (person)~japonês|と~with; (quote)~com; (citação)|もっと~more~mais|親[した]しく~親[した]しい~close, intimate~próximo, íntimo|なろう~なる~to become~ficar, tornar-se|と~with; (quote)~com; (citação)|思[おも]うなら~to think~pensar|、~,~,|自分[じぶん]~oneself~si mesmo|の~'s~de|名前[なまえ]~name~nome|を~(object)~(objeto)|呼[よ]んでほしい~呼[よ]ぶ~to call~chamar|と~with; (quote)~com; (citação)|頼[たの]んでみましょう~頼[たの]む~to ask, request~pedir|。~.~.
 = If you want to get closer to Japanese people, try asking them to call you by your first name. | Caso queira tornar-se mais próximo de um japonês, experimente pedir para que lhe chame pelo seu nome.
 > もしかしたら~perhaps~talvez|、~,~,|「~“~“|私[わたし]~I~eu|の~'s~de|こと~thing, matter~coisa, fato|も~also, even~também, até|名前[なまえ]~name~nome|で~at, by, with~em, com|呼[よ]んで~呼[よ]ぶ~to call~chamar|」~”~”|と~with; (quote)~com; (citação)|言[い]ってくれる~言[い]う~to say~dizer|かも~maybe~talvez|しれません~しれる~(かもしれない: may)~(かもしれない: pode ser)|。~.~.
 = Maybe they'll say, “Call me by my first name too.” | Talvez lhe diga “Me chame também pelo nome”.
@@ -137,7 +137,7 @@ description: ストーリー3 名前の呼び方 — Ichiro, surnames, さん an
 + 仲良[なかよ]く~on good terms~próximos, amigos
 ? 名前[なまえ]で呼[よ]び合[あ]うと、仲良[なかよ]くなれない。 | × 合[あ]わない
 ? 自分[じぶん]の名前[なまえ]を呼[よ]んでほしいと頼[たの]んではいけない。 | × 合[あ]わない
-? 日本人[にっぽんじん]も、「名前[なまえ]で呼[よ]んで」と言[い]うかもしれない。 | ✓ 合[あ]う
+? 日本人[にほんじん]も、「名前[なまえ]で呼[よ]んで」と言[い]うかもしれない。 | ✓ 合[あ]う
 
 # G 150a
 * Full text (summary): G 141a–149a, read through and time yourself. (G 150b was not photographed.) | Texto completo (resumo): G 141a–149a; leia e marque o tempo. (G 150b não foi fotografada.)

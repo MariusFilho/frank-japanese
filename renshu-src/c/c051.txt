@@ -36,8 +36,8 @@ description: じょし 5–6: に for the person an action is aimed at, the give
 + いなか~countryside~interior
 + おれい~thanks~agradecimento
 + あとで~later~depois
-+ そ母[はは]~(my) grandmother~(minha) avó
-+ たん生[せい]日[び]~birthday~aniversário
++ そ母[ぼ]~(my) grandmother~(minha) avó
++ たん生日[じょうび]~birthday~aniversário
 
 # C 56a
 > 春[はる]~spring~primavera|に~(to/at)~(a/em)|なりました~なる~to become~ficar, tornar-se|。~.~.

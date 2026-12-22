@@ -41,7 +41,7 @@ description: じょし 2–3: は for time, place and objects as topic; は for 
 + テスト~test~exame
 + もんだい~question, problem~exercício
 + しゃ長[ちょう]~company president~presidente de empresa
-+ 女[おんな]せい~woman~mulher
++ 女[じょ]せい~woman~mulher
 
 # C 26a
 @ じょし3 | Particles 3 | Partículas 3

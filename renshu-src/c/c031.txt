@@ -78,7 +78,7 @@ description: じょし 3–4: を for the object, the starting point and the pla
 # C 40a
 + はし~bridge~ponte
 + こうえん~park~parque
-+ ひ行[ゆ]き~airplane~avião
-+ まい日[ひ]~every day~todos os dias
++ ひ行[こう]き~airplane~avião
++ まい日[にち]~every day~todos os dias
 + わたる~to cross~atravessar
-+ さん歩[ふ]する~to take a walk~passear
++ さん歩[ぽ]する~to take a walk~passear

@@ -35,15 +35,15 @@ description: じょし 6: の (possession, kind), と (and; with; the same as / 
 + 話[はな]す~to speak~falar
 
 # C 66a
-> 日本人[にっぽんじん]~Japanese (person)~japonês|の~'s~de|友[とも]だち~friend~amigo|と~with; (quote)~com; (citação)|食事[しょくじ]~meal~refeição|を~(object)~(objeto)|しました~する~to do~fazer|。~.~.
+> 日本人[にほんじん]~Japanese (person)~japonês|の~'s~de|友[とも]だち~friend~amigo|と~with; (quote)~com; (citação)|食事[しょくじ]~meal~refeição|を~(object)~(objeto)|しました~する~to do~fazer|。~.~.
 = I had a meal with a Japanese friend. | Fiz uma refeição com uma amiga japonesa.
-> 日本[にっぽん]~Japan~Japão|の~'s~de|ごはん~rice~arroz|は~(topic)~(tópico)|かん国[こく]~Korea~Coreia|の~'s~de|ごはんと~rice~arroz|おなじです~same~igual|。~.~.
+> 日本[にほん]~Japan~Japão|の~'s~de|ごはん~rice~arroz|は~(topic)~(tópico)|かん国[こく]~Korea~Coreia|の~'s~de|ごはんと~rice~arroz|おなじです~same~igual|。~.~.
 = Japanese rice is the same as Korean rice. | O arroz japonês é igual ao arroz coreano.
 > でも~even~mesmo|、~,~,|はし~bridge~ponte|は~(topic)~(tópico)|少[すこ]し~a little~um pouco|ちがいます~ちがう~to differ~diferir|。~.~.
 = But the chopsticks are a little different. | Mas, os pauzinhos diferem um pouco.
 
 # C 66b
-* と marks the person you do something with (often 〜といっしょに), and the standard of comparison: 日本[にっぽん]のごはんはかん国[こく]のごはんとおなじです. | と indica a pessoa com quem se faz algo (muitas vezes 〜といっしょに) e o critério de comparação: 日本[にっぽん]のごはんはかん国[こく]のごはんとおなじです.
+* と marks the person you do something with (often 〜といっしょに), and the standard of comparison: 日本[にほん]のごはんはかん国[こく]のごはんとおなじです. | と indica a pessoa com quem se faz algo (muitas vezes 〜といっしょに) e o critério de comparação: 日本[にほん]のごはんはかん国[こく]のごはんとおなじです.
 > 母[はは]~mother~mãe|と~and~e|いっしょ~together~junto|に~(to/at)~(a/em)|おん楽[がく]~music~música|を~(object)~(objeto)|ききました~きく~to listen~ouvir|。~.~.
 = I listened to music with my mother. | Ouvi músicas junto com a minha mãe.
 

@@ -40,7 +40,7 @@ description: ごじゅん: adjectives, この／その／あの and noun + の b
 ? ② 空気[くうき]は　きれいです。〈外[そと]の〉 | 外[そと]の　空気[くうき]は　きれいです。
 
 # C 5a
-+ 土[ど]~soil~terra
++ 土[つち]~soil~terra
 + どうぶつえん~zoo~zoológico
 + 食[た]べもの~food~comida
 + きたない~dirty~sujo

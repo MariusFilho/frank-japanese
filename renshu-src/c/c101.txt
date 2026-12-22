@@ -81,8 +81,8 @@ description: じょし 10: は and も combined with other particles (contrast a
 @ ことばのまとめ | Vocabulary review | Revisão de palavras
 + おじいさん~grandfather~avô
 + おばあさん~grandmother~avó
-+ そ父[ちち]~(my) grandfather~(meu) avô
-+ 男[おとこ]せい~man~homem
++ そ父[ふ]~(my) grandfather~(meu) avô
++ 男[だん]せい~man~homem
 + しごと~work~trabalho
 + しゅるい~kind, type~espécie
 + 三[さん]年生[ねんせい]~third-year student~aluno do 3º ano
@@ -92,7 +92,7 @@ description: じょし 10: は and も combined with other particles (contrast a
 + 空気[くうき]~air~ar
 + 買[か]いもの~shopping~compras
 + ねだん~price~preço
-+ 一[いち]か月[げつ]~one month~um mês
++ 一[いっ]か月[げつ]~one month~um mês
 + 来週[らいしゅう]~next week~próxima semana
 + おぼえる~to memorize~memorizar
 + しらべる~to look up~consultar

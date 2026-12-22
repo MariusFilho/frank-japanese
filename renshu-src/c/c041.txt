@@ -43,15 +43,15 @@ description: じょし 4–5: に for time, place, frequency and destination. | 
 
 # C 46a
 @ じょし5 | Particles 5 | Partículas 5
-> 兄[あに]~older brother~irmão mais velho|が~(subject)~(sujeito)|日本[にっぽん]~Japan~Japão|に~(to/at)~(a/em)|行[い]きます~行[い]く~to go~ir|。~.~.
+> 兄[あに]~older brother~irmão mais velho|が~(subject)~(sujeito)|日本[にほん]~Japan~Japão|に~(to/at)~(a/em)|行[い]きます~行[い]く~to go~ir|。~.~.
 = My older brother is going to Japan. | Meu irmão mais velho vai ao Japão.
 > 明日[あした]~tomorrow~amanhã|ひ行[こう]き~airplane~avião|に~(to/at)~(a/em)|のります~のる~to ride, get on~pegar (transporte)|。~.~.
 = Tomorrow he gets on a plane. | Amanhã pega o avião.
-> 兄[あに]~older brother~irmão mais velho|は~(topic)~(tópico)|日本[にっぽん]~Japan~Japão|の~'s~de|大学[だいがく]~university~universidade|に~(to/at)~(a/em)|通[かよ]います~通[かよ]う~to attend, commute~frequentar|。~.~.
+> 兄[あに]~older brother~irmão mais velho|は~(topic)~(tópico)|日本[にほん]~Japan~Japão|の~'s~de|大学[だいがく]~university~universidade|に~(to/at)~(a/em)|通[かよ]います~通[かよ]う~to attend, commute~frequentar|。~.~.
 = My brother will attend a Japanese university. | Meu irmão mais velho frequenta uma universidade japonesa.
 
 # C 46b
-* に marks the destination or the point an action arrives at: ひ行[こう]きにのります · 日本[にっぽん]に行[い]きます · 小学校[しょうがっこう]に通[かよ]います. | に indica o destino ou o ponto de chegada de uma ação: ひ行[こう]きにのります · 日本[にっぽん]に行[い]きます · 小学校[しょうがっこう]に通[かよ]います.
+* に marks the destination or the point an action arrives at: ひ行[こう]きにのります · 日本[にほん]に行[い]きます · 小学校[しょうがっこう]に通[かよ]います. | に indica o destino ou o ponto de chegada de uma ação: ひ行[こう]きにのります · 日本[にほん]に行[い]きます · 小学校[しょうがっこう]に通[かよ]います.
 * Kanji: 通 (通います, to commute) · 弟 (younger brother) | Kanji: 通 (通います, frequentar) · 弟 (irmão mais novo)
 
 # C 47a

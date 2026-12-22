@@ -35,7 +35,7 @@ description: じょし 8–9: から (from: place and time), まで (until, as f
 ? ② まど○○　風[かぜ]が　入[はい]ります。 | まどから　風[かぜ]が　入[はい]ります。
 
 # C 85a
-+ 空[す]こう~airport~aeroporto
++ 空[くう]こう~airport~aeroporto
 + 乗[の]る~to ride, get on~pegar (transporte)
 + アメリカ~America~EUA
 
@@ -43,7 +43,7 @@ description: じょし 8–9: から (from: place and time), まで (until, as f
 @ じょし9 | Particles 9 | Partículas 9
 > 夏休[なつやす]み~summer holidays~férias de verão|は~(topic)~(tópico)|八月二十五日[はちがつにじゅうごにち]~August 25~25 de agosto|まで~until~até|でした~is~é|。~.~.
 = The summer holidays lasted until August 25. | As férias de verão foram até o dia 25 de agosto.
-> わたし~I~eu|は~(topic)~(tópico)|夏休[なつやす]み~summer holidays~férias de verão|に~(to/at)~(a/em)|日本[にっぽん]~Japan~Japão|へ~to~para|行[い]きました~行[い]く~to go~ir|。~.~.
+> わたし~I~eu|は~(topic)~(tópico)|夏休[なつやす]み~summer holidays~férias de verão|に~(to/at)~(a/em)|日本[にほん]~Japan~Japão|へ~to~para|行[い]きました~行[い]く~to go~ir|。~.~.
 = I went to Japan in the summer holidays. | Eu fui ao Japão nas férias de verão.
 > 九[きゅう]しゅう~Kyushu~Kyushu|から~from~de, desde|北海道[ほっかいどう]~Hokkaido~Hokkaido|まで~until~até|りょ行[こう]~trip~viagem|しました~する~to do~fazer|。~.~.
 = I traveled from Kyushu to Hokkaido. | Viajei de Kyushu a Hokkaido.

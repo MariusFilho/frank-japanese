@@ -10,7 +10,7 @@ description: 気持ちの表現 1: introducing yourself, と (quoting), Aとい�
 = My first name is written 健二 and read Kenji. | (Meu) nome se escreve ‘健二’ e se lê ‘Kenji’.
 > 友達[ともだち]~friend~amigo|は~(topic)~(tópico)|私[わたし]~I~eu|の~'s~de|こと~thing, matter~coisa, fato|を~(object)~(objeto)|『~“~“|けんちゃん~Ken-chan~Ken-chan|』~”~”|と~with; (quote)~com; (citação)|呼[よ]びます~呼[よ]ぶ~to call~chamar|。~.~.
 = My friends call me Ken-chan. | (Meus) amigos me chamam de ‘Ken-chan’.
-> 日本[にっぽん]~Japan~Japão|の~'s~de|大阪[おおさか]~Osaka~Osaka|という~called, that~chamado, que|町[まち]~town~cidade|から~from~de, desde|来[き]ました~来[く]る~to come~vir|。~.~.
+> 日本[にほん]~Japan~Japão|の~'s~de|大阪[おおさか]~Osaka~Osaka|という~called, that~chamado, que|町[まち]~town~cidade|から~from~de, desde|来[き]ました~来[く]る~to come~vir|。~.~.
 = I come from a city called Osaka, in Japan. | Vim de uma cidade chamada Osaka no Japão.
 > 来年[らいねん]~next year~ano que vem|の~'s~de|三月[さんがつ]~March~março|まで~until~até|、~,~,|この~this~este|町[まち]~town~cidade|に~(to/at)~(a/em)|いる~to be, exist~estar, haver|と~with; (quote)~com; (citação)|思[おも]います~思[おも]う~to think~pensar|。~.~.
 = I think I'll be in this town until March next year. | Penso em ficar nesta cidade até março do próximo ano.
@@ -111,13 +111,13 @@ description: 気持ちの表現 1: introducing yourself, と (quoting), Aとい�
 ! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
 ? 「はじめまして。私[わたし]は田中[たなか]…。」 | と言[い]います
 ? 友達[ともだち]は私[わたし]のことを『けんちゃん』…。 | と呼[よ]びます
-? 日本[にっぽん]の大阪[おおさか]…町[まち]から来[き]ました。 | という
+? 日本[にほん]の大阪[おおさか]…町[まち]から来[き]ました。 | という
 ? 「二[に]」という漢字[かんじ]は、「に」と読[よ]んだり、「じ」…。 | と読[よ]んだりする
 ? 虫[むし]や小[ちい]さな動物[どうぶつ]は「一匹[いっぴき]」、「二匹[にひき]」…。 | と数[かぞ]える
 
 # G 109b
 ! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の問題[もんだい]に答[こた]えなさい。 | Answer the questions about the text. | Responda às perguntas sobre o texto.
-? ① Where did I come from? // ① De onde eu vim? | 日本[にっぽん]の大阪[おおさか]という町[まち]から来[き]ました。
+? ① Where did I come from? // ① De onde eu vim? | 日本[にほん]の大阪[おおさか]という町[まち]から来[き]ました。
 ? ② How is the kanji 二[に] read? // ② Como se lê o kanji “二[に]”? | 「に」と読[よ]んだり、「じ」と読[よ]んだりします。
 
 # G 110a
@@ -127,6 +127,6 @@ description: 気持ちの表現 1: introducing yourself, と (quoting), Aとい�
 
 # G 110b
 ! 訳[わけ]を見[み]て、文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text from the translation. | Complete o texto a partir da tradução.
-? 「はじめまして。私[わたし]は田中[たなか]と言[い]います。… | 名前[なまえ]は『健二[けんじ]』と書[か]いて、『けんじ』と読[よ]みます。日本[にっぽん]の大阪[おおさか]という町[まち]から来[き]ました。
+? 「はじめまして。私[わたし]は田中[たなか]と言[い]います。… | 名前[なまえ]は『健二[けんじ]』と書[か]いて、『けんじ』と読[よ]みます。日本[にほん]の大阪[おおさか]という町[まち]から来[き]ました。
 ? 「二[に]」という漢字[かんじ]は、… | 「に」と読[よ]んだり、「じ」と読[よ]んだりする。
 ? 虫[むし]や… | 小[ちい]さな動物[どうぶつ]は「一匹[いっぴき]」、「二匹[にひき]」と数[かぞ]える。

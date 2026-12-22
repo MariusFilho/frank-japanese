@@ -22,7 +22,7 @@ description: Christmas shopping; …てたまらない / てしかたがない /
 * Kanji: 娘 · 辞 | Kanji: 娘 · 辞
 
 # I 101b
-> 日本[にっぽん]~Japan~Japão|の~'s~de|会社[かいしゃ]~company~empresa|で~at, by, with~em, com|は~(topic)~(tópico)|、~,~,|年[とし]~year~ano|二[に]回[かい]~twice~duas vezes|、~,~,|六月[ろくがつ]~June~junho|と~and~e|十二月[じゅうにがつ]~December~dezembro|に~(to/at)~(a/em)|ボーナス~bonus~bonificação|が~(subject)~(sujeito)|出[で]る~to go out~sair|。~.~.
+> 日本[にほん]~Japan~Japão|の~'s~de|会社[かいしゃ]~company~empresa|で~at, by, with~em, com|は~(topic)~(tópico)|、~,~,|年[とし]~year~ano|二[に]回[かい]~twice~duas vezes|、~,~,|六月[ろくがつ]~June~junho|と~and~e|十二月[じゅうにがつ]~December~dezembro|に~(to/at)~(a/em)|ボーナス~bonus~bonificação|が~(subject)~(sujeito)|出[で]る~to go out~sair|。~.~.
 = Japanese companies pay bonuses twice a year, in June and December. | Nas empresas japonesas, duas vezes ao ano, em junho e dezembro paga-se uma bonificação.
 > デパート~department store~loja de departamentos|は~(topic)~(tópico)|それ~that~isso|に~(to/at)~(a/em)|合[あ]わせて~合[あ]わせる~to match~ajustar, combinar|、~,~,|特別[とくべつ]~special~especial|セール~sale~liquidação|を~(object)~(objeto)|する~to do~fazer|。~.~.
 = Department stores hold special sales to match. | Tendo isso em vista, as lojas de departamentos realizam liquidações especiais.
