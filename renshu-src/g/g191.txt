@@ -34,6 +34,11 @@ description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a 
 ? ゴールデン・ウィークは学校[がっこう]も休[やす]みになる。 | ✓ 合[あ]う
 ? ゴールデン・ウィークは土曜日[どようび]と日曜日[にちようび]だ。 | × 合[あ]わない
 
+# G 192b
+! 次[つぎ]の文[ぶん]を日本語[にほんご]にしなさい。 | Write the sentences in Japanese. | Escreva as frases em japonês.
+? ① This period is called Golden Week. // ① Este período é chamado de Golden Week. | この時期[じき]をゴールデン・ウィークと呼[よ]びます。
+? ② The children look happy too. // ② As crianças também parecem ficar com o rosto radiante. | 子供[こども]たちもうれしそうな顔[かお]をしています。
+
 # G 193a
 > ゴールデン・ウィーク~Golden Week~Golden Week|は~(topic)~(tópico)|多[おお]く~many~muitos|の~'s~de|人[ひと]~person~pessoa|が~(subject)~(sujeito)|旅行[りょこう]~trip~viagem|に~(to/at)~(a/em)|行[い]きます~行[い]く~to go~ir|。~.~.
 = Many people travel during Golden Week. | Durante o Golden Week, muitas pessoas viajam.
@@ -50,6 +55,11 @@ description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a 
 ? ゴールデン・ウィークはどこも非常[ひじょう]に混雑[こんざつ]する。 | ✓ 合[あ]う
 ? 旅行[りょこう]の行[ゆ]き先[さき]をもう決[き]めた。 | ✓ 合[あ]う
 ? ホテルを予約[よやく]できなかった。 | × 合[あ]わない
+
+# G 193b
+! 次[つぎ]の文[ぶん]を日本語[にほんご]にしなさい。 | Write the sentences in Japanese. | Escreva as frases em japonês.
+? ① You must book a hotel early. // ① Devemos reservar o hotel com antecedência. | 早[はや]めにホテルを予約[よやく]しなくてはなりません。
+? ② We decided to choose the destination and look for a hotel right away. // ② Resolvemos decidir o destino e imediatamente procurar um hotel. | 行[ゆ]き先[さき]を決[き]めて、すぐにホテルを探[さが]すことにしました。
 
 # G 194a
 > 山田[やまだ]さん~Mr. Yamada~Yamada-san|が~(subject)~(sujeito)|パンフレット~brochure~panfleto|を~(object)~(objeto)|たくさん~a lot~muito|持[も]って来[き]てくれました~持[も]つ~to hold, have~ter, segurar|。~.~.
@@ -68,6 +78,11 @@ description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a 
 ? パンフレットにはきれいな風景[ふうけい]が載[の]っている。 | ✓ 合[あ]う
 ? 山田[やまだ]さんは時間[じかん]がたつのを忘[わす]れそうだ。 | × 合[あ]わない
 
+# G 194b
+! 次[つぎ]の文[ぶん]を日本語[にほんご]にしなさい。 | Write the sentences in Japanese. | Escreva as frases em japonês.
+? ① First, we have to decide where to go. // ① Primeiramente, devemos decidir aonde iremos. | まず、どこに行[い]くか決[き]めなくちゃならないわ。
+? ② Looking at them, I almost forget the time. // ② Olhando, parece que nos esquecemos das horas. | 見[み]ていると、時間[じかん]がたつのを忘[わす]れそうです。
+
 # G 195a
 > 一[いち]枚[まい]~one (sheet)~um (folha)|の~'s~de|パンフレット~brochure~panfleto|に~(to/at)~(a/em)|目[め]~eye~olho|が~(subject)~(sujeito)|とまりました~とまる~to stop, be caught~parar, prender|。~.~.
 = One brochure caught my eye. | Detive os olhos em um panfleto.
@@ -84,6 +99,11 @@ description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a 
 ? 山[やま]の上[うえ]の方[ほう]には雪[ゆき]が積[つ]もっている。 | ✓ 合[あ]う
 ? 私[わたし]は山[やま]の写真[しゃしん]を初[はじ]めて見[み]た。 | × 合[あ]わない
 
+# G 195b
+! 次[つぎ]の文[ぶん]を日本語[にほんご]にしなさい。 | Write the sentences in Japanese. | Escreva as frases em japonês.
+? ① Near the top, snow lies like a white crown. // ① No pico da montanha, há neve acumulada como uma coroa branca. | 山[やま]の上[うえ]の方[ほう]には、白[しろ]い冠[かんむり]のような雪[ゆき]が積[つ]もっています。
+? ② I've never seen such a beautiful mountain. // ② É a primeira vez que vi uma montanha tão bonita. | 「こんなにきれいな山[やま]は初[はじ]めて見[み]ました。」
+
 # G 196a
 > 「~“~“|それ~that~isso|は~(topic)~(tópico)|富士山[ふじさん]です~Mount Fuji~monte Fuji|。~.~.|富士山[ふじさん]~Mount Fuji~monte Fuji|は~(topic)~(tópico)|日本[にほん]~Japan~Japão|で~at, by, with~em, com|いちばん~most~o mais|高[たか]い~high, expensive~alto, caro|山[やま]です~mountain~montanha|よ~(emphasis)~(ênfase)|。~.~.|」~”~”
 = “That's Mount Fuji. It's the highest mountain in Japan.” | “Esse é o Monte Fuji. O Monte Fuji é a montanha mais alta do Japão.”
@@ -97,6 +117,11 @@ description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a 
 ? 日本[にほん]でいちばん高[たか]い山[やま]は富士山[ふじさん]だ。 | ✓ 合[あ]う
 ? 富士山[ふじさん]の上[うえ]の方[ほう]はかなり寒[さむ]い。 | ✓ 合[あ]う
 ? 今[いま]の時期[じき]は、富士山[ふじさん]にはまだ登[のぼ]れないかもしれない。 | ✓ 合[あ]う
+
+# G 196b
+! 次[つぎ]の文[ぶん]を日本語[にほんご]にしなさい。 | Write the sentences in Japanese. | Escreva as frases em japonês.
+? ① Mount Fuji is the highest mountain in Japan. // ① O Monte Fuji é a montanha mais alta do Japão. | 富士山[ふじさん]は日本[にほん]でいちばん高[たか]い山[やま]ですよ。
+? ② Can you climb Mount Fuji? // ② É possível escalar o Monte Fuji? | 富士山[ふじさん]に登[のぼ]ることはできますか。
 
 # G 197a
 > 「~“~“|山登[やまのぼ]り~mountain climbing~escalada|は~(topic)~(tópico)|無理[むり]~forced, unreasonable~forçado, impossível|でも~even~mesmo|、~,~,|ふもと~foot of a mountain~sopé|まで~until~até|行[い]く~to go~ir|こと~thing, matter~coisa, fato|は~(topic)~(tópico)|できます~できる~can, be able~poder, conseguir|よ~(emphasis)~(ênfase)|。~.~.
@@ -113,6 +138,11 @@ description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a 
 ? チューリップやつつじを見[み]るのは無理[むり]だ。 | × 合[あ]わない
 ? 山田[やまだ]さんはホテルを調[しら]べた。 | ✓ 合[あ]う
 
+# G 197b
+! 次[つぎ]の文[ぶん]を日本語[にほんご]にしなさい。 | Write the sentences in Japanese. | Escreva as frases em japonês.
+? ① At this season, we may be able to see tulips and azaleas. // ① Nesta estação, talvez possamos ver tulipas e azaleias. | 今[いま]の季節[きせつ]なら、チューリップやつつじが見[み]られるかもしれません。
+? ② Ms. Yamada looked up hotels for me as well. // ② Yamada-san também pesquisou o hotel. | 山田[やまだ]さんはホテルも調[しら]べてくれました。
+
 # G 198a
 > 旅行[りょこう]好[す]き~lover of travel~quem gosta de viajar|の~'s~de|山田[やまだ]さん~Mr. Yamada~Yamada-san|は~(topic)~(tópico)|、~,~,|計画[けいかく]~plan~plano|を~(object)~(objeto)|立[た]てるの~to make (plans)~fazer (planos)|が~(subject)~(sujeito)|楽[たの]し~楽[たの]しい~fun~divertido|そうでした~seems; so~parece; assim|。~.~.
 = Ms. Yamada, who loves travel, seemed to enjoy making the plans. | Yamada-san, que gosta de viagens, parecia se divertir programando o roteiro.
@@ -128,6 +158,11 @@ description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a 
 ? 山田[やまだ]さんは旅行[りょこう]好[す]きだ。 | ✓ 合[あ]う
 ? 何[なん]時間[じかん]も、電車[でんしゃ]が進[すす]まないこともある。 | × 合[あ]わない
 ? 私[わたし]たちは車[くるま]で行[い]くことにした。 | × 合[あ]わない
+
+# G 198b
+! 次[つぎ]の文[ぶん]を日本語[にほんご]にしなさい。 | Write the sentences in Japanese. | Escreva as frases em japonês.
+? ① Ms. Yamada, who loves travel, seemed to enjoy making the plans. // ① Yamada-san, que gosta de viagens, parecia se divertir programando o roteiro. | 旅行[りょこう]好[す]きの山田[やまだ]さんは、計画[けいかく]を立[た]てるのが楽[たの]しそうでした。
+? ② We managed to book both the train and the hotel. // ② Conseguimos reservar tanto o trem como o hotel. | 電車[でんしゃ]もホテルも予約[よやく]することができました。
 
 # G 199a
 > 「~“~“|もう~already~já|一[ひと]つ~one~um|、~,~,|しなくて~する~to do~fazer|は~(topic)~(tópico)|ならない~なる~to become~ficar, tornar-se|こと~thing, matter~coisa, fato|が~(subject)~(sujeito)|ある~to exist, have~haver, ter|わ~(emphasis)~(ênfase)|。~.~.|」~”~”
@@ -146,6 +181,11 @@ description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a 
 ? 山田[やまだ]さんはてるてる坊主[ぼうず]を作[つく]った。 | ✓ 合[あ]う
 ? てるてる坊主[ぼうず]は白[しろ]い布[ぬの]の人形[にんぎょう]だ。 | ✓ 合[あ]う
 ? てるてる坊主[ぼうず]は日本[にほん]のおまじないではない。 | × 合[あ]わない
+
+# G 199b
+! 次[つぎ]の文[ぶん]を日本語[にほんご]にしなさい。 | Write the sentences in Japanese. | Escreva as frases em japonês.
+? ① There's one more thing we have to do. // ① Há mais uma coisa que devemos fazer. | もう一[ひと]つ、しなくてはならないことがあるわ。
+? ② This is called a teru teru bōzu, a Japanese charm. // ② Isto se chama teru teru bozu, e é uma crendice japonesa. | これはてるてる坊主[ぼうず]と言[い]って、日本[にほん]のおまじないです。
 
 # G 200a
 * Full text (541 characters): G 191a–199a, read through and time yourself. | Texto completo (541 caracteres): G 191a–199a; leia e marque o tempo.

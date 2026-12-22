@@ -186,3 +186,12 @@ description: 対人関係 2: 〜てあげる, 〜てくれる and 〜てもら�
 = I really liked the watch he bought me. | Gostei muito do relógio que ganhei.
 > 家[いえ]~home~casa|に~to~para|帰[かえ]ったら~帰[かえ]る~when I get back~quando voltar|、~,~,|妹[いもうと]~my sister~minha irmã|に~to~para|見[み]せてあげる~見[み]せる~to show (her)~mostrar a ela|つもり~intention~intenção|だ~is~é|。~.~.
 = When I get home, I'm going to show it to my sister. | Quando voltar para casa, pretendo mostrá-lo à minha irmã.
+
+# G 70a
+! 漢字[かんじ]を書[か]きなさい。 | Write the kanji. | Escreva os kanji.
+? 入[い]り口[くち]の あんない 所[ところ]で時計[とけい]売[う]り場[ば]を教[おし]えてもらった。 | 案内[あんない]
+? 店[みせ]の人[ひと]がいろいろな しゅるい のうで時計[とけい]を出[だ]してくれた。 | 種類[しゅるい]
+? 私[わたし]は かわ のバンドのデジタル時計[とけい]を選[えら]んだ。 | 皮[かわ]
+? 「バンドの ながさを ちょうせつ してあげて。」 | 長[なが]さ ／ 調節[ちょうせつ]
+? 父[ちち]が店[みせ]の人[ひと]に たのんで くれた。 | 頼[たの]んで
+* Kanji: 種類 · 案内 · 皮 · 頼 · 調節 | Kanji: 種類 · 案内 · 皮 · 頼 · 調節

@@ -41,6 +41,11 @@ description: ストーリー3 名前の呼び方 — Ichiro, surnames, さん an
 ? 「鈴木[すずき]」という姓[せい]は、最[もっと]も多[おお]い姓[せい]の一[ひと]つだ。 | ✓ 合[あ]う
 ? 日本[にほん]の野球[やきゅう]選手[せんしゅ]の中[なか]に、「鈴木[すずき]」という姓[せい]の選手[せんしゅ]がたくさんいる。 | ✓ 合[あ]う
 
+# G 142b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の対訳[たいやく]を日本語[にほんご]にしなさい。 | Write the translations in Japanese. | Passe as traduções para o japonês.
+? ① All together, there are over 200,000 kinds. // ① Juntando todos, são mais de duzentos mil tipos. | 全部[ぜんぶ]合[あ]わせると、二十万[にじゅうまん]種類[しゅるい]以上[いじょう]になります。
+? ② The surname Suzuki is one of the most common. // ② O sobrenome “Suzuki” é um dos mais comuns. | 「鈴木[すずき]」という姓[せい]は、最[もっと]も多[おお]い姓[せい]の一[ひと]つです。
+
 # G 143a
 > 「~“~“|鈴木[すずき]さん~Mr./Ms. Suzuki~Suzuki-san|」~”~”|が~(subject)~(sujeito)|多[おお]いの~many~muitos|は~(topic)~(tópico)|、~,~,|野球[やきゅう]~baseball~beisebol|選手[せんしゅ]~player~jogador|だけ~only~só|で~is~é|は~(topic)~(tópico)|ありません~ある~to exist, have~haver, ter|。~.~.
 = It's not only among baseball players that there are many Suzukis. | O grande número de “Suzuki-san” não se limita aos jogadores de beisebol.
@@ -54,6 +59,11 @@ description: ストーリー3 名前の呼び方 — Ichiro, surnames, さん an
 ? 野球[やきゅう]選手[せんしゅ]に「鈴木[すずき]さん」はいない。 | × 合[あ]わない
 ? 「鈴木[すずき]さん」だけでは、区別[くべつ]がつかないことがある。 | ✓ 合[あ]う
 ? 学校[がっこう]や会社[かいしゃ]に「鈴木[すずき]さん」が二[に]人[にん]以上[いじょう]いる場合[ばあい]がある。 | ✓ 合[あ]う
+
+# G 143b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の対訳[たいやく]を日本語[にほんご]にしなさい。 | Write the translations in Japanese. | Passe as traduções para o japonês.
+? ① It's not only baseball players who are often called Suzuki. // ① O grande número de “Suzuki-san” não se limita aos jogadores de beisebol. | 「鈴木[すずき]さん」が多[おお]いのは、野球[やきゅう]選手[せんしゅ]だけではありません。
+? ② With just “Suzuki-san,” you can't tell who is meant. // ② Somente por “Suzuki-san”, não é possível saber de quem se trata. | 「鈴木[すずき]さん」だけでは、だれのことかわかりません。
 
 # G 144a
 > イチロー~Ichiro~Ichiro|選手[せんしゅ]~player~jogador|は~(topic)~(tópico)|、~,~,|ファン~fan~fã|に~(to/at)~(a/em)|自分[じぶん]~oneself~si mesmo|の~'s~de|こと~thing, matter~coisa, fato|を~(object)~(objeto)|覚[おぼ]えてほしい~覚[おぼ]える~to learn, remember~aprender, lembrar|と~with; (quote)~com; (citação)|思[おも]いました~思[おも]う~to think~pensar|。~.~.
@@ -70,6 +80,11 @@ description: ストーリー3 名前の呼び方 — Ichiro, surnames, さん an
 ? イチローは外国[がいこく]人[じん]選手[せんしゅ]だ。 | × 合[あ]わない
 ? 名前[なまえ]をかたかなで「イチロー」と書[か]いた。 | ✓ 合[あ]う
 
+# G 144b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の対訳[たいやく]を日本語[にほんご]にしなさい。 | Write the translations in Japanese. | Passe as traduções para o japonês.
+? ① Ichiro wanted the fans to remember him. // ① O jogador Ichiro queria que os fãs se lembrassem dele. | イチロー選手[せんしゅ]は、ファンに自分[じぶん]のことを覚[おぼ]えてほしいと思[おも]いました。
+? ② On his manager's advice, he played under the name “Ichiro.” // ② Seguindo a sugestão do técnico, participou dos jogos com o nome “Ichiro”. | 監督[かんとく]のすすめで、「イチロー」という名前[なまえ]で試合[しあい]に出[で]ました。
+
 # G 145a
 > はじめ~beginning~início|の~'s~de|うち~while, within~enquanto|は~(topic)~(tópico)|、~,~,|ファン~fan~fã|の~'s~de|人[ひと]たち~people~pessoas|は~(topic)~(tópico)|驚[おどろ]いたり~驚[おどろ]く~to be surprised~surpreender-se|、~,~,|笑[わら]ったり~笑[わら]う~to laugh~rir|しました~する~to do~fazer|。~.~.
 = At first, the fans were surprised and laughed. | No início, os fãs se assustaram e riram.
@@ -81,6 +96,11 @@ description: ストーリー3 名前の呼び方 — Ichiro, surnames, さん an
 ? ファンの人[ひと]たちはイチローのことを笑[わら]った。 | ✓ 合[あ]う
 ? イチローはアメリカの球団[きゅうだん]をほしがった。 | × 合[あ]わない
 ? 子供[こども]たちはイチローのような選手[せんしゅ]になりたがった。 | ✓ 合[あ]う
+
+# G 145b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の対訳[たいやく]を日本語[にほんご]にしなさい。 | Write the translations in Japanese. | Passe as traduções para o japonês.
+? ① Ichiro became a superb player whom even American teams wanted. // ① Ichiro se tornou um grande jogador, cobiçado também por equipes americanas. | イチローはアメリカの球団[きゅうだん]もほしがる素晴[すば]らしい選手[せんしゅ]になりました。
+? ② Children wanted to become players like Ichiro. // ② As crianças passaram a querer se tornar um jogador como Ichiro. | 子供[こども]たちはイチローのような選手[せんしゅ]になりたがりました。
 
 # G 146a
 > イチロー~Ichiro~Ichiro|選手[せんしゅ]~player~jogador|は~(topic)~(tópico)|とても~very~muito|特別[とくべつ]な~special~especial|例[れい]です~example~exemplo|。~.~.
@@ -97,6 +117,11 @@ description: ストーリー3 名前の呼び方 — Ichiro, surnames, さん an
 ? 日本人[にほんじん]は相手[あいて]の名前[なまえ]を呼[よ]ぶことが多[おお]い。 | × 合[あ]わない
 ? 姓[せい]を呼[よ]ぶとき「さん」や「くん」をつけることがある。 | ✓ 合[あ]う
 
+# G 146b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の対訳[たいやく]を日本語[にほんご]にしなさい。 | Write the translations in Japanese. | Passe as traduções para o japonês.
+? ① In most cases, Japanese people call others by their surname. // ① Na maioria dos casos, os japoneses chamam as pessoas pelo sobrenome. | 多[おお]くの場合[ばあい]、日本人[にほんじん]は相手[あいて]の姓[せい]を呼[よ]びます。
+? ② When very close, people may use first names instead of surnames. // ② Quando se tornam bastante próximos, podem se chamar pelo nome. | とても親[した]しくなると、相手[あいて]の姓[せい]でなく名前[なまえ]を呼[よ]ぶこともあります。
+
 # G 147a
 > 「~“~“|田中[たなか]~Tanaka~Tanaka|実[みのる]~Minoru~Minoru|」~”~”|という~called, that~chamado, que|人[ひと]~person~pessoa|の~'s~de|こと~thing, matter~coisa, fato|は~(topic)~(tópico)|、~,~,|ふつう~normally~normalmente|は~(topic)~(tópico)|「~“~“|田中[たなか]さん~Tanaka-san~Tanaka-san|」~”~”|と~with; (quote)~com; (citação)|呼[よ]びます~呼[よ]ぶ~to call~chamar|。~.~.
 = Someone named Tanaka Minoru is normally called “Tanaka-san.” | Uma pessoa chamada “Tanaka Minoru”, normalmente a chamamos de “Tanaka-san”.
@@ -110,6 +135,11 @@ description: ストーリー3 名前の呼び方 — Ichiro, surnames, さん an
 ? 「田中[たなか]実[みのる]」という人[ひと]を「田中[たなか]さん」と呼[よ]ぶことが多[おお]い。 | ✓ 合[あ]う
 ? 「田中[たなか]さん」と呼[よ]んでは失礼[しつれい]になることがある。 | × 合[あ]わない
 ? いきなり「実[み]」と呼[よ]ぶことも多[おお]い。 | × 合[あ]わない
+
+# G 147b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の対訳[たいやく]を日本語[にほんご]にしなさい。 | Write the translations in Japanese. | Passe as traduções para o japonês.
+? ① Someone named Tanaka Minoru is normally called “Tanaka-san.” // ① Uma pessoa chamada “Tanaka Minoru”, normalmente a chamamos de “Tanaka-san”. | 「田中[たなか]実[みのる]」という人[ひと]のことは、ふつうは「田中[たなか]さん」と呼[よ]びます。
+? ② You'd hardly ever suddenly call him “Minoru.” // ② É muito raro chamar repentinamente de “Minoru”. | いきなり「実[み]」と呼[よ]ぶこともほとんどありません。
 
 # G 148a
 > 「~“~“|さん~-san (Mr./Ms.)~-san (sr./sra.)|」~”~”|は~(topic)~(tópico)|男[おとこ]~man~homem|の~'s~de|人[ひと]~person~pessoa|に~(to/at)~(a/em)|も~also, even~também, até|女[おんな]~woman~mulher|の~'s~de|人[ひと]~person~pessoa|に~(to/at)~(a/em)|も~also, even~também, até|使[つか]います~使[つか]う~to use~usar|。~.~.
@@ -125,6 +155,11 @@ description: ストーリー3 名前の呼び方 — Ichiro, surnames, さん an
 ? 日本人[にほんじん]は「田中[たなか]くん」は男[おとこ]の人[ひと]だと考[かんが]える。 | ✓ 合[あ]う
 ? 「さん」は女[おんな]の人[ひと]にも使[つか]う。 | ✓ 合[あ]う
 
+# G 148b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の対訳[たいやく]を日本語[にほんご]にしなさい。 | Write the translations in Japanese. | Passe as traduções para o japonês.
+? ① “Kun” is rarely used for women. // ① “Kun” não é muito usado para mulheres. | 「くん」は女[おんな]の人[ひと]にはあまり使[つか]いません。
+? ② Calling a woman “kun” may sound a little odd. // ② Chamar uma mulher de “kun” pode soar um pouco estranho. | 女[おんな]の人[ひと]のことを「くん」と呼[よ]んでいると、少[すこ]しおかしな感[かん]じがするかもしれません。
+
 # G 149a
 > 日本人[にほんじん]~Japanese (person)~japonês|と~with; (quote)~com; (citação)|もっと~more~mais|親[した]しく~親[した]しい~close, intimate~próximo, íntimo|なろう~なる~to become~ficar, tornar-se|と~with; (quote)~com; (citação)|思[おも]うなら~to think~pensar|、~,~,|自分[じぶん]~oneself~si mesmo|の~'s~de|名前[なまえ]~name~nome|を~(object)~(objeto)|呼[よ]んでほしい~呼[よ]ぶ~to call~chamar|と~with; (quote)~com; (citação)|頼[たの]んでみましょう~頼[たの]む~to ask, request~pedir|。~.~.
 = If you want to get closer to Japanese people, try asking them to call you by your first name. | Caso queira tornar-se mais próximo de um japonês, experimente pedir para que lhe chame pelo seu nome.
@@ -138,6 +173,11 @@ description: ストーリー3 名前の呼び方 — Ichiro, surnames, さん an
 ? 名前[なまえ]で呼[よ]び合[あ]うと、仲良[なかよ]くなれない。 | × 合[あ]わない
 ? 自分[じぶん]の名前[なまえ]を呼[よ]んでほしいと頼[たの]んではいけない。 | × 合[あ]わない
 ? 日本人[にほんじん]も、「名前[なまえ]で呼[よ]んで」と言[い]うかもしれない。 | ✓ 合[あ]う
+
+# G 149b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の対訳[たいやく]を日本語[にほんご]にしなさい。 | Write the translations in Japanese. | Passe as traduções para o japonês.
+? ① If you want to get closer to Japanese people, try asking them to use your first name. // ① Caso queira tornar-se mais próximo de um japonês, peça que lhe chame pelo nome. | 日本人[にほんじん]ともっと親[した]しくなろうと思[おも]うなら、自分[じぶん]の名前[なまえ]を呼[よ]んでほしいと頼[たの]んでみましょう。
+? ② You'll probably feel closer than ever. // ② Poderão sentir-se ainda mais próximos. | 今[いま]まで以上[いじょう]に仲良[なかよ]くなれたと感[かん]じるでしょう。
 
 # G 150a
 * Full text (summary): G 141a–149a, read through and time yourself. (G 150b was not photographed.) | Texto completo (resumo): G 141a–149a; leia e marque o tempo. (G 150b não foi fotografada.)
