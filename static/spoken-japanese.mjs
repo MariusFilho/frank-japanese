@@ -244,6 +244,10 @@ export const spokenJapanese = {
 "いただきます",
 "i-ta-da-ki-ma-s"
 ],
+"「いただきます」はご飯を作ってくれた人へのお礼の言葉なのだろうか。": [
+"いただきます、わ ごはんお つくって くれた ひとえの おれいの ことばな のだろうか",
+"i-ta-da-ki-ma-s, wa go-ha-n-o ts-ku-t-te ku-re-ta h-to-e-no o-reh-no ko-to-ba-na no-da-roh-ka."
+],
 "「いただきます」は食事を作ってくれた人へのお礼の言葉だろうか。": [
 "いただきます、わ しょくじお つくって くれた ひとえの おれいの ことばだろうか",
 "i-ta-da-ki-ma-s, wa sho-ku-ji-o ts-ku-t-te ku-re-ta h-to-e-no o-reh-no ko-to-ba-da-roh-ka."
@@ -359,6 +363,14 @@ export const spokenJapanese = {
 "「おなかがすいた。もう宿へ帰ろう」と言ってふり返ると、りっぱな西洋風の家が立っていた。": [
 "おなかが すいた、もう やどえ かえろう、と いって ふり かえると、りっぱな せいようふうの いえが たって いた",
 "o-na-ka-ga su-i-ta, moh ya-do-e ka-e-roh, to i-t-te fu-ri ka-e-ru-to, ri-p-pa-na seh-yoh-fuu-no i-e-ga ta-t-te i-ta."
+],
+"「おはよう」と「こんにちは」の境目ははっきりとは決まっていない。": [
+"おはよう、と、こんにちわ、の さかいめわ はっきりとわ きまって いない",
+"o-ha-yoh, to, ko-n-ni-chi-wa, no sa-ka-i-me-wa ha-k-ki-ri-to-wa ki-ma-t-te i-na-i."
+],
+"「おはよう」は家の中だけでなく、学校や会社でも使われる。": [
+"おはよう、わ いえの なかだけでなく、がっこうや かいしゃでも つかわれる",
+"o-ha-yoh, wa i-e-no na-ka-da-ke-de-na-ku, ga-k-koh-ya ka-i-sha-de-mo ts-ka-wa-re-ru."
 ],
 "「おばあさん、もう悪いことはしません。なわをほどいてください。」": [
 "おばあさん、もう わるい ことわ しません、なわお ほどいて ください",
@@ -1076,6 +1088,10 @@ export const spokenJapanese = {
 "ほしいからと いって、どれも これも かって いたら おかねが なくなっちゃう",
 "ho-shii-ka-ra-to i-t-te, do-re-mo ko-re-mo ka-t-te i-ta-ra o-ka-ne-ga na-ku-na-t-cha-u"
 ],
+"「ほしいからといって、どれもこれも買っていたらお金がなくなっちゃうよ。」": [
+"ほしいからと いって、どれも これも かって いたら おかねが なくなっちゃうよ",
+"ho-shii-ka-ra-to i-t-te, do-re-mo ko-re-mo ka-t-te i-ta-ra o-ka-ne-ga na-ku-na-t-cha-u-yo"
+],
 "「ほんとかい？」": [
 "ほんとかい",
 "ho-n-to-ka-i"
@@ -1123,6 +1139,10 @@ export const spokenJapanese = {
 "「めぐみ、ちょっと聞いてもいい。」": [
 "めぐみ、ちょっと きいても いい",
 "me-gu-mi, cho-t-to kii-te-mo ii"
+],
+"「めしあがる」は「食う」の尊敬語で、「いただく」は「食う」の謙譲語だ。": [
+"めしあがる、わ、くう、の そんけいごで、いただく、わ、くう、の けんじょうごだ",
+"me-shi-a-ga-ru, wa, kuu, no so-n-keh-go-de, i-ta-da-ku, wa, kuu, no ke-n-joh-go-da."
 ],
 "「もう、どうでもいい」と、一度はあきらめかけた。": [
 "もう、どうでも いい、と、いちどわ あきらめかけた",
@@ -6496,6 +6516,10 @@ export const spokenJapanese = {
 "おかあさんわ もりで しんぱいそうに まって いました",
 "o-kah-sa-n-wa mo-ri-de shi-m-pa-i-soh-ni ma-t-te i-ma-sh-ta."
 ],
+"お母さんは自分でご飯を作ったからといって、「いただきます」と言わないのだろうか。": [
+"おかあさんわ じぶんで ごはんお つくったからと いって、いただきます、と いわない のだろうか",
+"o-kah-sa-n-wa ji-bu-n-de go-ha-n-o ts-ku-t-ta-ka-ra-to i-t-te, i-ta-da-ki-ma-s, to i-wa-na-i no-da-roh-ka."
+],
 "お疲れさまです": [
 "おつかれさまです",
 "o-ts-ka-re-sa-ma-de-s"
@@ -9832,6 +9856,10 @@ export const spokenJapanese = {
 "この まま まって ください",
 "ko-no ma-ma ma-t-te ku-da-sa-i."
 ],
+"このように、あいさつには二つが一組になっているものもある。": [
+"この ように、あいさつにわ ふたつが いち くみに なって いる ものも ある",
+"ko-no yoh-ni, a-i-sa-tsu-ni-wa f-ta-tsu-ga i-chi ku-mi-ni na-t-te i-ru mo-no-mo a-ru."
+],
 "このように、あいさつは二つで一組になっているものもある。": [
 "この ように、あいさつわ ふたつで ひと くみに なって いる ものも ある",
 "ko-no yoh-ni, a-i-sa-tsu-wa f-ta-tsu-de h-to ku-mi-ni na-t-te i-ru mo-no-mo a-ru."
@@ -10585,8 +10613,8 @@ export const spokenJapanese = {
 "ko-re-wa, wa-ta-shi-ga chii-sa-i-to-ki-ni, mu-ra-no mo he-i-to i-u o-jii-sa-n-ka-ra kii-ta o-ha-na-shi-de-s."
 ],
 "これは「ただいま帰りました」の省略形だ。": [
-"これは「ただいまかえりました」のしょうりゃくけいだ。",
-"ko-re-ha, ta-da-i ma-ka-e-ri-ma-sh-ta, no shoh-ri-ya-k-ke-i-da."
+"これわ、ただいまかえりました、の しょうりゃくがただ",
+"ko-re-wa, ta-da-i-ma-ka-e-ri-ma-sh-ta, no shoh-rya-ku-ga-ta-da."
 ],
 "これはありがとうのしるしです。": [
 "これわ ありが とうの しるしです",
@@ -10711,6 +10739,10 @@ export const spokenJapanese = {
 "これもください。": [
 "これも ください",
 "ko-re-mo ku-da-sa-i."
+],
+"これも大事なあいさつだ。": [
+"これも だいじな あいさつだ",
+"ko-re-mo da-i-ji-na a-i-sa-tsu-da."
 ],
 "これを": [
 "これお",
@@ -11608,6 +11640,10 @@ export const spokenJapanese = {
 "さっと たちあがりました",
 "sa-t-to ta-chi-a-ga-ri-ma-sh-ta."
 ],
+"さて、日本ではご飯を用意したお母さんが「めしあがれ」と言うことがある。": [
+"さて、にほんでわ ごはんお ようい した おかあさんが、めしあがれ、と いう ことが ある",
+"sa-te, ni-ho-n-de-wa go-ha-n-o yo-u-i sh-ta o-kah-sa-n-ga, me-shi-a-ga-re, to i-u ko-to-ga a-ru."
+],
 "さて、日本人の姓はいったいいくつあるのだろうか。": [
 "さて、にほんじんの せいわ いったい いくつ ある のだろうか",
 "sa-te, ni-ho-n-ji-n-no se-i-wa i-t-ta-i i-k-tsu a-ru no-da-roh-ka."
@@ -11963,6 +11999,10 @@ export const spokenJapanese = {
 "しかし、これはその後のできごとに比べると、小さな失敗に過ぎなかった。": [
 "しかし、これわ そのごの できごとに くらべると、ちいさな しっぱいに すぎなかった",
 "sh-ka-shi, ko-re-wa so-no-go-no de-ki-go-to-ni ku-ra-be-ru-to, chii-sa-na shi-p-pa-i-ni su-gi-na-ka-t-ta."
+],
+"しかし、せっかくあいさつしたのに、返事が返ってこないとさびしくなる。": [
+"しかし、せっかく あいさつ したのに、へんじが かえって こないと さびしくなる",
+"sh-ka-shi, se-k-ka-ku a-i-sa-tsu sh-ta-no-ni, he-n-ji-ga ka-e-t-te ko-na-i-to sa-bi-shi-ku-na-ru."
 ],
 "しかし、そのおかげで今の会社に入れたのだから、感謝している。": [
 "しかし、その おかげで いまの かいしゃに いれた のだから、かんしゃ して いる",
@@ -13004,6 +13044,10 @@ export const spokenJapanese = {
 "すると、おむすびが ころころ ころがって、あなに おちました",
 "su-ru-to, o-mu-su-bi-ga ko-ro-ko-ro ko-ro-ga-t-te, a-na-ni o-chi-ma-sh-ta."
 ],
+"すると、お母さんは「おそまつさまでした」と返してくれるかもしれない。": [
+"すると、おかあさんわ、おそまつさまでした、と かえして くれるかも しれない",
+"su-ru-to, o-kah-sa-n-wa, o-so-ma-ts-sa-ma-de-sh-ta, to ka-e-shi-te ku-re-ru-ka-mo shi-re-na-i."
+],
 "すると、ちゃがまからあたまとしっぽと足が出てきました。": [
 "すると、ちゃがまから あたまと しっぽと あしが でて きました",
 "su-ru-to, cha-ga-ma-ka-ra a-ta-ma-to shi-p-po-to a-shi-ga de-te ki-ma-sh-ta."
@@ -13744,6 +13788,10 @@ export const spokenJapanese = {
 "その ときひょうじゅうわ、ふと かおお あげました",
 "so-no to-k-hyoh-juu-wa, f-to ka-oh a-ge-ma-sh-ta."
 ],
+"そのとき食べ物、食事の作法、おふろの入り方など、生活の中のさまざまな文化の違いを知ることができた。": [
+"その ときたべ もの、しょくじの さほう、おふろの はいり かたなど、せいかつの なかの さまざまな ぶんかの ちがいお しる ことが できた",
+"so-no to-k-ta-be mo-no, sho-ku-ji-no sa-ho-u, o-fu-ro-no ha-i-ri ka-ta-na-do, se-i-ka-tsu-no na-ka-no sa-ma-za-ma-na bu-n-ka-no chi-ga-i-o shi-ru ko-to-ga de-ki-ta."
+],
 "そのとき食べ物、食事の作法、お風呂の入り方など、生活の中のさまざまな文化の違いを知ることができた。": [
 "その ときたべ もの、しょくじの さほう、おふろの はいり かたなど、せいかつの なかの さまざまな ぶんかの ちがいお しる ことが できた",
 "so-no to-k-ta-be mo-no, sho-ku-ji-no sa-ho-u, o-fu-ro-no ha-i-ri ka-ta-na-do, se-i-ka-tsu-no na-ka-no sa-ma-za-ma-na bu-n-ka-no chi-ga-i-o shi-ru ko-to-ga de-ki-ta."
@@ -14320,6 +14368,10 @@ export const spokenJapanese = {
 "それに、いくら にほんごの よみかきが できても、あいさつが できないと、しつれいな ひとだと おもわれるかも しれない",
 "so-re-ni, i-ku-ra ni-ho-n-go-no yo-mi-ka-ki-ga de-ki-te-mo, a-i-sa-tsu-ga de-ki-na-i-to, sh-tsu-reh-na h-to-da-to o-mo-wa-re-ru-ka-mo shi-re-na-i."
 ],
+"それに、いくら日本語の読み書きができても、あいさつができなければ会話を始めることができない。": [
+"それに、いくら にほんごの よみかきが できても、あいさつが できなければ かいわお はじめる ことが できない",
+"so-re-ni, i-ku-ra ni-ho-n-go-no yo-mi-ka-ki-ga de-ki-te-mo, a-i-sa-tsu-ga de-ki-na-ke-re-ba ka-i-wa-o ha-ji-me-ru ko-to-ga de-ki-na-i."
+],
 "それに、シロはシャワーも嫌いで、": [
 "それに、シロわ シャワーも きらいで",
 "so-re-ni, shi-ro-wa sha-wah-mo ki-ra-i-de"
@@ -14848,6 +14900,10 @@ export const spokenJapanese = {
 "たとえ にほんの マンガや アニメの にんきが したびに なっても、にほんに たい する かんしんが おとろ える ことわないだろう",
 "ta-to-e ni-ho-n-no ma-n-ga-ya a-ni-me-no ni-n-ki-ga shi-ta-bi-ni na-t-te-mo, ni-ho-n-ni ta-i su-ru ka-n-shi-n-ga o-to-ro e-ru ko-to-wa-na-i-da-roh."
 ],
+"たとえ日本語を上手に発音できても、あいさつを知らなければ日本語ができるとは言えない。": [
+"たとえ にほんごお じょうずに はつおん できても、あいさつお しらなければ にほんごが できるとわ いえない",
+"ta-to-e ni-ho-n-goh joh-zu-ni ha-tsu-o-n de-ki-te-mo, a-i-sa-tsu-o shi-ra-na-ke-re-ba ni-ho-n-go-ga de-ki-ru-to-wa i-e-na-i."
+],
 "たぬき": [
 "たぬき",
 "ta-nu-ki"
@@ -15184,9 +15240,21 @@ export const spokenJapanese = {
 "だから",
 "da-ka-ra"
 ],
+"だから、「いただきます」とは、自然の恵みである食べ物を「もらう」という意味なのかもしれない。": [
+"だから、いただきます、とわ、しぜんの めぐみである たべものお、もらう、と いう いみな のかも しれない",
+"da-ka-ra, i-ta-da-ki-ma-s, to-wa, shi-ze-n-no me-gu-mi-de-a-ru ta-be-mo-noh, mo-ra-u, to i-u i-mi-na no-ka-mo shi-re-na-i."
+],
 "だから、三十分くらい遅れるかもしれません。」": [
 "だから、さんじっぷんくらい おくれるかも しれません",
 "da-ka-ra, sa-n-ji-p-pu-n-ku-ra-i o-ku-re-ru-ka-mo shi-re-ma-se-n"
+],
+"だから、家に帰ったら誰もいなくても「ただいま」と言う人もいる。": [
+"だから、いえに かえったら だれも いなくても、ただいま、と いう ひとも いる",
+"da-ka-ra, i-e-ni ka-e-t-ta-ra da-re-mo i-na-k-te-mo, ta-da-i-ma, to i-u h-to-mo i-ru."
+],
+"だから、朝知っている人に会ったら必ず「おはよう」と言おう。": [
+"だから、あさ しって いる ひとに あったら かならず、おはよう、と いおう",
+"da-ka-ra, a-sa shi-t-te i-ru h-to-ni a-t-ta-ra ka-na-ra-zu, o-ha-yoh, to i-oh."
 ],
 "だからといって、無理なダイエットをするべきではない。": [
 "だからといって、むりな ダイエットお するべきでわない",
@@ -16587,6 +16655,10 @@ export const spokenJapanese = {
 "ところが、弟の須佐之男が田んぼをあらしたり、大さわぎをしたりしました。": [
 "ところが、おとうとの すさのおが たん ぼお あらしたり、おおさわぎお したり しました",
 "to-ko-ro-ga, o-to-u-to-no su-sa-noh-ga ta-n boh a-ra-sh-ta-ri, oh-sa-wa-gi-o sh-ta-ri shi-ma-sh-ta."
+],
+"ところが、日本語にはいろいろなあいさつがあるので、難しく感じる人もいるようだ。": [
+"ところが、にほんごにわ いろいろな あいさつが あるので、むずかしくかんじる ひとも いる ようだ",
+"to-ko-ro-ga, ni-ho-n-go-ni-wa i-ro-i-ro-na a-i-sa-tsu-ga a-ru-no-de, mu-zu-ka-shi-k-ka-n-ji-ru h-to-mo i-ru yoh-da."
 ],
 "ところが、行ってみたら、ディズニーランドはすいているどころか、子供たちでいっぱいだった。": [
 "ところが、いって みたら、ディズニーランドわ すいて いるどころか、こどもたちで いっぱいだった",
@@ -22112,6 +22184,10 @@ export const spokenJapanese = {
 "もしか すると、にんげんより たかい ちのうお もった うちゅうじんが",
 "mo-sh-ka su-ru-to, ni-n-ge-n-yo-ri ta-ka-i chi-noh-o mo-t-ta u-chuu-ji-n-ga"
 ],
+"もしかすると、失礼な人だと思われるかもしれない。": [
+"もしか すると、しつれいな ひとだと おもわれるかも しれない",
+"mo-sh-ka su-ru-to, sh-tsu-reh-na h-to-da-to o-mo-wa-re-ru-ka-mo shi-re-na-i."
+],
 "もしかすると、道に迷ったのかもしれない。": [
 "もしか すると、みちに まよった のかも しれない",
 "mo-sh-ka su-ru-to, mi-chi-ni ma-yo-t-ta no-ka-mo shi-re-na-i."
@@ -22191,6 +22267,10 @@ export const spokenJapanese = {
 "もとは強い侍だったが、今は国から国へ旅をしていた。": [
 "もとわ つよい さむらいだったが、いまわ くにから くにえ たびお して いた",
 "mo-to-wa tsu-yo-i sa-mu-ra-i-da-t-ta-ga, i-ma-wa ku-ni-ka-ra ku-ni-e ta-bi-o sh-te i-ta."
+],
+"もともとは、「今日はいいお天気ですね」などと後に言葉が続いていたらしい。": [
+"もともとわ、きょうわ いい おてんきですね、などとの ちに ことばが つづ いて いたらしい",
+"mo-to-mo-to-wa, kyo-u-wa ii o-te-n-ki-de-s-ne, na-do-to-no chi-ni ko-to-ba-ga tsu-zu i-te i-ta-ra-shii."
 ],
 "もともとは「今日はいいお天気ですね」などと後に言葉が続いていたらしい。": [
 "もともとわ、きょうわ いい おてんきですね、などと あとに ことばが つづいて いたらしい",
@@ -22531,6 +22611,10 @@ export const spokenJapanese = {
 "やはり実際にその国に暮らしてみないと、わからないことも多いはずだ。": [
 "やはり じっさいに その くにに くらして みないと、わからない ことも おおい はずだ",
 "ya-ha-ri ji-s-sa-i-ni so-no ku-ni-ni ku-ra-sh-te mi-na-i-to, wa-ka-ra-na-i ko-to-mo oh-i ha-zu-da."
+],
+"やはり実際にその国に暮らしてみないとわからないことも多いはずだ。": [
+"やはり じっさいに その くにに くらして みないと わからない ことも おおい はずだ",
+"ya-ha-ri ji-s-sa-i-ni so-no ku-ni-ni ku-ra-sh-te mi-na-i-to wa-ka-ra-na-i ko-to-mo oh-i ha-zu-da."
 ],
 "やぶって": [
 "やぶって",
@@ -31580,6 +31664,10 @@ export const spokenJapanese = {
 "じゅう いちじに ねます",
 "juu i-chi-ji-ni ne-ma-s."
 ],
+"十一時前に人と会ったときには、「おはよう」を使うほうがいいのか、それとも「こんにちは」を使うほうがいいのか。": [
+"じゅう いちじ まえに ひとと あった ときにわ、おはよう、お つかう ほうが いい のか、それとも、こんにちわ、お つかう ほうが いい のか",
+"juu i-chi-ji ma-e-ni h-to-to a-t-ta to-ki-ni-wa, o-ha-yoh, o ts-ka-u hoh-ga ii no-ka, so-re-to-mo, ko-n-ni-chi-wa, o ts-ka-u hoh-ga ii no-ka."
+],
 "十一月に雪が降りました。": [
 "じゅういちがつに ゆきが ふりました",
 "juu-i-chi-ga-tsu-ni yu-ki-ga fu-ri-ma-sh-ta."
@@ -33520,6 +33608,10 @@ export const spokenJapanese = {
 "おおくの がくせいが、としょかんで べんきょう して いる",
 "oh-ku-no ga-k-seh-ga, to-sho-ka-n-de be-n-kyoh sh-te i-ru."
 ],
+"多くの日本人にとってあいさつは習慣になっている。": [
+"おおくの にほんじんに とって あいさつわ しゅうかんに なって いる",
+"oh-ku-no ni-ho-n-ji-n-ni to-t-te a-i-sa-tsu-wa shuu-ka-n-ni na-t-te i-ru."
+],
 "多くの時間を割いている。": [
 "おおくの じかんお さいて いる",
 "oh-ku-no ji-ka-n-o sa-i-te i-ru."
@@ -33683,6 +33775,10 @@ export const spokenJapanese = {
 "夜の": [
 "よるの",
 "yo-ru-no"
+],
+"夜のあいさつも「こんばんは」であって「こんばんわ」ではない。": [
+"よるの あいさつも、こんばんわ、であって、こんばんわ、でわない",
+"yo-ru-no a-i-sa-tsu-mo, ko-m-ba-n-wa, de-a-t-te, ko-m-ba-n-wa, de-wa-na-i."
 ],
 "夜のあいさつも「こんばんは」である。": [
 "よるの あいさつも、こんばんわ、である",
@@ -34247,6 +34343,10 @@ export const spokenJapanese = {
 "大学二年のとき、初めて日本を旅行した。": [
 "だいがく にねんの とき、はじめて にほんお りょこう した",
 "da-i-ga-ku ni-ne-n-no to-ki, ha-ji-me-te ni-ho-n-o ryo-koh sh-ta."
+],
+"大学院では、日本の文化について勉強したい。": [
+"だいがくいんでわ、にほんの ぶんかに ついて べんきょう したい",
+"da-i-ga-ku-i-n-de-wa, ni-ho-n-no bu-n-ka-ni tsu-i-te be-n-kyo-u sh-ta-i."
 ],
 "大損": [
 "おおぞん",
@@ -36072,6 +36172,10 @@ export const spokenJapanese = {
 "いえに",
 "i-e-ni"
 ],
+"家にいる人は「お帰りなさい」という。": [
+"いえに いる ひとわ、おかえりなさい、と いう",
+"i-e-ni i-ru h-to-wa, o-ka-e-ri-na-sa-i, to i-u."
+],
 "家にいる人は「お帰りなさい」と言う。": [
 "いえに いる ひとわ、おかえりなさい、と いう",
 "i-e-ni i-ru h-to-wa, o-ka-e-ri-na-sa-i, to i-u."
@@ -36200,6 +36304,10 @@ export const spokenJapanese = {
 "いえお でる ときに、いって きます、と いう",
 "i-e-o de-ru to-ki-ni, i-t-te ki-ma-s, to i-u."
 ],
+"家を出るときには「行ってきます」と言う。": [
+"いえお でる ときにわ、いって きます、と いう",
+"i-e-o de-ru to-ki-ni-wa, i-t-te ki-ma-s, to i-u."
+],
 "家族": [
 "かぞく",
 "ka-zo-ku"
@@ -36243,6 +36351,10 @@ export const spokenJapanese = {
 "家族の写真です。": [
 "かぞくの しゃしんです",
 "ka-zo-ku-no sha-shi-n-de-s."
+],
+"家族の間でも、お互いに「おはよう」とあいさつをする。": [
+"か ぞくのまでも、おたが いに、おはよう、と あいさつお する",
+"ka zo-ku-no-ma-de-mo, o-ta-ga i-ni, o-ha-yoh, to a-i-sa-tsu-o su-ru."
 ],
 "家族の間でもお互いに「おはよう」とあいさつをする。": [
 "かぞくの あいだでも おたがいに、おはよう、と あいさつお する",
@@ -40624,6 +40736,10 @@ export const spokenJapanese = {
 "にほんじんが がいこくお りょこう して、まいにち こうしんりょうの き いた りょうりばかり たべ させられる ときが ある",
 "ni-ho-n-ji-n-ga ga-i-ko-ku-o ryo-koh sh-te, ma-i-ni-ch koh-shi-n-ryoh-no ki i-ta ryoh-ri-ba-ka-ri ta-be sa-se-ra-re-ru to-ki-ga a-ru."
 ],
+"日本人でも迷うことがある。": [
+"にほんじんでも まよう ことが ある",
+"ni-ho-n-ji-n-de-mo ma-yo-u ko-to-ga a-ru."
+],
 "日本人ともっと親しくなろうと思うなら、自分の名前を呼んでほしいと頼んでみましょう。": [
 "にほんじんと もっと した しくなろうと おもうなら、じぶんの なまえお よんで ほしいと たのんで みましょう",
 "ni-ho-n-ji-n-to mo-t-to shi-ta sh-ku-na-roh-to o-mo-u-na-ra, ji-bu-n-no na-ma-e-o yo-n-de ho-shii-to ta-no-n-de mi-ma-shoh."
@@ -40639,6 +40755,10 @@ export const spokenJapanese = {
 "日本人の友だちと食事をしました。": [
 "にほんじんの ともだ ちと しょくじお しました",
 "ni-ho-n-ji-n-no to-mo-da chi-to sho-ku-ji-o shi-ma-sh-ta."
+],
+"日本人は、朝起きたら「おはよう」とあいさつする。": [
+"にほんじんわ、あさお きたら、おはよう、と あいさつ する",
+"ni-ho-n-ji-n-wa, a-sa-o ki-ta-ra, o-ha-yoh, to a-i-sa-ts su-ru."
 ],
 "日本人は「田中くん」と聞くと、男の人だと考えます。": [
 "にほんじんわ、たなかくん、と き くと、おとこの ひとだと かんが えます",
@@ -40799,6 +40919,10 @@ export const spokenJapanese = {
 "日本語を学習するならば、漢字や文法を覚えるよりも先に、あいさつを覚えたほうがいいだろう。": [
 "にほんごお がくしゅう するならば、かんじや ぶんぽうお おぼえるよりも さきに、あいさつお おぼえた ほうが いいだろう",
 "ni-ho-n-goh ga-k-shuu su-ru-na-ra-ba, ka-n-ji-ya bu-m-poh-o o-bo-e-ru-yo-ri-mo sa-ki-ni, a-i-sa-tsu-o o-bo-e-ta hoh-ga ii-da-roh."
+],
+"日本語を学習するならば、漢字や文法を覚えるよりも先に、あいさつを覚えたほうがよいだろう。": [
+"にほんごお がくしゅう するならば、かんじや ぶんぽうお おぼえるよりも さきに、あいさつお おぼえた ほうが よいだろう",
+"ni-ho-n-goh ga-k-shuu su-ru-na-ra-ba, ka-n-ji-ya bu-m-poh-o o-bo-e-ru-yo-ri-mo sa-ki-ni, a-i-sa-tsu-o o-bo-e-ta hoh-ga yo-i-da-roh."
 ],
 "日本語を話しますか？": [
 "にほんごお はなしますか",
@@ -41180,6 +41304,10 @@ export const spokenJapanese = {
 "ひるまえに、わたしたちが でかける したくお して いると、むすこわ、もう まちきれない、と いいだした",
 "hi-ru-ma-e-ni, wa-ta-shi-ta-chi-ga de-ka-ke-ru sh-ta-ku-o sh-te i-ru-to, mu-s-ko-wa, moh ma-ch-ki-re-na-i, to ii-da-sh-ta."
 ],
+"昼間、人に会ったときのあいさつは「こんにちは」だ。": [
+"ひるま、ひとに あった ときの あいさつわ、こんにちわ、だ",
+"hi-ru-ma, h-to-ni a-t-ta to-ki-no a-i-sa-tsu-wa, ko-n-ni-chi-wa, da."
+],
 "昼食は回転寿司のお店に入った。": [
 "ちゅうしょくわ かいてんずしの おみせに はいった",
 "chuu-sho-ku-wa ka-i-te-n-zu-shi-no o-mi-se-ni ha-i-t-ta."
@@ -41379,6 +41507,10 @@ export const spokenJapanese = {
 "書く": [
 "かく",
 "ka-ku"
+],
+"書くときは、「こんにちわ」ではなく「こんにちは」である。": [
+"かく ときわ、こんにちわ、でわなく、こんにちわ、である",
+"ka-k to-ki-wa, ko-n-ni-chi-wa, de-wa-na-ku, ko-n-ni-chi-wa, de-a-ru."
 ],
 "書くときは「こんにちわ」ではなく「こんにちは」である。": [
 "かく ときわ、こんにちわ、でわなく、こんにちわ、である",
@@ -46560,6 +46692,10 @@ export const spokenJapanese = {
 "めお とじて ください",
 "me-o to-ji-te ku-da-sa-i."
 ],
+"目上の人には、よりていねいに「おはようございます」と言う。": [
+"めうえの ひとにわ、より ていねいに、おはようございます、と いう",
+"me-u-e-no h-to-ni-wa, yo-ri te-i-ne-i-ni, o-ha-yoh-go-za-i-ma-s, to i-u."
+],
 "目上の人には「おはようございます」と言い、家族や友達には「おはよう」と言う。": [
 "めうえの ひとにわ、おはようございます、と いい、かぞくや ともだちにわ、おはよう、と いう",
 "me-u-e-no h-to-ni-wa, o-ha-yoh-go-za-i-ma-s, to ii, ka-zo-ku-ya to-mo-da-chi-ni-wa, o-ha-yoh, to i-u."
@@ -47059,6 +47195,10 @@ export const spokenJapanese = {
 "私たちは去年の年末年始に海外旅行をした。": [
 "わたしたちわ きょねんの ねんまつねんしに かいがいりょこうお した",
 "wa-ta-shi-ta-chi-wa kyo-ne-n-no ne-m-ma-tsu-ne-n-shi-ni ka-i-ga-i-ryo-koh-o sh-ta."
+],
+"私たちは買い物に夢中になったあまり、時間がたつのを忘れてしまった。": [
+"わたしたちわ かいものに むちゅうに なった あまり、じかんが たつ のお わすれて しまった",
+"wa-ta-shi-ta-chi-wa ka-i-mo-no-ni mu-chuu-ni na-t-ta a-ma-ri, ji-ka-n-ga ta-tsu noh wa-su-re-te shi-ma-t-ta."
 ],
 "私たちは買い物に夢中になってしまって、時間がたつのを忘れてしまった。": [
 "わたしたちわ かいものに むちゅうに なって しまって、じかんが たつ のお わすれて しまった",
@@ -50387,6 +50527,10 @@ export const spokenJapanese = {
 "言われて": [
 "いわれて",
 "i-wa-re-te"
+],
+"言葉さえ学べば、理解できるものでもない。": [
+"ことばさえ まなべば、りかい できる ものでも ない",
+"ko-to-ba-sa-e ma-na-be-ba, ri-ka-i de-ki-ru mo-no-de-mo na-i."
 ],
 "言葉は実際に使ってみなければ、身につかない。": [
 "ことばわ じっさいに つかって みなければ、みに つかない",
