@@ -170,3 +170,35 @@ description: Hearsay and inference with 〜らしい, 〜によると and 〜よ
 ? ① film festival // ① festival de cinema | 映画祭[えいがさい]
 ? ② prize // ② prêmio | 賞[しょう]
 ? ③ worldwide // ③ mundialmente | 世界的[せかいてき]に
+
+# H 168b
+! 下線[かせん]部[ぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings in hiragana. | Escreva a leitura em hiragana.
+? ① 賞[しょう] | しょう
+? ② 世界的[せかいてき] | せかいてき
+? ③ 映画館[えいがかん] | えいがかん
+? ④ 上映[じょうえい]される | じょうえいされる
+? ① It seems this film won a prize at a French film festival. // ① Parece que esta obra recebeu um prêmio no festival de cinema da França. | この作品[さくひん]は、フランスの映画[えいが]祭[さい]で賞[しょう]をとったらしい。
+? ② And the director seems to be world-famous too. // ② E parece que o diretor também é mundialmente famoso. | 監督[かんとく]も、世界[せかい]的[てき]に有名[ゆうめい]らしい。
+? ③ From next week it seems it'll be shown in Ueno too. // ③ A partir da semana que vem, parece que será exibido também em Ueno. | 来週[らいしゅう]からは上野[うえの]でも上映[じょうえい]されるらしい。
+
+# H 169a
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+? 「とてもこわい…。」 | 映画[えいが]らしい
+? 「人気[にんき]のある監督[かんとく]の作品[さくひん]で、…ね。」 | 面白[おもしろ]いらしい
+? 「この作品[さくひん]は、フランスの映画[えいが]祭[さい]で賞[しょう]を…よ。」 | とったらしい
+? 監督[かんとく]も、世界[せかい]的[てき]に…。 | 有名[ゆうめい]らしい
+? 来週[らいしゅう]からは上野[うえの]でも…よ。 | 上映[じょうえい]されるらしい
+
+# H 169b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の問題[もんだい]に答[こた]えなさい。 | Answer the questions about the text. | Responda às perguntas sobre o texto.
+? ① もうすぐどんな映画[えいが]が公開[こうかい]されますか。 | とてもこわい映画[えいが]が公開[こうかい]されます。
+? ② アニメ作品[さくひん]は何[なん]で賞[しょう]をとったらしいですか。 | フランスの映画[えいが]祭[さい]で賞[しょう]をとったらしいです。
+
+# H 170a
+! 漢字[かんじ]を書[か]きなさい。 | Write the kanji. | Escreva os kanji.
+? かんとく ／ おも白[しろ]い ／ 映画[えいが]さい ／ しょう ／ 世界[せかい]てき ／ 上[うえ]えい | 監督[かんとく] ／ 面白[おもしろ]い ／ 映画[えいが]祭[さい] ／ 賞[しょう] ／ 世界[せかい]的[てき] ／ 上映[じょうえい]
+* Kanji: 映 · 督 · 賞 · 的 · 監 · 面 · 祭 | Kanji: 映 · 督 · 賞 · 的 · 監 · 面 · 祭
+
+# H 170b
+! 訳[わけ]を見[み]て、文章[ぶんしょう]を日本語[にほんご]にしなさい。 | Write the text in Japanese from the translation. | Passe o texto para o japonês a partir da tradução.
+? It seems a new film will be released soon. It seems to be a very scary film. // Parece que, em breve, será lançado um novo filme. Parece que é um filme muito assustador. | もうすぐ新[あたら]しい映画[えいが]が公開[こうかい]されるらしいよ。とてもこわい映画[えいが]らしい。

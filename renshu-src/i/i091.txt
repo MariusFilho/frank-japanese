@@ -97,7 +97,7 @@ description: ストーリー2 日本の家 — a foreign student's first day in 
 # I 95a
 > 私[わたし]~I~eu|は~(topic)~(tópico)|ついに~finally~por fim|がまんできなく~がまんできる~can endurance~poder paciência, aguentar|なった~なる~to become~ficar, tornar-se|。~.~.
 = Finally I couldn't stand it any longer. | Por fim, não pude resistir.
-> 「~“~“|ちょっと~a little~um pouco|、~,~,|トイレ~toilet~banheiro|を~(object)~(objeto)|お借[か]り~借[か]りる~to borrow~pegar emprestado|します~する~to do~fazer|。~.~.|」~”~”
+> 「~“~“|ちょっと~a little~um pouco|、~,~,|トイレ~toilet~banheiro|を~(object)~(objeto)|お借[か]り~借[か]りる~borrow, rent (polite)~alugar (polido)|します~する~to do~fazer|。~.~.|」~”~”
 = “Excuse me, may I use the toilet?” | “Posso usar o toalete, por um instante?”
 > トイレ~toilet~banheiro|に~(to/at)~(a/em)|行[い]く~to go~ir|ふり~pretending~fingir|を~(object)~(objeto)|して~する~to do~fazer|立[た]ち上[あ]がり~立[た]ち上[あ]がる~to stand up~levantar-se|、~,~,|部屋[へや]~room~quarto, sala|の~'s~de|ふすま~sliding door (paper)~porta de correr|を~(object)~(objeto)|開[あ]けた~開[あ]ける~to open~abrir|。~.~.
 = Pretending to go to the toilet, I stood up and opened the room's sliding door. | Fiz de conta que iria ao toalete, me levantei e abri a porta de correr.

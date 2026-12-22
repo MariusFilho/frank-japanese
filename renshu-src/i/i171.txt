@@ -1,0 +1,191 @@
+title: I 171–180 · Respect 3: becoming a member | I 171–180 · Respeito 3: o cadastro na locadora
+description: 尊敬の気持ち 3: joining a DVD rental shop; お〜ください, お〜します, お〜になります and ご〜ください. | 尊敬の気持ち 3: o cadastro numa locadora de DVD; お〜ください, お〜します, お〜になります e ご〜ください.
+
+# I 171a
+@ 尊敬[そんけい]の気持[きも]ち3 | Respect 3 | Sentimento de respeito 3
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線[かせん]部[ぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 「~“~“|すみません~excuse me~com licença|。~.~.|この~this~este|店[みせ]~shop~loja|の~'s~de|会員[かいいん]~member~sócio, membro|に~(to/at)~(a/em)|なりたいのです~なる~to become~ficar, tornar-se|が~but~mas|。~.~.|」~”~”
+= “Excuse me. I'd like to become a member of this shop.” | “Com licença. Gostaria de fazer um cadastro (de sócio) nesta loja.”
+> 「~“~“|はい~yes~sim|。~.~.|で~is~é|は~(topic)~(tópico)|、~,~,|まず~first~primeiro|こちら~here, this way~aqui, por aqui|の~'s~de|会員[かいいん]~member~sócio, membro|規約[きやく]~terms, rules~contrato, regulamento|を~(object)~(objeto)|お読[よ]みください~読[よ]む~to read~ler|。~.~.
+= “Certainly. Then please first read these membership terms. | “Sim. Então, por favor, leia primeiro este contrato de sócio.
+> そして~and then~e então|、~,~,|申[もう]し込[こ]み~application~inscrição|用紙[ようし]~form~formulário|に~(to/at)~(a/em)|ご住所[じゅうしょ]~(your) address~endereço|と~and~e|お名前[なまえ]~(your) name~nome|を~(object)~(objeto)|お書[か]きください~書[か]く~to write~escrever|。~.~.
+= And please write your address and name on the application form. | E no formulário de inscrição, por favor, escreva o endereço e o nome.
+> 何[なに]~what~o quê|か~(question)~(pergunta)|身分[みぶん]~identity~identidade|証明[しょうめい]書[しょ]~certificate~comprovante|は~(topic)~(tópico)|お持[も]ちです~持[も]つ~to hold, have~ter, segurar|か~(question)~(pergunta)|。~.~.|」~”~”
+= Do you have some form of ID?” | Tem algum documento de identidade?”
+> 「~“~“|運転[うんてん]~driving~direção|免許[めんきょ]証[しょう]で~license~carteira (habilitação)|いいです~good~bom|か~(question)~(pergunta)|。~.~.|」~”~”
+= “Will a driver's license do?” | “Pode ser carteira de motorista?”
+> 「~“~“|はい~yes~sim|。~.~.|すぐ~right away~logo|に~(to/at)~(a/em)|会員[かいいん]~member~sócio, membro|カード~card~cartão|を~(object)~(objeto)|お作[つく]り~make (polite)~fazer (polido)|します~する~to do~fazer|。~.~.|」~”~”
+= “Yes. I'll make your membership card right away.” | “Sim. Farei o cartão de sócio em um instante.”
+> カード~card~cartão|は~(topic)~(tópico)|十分[じゅっぷん]~enough~suficiente|ほど~to the extent~tanto|で~at, by, with~em, com|できた~できる~can, be able~poder, conseguir|。~.~.
+= The card was ready in about ten minutes. | Em aproximadamente dez minutos, o cartão ficou pronto.
++ 会員[かいいん]~member~sócio, membro
+? ① membership terms // ① contrato de sócio | 会員[かいいん]規約[きやく]
+? ② application form // ② formulário de inscrição | 申[もう]し込[こ]み用紙[ようし]
+? ③ proof of identity // ③ documento de identidade | 身分[みぶん]証明[しょうめい]書[しょ]
+? ④ driver's license // ④ carteira de motorista | 運転[うんてん]免許[めんきょ]証[しょう]
+* Kanji: 規 · 免 · 許 | Kanji: 規 · 免 · 許
+
+# I 171b
+> 「~“~“|次回[じかい]~next time~próxima vez|から~from~de, desde|DVD~DVD~DVD|を~(object)~(objeto)|お借[か]り~borrow, rent (polite)~alugar (polido)|に~(to/at)~(a/em)|なります~なる~to become~ficar, tornar-se|と~when, if~quando, se|、~,~,|一本[いっぽん]~one (long object)~um (filme, objeto longo)|につき~per~por, a cada|一点[いってん]~one point~um ponto|ずつ~each~cada|、~,~,|ポイント~points~pontos|が~(subject)~(sujeito)|たまります~たまる~to accumulate~acumular|。~.~.
+= “From next time, each DVD you rent earns you one point. | “Da próxima vez em diante ao alugar um DVD, a cada um (alugado) acumulará um ponto.
+> 十点[じってん]~ten points~dez pontos|で~at/by~em/com|一本[いっぽん]~one (long object)~um (filme, objeto longo)|、~,~,|無料[むりょう]~free~gratuito|に~(to/at)~(a/em)|なります~なる~to become~ficar, tornar-se|。~.~.
+= With ten points, one is free. | Com dez pontos, um (DVD) será gratuito.
+> ポイント~points~pontos|は~(topic)~(tópico)|半年[はんとし]間[かん]~six months~meio ano|有効[ゆうこう]です~valid~válido|。~.~.|」~”~”
+= Points are valid for six months.” | Os pontos têm validade por meio ano.”
+> 「~“~“|この~this~este|カード~card~cartão|は~(topic)~(tópico)|ほか~other, besides~além de|の~'s~de|店[みせ]~shop~loja|で~at, by, with~em, com|も~also, even~também, até|使[つか]えます~使[つか]える~can be used~poder usar|か~(question)~(pergunta)|。~.~.|」~”~”
+= “Can this card be used at other shops too?” | “Este cartão pode ser usado também em outras lojas?”
+> 「~“~“|はい~yes~sim|。~.~.|同[おな]じ~same~mesmo|チェーン~chain (stores)~rede (de lojas)|の~'s~de|店[みせ]なら~shop~loja|、~,~,|お使[つか]い~use (polite)~usar (polido)|に~(to/at)~(a/em)|なれます~なれる~can become~conseguir ficar|。~.~.
+= “Yes. You can use it at any shop in the same chain. | “Sim. Se for loja da mesma rede, pode ser usado.
+> カード~card~cartão|の~'s~de|裏[うら]~back~verso|に~(to/at)~(a/em)|店[みせ]~shop~loja|の~'s~de|一覧[いちらん]~list~lista|が~(subject)~(sujeito)|あります~ある~to exist, have~haver, ter|ので~so, because~por isso|、~,~,|ご利用[りよう]ください~use (polite)~utilização (polido)|。~.~.|」~”~”
+= There's a list of shops on the back of the card, so please use it.” | No verso do cartão, há uma lista das lojas, utilize-as, por favor.”
++ ポイント~points~pontos
++ 無料[むりょう]~free~gratuito
+? ① valid // ① validade | 有効[ゆうこう]
+? ② shop in the same chain // ② loja da mesma rede | 同[おな]じチェーンの店[みせ]
+? ③ back of the card // ③ verso do cartão | カードの裏[うら]
+? ④ list of shops // ④ lista das lojas | 店[みせ]の一覧[いちらん]
+* Kanji: 裏 · 覧 | Kanji: 裏 · 覧
+
+# I 172a
+* お + ます-stem + ください: polite request (respect). | お + radical da forma ます + ください: pedido (linguagem de respeito).
+? Ex. 読[よ]む | 読[よ]みます → お読[よ]みください
+? ① 許[ゆる]す | 許[ゆる]します → お許[ゆる]しください
+? ② 確[たし]かめる | 確[たし]かめます → お確[たし]かめください
+? ③ 書[か]く | 書[か]きます → お書[か]きください
+? ④ 戻[もど]る | 戻[もど]ります → お戻[もど]りください
+
+# I 172b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences as in the example. | Reescreva as frases conforme o exemplo.
+? Ex. こちらの会員[かいいん]規約[きやく]を読[よ]む。 | こちらの会員[かいいん]規約[きやく]をお読[よ]みください。
+? ① 彼女[かのじょ]との結婚[けっこん]を許[ゆる]す。 | 彼女[かのじょ]との結婚[けっこん]をお許[ゆる]しください。
+? ② 荷物[にもつ]の中身[なかみ]をもう一度[いちど]確[たし]かめる。 | 荷物[にもつ]の中身[なかみ]をもう一度[いちど]お確[たし]かめください。
+? ③ アンケート用紙[ようし]に性別[せいべつ]と年齢[ねんれい]を書[か]く。 | アンケート用紙[ようし]に性別[せいべつ]と年齢[ねんれい]をお書[か]きください。
+? ④ 発表[はっぴょう]が終[お]わった後[のち]は自分[じぶん]の席[せき]に戻[もど]る。 | 発表[はっぴょう]が終[お]わった後[のち]は自分[じぶん]の席[せき]にお戻[もど]りください。
++ 中身[なかみ]~contents~conteúdo
++ アンケート~questionnaire~questionário
++ 性別[せいべつ]~sex, gender~sexo
+
+# I 173a
+* お + ます-stem + します: humble form (for your own action). | お + radical da forma ます + します: linguagem de modéstia (para a própria ação).
+? Ex. 作[つく]る | 作[つく]ります → お作[つく]りします
+? ① わたす | わたします → おわたしします
+? ② 読[よ]む | 読[よ]みます → お読[よ]みします
+? ③ おくる | おくります → おおくりします
+? ④ とどける | とどけます → おとどけします
+
+# I 173b
+? Ex. すぐに会員[かいいん]カードを作[つく]る。 | すぐに会員[かいいん]カードをお作[つく]りします。
+? ① 部長[ぶちょう]にその書類[しょるい]をわたす。 | 部長[ぶちょう]にその書類[しょるい]をおわたしします。
+? ② 皆[みな]の前[まえ]で先生[せんせい]からの手紙[てがみ]を読[よ]む。 | 皆[みな]の前[まえ]で先生[せんせい]からの手紙[てがみ]をお読[よ]みします。
+? ③ お世話[せわ]になった方[ほう]にお歳暮[せいぼ]をおくる。 | お世話[せわ]になった方[ほう]にお歳暮[せいぼ]をおおくりします。
+? ④ 注文[ちゅうもん]された品物[しなもの]をご自宅[じたく]までとどける。 | 注文[ちゅうもん]された品物[しなもの]をご自宅[じたく]までおとどけします。
++ お歳暮[せいぼ]~year-end gift~presente de fim de ano
++ ご自宅[じたく]~(your) home~residência
+
+# I 174a
+* お + ます-stem + になります: respectful form (for the other person's action). | お + radical da forma ます + になります: linguagem de respeito (para a ação do outro).
+? Ex. 借[か]りる | 借[か]ります → お借[か]りになります
+? ① 乗[の]る | 乗[の]ります → お乗[の]りになります
+? ② 出[で]かける | 出[で]かけます → お出[で]かけになります
+? ③ 会[あ]う | 会[あ]います → お会[あ]いになります
+? ④ もとめる | もとめます → おもとめになります
+
+# I 174b
+? Ex. DVDを借[か]りる。ポイントがたまる。 | DVDをお借[か]りになりますと、ポイントがたまります。
+? ① 特急[とっきゅう]電車[でんしゃ]に乗[の]る。一[いち]時間[じかん]で着[つ]く。 | 特急[とっきゅう]電車[でんしゃ]にお乗[の]りになりますと、一[いち]時間[じかん]で着[つ]きます。
+? ② 今[いま]から出[で]かける。ラッシュアワーにぶつかる。 | 今[いま]からお出[で]かけになりますと、ラッシュアワーにぶつかります。
+? ③ 山田[やまだ]さんに会[あ]う。くわしい事情[じじょう]がわかる。 | 山田[やまだ]さんにお会[あ]いになりますと、くわしい事情[じじょう]がわかります。
+? ④ 当店[とうてん]でこの本[ほん]をもとめる。カレンダーをさしあげる。 | 当店[とうてん]でこの本[ほん]をおもとめになりますと、カレンダーをさしあげます。
++ ラッシュアワー~rush hour~horário de pico
++ くわしい~detailed~detalhado
+
+# I 175a
+* ご + noun + ください: polite request with する-nouns. | ご + substantivo + ください: pedido respeitoso com verbos em する.
+? Ex. 利用[りよう]する | 利用[りよう]してください → ご利用[りよう]ください
+? ① 乗車[じょうしゃ]する | 乗車[じょうしゃ]してください → ご乗車[じょうしゃ]ください
+? ② 安心[あんしん]する | 安心[あんしん]してください → ご安心[あんしん]ください
+? ③ 記入[きにゅう]する | 記入[きにゅう]してください → ご記入[きにゅう]ください
+? ④ 注意[ちゅうい]する | 注意[ちゅうい]してください → ご注意[ちゅうい]ください
+
+# I 175b
+? Ex. カードの裏[うら]の一覧[いちらん]を利用[りよう]する。 | カードの裏[うら]の一覧[いちらん]をご利用[りよう]ください。
+? ① 東京[とうきょう]行[い]き急行[きゅうこう]に乗車[じょうしゃ]する。 | 東京[とうきょう]行[い]き急行[きゅうこう]にご乗車[じょうしゃ]ください。
+? ② チェックのすんだ製品[せいひん]なので、安心[あんしん]する。 | チェックのすんだ製品[せいひん]なので、ご安心[あんしん]ください。
+? ③ 申[もう]し込[こ]み用紙[ようし]に生年月日[せいねんがっぴ]を記入[きにゅう]する。 | 申[もう]し込[こ]み用紙[ようし]に生年月日[せいねんがっぴ]をご記入[きにゅう]ください。
+? ④ クレジットカードの使[つか]い過[す]ぎには十分[じゅうぶん]注意[ちゅうい]する。 | クレジットカードの使[つか]い過[す]ぎには十分[じゅうぶん]ご注意[ちゅうい]ください。
++ 急行[きゅうこう]~express train~trem expresso
++ 生年月日[せいねんがっぴ]~date of birth~data de nascimento
++ クレジットカード~credit card~cartão de crédito
+
+# I 176a
+* お書[か]きください · お確[たし]かめください (お〜ください, respect) · お読[よ]みします · おとどけします (お〜します, humble) · お乗[の]りになります · おもとめになります (お〜になります, respect) · ご記入[きにゅう]ください · ご注意[ちゅうい]ください (ご〜ください, respect). | お書[か]きください · お確[たし]かめください (お〜ください, respeito) · お読[よ]みします · おとどけします (お〜します, modéstia) · お乗[の]りになります · おもとめになります (お〜になります, respeito) · ご記入[きにゅう]ください · ご注意[ちゅうい]ください (ご〜ください, respeito).
+
+# I 176b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。 | Write the sentences in Japanese. | Escreva as frases em japonês.
+? ① Please write your sex and age on the questionnaire. // ① Por favor, escreva o sexo e a idade no questionário. | アンケート用紙[ようし]に性別[せいべつ]と年齢[ねんれい]をお書[か]きください。
+? ② I'll read the teacher's letter in front of everyone. // ② Leio a carta do professor na frente de todos. | 皆[みな]の前[まえ]で先生[せんせい]からの手紙[てがみ]をお読[よ]みします。
+? ③ If you take the express, you'll arrive in an hour. // ③ Se tomar o trem expresso, chegará em uma hora. | 特急[とっきゅう]電車[でんしゃ]にお乗[の]りになりますと、一[いち]時間[じかん]で着[つ]きます。
+? ④ Please be very careful not to overuse your credit card. // ④ Tome muito cuidado para não usar demais o cartão de crédito. | クレジットカードの使[つか]い過[す]ぎには十分[じゅうぶん]ご注意[ちゅうい]ください。
+? ⑤ Please check the contents of your luggage once more. // ⑤ Verifique o conteúdo da bagagem mais uma vez. | 荷物[にもつ]の中身[なかみ]をもう一度[いちど]お確[たし]かめください。
+? ⑥ If you buy this book here, we'll give you a calendar. // ⑥ Se adquirir este livro nesta loja, daremos um calendário. | 当店[とうてん]でこの本[ほん]をおもとめになりますと、カレンダーをさしあげます。
+? ⑦ Please fill in your date of birth on the application form. // ⑦ Preencha a data de nascimento no formulário. | 申[もう]し込[こ]み用紙[ようし]に生年月日[せいねんがっぴ]をご記入[きにゅう]ください。
+? ⑧ We'll deliver the ordered goods to your home. // ⑧ Entregamos a mercadoria pedida na sua residência. | 注文[ちゅうもん]された品物[しなもの]をご自宅[じたく]までおとどけします。
+
+# I 177a
+* Text: I 171a in the polite style. | Texto: I 171a no estilo formal.
+? ① membership terms // ① contrato de sócio | 会員[かいいん]規約[きやく]
+? ② application form // ② formulário de inscrição | 申[もう]し込[こ]み用紙[ようし]
+? ③ proof of identity // ③ documento de identidade | 身分[みぶん]証明[しょうめい]書[しょ]
+? ④ driver's license // ④ carteira de motorista | 運転[うんてん]免許[めんきょ]証[しょう]
+
+# I 177b
+! 下線[かせん]部[ぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings in hiragana. | Escreva a leitura em hiragana.
+? ① 会員規約[かいいんきやく] | かいいんきやく
+? ② 申[もう]し込[こ]み用紙[ようし] | もうしこみようし
+? ③ 身分証明書[みぶんしょうめいしょ] | みぶんしょうめいしょ
+? ④ 運転免許証[うんてんめんきょしょう] | うんてんめんきょしょう
+? ① Please first read these membership terms. // ① Por favor, leia primeiro este contrato de sócio. | まずこちらの会員[かいいん]規約[きやく]をお読[よ]みください。
+? ② Please write your address and name on the application form. // ② No formulário, escreva o endereço e o nome. | 申[もう]し込[こ]み用紙[ようし]にご住所[じゅうしょ]とお名前[なまえ]をお書[か]きください。
+? ③ I'll make your membership card right away. // ③ Farei o cartão de sócio em um instante. | すぐに会員[かいいん]カードをお作[つく]りします。
+
+# I 178a
+* Text: I 171b. | Texto: I 171b.
+? ① it becomes free // ① será gratuito | 無料[むりょう]になります
+? ② is valid // ② têm validade | 有効[ゆうこう]です
+? ③ back // ③ verso | 裏[うら]
+? ④ list of shops // ④ lista das lojas | 店[みせ]の一覧[いちらん]
+
+# I 178b
+? ① 無料[むりょう] | むりょう
+? ② 半年間有効[はんとしかんゆうこう] | はんとしかんゆうこう
+? ③ 裏[うら] | うら
+? ④ 一覧[いちらん] | いちらん
+? ① If you rent a DVD, you'll earn points. // ① Ao alugar um DVD, acumulará pontos. | DVDをお借[か]りになりますと、ポイントがたまります。
+? ② You can use it at any shop in the same chain. // ② Pode ser usado em loja da mesma rede. | 同[おな]じチェーンの店[みせ]なら、お使[つか]いになれます。
+? ③ There's a list of shops on the back of the card; please use it. // ③ No verso do cartão há uma lista das lojas, utilize-as. | カードの裏[うら]に店[みせ]の一覧[いちらん]がありますので、ご利用[りよう]ください。
+
+# I 179a
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+? まずこちらの会員[かいいん]規約[きやく]を…。 | お読[よ]みください
+? 申[もう]し込[こ]み用紙[ようし]にご住所[じゅうしょ]とお名前[なまえ]を…。 | お書[か]きください
+? すぐに会員[かいいん]カードを…。 | お作[つく]りします
+? 次回[じかい]からDVDを…と、一[いち]本[ほん]につき一[いち]点[てん]ずつ、ポイントがたまります。 | お借[か]りになります
+? 同[おな]じチェーンの店[みせ]なら、…。 | お使[つか]いになれます
+? カードの裏[うら]に店[みせ]の一覧[いちらん]がありますので、…。 | ご利用[りよう]ください
+
+# I 179b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の問題[もんだい]に答[こた]えなさい。 | Answer the questions about the text. | Responda às perguntas sobre o texto.
+? ① DVDを借[か]りて、ポイントがたまるとどうなりますか。 | ポイントが十[じゅう]点[てん]たまると、DVDが一[いち]本[ほん]無料[むりょう]になります。
+? ② 会員[かいいん]カードはほかの店[みせ]でも使[つか]えますか。 | 同[おな]じチェーンの店[みせ]なら使[つか]えます。
+
+# I 180a
+! 漢字[かんじ]を書[か]きなさい。 | Write the kanji. | Escreva os kanji.
+? 会員[かいいん]きやく ／ 申[もう]しこみ用紙[ようし] ／ 運転[うんてん]めんきょ証[しょう] ／ お かりになります | 会員[かいいん]規約[きやく] ／ 申[もう]し込[こ]み用紙[ようし] ／ 運転[うんてん]免許[めんきょ]証[しょう] ／ お借[か]りになります
+? 半年[はんとし]間[かん]有[ゆう]こう ／ カードの うら ／ 店[みせ]の一[いち]らん | 半年[はんとし]間[かん]有効[ゆうこう] ／ カードの裏[うら] ／ 店[みせ]の一覧[いちらん]
+* Kanji: 裏 · 規 · 込 · 覧 · 許 · 借 · 免 · 効 | Kanji: 裏 · 規 · 込 · 覧 · 許 · 借 · 免 · 効
+
+# I 180b
+! 訳[わけ]を見[み]て、文章[ぶんしょう]を日本語[にほんご]にしなさい。 | Write the text in Japanese from the translation. | Passe o texto para o japonês a partir da tradução.
+? Then please first read these membership terms. I'll make your card right away. // Então, por favor, leia primeiro este contrato de sócio. Farei o cartão de sócio em um instante. | まずこちらの会員[かいいん]規約[きやく]をお読[よ]みください。すぐに会員[かいいん]カードをお作[つく]りします。
+? From next time, each DVD you rent earns you one point. // Da próxima vez em diante, ao alugar um DVD, a cada um acumulará um ponto. | 次回[じかい]からDVDをお借[か]りになりますと、一[いち]本[ほん]につき一[いち]点[てん]ずつ、ポイントがたまります。
+? There's a list of shops on the back of the card, so please use it. // No verso do cartão há uma lista das lojas, utilize-as, por favor. | カードの裏[うら]に店[みせ]の一覧[いちらん]がありますので、ご利用[りよう]ください。

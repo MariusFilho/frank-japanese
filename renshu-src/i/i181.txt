@@ -1,0 +1,174 @@
+title: I 181–190 · Respect 4: my part-time job | I 181–190 · Respeito 4: meu trabalho temporário
+description: 尊敬の気持ち 4: a year in Japan and a slip with honorifics; 〜てもらう, 〜ていただく and causative + てもらう / ていただく. | 尊敬の気持ち 4: um ano no Japão e um deslize com a linguagem honorífica; 〜てもらう, 〜ていただく e causativa + てもらう / ていただく.
+
+# I 181a
+@ 尊敬[そんけい]の気持[きも]ち4 | Respect 4 | Sentimento de respeito 4
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線[かせん]部[ぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 私[わたし]~I~eu|が~(subject)~(sujeito)|日本[にほん]~Japan~Japão|に~(to/at)~(a/em)|来[き]て~来[く]る~to come~vir|、~,~,|今月[こんげつ]~this month~este mês|で~at, by, with~em, com|一[いち]年[ねん]~one year~um ano|に~(to/at)~(a/em)|なる~to become~ficar, tornar-se|。~.~.
+= This month makes one year since I came to Japan. | Desde que eu vim ao Japão, completo um ano este mês.
+> 昼[ひる]~noon~meio-dia|は~(topic)~(tópico)|日本語[にほんご]~Japanese (language)~japonês (língua)|学校[がっこう]~school~escola|に~(to/at)~(a/em)|通[かよ]い~通[かよ]う~to attend, commute~frequentar|、~,~,|夜[よる]~night~noite|は~(topic)~(tópico)|友達[ともだち]~friend~amigo|に~(to/at)~(a/em)|紹介[しょうかい]してもらった~紹介[しょうかい]する~(to do) introduction~(fazer) apresentação|コンビニ~convenience store~loja de conveniência|で~at, by, with~em, com|アルバイト~part-time job~trabalho temporário|を~(object)~(objeto)|している~する~to do~fazer|。~.~.
+= By day I go to a Japanese school, and at night I work part-time at a convenience store a friend introduced me to. | Durante o dia, frequento a escola de japonês e, à noite, faço trabalho temporário em uma loja de conveniência que me foi apresentada por um amigo.
+/
+> 日本[にほん]~Japan~Japão|に~(to/at)~(a/em)|来[き]た~来[く]る~to come~vir|ばかり~only~só|の~'s~de|頃[ころ]~around~por volta de|は~(topic)~(tópico)|、~,~,|日本語[にほんご]~Japanese (language)~japonês (língua)|が~(subject)~(sujeito)|下手[へた]で~unskillful~desajeitado|苦労[くろう]した~苦労[くろう]する~(to do) hardship~(fazer) sofrimento, dificuldade|。~.~.
+= When I had just arrived in Japan, my Japanese was poor and I struggled. | Quando havia acabado de chegar ao Japão, sofri porque não tinha habilidades com o japonês.
+> 特[とく]に~especially~especialmente|敬語[けいご]~honorific language~linguagem de tratamento|の~'s~de|使[つか]い方[かた]~way of using~modo de usar|に~(to/at)~(a/em)|は~(topic)~(tópico)|頭[あたま]~head~cabeça|を~(object)~(objeto)|悩[なや]ませた~悩[なや]む~to be troubled~afligir-se|。~.~.
+= Honorifics especially gave me headaches. | Principalmente, o uso da linguagem de tratamento confundia minha cabeça.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|コンビニ~convenience store~loja de conveniência|の~'s~de|店長[てんちょう]~store manager~gerente da loja|に~(to/at)~(a/em)|、~,~,|日本語[にほんご]~Japanese (language)~japonês (língua)|について~about~sobre|、~,~,|いろいろな~various~vários|こと~thing, matter~coisa, fato|を~(object)~(objeto)|教[おし]えていただいた~教[おし]える~to teach~ensinar|。~.~.
+= The store manager kindly taught me many things about Japanese. | Muitas coisas a respeito da língua japonesa me foram ensinadas pelo gerente da loja de conveniência.
++ 店長[てんちょう]~store manager~gerente da loja
+? ① convenience store // ① loja de conveniência | コンビニ
+? ② struggled // ② sofri | 苦労[くろう]した
+? ③ honorific language // ③ linguagem de tratamento | 敬語[けいご]
+? ④ gave (me) headaches // ④ confundia minha cabeça | 頭[あたま]を悩[なや]ませた
+* Kanji: 労 · 敬 · 悩 | Kanji: 労 · 敬 · 悩
+
+# I 181b
+> ある~to exist, have~haver, ter|とき~when, time~quando|、~,~,|私[わたし]~I~eu|は~(topic)~(tópico)|アルバイト~part-time job~trabalho temporário|を~(object)~(objeto)|休[やす]ませてもらいたくて~休[やす]む~to rest~descansar|、~,~,|店長[てんちょう]~store manager~gerente da loja|に~(to/at)~(a/em)|「~“~“|明日[あした]~tomorrow~amanhã|は~(topic)~(tópico)|休暇[きゅうか]~leave, day off~folga|を~(object)~(objeto)|取[と]っていただきます~取[と]る~to take~pegar|。~.~.|」~”~”|と~with; (quote)~com; (citação)|言[い]ってしまった~言[い]う~to say~dizer|。~.~.
+= Once, wanting a day off work, I ended up saying to the manager, “Tomorrow I will have you take a day off.” | Certa vez, eu queria que me permitisse descansar no trabalho, e acabei dizendo para o gerente: “Amanhã gostaria que tirasse um descanso.”
+> 店長[てんちょう]~store manager~gerente da loja|は~(topic)~(tópico)|笑[わら]いながら~笑[わら]う~to laugh~rir|、~,~,|「~“~“|はい~yes~sim|、~,~,|休[やす]みます~休[やす]む~to rest~descansar|。~.~.|」~”~”|と~with; (quote)~com; (citação)|おっしゃった~おっしゃる~to say (hon.)~dizer (hon.)|。~.~.
+= The manager laughed and said, “All right, I'll take the day off.” | O gerente, rindo, me disse: “Sim, descansarei.”
+/
+> 自分[じぶん]~oneself~si mesmo|が~(subject)~(sujeito)|休[やす]みたいのなら~休[やす]む~to rest~descansar|、~,~,|本当[ほんとう]は~actually~na realidade|「~“~“|休暇[きゅうか]~leave, day off~folga|を~(object)~(objeto)|取[と]らせていただきます~取[と]る~to take~pegar|。~.~.|」~”~”|と~with; (quote)~com; (citação)|言[い]わなければならない~言[い]う~to say~dizer|。~.~.
+= If I want to rest myself, I should really say, “I'd like to take a day off.” | Se você quer descansar, na realidade, deve dizer: “Gostaria de tirar um descanso.”
+> それなのに~even so~mesmo assim|私[わたし]~I~eu|は~(topic)~(tópico)|、~,~,|店長[てんちょう]~store manager~gerente da loja|に~(to/at)~(a/em)|「~“~“|休[やす]んでください~休[やす]む~to rest~descansar|。~.~.|」~”~”|という~called, that~chamado, que|意味[いみ]~meaning, sense~sentido|の~'s~de|こと~thing, matter~coisa, fato|を~(object)~(objeto)|言[い]ってしまったのだ~言[い]う~to say~dizer|。~.~.
+= Yet I ended up telling the manager, in effect, “Please take a rest.” | No entanto, eu acabei dizendo ao gerente, no sentido de “Descanse, por favor.”
+? ① I'll have you take a day off // ① gostaria que tirasse um descanso | 休暇[きゅうか]を取[と]っていただきます
+? ② said (hon.) // ② disse | おっしゃった
+? ③ want to rest // ③ quer descansar | 休[やす]みたい
+* Kanji: 暇 · 取 | Kanji: 暇 · 取
+
+# I 182a
+* 〜てもらう: you receive a favor from someone. | 〜てもらう: receber um benefício da ação de outra pessoa.
+? Ex. 紹介[しょうかい]する | 紹介[しょうかい]してもらう → 紹介[しょうかい]してもらった
+? ① 作[つく]る | 作[つく]ってもらう → 作[つく]ってもらった
+? ② むく | むいてもらう → むいてもらった
+? ③ つめる | つめてもらう → つめてもらった
+? ④ 発表[はっぴょう]する | 発表[はっぴょう]してもらう → 発表[はっぴょう]してもらった
+
+# I 182b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences as in the example. | Reescreva as frases conforme o exemplo.
+? Ex. 友達[ともだち]がアルバイトを紹介[しょうかい]してくれた。 | 友達[ともだち]にアルバイトを紹介[しょうかい]してもらった。
+? ① 友達[ともだち]が日本[にほん]料理[りょうり]を作[つく]ってくれた。 | 友達[ともだち]に日本[にほん]料理[りょうり]を作[つく]ってもらった。
+? ② 母[はは]がパイナップルの皮[かわ]をむいてくれた。 | 母[はは]にパイナップルの皮[かわ]をむいてもらった。
+? ③ 友達[ともだち]が手作[てづく]りのクッキーを箱[はこ]につめてくれた。 | 友達[ともだち]に手作[てづく]りのクッキーを箱[はこ]につめてもらった。
+? ④ めぐみがクラスを代表[だいひょう]して発表[はっぴょう]してくれた。 | めぐみにクラスを代表[だいひょう]して発表[はっぴょう]してもらった。
++ パイナップル~pineapple~abacaxi
++ 手作[てづく]り~handmade~feito à mão
+
+# I 183a
+* 〜ていただく: humble form of 〜てもらう. | 〜ていただく: linguagem de modéstia de 〜てもらう.
+? Ex. 教[おし]える | 教[おし]えてもらう → 教[おし]えていただく
+? ① 送[おく]る | 送[おく]ってもらう → 送[おく]っていただく
+? ② ぬる | ぬってもらう → ぬっていただく
+? ③ 助[たす]ける | 助[たす]けてもらう → 助[たす]けていただく
+? ④ 案内[あんない]する | 案内[あんない]してもらう → 案内[あんない]していただく
+
+# I 183b
+? Ex. 店長[てんちょう]が敬語[けいご]の使[つか]い方[かた]を教[おし]えてくださった。 | 店長[てんちょう]に敬語[けいご]の使[つか]い方[かた]を教[おし]えていただいた。
+? ① 先生[せんせい]が写真[しゃしん]を送[おく]ってくださった。 | 先生[せんせい]に写真[しゃしん]を送[おく]っていただいた。
+? ② 保健[ほけん]室[しつ]の先生[せんせい]が薬[くすり]をぬってくださった。 | 保健[ほけん]室[しつ]の先生[せんせい]に薬[くすり]をぬっていただいた。
+? ③ ある男[おとこ]の人[ひと]が妹[いもうと]を助[たす]けてくださった。 | ある男[おとこ]の人[ひと]に妹[いもうと]を助[たす]けていただいた。
+? ④ 太田[おおた]さんが会場[かいじょう]を案内[あんない]してくださった。 | 太田[おおた]さんに会場[かいじょう]を案内[あんない]していただいた。
++ 保健[ほけん]室[しつ]~school infirmary~enfermaria
+
+# I 184a
+* Causative stem + てもらう: a softer way to ask permission for what you want to do. | Radical da forma causativa + てもらう: forma de suavizar a intenção do falante.
+? Ex. 休[やす]む | 休[やす]ませる → 休[やす]ませてもらう
+? ① 試[ため]す | 試[ため]させる → 試[ため]させてもらう
+? ② 言[い]う | 言[い]わせる → 言[い]わせてもらう
+? ③ 努[つと]める | 努[つと]めさせる → 努[つと]めさせてもらう
+? ④ 下宿[げしゅく]する | 下宿[げしゅく]させる → 下宿[げしゅく]させてもらう
+
+# I 184b
+? Ex. 明日[あした]はアルバイトを休[やす]む。 | 明日[あした]はアルバイトを休[やす]ませてもらいます。
+? ① 買[か]う前[まえ]に製品[せいひん]の性能[せいのう]を試[ため]す。 | 買[か]う前[まえ]に製品[せいひん]の性能[せいのう]を試[ため]させてもらいます。
+? ② この問題[もんだい]について、あなたにひとことだけ言[い]う。 | この問題[もんだい]について、あなたにひとことだけ言[い]わせてもらいます。
+? ③ 皆[みな]の期待[きたい]にこたえられるよう努[つと]める。 | 皆[みな]の期待[きたい]にこたえられるよう努[つと]めさせてもらいます。
+? ④ 父[ちち]の友人[ゆうじん]の山田[やまだ]さんの家[いえ]に下宿[げしゅく]する。 | 父[ちち]の友人[ゆうじん]の山田[やまだ]さんの家[いえ]に下宿[げしゅく]させてもらいます。
++ ひとこと~a word~uma palavra
++ 期待[きたい]にこたえる~to live up to expectations~corresponder às expectativas
+
+# I 185a
+* Causative stem + ていただく: humble form of the causative + てもらう. | Radical da forma causativa + ていただく: modéstia da causativa + てもらう.
+? Ex. 取[と]る | 取[と]らせてもらう → 取[と]らせていただく
+? ① 運[はこ]ぶ | 運[はこ]ばせてもらう → 運[はこ]ばせていただく
+? ② 伝[つた]える | 伝[つた]えさせてもらう → 伝[つた]えさせていただく
+? ③ 歌[うた]う | 歌[うた]わせてもらう → 歌[うた]わせていただく
+? ④ おじゃまする | おじゃまさせてもらう → おじゃまさせていただく
+
+# I 185b
+? Ex. 明日[あした]は休暇[きゅうか]を取[と]る。 | 明日[あした]は休暇[きゅうか]を取[と]らせていただきます。
+? ① 明日[あした]の十時[じゅうじ]に引[ひ]っこしの荷物[にもつ]を運[はこ]ぶ。 | 明日[あした]の十時[じゅうじ]に引[ひ]っこしの荷物[にもつ]を運[はこ]ばせていただきます。
+? ② 集合[しゅうごう]時間[じかん]を皆[みな]に伝[つた]える。 | 集合[しゅうごう]時間[じかん]を皆[みな]に伝[つた]えさせていただきます。
+? ③ 皆[みな]さんの前[まえ]で一[いち]曲[きょく]歌[うた]う。 | 皆[みな]さんの前[まえ]で一[いち]曲[きょく]歌[うた]わせていただきます。
+? ④ 来週[らいしゅう]、先生[せんせい]の研究[けんきゅう]室[しつ]におじゃまする。 | 来週[らいしゅう]、先生[せんせい]の研究[けんきゅう]室[しつ]におじゃまさせていただきます。
+
+# I 186a
+* 作[つく]ってもらいます (〜てもらう: receive a favor) · 教[おし]えていただきます (〜ていただく: humble) · 言[い]わせてもらいます (causative + てもらう: softened request) · 歌[うた]わせていただきます (causative + ていただく: humble). | 作[つく]ってもらいます (〜てもらう: receber um favor) · 教[おし]えていただきます (〜ていただく: modéstia) · 言[い]わせてもらいます (causativa + てもらう: suavizar) · 歌[うた]わせていただきます (causativa + ていただく: modéstia).
+
+# I 186b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。 | Write the sentences in Japanese. | Escreva as frases em japonês.
+? ① A friend made me a Japanese dish. (〜てもらう, plain) // ① O prato japonês me foi preparado por um amigo. (〜てもらう, informal) | 友達[ともだち]に日本[にほん]料理[りょうり]を作[つく]ってもらった。
+? ② The manager taught me how to use honorifics. (〜ていただく, plain) // ② O gerente me ensinou o uso da linguagem de tratamento. (〜ていただく, informal) | 店長[てんちょう]に敬語[けいご]の使[つか]い方[かた]を教[おし]えていただいた。
+? ③ About this issue, let me say just one thing to you. (〜もらう, polite) // ③ Sobre esta questão, permita-me dizer só uma coisa. (〜もらう, formal) | この問題[もんだい]について、あなたにひとことだけ言[い]わせてもらいます。
+? ④ I'd like to sing a song in front of everyone. (〜ていただく, polite) // ④ Gostaria de cantar uma canção na frente de todos. (〜ていただく, formal) | 皆[みな]さんの前[まえ]で一[いち]曲[きょく]歌[うた]わせていただきたいです。
+? ⑤ A friend packed homemade cookies in a box for me. (〜もらう, plain) // ⑤ Um amigo embalou os cookies caseiros numa caixa. (〜もらう, informal) | 友達[ともだち]に手作[てづく]りのクッキーを箱[はこ]につめてもらった。
+? ⑥ Mr. Ota showed me around the venue. (〜ていただく, plain) // ⑥ Ota-san me mostrou o local do evento. (〜ていただく, informal) | 太田[おおた]さんに会場[かいじょう]を案内[あんない]していただいた。
+? ⑦ Next week I'd like to visit the teacher's office. (〜ていただく, plain) // ⑦ Na próxima semana, gostaria de visitar o laboratório do professor. (〜ていただく, informal) | 来週[らいしゅう]、先生[せんせい]の研究[けんきゅう]室[しつ]におじゃまさせていただきたい。
+
+# I 187a
+* Text: I 181a in the polite style. | Texto: I 181a no estilo formal.
+? ① was bad at // ① não tinha habilidades | 下手[へた]
+? ② struggled // ② sofri | 苦労[くろう]しました
+? ③ honorific language // ③ linguagem de tratamento | 敬語[けいご]
+? ④ gave (me) headaches // ④ confundia a cabeça | 頭[あたま]を悩[なや]ませました
+
+# I 187b
+! 下線[かせん]部[ぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings in hiragana. | Escreva a leitura em hiragana.
+? ① 下手[へた] | へた
+? ② 苦労[くろう] | くろう
+? ③ 敬語[けいご] | けいご
+? ④ 悩[なや]ませました | なやませました
+? ① At night I work part-time at a convenience store a friend introduced me to. // ① À noite, trabalho numa loja de conveniência que um amigo me apresentou. | 夜[よる]は友達[ともだち]に紹介[しょうかい]してもらったコンビニでアルバイトをしています。
+? ② When I had just arrived in Japan, my Japanese was poor and I struggled. // ② Quando acabei de chegar ao Japão, sofri por não saber japonês. | 日本[にほん]に来[き]たばかりの頃[ころ]は、日本語[にほんご]が下手[へた]で苦労[くろう]しました。
+? ③ The store manager taught me many things about Japanese. // ③ O gerente da loja me ensinou muitas coisas sobre o japonês. | コンビニの店長[てんちょう]に、日本語[にほんご]について、いろいろなことを教[おし]えていただきました。
+
+# I 188a
+* Text: I 181b in the polite style. | Texto: I 181b no estilo formal.
+? ① store manager // ① gerente | 店長[てんちょう]
+? ② in truth // ② na realidade | 本当[ほんとう]は
+? ③ I'd like to take a day off (humble) // ③ gostaria de tirar um descanso (modéstia) | 休暇[きゅうか]を取[と]らせていただきます
+
+# I 188b
+? ① 店長[てんちょう] | てんちょう
+? ② 休暇[きゅうか] | きゅうか
+? ③ 取[と]らせて | とらせて
+? ④ 意味[いみ] | いみ
+? ① Wanting a day off, I ended up saying to the manager, “Tomorrow I will have you take a day off.” // ① Querendo folga, acabei dizendo ao gerente: “Amanhã gostaria que tirasse um descanso.” | 私[わたし]はアルバイトを休[やす]ませてもらいたくて、店長[てんちょう]に「明日[あした]は休暇[きゅうか]を取[と]っていただきます。」と言[い]ってしまいました。
+? ② I'd like to take a day off. // ② Gostaria de tirar um descanso. | 休暇[きゅうか]を取[と]らせていただきます。
+? ③ Please take a rest. // ③ Descanse, por favor. | 休[やす]んでください。
+
+# I 189a
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+? 夜[よる]は友達[ともだち]に…コンビニでアルバイトをしている。 | 紹介[しょうかい]してもらった
+? 日本語[にほんご]について、いろいろなことを…。 | 教[おし]えていただいた
+? あるとき、私[わたし]はアルバイトを…、店長[てんちょう]に「明日[あした]は休暇[きゅうか]を取[と]っていただきます。」と言[い]ってしまった。 | 休[やす]ませてもらいたくて
+? 本当[ほんとう]は「休暇[きゅうか]を…。」と言[い]わなければならない。 | 取[と]らせていただきます
+? それなのに私[わたし]は、店長[てんちょう]に「…。」という意味[いみ]のことを言[い]ってしまったのだ。 | 休[やす]んでください
+
+# I 189b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の問題[もんだい]に答[こた]えなさい。 | Answer the questions about the text. | Responda às perguntas sobre o texto.
+? ① 日本[にほん]に来[き]たばかりの頃[ころ]、特[とく]に何[なに]に頭[あたま]を悩[なや]ませましたか。 | 敬語[けいご]の使[つか]い方[かた]に頭[あたま]を悩[なや]ませました。
+? ② 自分[じぶん]が休[やす]みたいのなら、何[なに]と言[い]わなければなりませんか。 | 「休暇[きゅうか]を取[と]らせていただきます。」と言[い]わなければなりません。
+
+# I 190a
+! 漢字[かんじ]を書[か]きなさい。 | Write the kanji. | Escreva os kanji.
+? しょうかい ／ その ころ ／ く ろう ／ けい 語[かたり] ／ 頭[あたま]を なや ませた | 紹介[しょうかい] ／ その頃[ころ] ／ 苦労[くろう] ／ 敬語[けいご] ／ 頭[あたま]を悩[なや]ませた
+? 休[きゅう] か を と って ／ い 味[あじ] | 休暇[きゅうか]を取[と]って ／ 意味[いみ]
+* Kanji: 介 · 意 · 悩 · 取 · 暇 · 敬 · 頃 · 労 | Kanji: 介 · 意 · 悩 · 取 · 暇 · 敬 · 頃 · 労
+
+# I 190b
+! 訳[わけ]を見[み]て、文章[ぶんしょう]を日本語[にほんご]にしなさい。 | Write the text in Japanese from the translation. | Passe o texto para o japonês a partir da tradução.
+? This month makes one year since I came to Japan. // Desde que vim ao Japão, completo um ano este mês. | 私[わたし]が日本[にほん]に来[き]て、今月[こんげつ]で一[いち]年[ねん]になる。
+? Honorifics especially gave me headaches. // Principalmente, o uso da linguagem de tratamento confundia minha cabeça. | 特[とく]に敬語[けいご]の使[つか]い方[かた]には頭[あたま]を悩[なや]ませた。
+? If I want to rest myself, I should really say, “I'd like to take a day off.” // Se quero descansar, na realidade devo dizer: “Gostaria de tirar um descanso.” | 自分[じぶん]が休[やす]みたいのなら、本当[ほんとう]は「休暇[きゅうか]を取[と]らせていただきます。」と言[い]わなければならない。
