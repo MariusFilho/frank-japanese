@@ -1,0 +1,175 @@
+title: I 71–80 · Describing circumstances 3: ものだ, ことだ | I 71–80 · Descrição de circunstância 3: ものだ, ことだ
+description: Learning a foreign language; …ものだ (it's natural / how I used to), …ことだ (you'd better) and …ことはない (no need to). | Aprender uma língua estrangeira; …ものだ (é natural / como eu fazia), …ことだ (é melhor) e …ことはない (não há motivo para).
+
+# I 71a
+@ 状況[じょうきょう]説明[せつめい]3 | Describing circumstances 3 | Descrição de circunstância 3
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線[かせん]部[ぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 自分[じぶん]~oneself~si mesmo|の~'s~de|国[くに]~country~país|に~(to/at)~(a/em)|いながら~いる~to be, exist~estar, haver|外国[がいこく]語[ご]~foreign language~língua estrangeira|を~(object)~(objeto)|学[まな]ぶの~to learn~aprender|は~(topic)~(tópico)|、~,~,|難[むずか]しい~difficult~difícil|ものだ~thing~coisa|。~.~.
+= Learning a foreign language while staying in your own country is naturally hard. | Estudar uma língua estrangeira estando no seu próprio país é mesmo difícil.
+> 一生[いっしょう]~lifetime~vida toda|けんめい~hard, earnestly~com afinco|表現[ひょうげん]~expression~expressão|を~(object)~(objeto)|覚[おぼ]えて~覚[おぼ]える~to learn, remember~aprender, lembrar|も~also, even~também, até|、~,~,|それ~that~isso|を~(object)~(objeto)|実際[じっさい]~actually~na prática|に~(to/at)~(a/em)|使[つか]う~to use~usar|機会[きかい]~opportunity~oportunidade|が~(subject)~(sujeito)|ない~not, there is not~não, não há|から~because~porque|だ~is~é|。~.~.
+= Because even if you work hard memorizing expressions, you have no chance to actually use them. | É porque, mesmo estudando as expressões com afinco, não há oportunidade para utilizar na prática.
+> 言葉[ことば]~word, language~palavra, língua|は~(topic)~(tópico)|実際[じっさい]~actually~na prática|に~(to/at)~(a/em)|使[つか]ってみなければ~使[つか]う~to use~usar|、~,~,|身[み]~body, oneself~corpo, si|に~(to/at)~(a/em)|つかない~つく~to attach, stick~fixar-se|。~.~.
+= A language won't stick unless you actually try using it. | A língua, se não tentar utilizar na prática, não se assimila.
+/
+> 外国[がいこく]人[じん]~foreigner~estrangeiro|と~with; (quote)~com; (citação)|同[おな]じ~same~mesmo|よう~like, way~como, jeito|に~(to/at)~(a/em)|話[はな]せる~can speak~conseguir falar|よう~like, way~como, jeito|に~(to/at)~(a/em)|なりたいなら~なる~to become~ficar, tornar-se|、~,~,|その~that~esse|国[くに]~country~país|に~(to/at)~(a/em)|行[い]って~行[い]く~to go~ir|、~,~,|何[なん]年[ねん]~how many years~quantos anos|か~(question)~(pergunta)|住[す]む~to live~morar|ことだ~thing, matter~coisa, fato|。~.~.
+= If you want to speak like a native, you'd better go to that country and live there for some years. | Se quer tornar-se capaz de falar como o estrangeiro é melhor ir a esse país e morar por alguns anos.
+> でも~even~mesmo|、~,~,|それ~that~isso|は~(topic)~(tópico)|誰[だれ]~who~quem|に~(to/at)~(a/em)|でも~even~mesmo|できる~can, be able~poder, conseguir|ことで~thing, matter~coisa, fato|は~(topic)~(tópico)|ない~not, there is not~não, não há|。~.~.
+= But that's not something just anyone can do. | Mas isso não é algo que qualquer um consegue fazer.
+? ① expressions // ① expressões | 表現[ひょうげん]
+? ② in practice // ② na prática | 実際[じっさい]に
+? ③ won't stick // ③ não se assimila | 身[み]につかない
+? ④ anyone // ④ qualquer um | 誰[だれ]にでも
+* Kanji: 現 · 誰 | Kanji: 現 · 誰
+
+# I 71b
+> 昔[むかし]~long ago~antigamente|は~(topic)~(tópico)|よく~often, well~muitas vezes, bem|ペンフレンド~pen pal~amigo por correspondência|を~(object)~(objeto)|作[つく]って~作[つく]る~to make~fazer, preparar|文通[ぶんつう]した~文通[ぶんつう]する~(to do) exchanging letters~(fazer) troca de cartas|ものだ~thing~coisa|。~.~.
+= In the old days we used to make pen pals and write letters. | Antigamente costumava fazer amigos por correspondência e como trocávamos cartas!
+> 今[いま]~now~agora|は~(topic)~(tópico)|インターネット~internet~internet|が~(subject)~(sujeito)|発達[はったつ]した~発達[はったつ]する~(to do) development~(fazer) desenvolvimento|ので~so, because~por isso|、~,~,|外国[がいこく]人[じん]~foreigner~estrangeiro|と~with; (quote)~com; (citação)|も~also, even~também, até|簡単[かんたん]に~easy~fácil|メール~e-mail~e-mail|交換[こうかん]~exchange~troca|が~(subject)~(sujeito)|できる~can, be able~poder, conseguir|し~and also~e também|、~,~,|チャット~chat~chat|も~also, even~também, até|できる~can, be able~poder, conseguir|。~.~.
+= Now that the internet has developed, you can easily exchange e-mails with foreigners, and chat too. | Agora, por causa do desenvolvimento da internet, é possível fazer a troca de e-mails facilmente com os estrangeiros e também participar de chats.
+/
+> 外国[がいこく]語[ご]~foreign language~língua estrangeira|の~'s~de|教材[きょうざい]~teaching materials~material didático|や~and~e|CD~CD~CD|も~also, even~também, até|豊富[ほうふ]だ~plentiful~abundante|し~and also~e também|、~,~,|映画[えいが]~movie~filme|や~and~e|DVD~DVD~DVD|を~(object)~(objeto)|使[つか]って~使[つか]う~to use~usar|学習[がくしゅう]する~(to do) study, learning~(fazer) aprendizado|方法[ほうほう]~method~método|も~also, even~também, até|ある~to exist, have~haver, ter|。~.~.
+= There are plenty of foreign-language materials and CDs, and you can also study with movies and DVDs. | Há também materiais didáticos e CDs estrangeiros em abundância e há também o recurso de estudar usando filmes e DVDs.
+> だから~so~por isso|必[かなら]ずしも~not necessarily~não necessariamente|、~,~,|留学[りゅうがく]する~to study abroad~estudar no exterior|こと~thing, matter~coisa, fato|は~(topic)~(tópico)|ない~not, there is not~não, não há|。~.~.
+= So there's no real need to study abroad. | Por isso não há necessariamente motivo para estudar no exterior.
+> ただ~only; however~apenas; porém|、~,~,|外国[がいこく]語[ご]~foreign language~língua estrangeira|の~'s~de|学習[がくしゅう]~study, learning~aprendizado|に~(to/at)~(a/em)|王道[おうどう]~royal road, shortcut~atalho, caminho fácil|は~(topic)~(tópico)|ない~not, there is not~não, não há|。~.~.
+= Still, there's no royal road to learning a foreign language. | Todavia, não há um atalho para o aprendizado de uma língua estrangeira.
+> 毎日[まいにち]~every day~todos os dias|、~,~,|こつこつ~steadily~de forma constante|と~and/with~e/com|努力[どりょく]する~(to do) effort~(fazer) esforço|こと~thing, matter~coisa, fato|が~(subject)~(sujeito)|重要[じゅうよう]だ~important~importante|。~.~.
+= What matters is making a steady effort every day. | O importante é o fato de se esforçar de forma contínua e diária.
+? ① pen pal // ① amigos por correspondência | ペンフレンド
+? ② teaching materials // ② materiais didáticos | 教材[きょうざい]
+? ③ plentiful // ③ em abundância | 豊富[ほうふ]だ
+? ④ making an effort // ④ fato de se esforçar | 努力[どりょく]すること
++ 文通[ぶんつう]~exchanging letters~troca de cartas
++ 王道[おうどう]~royal road, shortcut~atalho, caminho fácil
++ こつこつ~steadily~de forma constante
+* 必[かなら]ずしも〜ない: not necessarily. | 必[かなら]ずしも〜ない: não é necessariamente.
+* Kanji: 豊 · 富 · 努 | Kanji: 豊 · 富 · 努
+
+# I 72a
+* い-adjective / non-past verb + ものだ: how things naturally are, common sense. | Adjetivo い, verbo no não pretérito + ものだ: sentimento de que é natural ou senso comum.
+? Ex. 難[むずか]しい → is naturally hard // Ex. 難[むずか]しい → ser mesmo difícil | 難[むずか]しいものだ
+? ① 速[はや]い | 速[はや]いものだ
+? ② 寝[ね]る | 寝[ね]るものだ
+? ③ わからない | わからないものだ
+? ④ なくなる | なくなるものだ
+
+# I 72b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences as in the example. | Reescreva as frases conforme o exemplo.
+? Ex. 外国[がいこく]語[ご]を身[み]につけるのは、難[むずか]しい。 | 外国[がいこく]語[ご]を身[み]につけるのは、難[むずか]しいものだ。
+? ① 時間[じかん]のたつのは速[はや]い。 | 時間[じかん]のたつのは速[はや]いものだ。
+? ② 子供[こども]は夜[よ]ふかししないで寝[ね]る。 | 子供[こども]は夜[よ]ふかししないで寝[ね]るものだ。
+? ③ 人[ひと]の心[こころ]は、なかなかわからない。 | 人[ひと]の心[こころ]は、なかなかわからないものだ。
+? ④ お金[かね]というものは、あっという間[ま]になくなる。 | お金[かね]というものは、あっという間[ま]になくなるものだ。
++ 夜[よ]ふかし~staying up late~ficar acordado até tarde
+
+# I 73a
+* Dictionary form + ことだ: advice — “you'd better…”, “you should…”. | Verbo no infinitivo + ことだ: sugestão ou conselho, “é melhor fazer”.
+? Ex. 住[す]む → you'd better live // Ex. 住[す]む → ser melhor morar | 住[す]むことだ
+? ① 休[やす]む | 休[やす]むことだ
+? ② 話[はな]し合[あ]う | 話[はな]し合[あ]うことだ
+? ③ 勉強[べんきょう]する | 勉強[べんきょう]することだ
+? ④ 働[はたら]く | 働[はたら]くことだ
+
+# I 73b
+? Ex. 外国[がいこく]語[ご]が話[はな]せるようになりたい。外国[がいこく]に住[す]む。 | 外国[がいこく]語[ご]が話[はな]せるようになりたいなら、外国[がいこく]に住[す]むことだ。
+? ① つかれている。少[すこ]し休[やす]む。 | つかれているなら、少[すこ]し休[やす]むことだ。
+? ② 意見[いけん]がまとまらない。全員[ぜんいん]で話[はな]し合[あ]う。 | 意見[いけん]がまとまらないなら、全員[ぜんいん]で話[はな]し合[あ]うことだ。
+? ③ 大学[だいがく]に入[はい]りたい。一生[いっしょう]けんめい勉強[べんきょう]する。 | 大学[だいがく]に入[はい]りたいなら、一生[いっしょう]けんめい勉強[べんきょう]することだ。
+? ④ お金[かね]が必要[ひつよう]だ。仕事[しごと]を見[み]つけて働[はたら]く。 | お金[かね]が必要[ひつよう]なら、仕事[しごと]を見[み]つけて働[はたら]くことだ。
++ まとまる~to come together, agree~chegar a um consenso
+
+# I 74a
+* Past form + ものだ: fond memory of the past — “I used to…”. | Verbo no pretérito + ものだ: lembrança do passado — “como eu fazia…”.
+? Ex. 文通[ぶんつう]する → how we used to write letters // Ex. 文通[ぶんつう]する → como trocava cartas! | 文通[ぶんつう]したものだ
+? ① 食[た]べる | 食[た]べたものだ
+? ② けんかをする | けんかをしたものだ
+? ③ 行[い]く | 行[い]ったものだ
+? ④ しかられる | しかられたものだ
+
+# I 74b
+? Ex. 昔[むかし]はよくペンフレンドを作[つく]って文通[ぶんつう]した。 | 昔[むかし]はよくペンフレンドを作[つく]って文通[ぶんつう]したものだ。
+? ① 日本[にっぽん]にいたときは、なっとうをよく食[た]べた。 | 日本[にっぽん]にいたときは、なっとうをよく食[た]べたものだ。
+? ② 小学生[しょうがくせい]の頃[ころ]は兄[あに]とよくけんかをした。 | 小学生[しょうがくせい]の頃[ころ]は兄[あに]とよくけんかをしたものだ。
+? ③ いなかでは友達[ともだち]と近[ちか]くの森[もり]へ遊[あそ]びに行[い]った。 | いなかでは友達[ともだち]と近[ちか]くの森[もり]へ遊[あそ]びに行[い]ったものだ。
+? ④ 以前[いぜん]はいたずらをして、先生[せんせい]にしかられた。 | 以前[いぜん]はいたずらをして、先生[せんせい]にしかられたものだ。
++ いたずら~mischief~travessura
+
+# I 75a
+* Dictionary form + ことはない: there's no need to. | Verbo no infinitivo + ことはない: não é preciso fazer.
+? Ex. 留学[りゅうがく]する → no need to study abroad // Ex. 留学[りゅうがく]する → não haver motivo para estudar no exterior | 留学[りゅうがく]することはない
+? ① 心配[しんぱい]する | 心配[しんぱい]することはない
+? ② あやまる | あやまることはない
+? ③ なやむ | なやむことはない
+? ④ 責任[せきにん]をとる | 責任[せきにん]をとることはない
+
+# I 75b
+? Ex. 学習[がくしゅう]する方法[ほうほう]はいろいろある。外国[がいこく]に留学[りゅうがく]する。 | 学習[がくしゅう]する方法[ほうほう]はいろいろあるから、外国[がいこく]に留学[りゅうがく]することはない。
+? ① ぼくも手[て]つだう。特[とく]に心配[しんぱい]する。 | ぼくも手[て]つだうから、特[とく]に心配[しんぱい]することはない。
+? ② 相手[あいて]が悪[わる]いのだ。こちらがあやまる。 | 相手[あいて]が悪[わる]いのだから、こちらがあやまることはない。
+? ③ いつでも会[あ]いに来[く]る。一人[ひとり]でなやむ。 | いつでも会[あ]いに来[く]るから、一人[ひとり]でなやむことはない。
+? ④ 彼[かれ]にも責任[せきにん]がある。君[きみ]だけが責任[せきにん]をとる。 | 彼[かれ]にも責任[せきにん]があるから、君[きみ]だけが責任[せきにん]をとることはない。
+
+# I 76a
+* Summary: 難[むずか]しいものだ (naturally) · 文通[ぶんつう]したものだ (used to) · 住[す]むことだ (you'd better) · 留学[りゅうがく]することはない (no need to). | Resumo: 難[むずか]しいものだ (é mesmo) · 文通[ぶんつう]したものだ (como eu fazia) · 住[す]むことだ (é melhor) · 留学[りゅうがく]することはない (não há motivo para).
+
+# I 76b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。ふつう体[たい]を使[つか]いなさい。 | Write the sentences in Japanese, plain style. | Escreva as frases em japonês, no estilo comum.
+? ① If you want to speak a foreign language, you'd better live abroad. // ① Se quiser falar uma língua estrangeira, é melhor morar no exterior. | 外国[がいこく]語[ご]が話[はな]せるようになりたいなら、外国[がいこく]に住[す]むことだ。
+? ② Mastering a foreign language is naturally hard. // ② Assimilar uma língua estrangeira é mesmo difícil. | 外国[がいこく]語[ご]を身[み]につけるのは、難[むずか]しいものだ。
+? ③ In the old days we used to make pen pals and write letters. // ③ Antigamente fazíamos amigos por correspondência e trocávamos cartas. | 昔[むかし]はよくペンフレンドを作[つく]って文通[ぶんつう]したものだ。
+? ④ I'll come see you any time, so there's no need to worry alone. // ④ Como venho a qualquer hora, não há motivo para sofrer sozinho. | いつでも会[あ]いに来[く]るから、一人[ひとり]でなやむことはない。
+? ⑤ If opinions don't come together, you'd better all talk it over. // ⑤ Se as opiniões não chegam a um consenso, é melhor dialogar com todos. | 意見[いけん]がまとまらないなら、全員[ぜんいん]で話[はな]し合[あ]うことだ。
+? ⑥ There are many ways to study, so there's no need to study abroad. // ⑥ Como há vários recursos, não há motivo para estudar no exterior. | 学習[がくしゅう]する方法[ほうほう]はいろいろあるから、外国[がいこく]に留学[りゅうがく]することはない。
+? ⑦ Time passes quickly. // ⑦ O passar das horas é rápido. | 時間[じかん]のたつのは速[はや]いものだ。
+? ⑧ I used to get scolded by the teacher for my pranks. // ⑧ Antigamente levava bronca do professor por fazer travessuras. | 以前[いぜん]はいたずらをして、先生[せんせい]にしかられたものだ。
+
+# I 77a
+* Text: I 71a in the polite style. | Texto: I 71a no estilo formal.
+? ① expressions // ① expressões | 表現[ひょうげん]
+? ② opportunity // ② oportunidade | 機会[きかい]
+? ③ won't stick // ③ não se assimila | 身[み]につきません
+? ④ anyone // ④ qualquer um | 誰[だれ]にでも
+
+# I 77b
+! 下線[かせん]部[ぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings in hiragana. | Escreva a leitura em hiragana.
+? ① 表現[ひょうげん] | ひょうげん
+? ② 実際[じっさい] | じっさい
+? ③ 外国人[がいこくじん] | がいこくじん
+? ④ 誰[だれ]にでも | だれにでも
+? ① Learning a foreign language while staying in your own country is naturally hard. // ① Estudar uma língua estrangeira estando no seu próprio país é mesmo difícil. | 自分[じぶん]の国[くに]にいながら外国[がいこく]語[ご]を学[まな]ぶのは、難[むずか]しいものです。
+? ② A language won't stick unless you actually try using it. // ② A língua, se não tentar utilizar na prática, não se assimila. | 言葉[ことば]は実際[じっさい]に使[つか]ってみなければ、身[み]につきません。
+? ③ If you want to speak like a native, you'd better go there and live for some years. // ③ Se quer falar como o estrangeiro, é melhor ir a esse país e morar por alguns anos. | 外国[がいこく]人[じん]と同[おな]じように話[はな]せるようになりたいなら、その国[くに]に行[い]って、何[なん]年[ねん]か住[す]むことです。
+
+# I 78a
+* Text: I 71b in the polite style. | Texto: I 71b no estilo formal.
+? ① e-mail exchange // ① troca de e-mails | メール交換[こうかん]
+? ② plentiful // ② em abundância | 豊富[ほうふ]だ
+? ③ royal road // ③ atalho | 王道[おうどう]
+? ④ making an effort // ④ fato de se esforçar | 努力[どりょく]すること
+
+# I 78b
+? ① 簡単[かんたん]に | かんたんに
+? ② 豊富[ほうふ] | ほうふ
+? ③ 努力[どりょく]する | どりょくする
+? ④ 重要[じゅうよう] | じゅうよう
+? ① In the old days we used to make pen pals and write letters. // ① Antigamente fazíamos amigos por correspondência e trocávamos cartas! | 昔[むかし]はよくペンフレンドを作[つく]って文通[ぶんつう]したものです。
+? ② So there's no real need to study abroad. // ② Por isso não há necessariamente motivo para estudar no exterior. | だから必[かなら]ずしも、留学[りゅうがく]することはありません。
+? ③ What matters is making a steady effort every day. // ③ O importante é se esforçar de forma contínua e diária. | 毎日[まいにち]、こつこつと努力[どりょく]することが重要[じゅうよう]です。
+
+# I 79a
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+? 自分[じぶん]の国[くに]にいながら外国[がいこく]語[ご]を学[まな]ぶのは、…。 | 難[むずか]しいものだ
+? その国[くに]に行[い]って、何[なん]年[ねん]か…。 | 住[す]むことだ
+? 昔[むかし]はよくペンフレンドを作[つく]って…。 | 文通[ぶんつう]したものだ
+? だから必[かなら]ずしも、…。 | 留学[りゅうがく]することはない
+
+# I 79b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の問題[もんだい]に答[こた]えなさい。 | Answer the questions about the text. | Responda às perguntas sobre o texto.
+? ① 実際[じっさい]に使[つか]ってみなければ、身[み]につかないものは何[なに]ですか。 | 言葉[ことば]です。
+? ② 外国[がいこく]語[ご]の学習[がくしゅう]には何[なに]が重要[じゅうよう]ですか。 | 毎日[まいにち]、こつこつと努力[どりょく]することが重要[じゅうよう]です。
+
+# I 80a
+! 漢字[かんじ]を書[か]きなさい。 | Write the kanji. | Escreva os kanji.
+? ひょうげん ／ みにつかない ／ すむ ／ だれにでも | 表現[ひょうげん] ／ 身[み]につかない ／ 住[す]む ／ 誰[だれ]にでも
+? きょうざい ／ ほうふ ／ どりょく | 教材[きょうざい] ／ 豊富[ほうふ] ／ 努力[どりょく]
+* Kanji: 富 · 住 · 誰 · 材 · 豊 · 現 · 努 · 身 | Kanji: 富 · 住 · 誰 · 材 · 豊 · 現 · 努 · 身

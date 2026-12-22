@@ -1,0 +1,188 @@
+title: I 81–90 · Describing circumstances 4: ということだ, 一方だ | I 81–90 · Descrição de circunstância 4: ということだ, 一方だ
+description: Japan's aging society; …ということだ (they say), …に過ぎない (no more than), …一方だ (keeps …ing) and …つつある (is …ing). | O envelhecimento da sociedade japonesa; …ということだ (dizem que), …に過ぎない (não passa de), …一方だ (só …) e …つつある (está …).
+
+# I 81a
+@ 状況[じょうきょう]説明[せつめい]4 | Describing circumstances 4 | Descrição de circunstância 4
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線[かせん]部[ぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 日本[にっぽん]~Japan~Japão|は~(topic)~(tópico)|世界一[せかいいち]~world's number one~primeiro do mundo|の~'s~de|長寿[ちょうじゅ]~longevity~longevidade|国家[こっか]だ~nation~nação|。~.~.
+= Japan is the country with the world's longest life expectancy. | O Japão é o primeiro país no mundo em longevidade.
+> 特[とく]に~especially~especialmente|女性[じょせい]~woman~mulher|は~(topic)~(tópico)|、~,~,|一九八六年[せんきゅうひゃくはちじゅうろくねん]~1986~1986|から~from~de, desde|二十五年[にじゅうごねん]~25 years~25 anos|以上[いじょう]~or more~ou mais|連続[れんぞく]~consecutive~consecutivo|で~at, by, with~em, com|世界一[せかいいち]だ~world's number one~primeiro do mundo|という~called, that~chamado, que|ことだ~thing, matter~coisa, fato|。~.~.
+= Women in particular, they say, have been first in the world for more than 25 years straight since 1986. | Principalmente as mulheres, desde 1986, há mais de 25 anos consecutivos, dizem que é o primeiro no mundo.
+> だが~but~mas|、~,~,|いい~good~bom|話[はなし]~talk, story~conversa, história|ばかり~only~só|で~is~é|は~(topic)~(tópico)|ない~not, there is not~não, não há|。~.~.
+= But it's not all good news. | Mas não são apenas histórias boas.
+/
+> 日本[にっぽん]~Japan~Japão|で~at, by, with~em, com|は~(topic)~(tópico)|、~,~,|社会[しゃかい]~society~sociedade|の~'s~de|高齢[こうれい]化[か]~aging (of society)~envelhecimento|が~(subject)~(sujeito)|急速[きゅうそく]に~rapid~rápido|進[すす]んでいる~進[すす]む~to advance~avançar|。~.~.
+= In Japan, society is aging rapidly. | No Japão, o envelhecimento da sociedade vem avançando rapidamente.
+> 一九七〇年[せんきゅうひゃくななじゅうねん]~1970~1970|、~,~,|六十五歳[ろくじゅうごさい]~65 years old~65 anos|以上[いじょう]~or more~ou mais|の~'s~de|人口[じんこう]~population~população|の~'s~de|比率[ひりつ]~ratio~proporção|は~(topic)~(tópico)|七[なな]~seven~sete|%~percent~por cento|に~(to/at)~(a/em)|過[す]ぎなかった~過[す]ぎる~to pass~passar|。~.~.
+= In 1970, the share of people aged 65 and over was no more than 7%. | Em 1970, a proporção da população com mais de 65 anos não passava de 7%.
+> それ~that~isso|が~(subject)~(sujeito)|、~,~,|二〇一〇年[にせんじゅうねん]~2010~2010|に~(to/at)~(a/em)|は~(topic)~(tópico)|二十三[にじゅうさん]~twenty-three~vinte e três|%~percent~por cento|まで~until~até|上昇[じょうしょう]している~上昇[じょうしょう]する~(to do) rise~(fazer) aumento|。~.~.
+= By 2010 it had risen to 23%. | E isso aumentou para 23% em 2010.
+? ① aging (of society) // ① envelhecimento | 高齢[こうれい]化[か]
+? ② rapidly // ② rapidamente | 急速[きゅうそく]に
+? ③ 65 and over // ③ mais de 65 anos | 六十五歳[ろくじゅうごさい]以上[いじょう]
+? ④ ratio, share // ④ proporção | 比率[ひりつ]
++ 長寿[ちょうじゅ]~longevity~longevidade
++ 国家[こっか]~nation~nação
++ 連続[れんぞく]~consecutive~consecutivo
++ 上昇[じょうしょう]~rise~aumento
+* Kanji: 齢 · 歳 · 率 | Kanji: 齢 · 歳 · 率
+
+# I 81b
+> 反対[はんたい]~opposite~contrário|に~(to/at)~(a/em)|、~,~,|子供[こども]~child~criança|の~'s~de|数[かず]~number~número|は~(topic)~(tópico)|減[へ]る~to decrease~diminuir|一方[いっぽう]だ~one way, only~só, cada vez mais|。~.~.
+= On the other hand, the number of children just keeps falling. | Por outro lado, o número de crianças só diminui.
+> 女性[じょせい]~woman~mulher|の~'s~de|社会[しゃかい]~society~sociedade|進出[しんしゅつ]~advance (into)~avanço, participação|が~(subject)~(sujeito)|進[すす]み~進[すす]む~to advance~avançar|、~,~,|結婚[けっこん]~marriage~casamento|年齢[ねんれい]~age~idade|が~(subject)~(sujeito)|高[たか]まった~高[たか]まる~to rise, grow~aumentar|こと~thing, matter~coisa, fato|、~,~,|共働[ともばたら]き~both spouses working~trabalho de ambos (o casal)|で~at, by, with~em, com|育児[いくじ]~child-rearing~criação dos filhos|負担[ふたん]~burden~ônus|が~(subject)~(sujeito)|大[おお]きく~大[おお]きい~big~grande|、~,~,|子供[こども]~child~criança|を~(object)~(objeto)|たくさん~a lot~muito|産[う]まなく~産[う]む~to give birth~dar à luz|なった~なる~to become~ficar, tornar-se|こと~thing, matter~coisa, fato|が~(subject)~(sujeito)|原因[げんいん]だ~cause~causa|。~.~.
+= The causes: as more women entered the workforce the marrying age rose, and with both parents working, the burden of child-rearing is heavy, so people stopped having many children. | O fato de ter aumentado a idade para o casamento devido ao avanço da participação da mulher na sociedade, o trabalho de ambos (o casal) e o elevado custo na criação das crianças são as causas para que deixassem de ter muitos filhos.
+/
+> 高齢[こうれい]化[か]~aging (of society)~envelhecimento|と~and~e|少子[しょうし]化[か]~declining birthrate~baixa natalidade|は~(topic)~(tópico)|、~,~,|さまざまな~various~várias|社会[しゃかい]~society~sociedade|問題[もんだい]~problem~problema|を~(object)~(objeto)|引[ひ]き起[お]こしつつ~引[ひ]き起[お]こす~to cause~causar|ある~to exist, have~haver, ter|。~.~.
+= The aging population and falling birthrate are causing all kinds of social problems. | O envelhecimento e o declínio da taxa de natalidade têm causado vários problemas sociais.
+> たとえば~for example~por exemplo|年金[ねんきん]~pension~aposentadoria|制度[せいど]だ~system~regime, sistema|。~.~.
+= The pension system, for example. | Como por exemplo, no regime de aposentadoria.
+> 年金[ねんきん]~pension~aposentadoria|を~(object)~(objeto)|もらう~to receive~receber|人[ひと]~person~pessoa|は~(topic)~(tópico)|増[ふ]える~to increase~aumentar|一方[いっぽう]だ~one way, only~só, cada vez mais|が~but~mas|、~,~,|保険[ほけん]料[りょう]~insurance premium~contribuição previdenciária|を~(object)~(objeto)|はらう~to pay~pagar|人[ひと]~person~pessoa|は~(topic)~(tópico)|減[へ]りつつ~減[へ]る~to decrease~diminuir|ある~to exist, have~haver, ter|。~.~.
+= The number of pensioners keeps growing, while the number of people paying premiums is shrinking. | As pessoas que recebem a aposentadoria só aumentam, mas tem diminuído as pessoas que pagam a previdência.
+> この~this~este|まま~as it is~assim mesmo|で~at, by, with~em, com|は~(topic)~(tópico)|年金[ねんきん]~pension~aposentadoria|制度[せいど]~system~regime, sistema|が~(subject)~(sujeito)|破綻[はたん]する~(to do) collapse, bankruptcy~(fazer) falência|おそれ~risk, fear~risco|も~also, even~também, até|ある~to exist, have~haver, ter|。~.~.
+= If this goes on, the pension system may even collapse. | Se continuar assim, há riscos do regime de aposentadoria ir à falência.
+? ① to decrease // ① diminuir | 減[へ]る
+? ② that it rose // ② fato de ter aumentado | 高[たか]まったこと
+? ③ falling birthrate // ③ declínio da taxa de natalidade | 少子化[しょうしか]
+? ④ pension // ④ aposentadoria | 年金[ねんきん]
++ 共働[ともばたら]き~both spouses working~trabalho de ambos (o casal)
++ 育児[いくじ]負担[ふたん]~child-rearing burden~ônus da criação dos filhos
++ 引[ひ]き起[お]こす~to cause~causar
++ 制度[せいど]~system~regime, sistema
++ 保険[ほけん]料[りょう]~insurance premium~contribuição previdenciária
++ 破綻[はたん]~collapse, bankruptcy~falência
+* Kanji: 減 · 因 | Kanji: 減 · 因
+
+# I 82a
+* 〜ということだ (= 〜そうだ): passing on something you heard. | 〜ということだ (= 〜そうだ): cita algo que ouviu de outra pessoa.
+? Ex. 世界一[せかいいち]だそうだ | 世界一[せかいいち]だということだ
+? ① 九月[くがつ]末[まつ]だそうだ | 九月[くがつ]末[まつ]だということだ
+? ② 上手[じょうず]だそうだ | 上手[じょうず]だということだ
+? ③ わからないそうだ | わからないということだ
+? ④ 行[い]くそうだ | 行[い]くということだ
+
+# I 82b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences as in the example. | Reescreva as frases conforme o exemplo.
+? Ex. 日本[にっぽん]女性[じょせい]の平均[へいきん]寿命[じゅみょう]は世界一[せかいいち]だそうだ。 | 日本[にっぽん]女性[じょせい]の平均[へいきん]寿命[じゅみょう]は世界一[せかいいち]だということだ。
+? ① 願書[がんしょ]の締[し]め切[き]りは九月[くがつ]末[まつ]だそうだ。 | 願書[がんしょ]の締[し]め切[き]りは九月[くがつ]末[まつ]だということだ。
+? ② 山口[やまぐち]さんは料理[りょうり]が上手[じょうず]だそうだ。 | 山口[やまぐち]さんは料理[りょうり]が上手[じょうず]だということだ。
+? ③ 事故[じこ]の原因[げんいん]はまだわからないそうだ。 | 事故[じこ]の原因[げんいん]はまだわからないということだ。
+? ④ 森川[もりかわ]さんは明日[あした]からメキシコに行[い]くそうだ。 | 森川[もりかわ]さんは明日[あした]からメキシコに行[い]くということだ。
++ 平均[へいきん]~average~média
++ 願書[がんしょ]~application form~formulário de requerimento
++ 締[し]め切[き]り~deadline~prazo
+
+# I 83a
+* Noun + に過[す]ぎない: it's only that, nothing more. | Substantivo + に過[す]ぎない: é somente isso.
+? Ex. 七[なな]% → no more than 7% // Ex. 七[なな]% → não passa de 7% | 七[なな]%に過[す]ぎない
+? ① 百[ひゃく]台[だい] | 百[ひゃく]台[だい]に過[す]ぎない
+? ② 言[い]いわけ | 言[い]いわけに過[す]ぎない
+? ③ 意見[いけん] | 意見[いけん]に過[す]ぎない
+? ④ 十[じゅう]二[に]人[にん] | 十[じゅう]二[に]人[にん]に過[す]ぎない
+
+# I 83b
+? Ex. 六十五歳[ろくじゅうごさい]以上[いじょう]の人口[じんこう]の比率[ひりつ]は七[なな]%だ。 | 六十五歳[ろくじゅうごさい]以上[いじょう]の人口[じんこう]の比率[ひりつ]は七[なな]%に過[す]ぎない。
+? ① その車[くるま]の生産[せいさん]量[りょう]は月[つき]百[ひゃく]台[だい]だ。 | その車[くるま]の生産[せいさん]量[りょう]は月[つき]百[ひゃく]台[だい]に過[す]ぎない。
+? ② あなたが言[い]うことは言[い]いわけだ。 | あなたが言[い]うことは言[い]いわけに過[す]ぎない。
+? ③ 今[いま]話[はな]したのは、私[わたし]だけの意見[いけん]だ。 | 今[いま]話[はな]したのは、私[わたし]だけの意見[いけん]に過[す]ぎない。
+? ④ この会議[かいぎ]に出席[しゅっせき]できるのは、全部[ぜんぶ]で十[じゅう]二[に]人[にん]だ。 | この会議[かいぎ]に出席[しゅっせき]できるのは、全部[ぜんぶ]で十[じゅう]二[に]人[にん]に過[す]ぎない。
++ 出席[しゅっせき]~attendance~presença
+
+# I 84a
+* Dictionary form + 一方[いっぽう]だ: something keeps moving in one direction. | Verbo no infinitivo + 一方[いっぽう]だ: algo segue a uma direção.
+? Ex. 減[へ]る → just keeps decreasing // Ex. 減[へ]る → só diminui | 減[へ]る一方[いっぽう]だ
+? ① 上[あ]がる | 上[あ]がる一方[いっぽう]だ
+? ② 増[ふ]える | 増[ふ]える一方[いっぽう]だ
+? ③ 広[ひろ]がる | 広[ひろ]がる一方[いっぽう]だ
+? ④ 増加[ぞうか]する | 増加[ぞうか]する一方[いっぽう]だ
+
+# I 84b
+? Ex. 日本[にっぽん]の子供[こども]の数[かず]が減[へ]っている。 | 日本[にっぽん]の子供[こども]の数[かず]が減[へ]る一方[いっぽう]だ。
+? ① 最近[さいきん]、物価[ぶっか]が上[あ]がっている。 | 最近[さいきん]、物価[ぶっか]が上[あ]がる一方[いっぽう]だ。
+? ② ここ数[すう]年[ねん]、失業[しつぎょう]者[しゃ]が増[ふ]えている。 | ここ数[すう]年[ねん]、失業[しつぎょう]者[しゃ]が増[ふ]える一方[いっぽう]だ。
+? ③ 台風[たいふう]による被害[ひがい]が広[ひろ]がっている。 | 台風[たいふう]による被害[ひがい]が広[ひろ]がる一方[いっぽう]だ。
+? ④ スピード違反[いはん]による交通[こうつう]事故[じこ]が増加[ぞうか]している。 | スピード違反[いはん]による交通[こうつう]事故[じこ]が増加[ぞうか]する一方[いっぽう]だ。
+
+# I 85a
+* ます-stem + つつある: something is in the process of happening. | Radical da forma ます + つつある: algo está acontecendo.
+? Ex. 引[ひ]き起[お]こす → is causing // Ex. 引[ひ]き起[お]こす → tem causado | 引[ひ]き起[お]こしつつある
+? ① 消[き]える | 消[き]えつつある
+? ② 変[か]わる | 変[か]わりつつある
+? ③ 減[へ]る | 減[へ]りつつある
+? ④ 温暖[おんだん]化[か]する | 温暖[おんだん]化[か]しつつある
+
+# I 85b
+? Ex. 少子[しょうし]化[か]は社会[しゃかい]問題[もんだい]を引[ひ]き起[お]こした。 | 少子[しょうし]化[か]は社会[しゃかい]問題[もんだい]を引[ひ]き起[お]こしつつある。
+? ① 多[おお]くの熱帯[ねったい]雨林[うりん]が消[き]えた。 | 多[おお]くの熱帯[ねったい]雨林[うりん]が消[き]えつつある。
+? ② 若者[わかもの]たちの人生[じんせい]観[かん]が変[か]わった。 | 若者[わかもの]たちの人生[じんせい]観[かん]が変[か]わりつつある。
+? ③ 年金[ねんきん]の保険[ほけん]料[りょう]をはらう人[ひと]が減[へ]った。 | 年金[ねんきん]の保険[ほけん]料[りょう]をはらう人[ひと]が減[へ]りつつある。
+? ④ 温室[おんしつ]効果[こうか]のせいで、地球[ちきゅう]が温暖[おんだん]化[か]した。 | 温室[おんしつ]効果[こうか]のせいで、地球[ちきゅう]が温暖[おんだん]化[か]しつつある。
++ 熱帯[ねったい]雨林[うりん]~tropical rainforest~floresta tropical
++ 人生[じんせい]観[かん]~outlook on life~visão de vida
++ 温室[おんしつ]効果[こうか]~greenhouse effect~efeito estufa
+
+# I 86a
+* Summary: 世界一[せかいいち]だということだ (they say) · 七[なな]%に過[す]ぎない (no more than) · 減[へ]る一方[いっぽう]だ (keeps falling) · 消[き]えつつある (is disappearing). | Resumo: 世界一[せかいいち]だということだ (dizem que) · 七[なな]%に過[す]ぎない (não passa de) · 減[へ]る一方[いっぽう]だ (só diminui) · 消[き]えつつある (está desaparecendo).
+
+# I 86b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。ふつう体[たい]を使[つか]いなさい。 | Write the sentences in Japanese, plain style. | Escreva as frases em japonês, no estilo comum.
+? ① They say Japanese women's average life expectancy is the highest in the world. // ① Dizem que a expectativa de vida média das mulheres japonesas é a primeira do mundo. | 日本[にっぽん]女性[じょせい]の平均[へいきん]寿命[じゅみょう]は世界一[せかいいち]だということだ。
+? ② What you're saying is nothing but excuses. // ② O que você diz não passa de desculpas. | あなたが言[い]うことは言[い]いわけに過[す]ぎない。
+? ③ Traffic accidents caused by speeding keep increasing. // ③ Os acidentes por excesso de velocidade só aumentam. | スピード違反[いはん]による交通[こうつう]事故[じこ]が増加[ぞうか]する一方[いっぽう]だ。
+? ④ They say Morikawa is going to Mexico from tomorrow. // ④ Dizem que Morikawa-san vai ao México amanhã. | 森川[もりかわ]さんは明日[あした]からメキシコに行[い]くということだ。
+? ⑤ Many rainforests are disappearing. // ⑤ Muitas florestas tropicais estão desaparecendo. | 多[おお]くの熱帯[ねったい]雨林[うりん]が消[き]えつつある。
+? ⑥ The number of children in Japan keeps falling. // ⑥ O número de crianças no Japão só diminui. | 日本[にっぽん]の子供[こども]の数[かず]が減[へ]る一方[いっぽう]だ。
+? ⑦ The share of people aged 65 and over is no more than 7%. // ⑦ A proporção de pessoas com mais de 65 anos não passa de 7%. | 六十五歳[ろくじゅうごさい]以上[いじょう]の人口[じんこう]の比率[ひりつ]は七[なな]%に過[す]ぎない。
+? ⑧ The falling birthrate is causing social problems. // ⑧ O declínio da natalidade tem causado problemas sociais. | 少子[しょうし]化[か]は社会[しゃかい]問題[もんだい]を引[ひ]き起[お]こしつつある。
+
+# I 87a
+* Text: I 81a in the polite style. | Texto: I 81a no estilo formal.
+? ① nation // ① país | 国家[こっか]
+? ② aging (of society) // ② envelhecimento | 高齢[こうれい]化[か]
+? ③ 65 and over // ③ mais de 65 anos | 六十五歳[ろくじゅうごさい]以上[いじょう]
+? ④ ratio, share // ④ proporção | 比率[ひりつ]
+
+# I 87b
+! 下線[かせん]部[ぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings in hiragana. | Escreva a leitura em hiragana.
+? ① 長寿国家[ちょうじゅこっか] | ちょうじゅこっか
+? ② 高齢化[こうれいか] | こうれいか
+? ③ 六十五歳[ろくじゅうごさい] | ろくじゅうごさい
+? ④ 比率[ひりつ] | ひりつ
+? ① Women in particular, they say, have been first in the world for more than 25 years straight. // ① Principalmente as mulheres, há mais de 25 anos consecutivos, dizem que é o primeiro no mundo. | 特[とく]に女性[じょせい]は、一九八六年[せんきゅうひゃくはちじゅうろくねん]から二十五年[にじゅうごねん]以上[いじょう]連続[れんぞく]で世界一[せかいいち]だということです。
+? ② But it's not all good news. // ② Mas não são apenas histórias boas. | だが、いい話[はなし]ばかりではありません。
+? ③ The share of people aged 65 and over was no more than 7%. // ③ A proporção da população com mais de 65 anos não passava de 7%. | 一九七〇年[せんきゅうひゃくななじゅうねん]、六十五歳[ろくじゅうごさい]以上[いじょう]の人口[じんこう]の比率[ひりつ]は七[なな]%に過[す]ぎませんでした。
+
+# I 88a
+* Text: I 81b in the polite style. | Texto: I 81b no estilo formal.
+? ① to decrease // ① diminuir | 減[へ]る
+? ② women entering society // ② avanço da participação na sociedade | 社会[しゃかい]進出[しんしゅつ]
+? ③ cause // ③ causas | 原因[げんいん]
+? ④ pension // ④ aposentadoria | 年金[ねんきん]
+
+# I 88b
+? ① 減[へ]る | へる
+? ② 共働[ともばたら]き | ともばたらき
+? ③ 原因[げんいん] | げんいん
+? ④ 破綻[はたん]する | はたんする
+? ① On the other hand, the number of children just keeps falling. // ① Por outro lado, o número de crianças só diminui. | 反対[はんたい]に、子供[こども]の数[かず]は減[へ]る一方[いっぽう]です。
+? ② The aging population and falling birthrate are causing all kinds of social problems. // ② O envelhecimento e o declínio da natalidade têm causado vários problemas sociais. | 高齢[こうれい]化[か]と少子[しょうし]化[か]は、さまざまな社会[しゃかい]問題[もんだい]を引[ひ]き起[お]こしつつあります。
+? ③ Pensioners keep increasing, while those paying premiums are decreasing. // ③ Os aposentados só aumentam, mas diminuem os que pagam a previdência. | 年金[ねんきん]をもらう人[ひと]は増[ふ]える一方[いっぽう]ですが、保険[ほけん]料[りょう]をはらう人[ひと]は減[へ]りつつあります。
+
+# I 89a
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+? 特[とく]に女性[じょせい]は、…連続[れんぞく]で世界一[せかいいち]だ…。 | ということだ
+? 六十五歳[ろくじゅうごさい]以上[いじょう]の人口[じんこう]の比率[ひりつ]は七[なな]%…。 | に過[す]ぎなかった
+? 反対[はんたい]に、子供[こども]の数[かず]は…。 | 減[へ]る一方[いっぽう]だ
+? 高齢[こうれい]化[か]と少子[しょうし]化[か]は、さまざまな社会[しゃかい]問題[もんだい]を…。 | 引[ひ]き起[お]こしつつある
+? 年金[ねんきん]をもらう人[ひと]は…が、保険[ほけん]料[りょう]をはらう人[ひと]は…。 | 増[ふ]える一方[いっぽう]だ ／ 減[へ]りつつある
+
+# I 89b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の問題[もんだい]に答[こた]えなさい。 | Answer the questions about the text. | Responda às perguntas sobre o texto.
+? ① 日本[にっぽん]では、何[なに]が急速[きゅうそく]に進[すす]んでいますか。 | 社会[しゃかい]の高齢[こうれい]化[か]が急速[きゅうそく]に進[すす]んでいます。
+? ② 子供[こども]の数[かず]が減[へ]っている原因[げんいん]は何[なに]ですか。 | 女性[じょせい]の社会[しゃかい]進出[しんしゅつ]が進[すす]み、結婚[けっこん]年齢[ねんれい]が高[たか]まったことと、共働[ともばたら]きで育児[いくじ]負担[ふたん]が大[おお]きく、子供[こども]をたくさん産[う]まなくなったことです。
+
+# I 90a
+! 漢字[かんじ]を書[か]きなさい。 | Write the kanji. | Escreva os kanji.
+? じょせい ／ こうれいか ／ ろくじゅうごさい ／ ひりつ | 女性[じょせい] ／ 高齢[こうれい]化[か] ／ 六十五歳[ろくじゅうごさい] ／ 比率[ひりつ]
+? へる ／ ともばたらき ／ げんいん ／ ほけんりょう | 減[へ]る ／ 共働[ともばたら]き ／ 原因[げんいん] ／ 保険[ほけん]料[りょう]
+* Kanji: 減 · 因 · 働 · 歳 · 齢 · 率 · 料 · 性 | Kanji: 減 · 因 · 働 · 歳 · 齢 · 率 · 料 · 性

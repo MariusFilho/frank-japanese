@@ -1,0 +1,165 @@
+title: I 51–60 · Describing circumstances 1: …ところだ | I 51–60 · Descrição de circunstância 1: …ところだ
+description: A phone call at dinnertime; …ところだ (about to / just did / in the middle of) and …ところだった (almost). | Um telefonema na hora do jantar; …ところだ (prestes a / acabou de / no meio de) e …ところだった (quase).
+
+# I 51a
+@ 状況[じょうきょう]説明[せつめい]1 | Describing circumstances 1 | Descrição de circunstância 1
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線[かせん]部[ぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 「~“~“|お姉[ねえ]ちゃん~big sister~mana|、~,~,|ご飯[はん]~meal, rice~refeição, arroz|、~,~,|まだ~still, not yet~ainda|。~.~.|」~”~”
+= “Sis, isn't dinner ready yet?” | “Mana, a comida ainda (não está pronta)?”
+> 「~“~“|ちょっと~a little~um pouco|待[ま]ちなさい~待[ま]つ~to wait~esperar|。~.~.|今[いま]~now~agora|作[つく]る~to make~fazer, preparar|ところなんだ~(just at the point)~(momento)|から~because~porque|。~.~.
+= “Wait a minute. I'm just about to make it. | “Espere um pouco. Pois estou para preparar agora.
+> 私[わたし]~I~eu|の~'s~de|携帯電話[けいたいでんわ]~cell phone~celular|が~(subject)~(sujeito)|鳴[な]っている~鳴[な]る~to ring~tocar|から~because~porque|取[と]って~取[と]る~to take~pegar|。~.~.|」~”~”
+= My cell phone is ringing, get it.” | Meu telefone celular está tocando, pegue.”
+> 「~“~“|もしもし~hello (phone)~alô|、~,~,|洋子[ようこ]~Yoko~Yoko|。~.~.|もう~already~já|帰[かえ]っている~帰[かえ]る~to go home~voltar para casa|の~(explanation)~(explicação)|。~.~.|」~”~”
+= “Hello, Yoko. Are you home already?” | “Alô, Yoko. Já está de volta?”
+> 「~“~“|あ~oh~ah|、~,~,|お母[かあ]さん~Mom~mamãe|。~.~.|さっき~a moment ago~agora há pouco|帰[かえ]って来[き]た~帰[かえ]る~to go home~voltar para casa|ところ~(just at the point)~(momento)|よ~(emphasis)~(ênfase)|。~.~.|」~”~”
+= “Oh, Mom. I just got back a moment ago.” | “Ah, mamãe. Acabei de voltar agora há pouco.”
+> 「~“~“|今日[きょう]~today~hoje|は~(topic)~(tópico)|ちょっと~a little~um pouco|帰[かえ]り~return home~volta|が~(subject)~(sujeito)|遅[おそ]く~遅[おそ]い~late~tarde|なり~なる~to become~ficar, tornar-se|そうな~seems; so~parece; assim|の~(explanation)~(explicação)|。~.~.
+= “I think I'll be a little late today. | “Hoje acho que vou voltar só um pouco mais tarde.
+> ご飯[はん]~meal, rice~refeição, arroz|は~(topic)~(tópico)|、~,~,|健二[けんじ]~Kenji~Kenji|と~and~e|二人[ふたり]~two people~duas pessoas|で~at, by, with~em, com|先[さき]~ahead~antes|に~(to/at)~(a/em)|食[た]べていて~食[た]べる~to eat~comer|ね~right?~né?|。~.~.|」~”~”
+= You and Kenji go ahead and eat dinner without me.” | A refeição, você e Kenji, comam os dois antes.”
+? ① still (not yet) // ① ainda | まだ
+? ② cell phone // ② telefone celular | 携帯電話[けいたいでんわ]
+? ③ already // ③ já | もう
+? ④ a moment ago // ④ agora há pouco | さっき
+* Kanji: 携 · 帯 | Kanji: 携 · 帯
+
+# I 51b
+> 「~“~“|冷蔵庫[れいぞうこ]~refrigerator~geladeira|に~(to/at)~(a/em)|チャーハン~fried rice~arroz frito|が~(subject)~(sujeito)|ある~to exist, have~haver, ter|から~because~porque|、~,~,|電子[でんし]レンジ~microwave~micro-ondas|で~at, by, with~em, com|温[あたた]めて~温[あたた]める~to heat up~aquecer|食[た]べて~食[た]べる~to eat~comer|。~.~.|」~”~”
+= “There's fried rice in the fridge, so heat it in the microwave and eat.” | “Como na geladeira tem arroz primavera, aqueça no micro-ondas e comam.”
+> 「~“~“|うん~yeah~sim|、~,~,|ちょうど~just, exactly~justamente|今[いま]~now~agora|温[あたた]めている~温[あたた]める~to heat up~aquecer|ところ~(just at the point)~(momento)|。~.~.|お父[とう]さん~Dad~papai|は~(topic)~(tópico)|。~.~.|」~”~”
+= “Yeah, I'm heating it right now. What about Dad?” | “Sim, estou justamente aquecendo neste momento. E o papai?”
+> 「~“~“|お父[とう]さん~Dad~papai|も~also, even~também, até|今日[きょう]~today~hoje|は~(topic)~(tópico)|遅[おそ]い~late~tarde|って~(quote)~(citação)|。~.~.|」~”~”
+= “Dad says he'll be late today too.” | “O papai também (disse que) vai chegar tarde hoje.”
+> 「~“~“|大丈夫[だいじょうぶ]~all right~tudo bem|。~.~.|二人[ふたり]~two people~duas pessoas|で~at, by, with~em, com|ちゃんと~properly~direitinho|やっておく~やる~to do~fazer|から~because~porque|。~.~.|」~”~”
+= “Don't worry. The two of us will manage properly.” | “Tudo bem. Nós dois faremos tudo direitinho.”
+> 「~“~“|そう~seems; so~parece; assim|そう~seems; so~parece; assim|、~,~,|忘[わす]れる~to forget~esquecer|ところだった~(just at the point)~(momento)|。~.~.|洗濯物[せんたくもの]~laundry~roupa lavada|を~(object)~(objeto)|取[と]りこんでおいて~取[と]りこむ~to bring in~recolher|。~.~.|」~”~”
+= “Oh right, I almost forgot. Bring in the laundry, please.” | “Ah, quase me esqueci. Deixe recolhidas as roupas (lavadas) do varal.”
+> 「~“~“|わかった~わかる~to understand~entender|。~.~.|じゃあ~well then~então|、~,~,|気[き]~attention~atenção|を~(object)~(objeto)|つけて~つける~to turn on~ligar|帰[かえ]って~帰[かえ]る~to go home~voltar para casa|ね~right?~né?|。~.~.|」~”~”
+= “Got it. Well then, get home safely.” | “Entendi, então um bom retorno.”
+* チャーハン: fried rice (Chinese dish) · そうそう: said when you suddenly remember something. | チャーハン: arroz primavera (culinária chinesa) · そうそう: expressão usada quando lembramos de algo.
+? ① refrigerator // ① geladeira | 冷蔵庫[れいぞうこ]
+? ② microwave // ② micro-ondas | 電子[でんし]レンジ
+? ③ properly // ③ direitinho | ちゃんと
+? ④ laundry // ④ roupas (lavadas) | 洗濯物[せんたくもの]
++ 温[あたた]める~to heat up~aquecer
++ 取[と]りこむ~to bring in~recolher
+* Kanji: 蔵 · 庫 · 濯 | Kanji: 蔵 · 庫 · 濯
+
+# I 52a
+* Dictionary form + ところだ: about to start doing something right now. | Verbo no infinitivo + ところだ: ato que está por iniciar neste momento.
+? Ex. 作[つく]る → about to make // Ex. 作[つく]る → estar para preparar | 作[つく]るところだ
+? ① 乗[の]る | 乗[の]るところだ
+? ② 終[お]える | 終[お]えるところだ
+? ③ 出[で]かける | 出[で]かけるところだ
+? ④ 食[た]べ始[はじ]める | 食[た]べ始[はじ]めるところだ
+
+# I 52b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences as in the example. | Reescreva as frases conforme o exemplo.
+? Ex. 今[こん]ご飯[はん]を作[つく]る。 | 今[こん]ご飯[はん]を作[つく]るところだ。
+? ① これから特急[とっきゅう]列車[れっしゃ]に乗[の]る。 | これから特急[とっきゅう]列車[れっしゃ]に乗[の]るところだ。
+? ② もうすぐ作業[さぎょう]を終[お]える。 | もうすぐ作業[さぎょう]を終[お]えるところだ。
+? ③ あいにく今[いま]から出[で]かける。 | あいにく今[いま]から出[で]かけるところだ。
+? ④ ちょうど夕食[ゆうしょく]を食[た]べ始[はじ]める。 | ちょうど夕食[ゆうしょく]を食[た]べ始[はじ]めるところだ。
++ 特急[とっきゅう]列車[れっしゃ]~express train~trem expresso
++ 作業[さぎょう]~work, task~trabalho
++ あいにく~unfortunately~infelizmente
+
+# I 53a
+* Past form + ところだ: the moment right after an action ends. | Verbo no pretérito + ところだ: momento seguinte ao final de um ato.
+? Ex. 帰[かえ]って来[く]る → just came back // Ex. 帰[かえ]って来[く]る → acabou de voltar | 帰[かえ]って来[き]たところだ
+? ① 食[た]べ終[お]わる | 食[た]べ終[お]わったところだ
+? ② 寝[ね]る | 寝[ね]たところだ
+? ③ つける | つけたところだ
+? ④ 着[つ]く | 着[つ]いたところだ
+
+# I 54b
+* て-form + いるところだ: in the middle of doing something right now. | Verbo na forma て + いるところだ: está fazendo algo neste exato momento.
+? Ex. チャーハンを電子[でんし]レンジで温[あたた]める。 | チャーハンを電子[でんし]レンジで温[あたた]めているところだ。
+? ① つかれたので、少[すこ]し休[やす]む。 | つかれたので、少[すこ]し休[やす]んでいるところだ。
+? ② テレビでニュースを見[み]る。 | テレビでニュースを見[み]ているところだ。
+? ③ レストランで友達[ともだち]と食事[しょくじ]をする。 | レストランで友達[ともだち]と食事[しょくじ]をしているところだ。
+? ④ 母[はは]に頼[たの]まれて、料理[りょうり]の作[つく]り方[かた]を調[しら]べる。 | 母[はは]に頼[たの]まれて、料理[りょうり]の作[つく]り方[かた]を調[しら]べているところだ。
+
+# I 55a
+* Dictionary form + ところだった: something was about to happen, but didn't. | Verbo no infinitivo + ところだった: situação que ia acontecer, mas não aconteceu.
+? Ex. 忘[わす]れる → almost forgot // Ex. 忘[わす]れる → quase se esqueceu | 忘[わす]れるところだった
+? ① だまされる | だまされるところだった
+? ② こがす | こがすところだった
+? ③ 捨[す]ててしまう | 捨[す]ててしまうところだった
+? ④ 閉[し]まる | 閉[し]まるところだった
+
+# I 55b
+? Ex. 言[い]うのを忘[わす]れた。 | 言[い]うのを忘[わす]れるところだった。
+? ① 友達[ともだち]のうそにだまされた。 | 友達[ともだち]のうそにだまされるところだった。
+? ② 電話[でんわ]のせいで、魚[さかな]をこがした。 | 電話[でんわ]のせいで、魚[さかな]をこがすところだった。
+? ③ 重要[じゅうよう]な書類[しょるい]を捨[す]ててしまった。 | 重要[じゅうよう]な書類[しょるい]を捨[す]ててしまうところだった。
+? ④ 九時[くじ]になったので、店[みせ]が閉[し]まった。 | 九時[くじ]になったので、店[みせ]が閉[し]まるところだった。
+
+# I 56a
+* Summary: 作[つく]るところだ (about to) · 帰[かえ]って来[き]たところだ (just did) · 温[あたた]めているところだ (in the middle of) · 忘[わす]れるところだった (almost). | Resumo: 作[つく]るところだ (prestes a) · 帰[かえ]って来[き]たところだ (acabou de) · 温[あたた]めているところだ (no meio de) · 忘[わす]れるところだった (quase).
+
+# I 56b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。ふつう体[たい]を使[つか]いなさい。 | Write the sentences in Japanese, plain style. | Escreva as frases em japonês, no estilo comum.
+? ① I'm about to board the express train. // ① Estou para subir no trem expresso agora. | これから特急[とっきゅう]列車[れっしゃ]に乗[の]るところだ。
+? ② I'm heating the fried rice in the microwave right now. // ② Estou justamente aquecendo o arroz primavera no micro-ondas. | チャーハンを電子[でんし]レンジで温[あたた]めているところだ。
+? ③ I almost forgot to say it. // ③ Quase me esqueci de dizer. | 言[い]うのを忘[わす]れるところだった。
+? ④ I just got back a moment ago. // ④ Acabei de voltar agora há pouco. | さっき帰[かえ]って来[き]たところだ。
+? ⑤ At my mother's request, I'm looking up how to make the dish. // ⑤ A pedido da minha mãe, estou justamente pesquisando o modo de preparar a receita. | 母[はは]に頼[たの]まれて、料理[りょうり]の作[つく]り方[かた]を調[しら]べているところだ。
+? ⑥ I'm about to make dinner now. // ⑥ Agora estou para preparar a comida. | 今[こん]ご飯[はん]を作[つく]るところだ。
+? ⑦ Because of the phone call, I almost burned the fish. // ⑦ Por causa do telefonema, quase deixei queimar o peixe. | 電話[でんわ]のせいで、魚[さかな]をこがすところだった。
+? ⑧ It was hot, so I just turned on the air conditioner. // ⑧ Como está quente, acabei de ligar o ar-condicionado. | 暑[あつ]くてエアコンをつけたところだ。
+
+# I 57a
+* Text: I 51a. | Texto: I 51a.
+? ① a little // ① um pouco | ちょっと
+? ② cell phone // ② telefone celular | 携帯電話[けいたいでんわ]
+? ③ hello (on the phone) // ③ alô | もしもし
+? ④ a moment ago // ④ agora há pouco | さっき
+
+# I 57b
+! 下線[かせん]部[ぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings in hiragana. | Escreva a leitura em hiragana.
+? ① お姉[ねえ]ちゃん | おねえちゃん
+? ② 携帯電話[けいたいでんわ] | けいたいでんわ
+? ③ 帰[かえ]って来[き]た | かえってきた
+? ④ 遅[おそ]く | おそく
+? ① Wait a minute. I'm just about to make it. // ① Espere um pouco. Pois estou para preparar agora. | ちょっと待[ま]ちなさい。今[いま]作[つく]るところなんだから。
+? ② I just got back a moment ago. // ② Acabei de voltar agora há pouco. | さっき帰[かえ]って来[き]たところよ。
+? ③ I think I'll be a little late today. // ③ Hoje acho que vou voltar só um pouco mais tarde. | 今日[きょう]はちょっと帰[かえ]りが遅[おそ]くなりそうなの。
+
+# I 58a
+* Text: I 51b. | Texto: I 51b.
+? ① refrigerator // ① geladeira | 冷蔵庫[れいぞうこ]
+? ② microwave // ② micro-ondas | 電子[でんし]レンジ
+? ③ properly // ③ direitinho | ちゃんと
+? ④ laundry // ④ roupas (lavadas) | 洗濯物[せんたくもの]
+
+# I 58b
+? ① 冷蔵庫[れいぞうこ] | れいぞうこ
+? ② 温[あたた]めて | あたためて
+? ③ 忘[わす]れる | わすれる
+? ④ 洗濯物[せんたくもの] | せんたくもの
+? ① Yeah, I'm heating it right now. // ① Sim, estou justamente aquecendo neste momento. | うん、ちょうど今[いま]温[あたた]めているところ。
+? ② Oh right, I almost forgot. // ② Ah, quase me esqueci. | そうそう、忘[わす]れるところだった。
+? ③ Well then, get home safely. // ③ Então um bom retorno. | じゃあ、気[き]をつけて帰[かえ]ってね。
+
+# I 59a
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+? 今[いま]…なんだから。 | 作[つく]るところ
+? さっき…よ。 | 帰[かえ]って来[き]たところ
+? うん、ちょうど今[いま]…。 | 温[あたた]めているところ
+? そうそう、…。洗濯物[せんたくもの]を取[と]りこんでおいて。 | 忘[わす]れるところだった
+
+# I 59b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の問題[もんだい]に答[こた]えなさい。 | Answer the questions about the text. | Responda às perguntas sobre o texto.
+? ① 洋子[ようこ]は母[はは]に何[なに]をしているところだと言[い]いましたか。 | チャーハンを温[あたた]めているところだと言[い]いました。
+? ② お母[かあ]さんは洋子[ようこ]に何[なん]と頼[たの]みましたか。 | 洗濯物[せんたくもの]を取[と]りこんでおいてと頼[たの]みました。
+
+# I 60a
+! 漢字[かんじ]を書[か]きなさい。 | Write the kanji. | Escreva os kanji.
+? けいたい電話[でんわ]が なっている | 携帯電話[けいたいでんわ]が鳴[な]っている
+? 二人[ふたり]で さきに食[た]べていてね | 二人[ふたり]で先[さき]に食[た]べていてね
+? れいぞうこ | 冷蔵庫[れいぞうこ]
+? わすれるところだった | 忘[わす]れるところだった
+? せんたく物[もの] | 洗濯物[せんたくもの]
+* Kanji: 蔵 · 忘 · 帯 · 庫 · 鳴 · 濯 · 携 · 先 | Kanji: 蔵 · 忘 · 帯 · 庫 · 鳴 · 濯 · 携 · 先

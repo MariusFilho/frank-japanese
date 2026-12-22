@@ -1,0 +1,181 @@
+title: I 131–140 · Emphasizing feelings 4: passive and causative | I 131–140 · Reforçando os sentimentos 4: passiva e causativa
+description: A bad day at school; passive (起こされる), causative (読ませる) and causative passive (答えさせられる, 立たされる). | Um dia ruim na escola; passiva (起こされる), causativa (読ませる) e causativa passiva (答えさせられる, 立たされる).
+
+# I 131a
+@ 心情[しんじょう]の強調[きょうちょう]4 | Emphasizing feelings 4 | Reforçando os sentimentos 4
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線[かせん]部[ぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|朝[あさ]~morning~manhã|早[はや]く~早[はや]い~early~cedo|起[お]きるの~to get up~acordar|が~(subject)~(sujeito)|苦手[にがて]だ~bad at, can't stand~não suportar, não ser bom em|。~.~.
+= I'm bad at getting up early in the morning. | Eu tenho dificuldade de levantar de manhã cedo.
+> 目覚[めざ]まし時計[どけい]~alarm clock~despertador|が~(subject)~(sujeito)|鳴[な]って~鳴[な]る~to ring~tocar|も~also, even~também, até|、~,~,|なかなか~(not) easily~custar a|起[お]きる~to get up~acordar|こと~thing, matter~coisa, fato|が~(subject)~(sujeito)|できない~できる~can, be able~poder, conseguir|。~.~.
+= Even when the alarm clock rings, I just can't get up. | Mesmo que o despertador toque, não consigo acordar de jeito nenhum.
+> 今朝[けさ]~this morning~hoje de manhã|も~also, even~também, até|母[はは]~mother~mãe|に~(to/at)~(a/em)|起[お]こされて~起[お]こす~to wake (someone)~acordar (alguém)|、~,~,|ようやく~finally~finalmente|目[め]~eye~olho|が~(subject)~(sujeito)|覚[さ]めた~覚[さ]める~to wake up~acordar|。~.~.
+= This morning too my mother woke me, and I finally came to. | Hoje de manhã também fui acordado pela minha mãe e finalmente despertei.
+/
+> 弁当[べんとう]~lunch box~marmita|を~(object)~(objeto)|食[た]べた~食[た]べる~to eat~comer|後[のち]~after~depois|、~,~,|五[ご]時間[じかん]目[め]~fifth period~quinta aula|は~(topic)~(tópico)|英語[えいご]だ~English~inglês|。~.~.
+= After eating my lunch box, fifth period is English. | Depois que comi a marmita, a quinta aula era inglês.
+> 英語[えいご]~English~inglês|の~'s~de|先生[せんせい]~teacher~professor|は~(topic)~(tópico)|順番[じゅんばん]~turn, order~vez, ordem|に~(to/at)~(a/em)|生徒[せいと]~student~aluno|を~(object)~(objeto)|当[あ]てて~当[あ]てる~to call on~chamar (aluno)|、~,~,|教科書[きょうかしょ]~textbook~livro didático|を~(object)~(objeto)|読[よ]ませたり~読[よ]む~to read~ler|、~,~,|英語[えいご]~English~inglês|を~(object)~(objeto)|日本語[にほんご]~Japanese (language)~japonês (língua)|に~(to/at)~(a/em)|翻訳[ほんやく]させたり~翻訳[ほんやく]する~(to do) translation~(fazer) tradução|する~to do~fazer|。~.~.
+= The English teacher calls on students in turn and makes us read the textbook or translate English into Japanese. | A professora de inglês chama os alunos na sequência e nos faz ler o livro didático e nos faz traduzir o inglês para o japonês.
+? ① alarm clock // ① despertador | 目覚[めざ]まし時計[どけい]
+? ② in turn // ② na sequência | 順番[じゅんばん]に
+? ③ calls on // ③ chama | 当[あ]てて
+? ④ makes (us) translate // ④ nos faz traduzir | 翻訳[ほんやく]させたりする
++ ようやく~finally~finalmente
+* Kanji: 順 · 翻 · 訳 | Kanji: 順 · 翻 · 訳
+
+# I 131b
+> 午後[ごご]~afternoon~tarde|、~,~,|日[ひ]~day~dia|が~(subject)~(sujeito)|さす~to put up (umbrella)~abrir (guarda-chuva)|と~when, if~quando, se|、~,~,|私[わたし]~I~eu|の~'s~de|席[せき]~seat~assento, carteira|は~(topic)~(tópico)|暖[あたた]かくて~暖[あたた]かい~warm~quente, quentinho|眠[ねむ]く~眠[ねむ]い~sleepy~com sono|なる~to become~ficar, tornar-se|。~.~.
+= In the afternoon, when the sun shines in, my seat gets warm and I get sleepy. | À tarde, quando o sol bate, minha carteira fica quentinha e fico com sono.
+> 今日[きょう]~today~hoje|も~also, even~também, até|つい~without meaning to~sem querer|居眠[いねむ]り~dozing off~cochilo|を~(object)~(objeto)|したら~する~to do~fazer|、~,~,|先生[せんせい]~teacher~professor|に~(to/at)~(a/em)|当[あ]てられた~当[あ]てる~to call on~chamar (aluno)|。~.~.
+= Today again I dozed off, and the teacher called on me. | Hoje também sem querer tirei um cochilo e fui chamado pela professora.
+> そして~and then~e então|、~,~,|いきなり~suddenly~de repente|質問[しつもん]~question~pergunta|に~(to/at)~(a/em)|答[こた]えさせられた~答[こた]える~to answer~responder|。~.~.
+= And I was suddenly made to answer a question. | E de repente, fui obrigado a responder a uma pergunta.
+/
+> 質問[しつもん]~question~pergunta|に~(to/at)~(a/em)|答[こた]えられなかった~答[こた]える~to answer~responder|ので~so, because~por isso|、~,~,|私[わたし]~I~eu|は~(topic)~(tópico)|教室[きょうしつ]~classroom~sala de aula|の~'s~de|後[うし]ろ~back~fundo, atrás|に~(to/at)~(a/em)|立[た]たされた~立[た]たす~to make stand~fazer ficar de pé|。~.~.
+= I couldn't answer, so I was made to stand at the back of the classroom. | Como não pude responder à pergunta, eu fui obrigado a ficar de pé no fundo da sala de aula.
+> さらに~even more (≒ いっそう)~ainda mais (≒ いっそう)|放課後[ほうかご]~after school~depois da aula|、~,~,|校庭[こうてい]~schoolyard~pátio da escola|の~'s~de|掃除[そうじ]~cleaning~limpeza|を~(object)~(objeto)|させられた~する~to do~fazer|。~.~.
+= On top of that, after school I was made to clean the schoolyard. | Além disso, depois da aula, fui obrigado a limpar o pátio da escola.
+> ちょうど~just, exactly~justamente|弟[おとうと]~younger brother~irmão mais novo|が~(subject)~(sujeito)|通[とお]りかかった~通[とお]りかかる~to happen to pass~passar por acaso|ので~so, because~por isso|、~,~,|私[わたし]~I~eu|は~(topic)~(tópico)|掃除[そうじ]~cleaning~limpeza|を~(object)~(objeto)|手伝[てつだ]わせた~手伝[てつだ]う~to help~ajudar|。~.~.
+= My little brother happened to pass by, so I made him help with the cleaning. | Justo nesse momento, meu irmão mais novo estava passando, por isso eu o fiz ajudar a limpeza.
+? ① dozing off // ① cochilo | 居眠[いねむ]り
+? ② after school // ② depois da aula | 放課後[ほうかご]
+? ③ happened to pass // ③ estava passando | 通[とお]りかかった
+? ④ made (him) help // ④ o fiz ajudar | 手伝[てつだ]わせた
++ いきなり~suddenly~de repente
+* Kanji: 課 · 伝 | Kanji: 課 · 伝
+
+# I 132a
+* Passive: group I changes the last sound to the あ-row + れる; group II る → られる; する → される, 来[く]る → 来[きた]られる. | Passiva: grupo I, última letra → “a” + れる; grupo II, る → られる; する → される, 来[く]る → 来[きた]られる.
+? Ex. 起[お]こす | 起[お]こされる → 起[お]こされた
+? ① 言[い]う | 言[い]われる → 言[い]われた
+? ② 抱[いだ]く | 抱[いだ]かれる → 抱[いだ]かれた
+? ③ ほめる | ほめられる → ほめられた
+? ④ 説明[せつめい]する | 説明[せつめい]される → 説明[せつめい]された
+
+# I 132b
+! 例[れい]にならって、文[ぶん]を完成[かんせい]しなさい。 | Make sentences as in the example. | Complete as frases conforme o exemplo.
+? Ex. 母[はは]／私[わたし]／起[お]こす／目[め]が覚[さ]める | 私[わたし]は母[はは]に起[お]こされて、目[め]が覚[さ]めた。
+? ① 友達[ともだち]／私[わたし]／言[い]う／間違[まちが]いがわかる | 私[わたし]は友達[ともだち]に言[い]われて、間違[まちが]いがわかった。
+? ② お姉[ねえ]さん／赤[あか]ちゃん／抱[いだ]く／眠[ねむ]っている | 赤[あか]ちゃんはお姉[ねえ]さんに抱[いだ]かれて、眠[ねむ]っていた。
+? ③ 母[はは]／弟[おとうと]／ほめる／とてもうれしがっている | 弟[おとうと]は母[はは]にほめられて、とてもうれしがっていた。
+? ④ 先生[せんせい]／私[わたし]／説明[せつめい]する／やっと理解[りかい]する | 私[わたし]は先生[せんせい]に説明[せつめい]されて、やっと理解[りかい]した。
+
+# I 133a
+* Causative: group I → あ-row + せる; group II る → させる; する → させる, 来[く]る → 来[きた]させる. | Causativa: grupo I → “a” + せる; grupo II, る → させる; する → させる, 来[く]る → 来[きた]させる.
+? Ex. 読[よ]む | 読[よ]ませる → 読[よ]ませたり
+? ① 出[だ]す | 出[だ]させる → 出[だ]させたり
+? ② 見[み]る | 見[み]させる → 見[み]させたり
+? ③ 着[ちゃく]がえる | 着[ちゃく]がえさせる → 着[ちゃく]がえさせたり
+? ④ 練習[れんしゅう]する | 練習[れんしゅう]させる → 練習[れんしゅう]させたり
+
+# I 133b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences as in the example. | Reescreva as frases conforme o exemplo.
+? Ex. 教科書[きょうかしょ]を読[よ]む。英語[えいご]を翻訳[ほんやく]する。 | 教科書[きょうかしょ]を読[よ]ませたり、英語[えいご]を翻訳[ほんやく]させたりする。
+? ① コピーをとる。お客[きゃく]さんにお茶[ちゃ]を出[だ]す。 | コピーをとらせたり、お客[きゃく]さんにお茶[ちゃ]を出[だ]させたりする。
+? ② ビデオを見[み]る。絵[え]をかく。 | ビデオを見[み]させたり、絵[え]をかかせたりする。
+? ③ ご飯[はん]を食[た]べる。服[ふく]を着[ちゃく]がえる。 | ご飯[はん]を食[た]べさせたり、服[ふく]を着[ちゃく]がえさせたりする。
+? ④ 発音[はつおん]を練習[れんしゅう]する。単語[たんご]の書[か]きとりをする。 | 発音[はつおん]を練習[れんしゅう]させたり、単語[たんご]の書[か]きとりをさせたりする。
++ 書[か]きとり~dictation, copying~cópia, ditado
+
+# I 134a
+* AはBに〜(さ)せられる: A is made to do something by B (causative passive). | AはBに〜(さ)せられる: B obriga A a fazer algo (causativa passiva).
+? Ex. 答[こた]える | 答[こた]えさせる → 答[こた]えさせられる
+? ① 調[しら]べる | 調[しら]べさせる → 調[しら]べさせられる
+? ② 食[た]べる | 食[た]べさせる → 食[た]べさせられる
+? ③ 転勤[てんきん]する | 転勤[てんきん]させる → 転勤[てんきん]させられる
+? ④ 残業[ざんぎょう]する | 残業[ざんぎょう]させる → 残業[ざんぎょう]させられる
+
+# I 134b
+? Ex. 私[わたし]は質問[しつもん]に答[こた]える。(先生[せんせい]) | 私[わたし]は先生[せんせい]に質問[しつもん]に答[こた]えさせられた。
+? ① 生徒[せいと]たちは地球[ちきゅう]温暖[おんだん]化[か]について調[しら]べる。(先生[せんせい]) | 生徒[せいと]たちは先生[せんせい]に地球[ちきゅう]温暖[おんだん]化[か]について調[しら]べさせられた。
+? ② 私[わたし]は嫌[きら]いな食[た]べ物[もの]を食[た]べる。(母[はは]) | 私[わたし]は母[はは]に嫌[きら]いな食[た]べ物[もの]を食[た]べさせられた。
+? ③ 木村[きむら]さんは転勤[てんきん]する。(社長[しゃちょう]) | 木村[きむら]さんは社長[しゃちょう]に転勤[てんきん]させられた。
+? ④ 山田[やまだ]さんは夜[よる]遅[おそ]くまで残業[ざんぎょう]する。(課長[かちょう]) | 山田[やまだ]さんは課長[かちょう]に夜[よる]遅[おそ]くまで残業[ざんぎょう]させられた。
++ 地球[ちきゅう]温暖[おんだん]化[か]~global warming~aquecimento global
++ 課長[かちょう]~section chief~chefe de seção
+
+# I 135a
+* For group I verbs the short form 〜される is more common than 〜せられる. | Nos verbos do grupo I é mais comum a forma curta 〜される em vez de 〜せられる.
+? Ex. 立[た]つ | 立[た]たせる → 立[た]たされる
+? ① 待[ま]つ | 待[ま]たせる → 待[ま]たされる
+? ② 働[はたら]く | 働[はたら]かせる → 働[はたら]かされる
+? ③ 走[はし]る | 走[はし]らせる → 走[はし]らされる
+? ④ 行[い]く | 行[い]かせる → 行[い]かされる
+
+# I 135b
+? Ex. 先生[せんせい]は私[わたし]を教室[きょうしつ]の後[うし]ろに立[た]たせる。 | 私[わたし]は先生[せんせい]に教室[きょうしつ]の後[うし]ろに立[た]たされた。
+? ① 友達[ともだち]は私[わたし]を一[いち]時間[じかん]も待[ま]たせる。 | 私[わたし]は友達[ともだち]に一[いち]時間[じかん]も待[ま]たされた。
+? ② 新[あたら]しいお母[かあ]さんはシンデレラを一[いち]日[にち]中[ちゅう]働[はたら]かせる。 | シンデレラは新[あたら]しいお母[かあ]さんに一[いち]日[にち]中[ちゅう]働[はたら]かされた。
+? ③ コーチは選手[せんしゅ]たちを毎日[まいにち]走[はし]らせる。 | 選手[せんしゅ]たちはコーチに毎日[まいにち]走[はし]らされた。
+? ④ 部長[ぶちょう]は田村[たむら]さんを工場[こうじょう]に行[い]かせる。 | 田村[たむら]さんは部長[ぶちょう]に工場[こうじょう]に行[い]かされた。
++ コーチ~coach~treinador
+
+# I 136a
+* Causative passive: 行[い]かされる · 立[た]たされる · 走[はし]らされる (group I) · 食[た]べさせられる · 調[しら]べさせられる (group II) · 来[きた]させられる · 転勤[てんきん]させられる (irregular). | Causativa passiva: 行[い]かされる · 立[た]たされる · 走[はし]らされる (grupo I) · 食[た]べさせられる · 調[しら]べさせられる (grupo II) · 来[きた]させられる · 転勤[てんきん]させられる (irregulares).
+
+# I 136b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。ふつう体[たい]を使[つか]いなさい。 | Write the sentences in Japanese, plain style. | Escreva as frases em japonês, no estilo comum.
+? ① The students were made by the teacher to research global warming. // ① Os alunos foram obrigados pelo professor a pesquisar o aquecimento global. | 生徒[せいと]たちは先生[せんせい]に地球[ちきゅう]温暖[おんだん]化[か]について調[しら]べさせられた。
+? ② The players were made to run every day by the coach. // ② Os atletas foram obrigados pelo treinador a correr todos os dias. | 選手[せんしゅ]たちはコーチに毎日[まいにち]走[はし]らされた。
+? ③ Tamura was made to go to the factory by the department head. // ③ Tamura-san foi obrigado pelo chefe a ir à fábrica. | 田村[たむら]さんは部長[ぶちょう]に工場[こうじょう]に行[い]かされた。
+? ④ I was made to stand at the back of the classroom by the teacher. // ④ Fui obrigado pelo professor a ficar de pé no fundo da sala. | 私[わたし]は先生[せんせい]に教室[きょうしつ]の後[うし]ろに立[た]たされた。
+? ⑤ Kimura was transferred by the company president. // ⑤ Kimura-san foi obrigado pelo presidente a se mudar. | 木村[きむら]さんは社長[しゃちょう]に転勤[てんきん]させられた。
+? ⑥ I was made to eat food I dislike by my mother. // ⑥ Fui obrigado pela minha mãe a comer a comida que não gosto. | 私[わたし]は母[はは]に嫌[きら]いな食[た]べ物[もの]を食[た]べさせられた。
+? ⑦ Yamada was made to work overtime until late by the section chief. // ⑦ Yamada-san foi obrigado pelo chefe de seção a fazer hora extra até tarde. | 山田[やまだ]さんは課長[かちょう]に夜[よる]遅[おそ]くまで残業[ざんぎょう]させられた。
+
+# I 137a
+* Text: I 131a in the polite style. | Texto: I 131a no estilo formal.
+? ① I'm bad at it // ① tenho dificuldade | 苦手[にがて]です
+? ② lunch box // ② marmita | 弁当[べんとう]
+? ③ in turn // ③ na sequência | 順番[じゅんばん]に
+? ④ makes (us) translate // ④ nos faz traduzir | 翻訳[ほんやく]させたりします
+
+# I 137b
+! 下線[かせん]部[ぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings in hiragana. | Escreva a leitura em hiragana.
+? ① 目覚[めざ]まし時計[どけい] | めざましどけい
+? ② 順番[じゅんばん] | じゅんばん
+? ③ 教科書[きょうかしょ] | きょうかしょ
+? ④ 翻訳[ほんやく] | ほんやく
+? ① I'm bad at getting up early in the morning. // ① Eu tenho dificuldade de levantar de manhã cedo. | 私[わたし]は朝[あさ]早[はや]く起[お]きるのが苦手[にがて]です。
+? ② This morning too my mother woke me, and I finally came to. // ② Hoje de manhã também fui acordado pela minha mãe e finalmente despertei. | 今朝[けさ]も母[はは]に起[お]こされて、ようやく目[め]が覚[さ]めました。
+? ③ The English teacher makes us read the textbook and translate English into Japanese. // ③ A professora de inglês nos faz ler o livro e traduzir o inglês para o japonês. | 英語[えいご]の先生[せんせい]は教科書[きょうかしょ]を読[よ]ませたり、英語[えいご]を日本語[にほんご]に翻訳[ほんやく]させたりします。
+
+# I 138a
+* Text: I 131b in the polite style. | Texto: I 131b no estilo formal.
+? ① dozing off // ① cochilo | 居眠[いねむ]り
+? ② classroom // ② sala de aula | 教室[きょうしつ]
+? ③ after school // ③ depois da aula | 放課後[ほうかご]
+? ④ made (him) help // ④ o fiz ajudar | 手伝[てつだ]わせました
+
+# I 138b
+? ① 質問[しつもん] | しつもん
+? ② 放課後[ほうかご] | ほうかご
+? ③ 掃除[そうじ] | そうじ
+? ④ 手伝[てつだ]わせました | てつだわせました
+? ① The teacher called on me. // ① Fui chamado pela professora. | 先生[せんせい]に当[あ]てられた。
+? ② I was suddenly made to answer a question. // ② De repente, fui obrigado a responder a uma pergunta. | いきなり質問[しつもん]に答[こた]えさせられた。
+? ③ I couldn't answer, so I was made to stand at the back of the classroom. // ③ Como não pude responder, fui obrigado a ficar de pé no fundo da sala. | 質問[しつもん]に答[こた]えられなかったので、私[わたし]は教室[きょうしつ]の後[うし]ろに立[た]たされた。
+
+# I 139a
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+? 今朝[けさ]も母[はは]に…、ようやく目[め]が覚[さ]めた。 | 起[お]こされて
+? 教科書[きょうかしょ]を…、英語[えいご]を日本語[にほんご]に…する。 | 読[よ]ませたり ／ 翻訳[ほんやく]させたり
+? いきなり質問[しつもん]に…。 | 答[こた]えさせられた
+? 教室[きょうしつ]の後[うし]ろに…。さらに放課後[ほうかご]、校庭[こうてい]の掃除[そうじ]を…。 | 立[た]たされた ／ させられた
+
+# I 139b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の問題[もんだい]に答[こた]えなさい。 | Answer the questions about the text. | Responda às perguntas sobre o texto.
+? ① 英語[えいご]の先生[せんせい]は授業[じゅぎょう]で生徒[せいと]に何[なに]をさせますか。 | 順番[じゅんばん]に生徒[せいと]を当[あ]てて、教科書[きょうかしょ]を読[よ]ませたり、英語[えいご]を日本語[にほんご]に翻訳[ほんやく]させたりします。
+? ② 居眠[いねむ]りをした私[わたし]は、先生[せんせい]に何[なに]をさせられましたか。 | 教室[きょうしつ]の後[うし]ろに立[た]たされたり、校庭[こうてい]の掃除[そうじ]をさせられたりしました。
+
+# I 140a
+! 漢字[かんじ]を書[か]きなさい。 | Write the kanji. | Escreva os kanji.
+? べんとう ／ じゅんばん ／ ほんやく ／ あたたかく | 弁当[べんとう] ／ 順番[じゅんばん] ／ 翻訳[ほんやく] ／ 暖[あたた]かく
+? ほうかご ／ こうてい ／ てつだわせた | 放課後[ほうかご] ／ 校庭[こうてい] ／ 手伝[てつだ]わせた
+* Kanji: 庭 · 伝 · 訳 · 順 · 暖 · 課 · 翻 · 弁 | Kanji: 庭 · 伝 · 訳 · 順 · 暖 · 課 · 翻 · 弁
+
+# I 140b
+! 訳[わけ]を見[み]て、文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text from the translation. | Complete o texto a partir da tradução.
+? 私[わたし]は朝[あさ]早[はや]く起[お]きるのが苦手[にがて]だ。… | 今朝[けさ]も母[はは]に起[お]こされて、ようやく目[め]が覚[さ]めた。
+? 英語[えいご]の先生[せんせい]は順番[じゅんばん]に生徒[せいと]を当[あ]てて、… | 教科書[きょうかしょ]を読[よ]ませたり、英語[えいご]を日本語[にほんご]に翻訳[ほんやく]させたりする。
+? 今日[きょう]もつい居眠[いねむ]りをしたら、先生[せんせい]に当[あ]てられた。そして、… | いきなり質問[しつもん]に答[こた]えさせられた。
+? 質問[しつもん]に答[こた]えられなかったので、… | 私[わたし]は教室[きょうしつ]の後[うし]ろに立[た]たされた。

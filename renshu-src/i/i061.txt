@@ -1,0 +1,182 @@
+title: I 61–70 · Describing circumstances 2: べきだ, わけだ | I 61–70 · Descrição de circunstância 2: べきだ, わけだ
+description: Staying healthy; …べきだ / べきではない (should / shouldn't) and …わけだ / わけではない (that's why / it's not that). | Como manter a saúde; …べきだ / べきではない (dever / não dever) e …わけだ / わけではない (por isso é que / não é que).
+
+# I 61a
+@ 状況[じょうきょう]説明[せつめい]2 | Describing circumstances 2 | Descrição de circunstância 2
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線[かせん]部[ぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 最近[さいきん]~recently~ultimamente|、~,~,|健康[けんこう]~health~saúde|へ~to~para|の~'s~de|関心[かんしん]~interest~interesse|が~(subject)~(sujeito)|高[たか]まっている~高[たか]まる~to rise, grow~aumentar|。~.~.
+= Recently, interest in health has been growing. | Ultimamente, o interesse pela saúde tem aumentado.
+> 健康[けんこう]~health~saúde|食品[しょくひん]~food~alimento|が~(subject)~(sujeito)|人気[にんき]~popularity~popularidade|を~(object)~(objeto)|集[あつ]め~集[あつ]める~to gather~reunir|、~,~,|雑誌[ざっし]~magazine~revista|に~(to/at)~(a/em)|も~also, even~também, até|健康[けんこう]~health~saúde|に関[かん]する~about, concerning~relacionado a|記事[きじ]~article~artigo|が~(subject)~(sujeito)|載[の]る~to appear (in print)~ser publicado|。~.~.
+= Health foods are popular, and magazines carry articles about health. | Os alimentos saudáveis tornaram-se populares e as revistas também trazem artigos relacionados à saúde.
+> 健康[けんこう]~health~saúde|を~(object)~(objeto)|保[たも]つ~to keep~manter|ため~for, because~para, por causa|に~(to/at)~(a/em)|は~(topic)~(tópico)|、~,~,|次[つぎ]~next~seguinte|の~'s~de|こと~thing, matter~coisa, fato|に~(to/at)~(a/em)|注意[ちゅうい]するべきだ~注意[ちゅうい]する~to be careful~prestar atenção|。~.~.
+= To stay healthy, we should pay attention to the following. | Para manter a saúde, devemos prestar atenção nos seguintes pontos.
+/
+> まず~first~primeiro|、~,~,|食[た]べ過[す]ぎ~食[た]べ過[す]ぎる~to overeat~comer demais|は~(topic)~(tópico)|よくない~よい~good~bom|。~.~.
+= First, overeating is not good. | Primeiro, comer demais não é bom.
+> 肥満[ひまん]~obesity~obesidade|は~(topic)~(tópico)|、~,~,|さまざまな~various~várias|病気[びょうき]~illness~doença|の~'s~de|原因[げんいん]~cause~causa|に~(to/at)~(a/em)|なる~to become~ficar, tornar-se|から~because~porque|だ~is~é|。~.~.
+= That's because obesity causes all kinds of illnesses. | Pois a obesidade se torna a causa de muitas doenças.
+> だからといって~even so~nem por isso|、~,~,|無理[むり]な~forced, unreasonable~forçado, impossível|ダイエット~diet~dieta|を~(object)~(objeto)|するべきで~to do~fazer|は~(topic)~(tópico)|ない~not, there is not~não, não há|。~.~.
+= Even so, we shouldn't go on extreme diets. | Mas nem por isso devemos fazer dietas forçadas.
+> 栄養[えいよう]~nutrition~nutrientes|の~'s~de|バランス~balance~equilíbrio|の~'s~de|とれた~とれる~to be balanced, obtained~ficar equilibrado|食事[しょくじ]~meal~refeição|を~(object)~(objeto)|取[と]る~to take~pegar|こと~thing, matter~coisa, fato|が~(subject)~(sujeito)|大切[たいせつ]だ~important~importante|。~.~.
+= What matters is eating meals with balanced nutrition. | O importante é ter o equilíbrio dos nutrientes nas refeições.
+? ① is growing // ① tem aumentado | 高[たか]まっている
+? ② to stay healthy // ② manter a saúde | 健康[けんこう]を保[たも]つ
+? ③ overeating // ③ comer demais | 食[た]べ過[す]ぎ
+? ④ extreme, forced // ④ forçadas | 無理[むり]な
++ 健康[けんこう]食品[しょくひん]~health food~alimento saudável
++ 肥満[ひまん]~obesity~obesidade
++ 栄養[えいよう]~nutrition~nutrientes
+* Kanji: 康 · 保 · 無 | Kanji: 康 · 保 · 無
+
+# I 61b
+> 毎日[まいにち]~every day~todos os dias|、~,~,|適度[てきど]な~moderate~moderado|運動[うんどう]~exercise~exercício|を~(object)~(objeto)|する~to do~fazer|こと~thing, matter~coisa, fato|も~also, even~também, até|重要[じゅうよう]だ~important~importante|。~.~.
+= Getting moderate exercise every day is also important. | Todos os dias, fazer atividades físicas moderadas também é importante.
+> 運動[うんどう]~exercise~exercício|は~(topic)~(tópico)|体[からだ]~body~corpo|に~(to/at)~(a/em)|いい~good~bom|だけ~only~só|でなく~is~é|、~,~,|ストレス~stress~estresse|解消[かいしょう]~relief, resolving~alívio, resolução|に~(to/at)~(a/em)|も~also, even~também, até|効果[こうか]~effect~efeito|が~(subject)~(sujeito)|ある~to exist, have~haver, ter|。~.~.
+= Exercise is not only good for the body, it also relieves stress. | A atividade física não é apenas boa para o corpo, mas também tem efeito sobre a redução do estresse.
+> 体[からだ]~body~corpo|を~(object)~(objeto)|健康[けんこう]に~health~saúde|保[たも]つ~to keep~manter|こと~thing, matter~coisa, fato|が~(subject)~(sujeito)|、~,~,|心[こころ]~heart, mind~coração, mente|の~'s~de|健康[けんこう]~health~saúde|に~(to/at)~(a/em)|も~also, even~também, até|つながる~to lead to, connect~levar a, ligar|わけだ~reason~razão|。~.~.
+= That's why keeping the body healthy also leads to a healthy mind. | Por isso é que manter o corpo saudável contribui também para a saúde mental.
+/
+> 食事[しょくじ]~meal~refeição|と~and~e|運動[うんどう]~exercise~exercício|。~.~.
+= Diet and exercise. | Alimentação e atividade física.
+> これ~this~isto|さえ~even~até|注意[ちゅうい]すれば~注意[ちゅうい]する~to be careful~prestar atenção|、~,~,|絶対[ぜったい]~absolutely~absolutamente|に~(to/at)~(a/em)|病気[びょうき]~illness~doença|に~(to/at)~(a/em)|ならない~なる~to become~ficar, tornar-se|という~called, that~chamado, que|わけで~reason~razão|は~(topic)~(tópico)|ない~not, there is not~não, não há|。~.~.
+= It's not that if you watch just these, you'll never get sick. | Não é que cuidando só disso, não ficará doente de jeito nenhum.
+> けれども~but~mas|、~,~,|この~this~este|二[ふた]つ~two (things)~dois|が~(subject)~(sujeito)|健康[けんこう]~health~saúde|維持[いじ]~maintenance~manutenção|の~'s~de|基本[きほん]である~basis~base|こと~thing, matter~coisa, fato|は~(topic)~(tópico)|間違[まちが]いない~mistake~erro|。~.~.
+= But there's no doubt these two are the basis of staying healthy. | Mas não há erro de que estas duas (coisas) são a base para a manutenção da saúde.
+? ① stress relief // ① redução do estresse | ストレス解消[かいしょう]
+? ② is effective // ② tem efeito | 効果[こうか]がある
+? ③ absolutely (never) // ③ de jeito nenhum | 絶対[ぜったい]に
+? ④ no doubt // ④ não há erro | 間違[まちが]いない
++ 適度[てきど]~moderate~moderado
++ 維持[いじ]~maintenance~manutenção
++ 基本[きほん]~basis~base
+* Kanji: 効 · 絶 | Kanji: 効 · 絶
+
+# I 62a
+* Dictionary form + べきだ (=すべきだ for する): what one ought to do. | Verbo no infinitivo + べきだ (=すべきだ): conduta adequada.
+? Ex. 注意[ちゅうい]する → should pay attention // Ex. 注意[ちゅうい]する → dever prestar atenção | 注意[ちゅうい]するべきだ
+? ① 信[しん]じる | 信[しん]じるべきだ
+? ② 勉強[べんきょう]する | 勉強[べんきょう]するべきだ
+? ③ あやまる | あやまるべきだ
+? ④ 大切[たいせつ]にする | 大切[たいせつ]にするべきだ
+
+# I 62b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences as in the example. | Reescreva as frases conforme o exemplo.
+? Ex. 健康[けんこう]を保[たも]つために、食事[しょくじ]に注意[ちゅうい]する。 | 健康[けんこう]を保[たも]つために、食事[しょくじ]に注意[ちゅうい]するべきだ。
+? ① 私[わたし]たちは彼[かれ]の話[はなし]を信[しん]じる。 | 私[わたし]たちは彼[かれ]の話[はなし]を信[しん]じるべきだ。
+? ② 学生[がくせい]は真面目[まじめ]に勉強[べんきょう]する。 | 学生[がくせい]は真面目[まじめ]に勉強[べんきょう]するべきだ。
+? ③ 佐藤[さとう]さんは山田[やまだ]さんにあやまる。 | 佐藤[さとう]さんは山田[やまだ]さんにあやまるべきだ。
+? ④ 人間[にんげん]は友情[ゆうじょう]を大切[たいせつ]にする。 | 人間[にんげん]は友情[ゆうじょう]を大切[たいせつ]にするべきだ。
++ 友情[ゆうじょう]~friendship~amizade
+
+# I 63a
+* Dictionary form + べきではない (=すべきではない): one shouldn't do it. | Verbo no infinitivo + べきではない: indica que não deve fazer.
+? Ex. する → shouldn't do // Ex. する → não dever fazer | するべきではない
+? ① すう | すうべきではない
+? ② あきらめる | あきらめるべきではない
+? ③ 反対[はんたい]する | 反対[はんたい]するべきではない
+? ④ 電話[でんわ]する | 電話[でんわ]するべきではない
+
+# I 63b
+? Ex. 無理[むり]な／ダイエットをする | 無理[むり]なダイエットをするべきではない。
+? ① 駅[えき]やレストランで／たばこをすう | 駅[えき]やレストランでたばこをすうべきではない。
+? ② 多少[たしょう]難[むずか]しくても／あきらめる | 多少[たしょう]難[むずか]しくてもあきらめるべきではない。
+? ③ 事情[じじょう]も知[し]らずに／人[ひと]の意見[いけん]に反対[はんたい]する | 事情[じじょう]も知[し]らずに人[ひと]の意見[いけん]に反対[はんたい]するべきではない。
+? ④ 親[した]しいからといって／夜中[やちゅう]に電話[でんわ]する | 親[した]しいからといって夜中[よなか]に電話[でんわ]するべきではない。
++ 多少[たしょう]~somewhat~um pouco
++ 事情[じじょう]~circumstances~situação
+
+# I 64a
+* 〜わけだ: what follows naturally from a cause — “that's why…”. | 〜わけだ: algo que ocorre como resultado natural — “por isso é que…”.
+? Ex. つながる → that's why it leads to // Ex. つながる → por isso é que contribui | つながるわけだ
+? ① かまわない | かまわないわけだ
+? ② 読[よ]み終[お]わる | 読[よ]み終[お]わるわけだ
+? ③ 大学生[だいがくせい]になる | 大学生[だいがくせい]になるわけだ
+? ④ 違[ちが]う | 違[ちが]うわけだ
+
+# I 64b
+? ① どちらも間違[まちが]いではない。つまりどちらを使[つか]っても… | かまわないわけだ。
+? ② この本[ほん]はそれほど長[なが]くない。毎日[まいにち]読[よ]めば、四[よん]日[にち]で… | 読[よ]み終[お]わるわけだ。
+? ③ 私[わたし]は入学[にゅうがく]試験[しけん]に合格[ごうかく]した。だから春[はる]から… | 大学生[だいがくせい]になるわけだ。
+? ④ その映画[えいが]に対[たい]する感想[かんそう]はさまざまだ。映画[えいが]の見方[みかた]が人[ひと]によって… | 違[ちが]うわけだ。
++ 感想[かんそう]~impression~impressão
++ 見方[みかた]~way of seeing~modo de ver
+
+# I 65a
+* 〜わけではない: it isn't necessarily so. With な-adjectives, だ becomes な. | 〜わけではない: não necessariamente será desta forma. Com adjetivo な, だ vira な.
+? Ex. ならない → it's not that (you) won't // Ex. ならない → não é que não fica | ならないわけではない
+? ① 集合[しゅうごう]している | 集合[しゅうごう]しているわけではない
+? ② 解決[かいけつ]する | 解決[かいけつ]するわけではない
+? ③ わからない | わからないわけではない
+? ④ 嫌[きら]いだ | 嫌[きら]いなわけではない
+
+# I 65b
+? Ex. 絶対[ぜったい]に病気[びょうき]にならない。 | 絶対[ぜったい]に病気[びょうき]にならないわけではない。
+? ① 全員[ぜんいん]が学校[がっこう]に集合[しゅうごう]している。 | 全員[ぜんいん]が学校[がっこう]に集合[しゅうごう]しているわけではない。
+? ② これですべてが解決[かいけつ]する。 | これですべてが解決[かいけつ]するわけではない。
+? ③ 彼[かれ]の気持[きも]ちがわからない。 | 彼[かれ]の気持[きも]ちがわからないわけではない。
+? ④ あまいものが嫌[きら]いだ。 | あまいものが嫌[きら]いなわけではない。
+
+# I 66a
+* Summary: 注意[ちゅうい]するべきだ (should) · 電話[でんわ]するべきではない (shouldn't) · つながるわけだ (that's why) · わからないわけではない (it's not that). | Resumo: 注意[ちゅうい]するべきだ (dever) · 電話[でんわ]するべきではない (não dever) · つながるわけだ (por isso é que) · わからないわけではない (não é que).
+
+# I 66b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。ふつう体[たい]を使[つか]いなさい。 | Write the sentences in Japanese, plain style. | Escreva as frases em japonês, no estilo comum.
+? ① One shouldn't smoke in stations or restaurants. // ① Não se deve fumar nas estações e restaurantes. | 駅[えき]やレストランでたばこをすうべきではない。
+? ② Sato should apologize to Yamada. // ② Sato-san deve se desculpar com Yamada-san. | 佐藤[さとう]さんは山田[やまだ]さんにあやまるべきだ。
+? ③ It's not that you'll never get sick. // ③ Não é que não ficará doente de jeito nenhum. | 絶対[ぜったい]に病気[びょうき]にならないわけではない。
+? ④ In other words, that's why it doesn't matter which you use. // ④ Ou seja, por isso é que não importa usar um ou outro. | つまりどちらを使[つか]ってもかまわないわけだ。
+? ⑤ You shouldn't phone in the middle of the night. // ⑤ Não se deve telefonar tarde da noite. | 夜中[やちゅう]に電話[でんわ]するべきではない。
+? ⑥ That's why keeping the body healthy also leads to a healthy mind. // ⑥ Por isso é que manter o corpo saudável contribui também para a saúde mental. | 体[からだ]を健康[けんこう]に保[たも]つことが、心[こころ]の健康[けんこう]にもつながるわけだ。
+? ⑦ It's not that I don't understand how he feels. // ⑦ Não é que eu não entenda os sentimentos dele. | 彼[かれ]の気持[きも]ちがわからないわけではない。
+? ⑧ To stay healthy, we should watch our diet. // ⑧ Para manter a saúde, devemos prestar atenção na alimentação. | 健康[けんこう]を保[たも]つために、食事[しょくじ]に注意[ちゅうい]するべきだ。
+
+# I 67a
+* Text: I 61a in the polite style. | Texto: I 61a no estilo formal.
+? ① health food // ① alimentos saudáveis | 健康[けんこう]食品[しょくひん]
+? ② to stay healthy // ② manter a saúde | 健康[けんこう]を保[たも]つ
+? ③ extreme, forced // ③ forçadas | 無理[むり]な
+? ④ balance // ④ equilíbrio | バランス
+
+# I 67b
+! 下線[かせん]部[ぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings in hiragana. | Escreva a leitura em hiragana.
+? ① 健康[けんこう]を保[たも]つ | けんこうをたもつ
+? ② 肥満[ひまん] | ひまん
+? ③ 無理[むり]な | むりな
+? ④ 栄養[えいよう] | えいよう
+? ① To stay healthy, we should pay attention to the following. // ① Para manter a saúde, devemos prestar atenção nos seguintes pontos. | 健康[けんこう]を保[たも]つためには、次[つぎ]のことに注意[ちゅうい]するべきです。
+? ② First, overeating is not good. // ② Primeiro, comer demais não é bom. | まず、食[た]べ過[す]ぎはよくありません。
+? ③ Even so, we shouldn't go on extreme diets. // ③ Mas nem por isso devemos fazer dietas forçadas. | だからといって、無理[むり]なダイエットをするべきではありません。
+
+# I 68a
+* Text: I 61b in the polite style. | Texto: I 61b no estilo formal.
+? ① stress relief // ① redução do estresse | ストレス解消[かいしょう]
+? ② is effective // ② tem efeito | 効果[こうか]があります
+? ③ absolutely (never) // ③ de jeito nenhum | 絶対[ぜったい]に
+? ④ basis // ④ base | 基本[きほん]
+
+# I 68b
+? ① 適度[てきど] | てきど
+? ② 効果[こうか] | こうか
+? ③ 絶対[ぜったい]に | ぜったいに
+? ④ 健康維持[けんこういじ] | けんこういじ
+? ① Exercise is not only good for the body, it also relieves stress. // ① A atividade física não é apenas boa para o corpo, mas também tem efeito sobre a redução do estresse. | 運動[うんどう]は体[からだ]にいいだけでなく、ストレス解消[かいしょう]にも効果[こうか]があります。
+? ② That's why keeping the body healthy also leads to a healthy mind. // ② Por isso é que manter o corpo saudável contribui também para a saúde mental. | 体[からだ]を健康[けんこう]に保[たも]つことが、心[こころ]の健康[けんこう]にもつながるわけです。
+? ③ It's not that if you watch just these, you'll never get sick. // ③ Não é que cuidando só disso, não ficará doente de jeito nenhum. | 食事[しょくじ]と運動[うんどう]。これさえ注意[ちゅうい]すれば、絶対[ぜったい]に病気[びょうき]にならないというわけではありません。
+
+# I 69a
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+? 健康[けんこう]を保[たも]つためには、次[つぎ]のことに注意[ちゅうい]…。 | するべきだ
+? だからといって、無理[むり]なダイエットを…。 | するべきではない
+? 体[からだ]を健康[けんこう]に保[たも]つことが、心[こころ]の健康[けんこう]にも…。 | つながるわけだ
+? これさえ注意[ちゅうい]すれば、絶対[ぜったい]に病気[びょうき]にならない…。 | というわけではない
+
+# I 69b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の問題[もんだい]に答[こた]えなさい。 | Answer the questions about the text. | Responda às perguntas sobre o texto.
+? ① 運動[うんどう]は体[からだ]にいいだけではなく、どんな効果[こうか]がありますか。 | ストレス解消[かいしょう]に効果[こうか]があります。
+? ② 健康[けんこう]維持[いじ]の基本[きほん]は何[なに]ですか。 | 食事[しょくじ]と運動[うんどう]です。
+
+# I 70a
+! 漢字[かんじ]を書[か]きなさい。 | Write the kanji. | Escreva os kanji.
+? けんこう ／ たもつ ／ むり ／ てきど | 健康[けんこう] ／ 保[たも]つ ／ 無理[むり] ／ 適度[てきど]
+? かいしょう ／ こうか ／ ぜったい ／ きほん | 解消[かいしょう] ／ 効果[こうか] ／ 絶対[ぜったい] ／ 基本[きほん]
+* Kanji: 度 · 保 · 絶 · 無 · 基 · 消 · 効 · 康 | Kanji: 度 · 保 · 絶 · 無 · 基 · 消 · 効 · 康
