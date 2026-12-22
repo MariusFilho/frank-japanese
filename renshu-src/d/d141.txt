@@ -1,0 +1,10 @@
+title: D 141–150 · Negative 1 | D 141–150 · Forma negativa 1
+description: 動詞の否定 1: group II verbs, plain and polite, present and past. | 動詞の否定 1: verbos do grupo II, informal e formal, presente e pretérito.
+
+# D 146a
+@ 動詞[どうし]の否定[ひてい]1 | Negative 1 | Forma negativa 1
+! 表[ひょう]を読[よ]みなさい。(informal ／ formal) | Read the table: plain (not past, ない, past, past ない) / polite. | Leia a tabela: informal (afirmativo, negativo, pretérito, pretérito negativo) / formal.
+? 見[み]る — see // 見[み]る — ver | 見[み]ない ・ 見[み]た ・ 見[み]なかった ／ 見[み]ます ・ 見[み]ません ・ 見[み]ました ・ 見[み]ませんでした
+? おきる — get up // おきる — acordar | おきない ・ おきた ・ おきなかった ／ おきます ・ おきません ・ おきました ・ おきませんでした
+? 食[た]べる — eat // 食[た]べる — comer | 食[た]べない ・ 食[た]べた ・ 食[た]べなかった ／ 食[た]べます ・ 食[た]べません ・ 食[た]べました ・ 食[た]べませんでした
+? 考[かんが]える — think // 考[かんが]える — pensar | 考[かんが]えない ・ 考[かんが]えた ・ 考[かんが]えなかった ／ 考[かんが]えます ・ 考[かんが]えません ・ 考[かんが]えました ・ 考[かんが]えませんでした

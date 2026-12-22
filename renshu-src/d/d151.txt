@@ -1,0 +1,11 @@
+title: D 151–160 · Negative 2 | D 151–160 · Forma negativa 2
+description: 動詞の否定 2: group I verbs (く, む, ぶ, ぬ). | 動詞の否定 2: verbos do grupo I (く, む, ぶ, ぬ).
+
+# D 156a
+@ 動詞[どうし]の否定[ひてい]2 | Negative 2 | Forma negativa 2
+! 表[ひょう]を読[よ]みなさい。(informal ／ formal) | Read the table: plain (not past, ない, past, past ない) / polite. | Leia a tabela: informal (afirmativo, negativo, pretérito, pretérito negativo) / formal.
+* Group I: the ない-form changes the last sound to the あ-row (歩[ある]く → 歩[ある]かない). | Grupo I: na forma ない, a última sílaba passa para a linha あ (歩[ある]く → 歩[ある]かない).
+? 歩[ある]く — walk // 歩[ある]く — andar | 歩[ある]かない ・ 歩[ある]いた ・ 歩[ある]かなかった ／ 歩[ある]きます ・ 歩[ある]きません ・ 歩[ある]きました ・ 歩[ある]きませんでした
+? 読[よ]む — read // 読[よ]む — ler | 読[よ]まない ・ 読[よ]んだ ・ 読[よ]まなかった ／ 読[よ]みます ・ 読[よ]みません ・ 読[よ]みました ・ 読[よ]みませんでした
+? 遊[あそ]ぶ — play // 遊[あそ]ぶ — brincar | 遊[あそ]ばない ・ 遊[あそ]んだ ・ 遊[あそ]ばなかった ／ 遊[あそ]びます ・ 遊[あそ]びません ・ 遊[あそ]びました ・ 遊[あそ]びませんでした
+? 死[し]ぬ — die // 死[し]ぬ — morrer | 死[し]なない ・ 死[し]んだ ・ 死[し]ななかった ／ 死[し]にます ・ 死[し]にません ・ 死[し]にました ・ 死[し]にませんでした

@@ -1,0 +1,24 @@
+title: D 61–70 · ない-form | D 61–70 · Forma ない
+description: 動詞のない形: the ない-form of group I, group II and irregular verbs. | 動詞のない形: a forma ない dos verbos do grupo I, do grupo II e irregulares.
+
+# D 66a
+@ 動詞[どうし]のない形[かたち] | The ない-form | Forma ない
+! 表[ひょう]を読[よ]みなさい。 | Read the table. | Leia a tabela.
+* Verbs fall into three groups by conjugation: group I, group II and irregular. | Todos os verbos, de acordo com a conjugação, dividem-se em três grupos: grupo I, grupo II e irregulares.
+? 買[か]う | 買[か]わない
+? 書[か]く | 書[か]かない
+? 話[はな]す | 話[はな]さない
+? 待[ま]つ | 待[ま]たない
+? 帰[かえ]る | 帰[かえ]らない
+* Group II | Grupo II
+? 見[み]る | 見[み]ない
+? 食[た]べる | 食[た]べない
+? 着[き]る | 着[き]ない
+? ねる | ねない
+? 開[あ]ける | 開[あ]けない
+* Irregular | Irregulares
+? 来[く]る | 来[こ]ない
+? する | しない
+? 勉強[べんきょう]する | 勉強[べんきょう]しない
+? 運動[うんどう]する | 運動[うんどう]しない
+? さん歩[ぽ]する | さん歩[ぽ]しない

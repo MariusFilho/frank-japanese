@@ -17,3 +17,4 @@ próxima foto: 0242 (I 51a)
 - C 1–110 + revisão C 191 (c001–c101). Folhas de kanji (traços) não transcritas.
 - D: só os 4 textos corridos (d131: 日本, 野球; d181: お正月, かぜ); o resto do D são tabelas.
 Gerador usado: furigana e separação automáticas (janome) + glossário por palavra de dicionário.
+- 2026-12-22 (2): D completo no que tem conteúdo: tabelas de conjugação (forma ない, た/て 1–5, negativa 1–4) como cartões em d061–d171, e a revisão de vocabulário D 191–198 em d191. Folhas de kanji (traços) do C e do D não transcritas.

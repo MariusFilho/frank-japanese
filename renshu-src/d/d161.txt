@@ -1,0 +1,11 @@
+title: D 161–170 · Negative 3 | D 161–170 · Forma negativa 3
+description: 動詞の否定 3: group I verbs (う, つ, る, す); う → わない. | 動詞の否定 3: verbos do grupo I (う, つ, る, す); う → わない.
+
+# D 166a
+@ 動詞[どうし]の否定[ひてい]3 | Negative 3 | Forma negativa 3
+! 表[ひょう]を読[よ]みなさい。(informal ／ formal) | Read the table: plain (not past, ない, past, past ない) / polite. | Leia a tabela: informal (afirmativo, negativo, pretérito, pretérito negativo) / formal.
+* Verbs ending in う take わない: 買[か]う → 買[か]わない. | Verbos terminados em う ficam わない: 買[か]う → 買[か]わない.
+? 買[か]う — buy // 買[か]う — comprar | 買[か]わない ・ 買[か]った ・ 買[か]わなかった ／ 買[か]います ・ 買[か]いません ・ 買[か]いました ・ 買[か]いませんでした
+? 持[も]つ — hold, carry // 持[も]つ — segurar, levar | 持[も]たない ・ 持[も]った ・ 持[も]たなかった ／ 持[も]ちます ・ 持[も]ちません ・ 持[も]ちました ・ 持[も]ちませんでした
+? 帰[かえ]る — go home // 帰[かえ]る — voltar | 帰[かえ]らない ・ 帰[かえ]った ・ 帰[かえ]らなかった ／ 帰[かえ]ります ・ 帰[かえ]りません ・ 帰[かえ]りました ・ 帰[かえ]りませんでした
+? 出[だ]す — send, take out // 出[だ]す — enviar, tirar | 出[だ]さない ・ 出[だ]した ・ 出[だ]さなかった ／ 出[だ]します ・ 出[だ]しません ・ 出[だ]しました ・ 出[だ]しませんでした

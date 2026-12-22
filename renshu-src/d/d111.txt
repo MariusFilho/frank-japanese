@@ -1,0 +1,19 @@
+title: D 111–120 · た-form and て-form 4 | D 111–120 · Forma た e forma て 4
+description: 動詞のた形とて形 4: group I verbs ending in む, ぶ, ぬ (んだ, んで). | 動詞のた形とて形 4: verbos do grupo I terminados em む, ぶ, ぬ (んだ, んで).
+
+# D 116a
+@ 動詞[どうし]のた形[かたち]とて形[かたち]4 | た-form and て-form 4 | Forma た e forma て 4
+! 表[ひょう]を読[よ]みなさい。(forma ます ・ forma た ・ forma て) | Read the table: polite form · た-form · て-form. | Leia a tabela: forma ます · forma た · forma て.
+* む, ぶ, ぬ → んだ, んで. | む, ぶ, ぬ → んだ, んで.
+? 飲[の]む — drink // 飲[の]む — beber | 飲[の]みます ・ 飲[の]んだ ・ 飲[の]んで
+? 読[よ]む — read // 読[よ]む — ler | 読[よ]みます ・ 読[よ]んだ ・ 読[よ]んで
+? やむ — stop (rain) // やむ — parar (chuva) | やみます ・ やんだ ・ やんで
+? 休[やす]む — rest // 休[やす]む — descansar | 休[やす]みます ・ 休[やす]んだ ・ 休[やす]んで
+? たのむ — ask // たのむ — pedir | たのみます ・ たのんだ ・ たのんで
+? 飛[と]ぶ — fly // 飛[と]ぶ — voar | 飛[と]びます ・ 飛[と]んだ ・ 飛[と]んで
+? 呼[よ]ぶ — call // 呼[よ]ぶ — chamar | 呼[よ]びます ・ 呼[よ]んだ ・ 呼[よ]んで
+? 遊[あそ]ぶ — play // 遊[あそ]ぶ — brincar | 遊[あそ]びます ・ 遊[あそ]んだ ・ 遊[あそ]んで
+? 運[はこ]ぶ — carry // 運[はこ]ぶ — carregar | 運[はこ]びます ・ 運[はこ]んだ ・ 運[はこ]んで
+? ならぶ — line up // ならぶ — fazer fila | ならびます ・ ならんだ ・ ならんで
+? えらぶ — choose // えらぶ — escolher | えらびます ・ えらんだ ・ えらんで
+? 死[し]ぬ — die // 死[し]ぬ — morrer | 死[し]にます ・ 死[し]んだ ・ 死[し]んで

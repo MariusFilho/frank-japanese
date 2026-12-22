@@ -54,7 +54,7 @@ description: ストーリー1: a map of Japan, and a Giants–Tigers game; read 
 = I went to the ballpark with Mr. Tanaka. | Eu fui com Tanaka-san ao campo de beisebol.
 > 今日[きょう]~today~hoje|の~'s~de|試[し]あい~game~jogo|は~(topic)~(tópico)|ジャイアンツ~Giants~Giants|たい~versus~contra|タイガースだ~Tigers~Tigers|。~.~.
 = Today's game is the Giants against the Tigers. | O jogo de hoje é Giants contra Tigers.
-> 野球場[やきゅうじょう]~ballpark~campo de beisebol|まで~until~até|自動車[じどうしゃ]~car~carro|を~(object)~(objeto)|運転[うんてん]した~運転[うんてん]する~(to do) driving~(fazer) direção|。~.~.
+> 野球場[やきゅうじょう]~ballpark~campo de beisebol|まで~until~até|自動車[じどうしゃ]~car~carro|を~(object)~(objeto)|運転[うんてん]した~運転[うんてん]する~to drive~dirigir|。~.~.
 = I drove a car to the ballpark. | Fui dirigindo até o campo de beisebol.
 > 野球場[やきゅうじょう]~ballpark~campo de beisebol|は~(topic)~(tópico)|とても~very~muito|広[ひろ]くて~広[ひろ]い~wide~amplo|明[あか]るかった~明[あか]るい~bright~claro, iluminado|。~.~.
 = The ballpark was very big and bright. | O campo era muito amplo e iluminado.

@@ -1,0 +1,21 @@
+title: D 91–100 · た-form and て-form 2 | D 91–100 · Forma た e forma て 2
+description: 動詞のた形とて形 2: group I verbs ending in う, つ, る (った, って). | 動詞のた形とて形 2: verbos do grupo I terminados em う, つ, る (った, って).
+
+# D 96a
+@ 動詞[どうし]のた形[かたち]とて形[かたち]2 | た-form and て-form 2 | Forma た e forma て 2
+! 表[ひょう]を読[よ]みなさい。(forma ます ・ forma た ・ forma て) | Read the table: polite form · た-form · て-form. | Leia a tabela: forma ます · forma た · forma て.
+* Group I ending in う, つ, る → った, って. | Grupo I terminados em う, つ, る → った, って.
+? 買[か]う — buy // 買[か]う — comprar | 買[か]います ・ 買[か]った ・ 買[か]って
+? 会[あ]う — meet // 会[あ]う — encontrar | 会[あ]います ・ 会[あ]った ・ 会[あ]って
+? 言[い]う — say // 言[い]う — dizer | 言[い]います ・ 言[い]った ・ 言[い]って
+? もらう — receive // もらう — receber | もらいます ・ もらった ・ もらって
+? 勝[か]つ — win // 勝[か]つ — vencer | 勝[か]ちます ・ 勝[か]った ・ 勝[か]って
+? 打[う]つ — hit // 打[う]つ — bater | 打[う]ちます ・ 打[う]った ・ 打[う]って
+? 待[ま]つ — wait // 待[ま]つ — esperar | 待[ま]ちます ・ 待[ま]った ・ 待[ま]って
+? とる — take // とる — pegar | とります ・ とった ・ とって
+? 乗[の]る — ride // 乗[の]る — pegar (transporte) | 乗[の]ります ・ 乗[の]った ・ 乗[の]って
+? 帰[かえ]る — go home // 帰[かえ]る — voltar | 帰[かえ]ります ・ 帰[かえ]った ・ 帰[かえ]って
+? 走[はし]る — run // 走[はし]る — correr | 走[はし]ります ・ 走[はし]った ・ 走[はし]って
+? 始[はじ]まる — begin // 始[はじ]まる — começar | 始[はじ]まります ・ 始[はじ]まった ・ 始[はじ]まって
+? 終[お]わる — end // 終[お]わる — terminar | 終[お]わります ・ 終[お]わった ・ 終[お]わって
+? わかる — understand // わかる — entender | わかります ・ わかった ・ わかって
