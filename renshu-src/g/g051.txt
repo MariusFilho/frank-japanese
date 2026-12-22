@@ -1,0 +1,226 @@
+title: G 51–60 · Relationships 1: giving and receiving | G 51–60 · Relações pessoais 1: dar e receber
+description: 対人関係 1: あげる, くれる and もらう in texts about birthday presents and a restaurant coupon. | 対人関係 1: あげる, くれる e もらう em textos sobre presentes de aniversário e um cupom de restaurante.
+
+# G 51a
+@ 対人[たいじん]関係[かんけい]1 | Relationships 1 | Relações pessoais 1
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e escreva as palavras sublinhadas em japonês.
+> もうすぐ~soon~logo|私[わたし]~my~meu|の~of~de|誕生日[たんじょうび]~birthday~aniversário|だ~is~é|。~.~.
+= My birthday is coming soon. | Logo é o meu aniversário.
+> 誕生日[たんじょうび]~birthday~aniversário|に~on~em|は~(topic)~(tópico)|、~,~,|みな~everyone~todos|から~from~de|プレゼント~presents~presentes|を~(object)~(objeto)|もらう~to receive~ganho|。~.~.
+= On my birthday I get presents from everyone. | No aniversário, ganho presentes de todos.
+> 今年[ことし]~this year~este ano|は~(topic)~(tópico)|、~,~,|何[なに]~what~o que|を~(object)~(objeto)|くれる~to give (me)~me dar|だろう~I wonder~será que|。~.~.
+= I wonder what they'll give me this year. | O que será que vão me dar este ano?
+> 去年[きょねん]~last year~ano passado|、~,~,|両親[りょうしん]~my parents~meus pais|から~from~de|は~(topic)~(tópico)|デジタルカメラ~digital camera~câmera digital|を~(object)~(objeto)|、~,~,
+= Last year I got a digital camera from my parents | No ano passado, ganhei uma câmera digital dos meus pais
+> 祖母[そぼ]~my grandmother~minha avó|から~from~de|は~(topic)~(tópico)|運動靴[うんどうぐつ]~sneakers~tênis|を~(object)~(objeto)|もらった~もらう~received~ganhei|。~.~.
+= and sneakers from my grandmother. | e um par de tênis da minha avó.
+> 妹[いもうと]~my little sister~minha irmã mais nova|は~(topic)~(tópico)|自分[じぶん]~herself~ela mesma|で~by~por|かいた~かく~drew~desenhou|絵[え]~picture~desenho|を~(object)~(objeto)|くれた~くれる~gave me~me deu|。~.~.
+= My little sister gave me a picture she drew herself. | Minha irmã mais nova me deu um desenho que ela mesma fez.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|妹[いもうと]~my sister~minha irmã|の~of~de|誕生日[たんじょうび]~birthday~aniversário|に~on~em|人形[にんぎょう]~doll~boneca|を~(object)~(objeto)|あげた~あげる~gave~dei|。~.~.
+= I gave my sister a doll for her birthday. | Eu dei uma boneca à minha irmã no aniversário dela.
+? ① birthday // ① aniversário | 誕生日[たんじょうび]
+? ② my grandmother // ② minha avó | 祖母[そぼ]
+? ③ sneakers // ③ par de tênis | 運動靴[うんどうぐつ]
+? ④ a picture she drew herself // ④ desenho que ela mesma fez | 自分[じぶん]でかいた絵[え]
++ くれる~to give (to me or my side)~dar (a mim ou aos meus)
+* Kanji: 誕 · 祖 · 靴 | Kanji: 誕 · 祖 · 靴
+
+# G 51b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e escreva as palavras sublinhadas em japonês.
+> 買[か]い物[もの]~shopping~compras|に~(purpose)~(finalidade)|行[い]く~to go~ir|とき~when~quando|、~,~,|祖母[そぼ]~my grandmother~minha avó|が~(subject)~(sujeito)|レストラン~restaurant~restaurante|の~of~de|割引券[わりびきけん]~discount coupon~cupom de desconto|を~(object)~(objeto)|くれた~くれる~gave me~me deu|。~.~.
+= When we went shopping, my grandmother gave me a restaurant discount coupon. | Quando fomos às compras, minha avó me deu um cupom de desconto de um restaurante.
+> これ~this~isto|を~(object)~(objeto)|持[も]って行[い]けば~持[も]って行[い]く~if you take~se levar|、~,~,|料金[りょうきん]~the bill~preço|が~(subject)~(sujeito)|二十[にじゅっ]パーセント~twenty percent~vinte por cento|割引[わりびき]~discount~desconto|に~(result)~(resultado)|なる~becomes~fica|。~.~.
+= If you take it with you, you get twenty percent off the bill. | Levando isto, o preço fica com vinte por cento de desconto.
+> 食後[しょくご]~after the meal~depois da refeição|の~of~de|飲[の]み物[もの]~drink~bebida|も~also~também|ただ~free~de graça|で~(manner)~(modo)|くれる~they give~dão|。~.~.
+= They also give you a free drink after the meal. | A bebida depois da refeição também é de graça.
+> 私[わたし]たち~we~nós|は~(topic)~(tópico)|その~that~aquele|レストラン~restaurant~restaurante|に~to~a|行[い]った~行[い]く~went~fomos|。~.~.
+= We went to that restaurant. | Nós fomos àquele restaurante.
+> 食後[しょくご]~after the meal~depois da refeição|に~(time)~(tempo)|、~,~,|父[ちち]~my father~meu pai|は~(topic)~(tópico)|コーヒー~coffee~café|を~(object)~(objeto)|、~,~,|私[わたし]~I~eu|は~(topic)~(tópico)|コーラ~cola~refrigerante de cola|を~(object)~(objeto)|、~,~,
+= After the meal, my father got coffee, I got a cola, | Depois da refeição, meu pai ganhou café, eu ganhei refrigerante de cola
+> 妹[いもうと]~my sister~minha irmã|は~(topic)~(tópico)|ジュース~juice~suco|を~(object)~(objeto)|もらった~もらう~received~ganhou|。~.~.
+= and my sister got juice. | e minha irmã ganhou suco.
+> 帰[かえ]り~on the way out~na saída|に~(time)~(tempo)|は~(topic)~(tópico)|お菓子[かし]~sweets~doces|を~(object)~(objeto)|くれた~くれる~gave us~nos deram|。~.~.|私[わたし]~I~eu|は~(topic)~(tópico)|それ~them~isso|を~(object)~(objeto)|妹[いもうと]~my sister~minha irmã|に~to~para|あげた~あげる~gave~dei|。~.~.
+= On the way out they gave us sweets. I gave them to my sister. | Na saída nos deram doces. Eu os dei à minha irmã.
+? ① discount coupon // ① cupom de desconto | 割引券[わりびきけん]
+? ② the bill // ② preço | 料金[りょうきん]
+? ③ after the meal // ③ depois da refeição | 食後[しょくご]
+? ④ sweets // ④ doces | お菓子[かし]
++ パーセント~percent~por cento
++ ただ~free of charge~de graça
+* Kanji: 券 · 菓 | Kanji: 券 · 菓
+
+# G 52a
+> もうすぐ~soon~logo|私[わたし]~my~meu|の~of~de|誕生日[たんじょうび]~birthday~aniversário|だ~is~é|。~.~.
+= My birthday is coming soon. | Logo é o meu aniversário.
+> 誕生日[たんじょうび]~birthday~aniversário|に~on~em|は~(topic)~(tópico)|、~,~,|みな~everyone~todos|から~from~de|プレゼント~presents~presentes|を~(object)~(objeto)|もらう~to receive~ganho|。~.~.
+= On my birthday I get presents from everyone. | No aniversário, ganho presentes de todos.
+> 今年[ことし]~this year~este ano|は~(topic)~(tópico)|、~,~,|何[なに]~what~o que|を~(object)~(objeto)|くれる~to give (me)~me dar|だろう~I wonder~será que|。~.~.
+= I wonder what they'll give me this year. | O que será que vão me dar este ano?
+! 例[れい]にならって、文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences following the example. | Complete as frases conforme o exemplo.
+* Example: 私[わたし]／みな → 私[わたし]はみなからプレゼントをもらう。 | Exemplo: 私[わたし]／みな → 私[わたし]はみなからプレゼントをもらう。
+? ① 私[わたし]／母[はは]（おこづかい） | 私[わたし]は母[はは]からおこづかいをもらう。
+? ② 私[わたし]／祖母[そぼ]（運動靴[うんどうぐつ]） | 私[わたし]は祖母[そぼ]から運動靴[うんどうぐつ]をもらう。
+? ③ 私[わたし]／先生[せんせい]（手紙[てがみ]） | 私[わたし]は先生[せんせい]から手紙[てがみ]をもらう。
+? ④ 私[わたし]／両親[りょうしん]（デジタルカメラ） | 私[わたし]は両親[りょうしん]からデジタルカメラをもらう。
+
+# G 53a
+> 去年[きょねん]~last year~ano passado|、~,~,|両親[りょうしん]~my parents~meus pais|から~from~de|は~(topic)~(tópico)|デジタルカメラ~digital camera~câmera digital|を~(object)~(objeto)|、~,~,
+= Last year I got a digital camera from my parents | No ano passado, ganhei uma câmera digital dos meus pais
+> 祖母[そぼ]~my grandmother~minha avó|から~from~de|は~(topic)~(tópico)|運動靴[うんどうぐつ]~sneakers~tênis|を~(object)~(objeto)|もらった~もらう~received~ganhei|。~.~.
+= and sneakers from my grandmother. | e um par de tênis da minha avó.
+> 妹[いもうと]~my little sister~minha irmã mais nova|は~(topic)~(tópico)|自分[じぶん]~herself~ela mesma|で~by~por|かいた~かく~drew~desenhou|絵[え]~picture~desenho|を~(object)~(objeto)|くれた~くれる~gave me~me deu|。~.~.
+= My little sister gave me a picture she drew herself. | Minha irmã mais nova me deu um desenho que ela mesma fez.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|妹[いもうと]~my sister~minha irmã|の~of~de|誕生日[たんじょうび]~birthday~aniversário|に~on~em|人形[にんぎょう]~doll~boneca|を~(object)~(objeto)|あげた~あげる~gave~dei|。~.~.
+= I gave my sister a doll for her birthday. | Eu dei uma boneca à minha irmã no aniversário dela.
+! 例[れい]にならって、文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences following the example. | Complete as frases conforme o exemplo.
+* Example: 私[わたし]／妹[いもうと] → 私[わたし]は妹[いもうと]に人形[にんぎょう]をあげる。 | Exemplo: 私[わたし]／妹[いもうと] → 私[わたし]は妹[いもうと]に人形[にんぎょう]をあげる。
+? ① 私[わたし]／友[とも]だち（日本[にほん]のCD） | 私[わたし]は友[とも]だちに日本[にほん]のCDをあげる。
+? ② 私[わたし]／木村[きむら]くん（おみやげ） | 私[わたし]は木村[きむら]くんにおみやげをあげる。
+? ③ 妹[いもうと]／両親[りょうしん]（花[はな]） | 妹[いもうと]は両親[りょうしん]に花[はな]をあげる。
+? ④ 彼女[かのじょ]／彼[かれ]（ネクタイ） | 彼女[かのじょ]は彼[かれ]にネクタイをあげる。
+
+# G 54a
+> 買[か]い物[もの]~shopping~compras|に~(purpose)~(finalidade)|行[い]く~to go~ir|とき~when~quando|、~,~,|祖母[そぼ]~my grandmother~minha avó|が~(subject)~(sujeito)|レストラン~restaurant~restaurante|の~of~de|割引券[わりびきけん]~discount coupon~cupom de desconto|を~(object)~(objeto)|くれた~くれる~gave me~me deu|。~.~.
+= When we went shopping, my grandmother gave me a restaurant discount coupon. | Quando fomos às compras, minha avó me deu um cupom de desconto de um restaurante.
+> これ~this~isto|を~(object)~(objeto)|持[も]って行[い]けば~持[も]って行[い]く~if you take~se levar|、~,~,|料金[りょうきん]~the bill~preço|が~(subject)~(sujeito)|二十[にじゅっ]パーセント~twenty percent~vinte por cento|割引[わりびき]~discount~desconto|に~(result)~(resultado)|なる~becomes~fica|。~.~.
+= If you take it with you, you get twenty percent off the bill. | Levando isto, o preço fica com vinte por cento de desconto.
+> 食後[しょくご]~after the meal~depois da refeição|の~of~de|飲[の]み物[もの]~drink~bebida|も~also~também|ただ~free~de graça|で~(manner)~(modo)|くれる~they give~dão|。~.~.
+= They also give you a free drink after the meal. | A bebida depois da refeição também é de graça.
+! 例[れい]にならって、文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences following the example. | Complete as frases conforme o exemplo.
+* Example: 祖母[そぼ]／私[わたし] → 祖母[そぼ]が私[わたし]に割引券[わりびきけん]をくれる。 | Exemplo: 祖母[そぼ]／私[わたし] → 祖母[そぼ]が私[わたし]に割引券[わりびきけん]をくれる。
+? ① 友[とも]だち／私[わたし]（音楽会[おんがくかい]のチケット） | 友[とも]だちが私[わたし]に音楽会[おんがくかい]のチケットをくれる。
+? ② 彼女[かのじょ]／私[わたし]（自分[じぶん]の写真[しゃしん]） | 彼女[かのじょ]が私[わたし]に自分[じぶん]の写真[しゃしん]をくれる。
+? ③ 祖母[そぼ]／私[わたし]（運動靴[うんどうぐつ]） | 祖母[そぼ]が私[わたし]に運動靴[うんどうぐつ]をくれる。
+? ④ 祖父[そふ]／妹[いもうと]（クッキー） | 祖父[そふ]が妹[いもうと]にクッキーをくれる。
+
+# G 55a
+> 私[わたし]たち~we~nós|は~(topic)~(tópico)|その~that~aquele|レストラン~restaurant~restaurante|に~to~a|行[い]った~行[い]く~went~fomos|。~.~.
+= We went to that restaurant. | Nós fomos àquele restaurante.
+> 食後[しょくご]~after the meal~depois da refeição|に~(time)~(tempo)|、~,~,|父[ちち]~my father~meu pai|は~(topic)~(tópico)|コーヒー~coffee~café|を~(object)~(objeto)|、~,~,|私[わたし]~I~eu|は~(topic)~(tópico)|コーラ~cola~refrigerante de cola|を~(object)~(objeto)|、~,~,
+= After the meal, my father got coffee, I got a cola, | Depois da refeição, meu pai ganhou café, eu ganhei refrigerante de cola
+> 妹[いもうと]~my sister~minha irmã|は~(topic)~(tópico)|ジュース~juice~suco|を~(object)~(objeto)|もらった~もらう~received~ganhou|。~.~.
+= and my sister got juice. | e minha irmã ganhou suco.
+> 帰[かえ]り~on the way out~na saída|に~(time)~(tempo)|は~(topic)~(tópico)|お菓子[かし]~sweets~doces|を~(object)~(objeto)|くれた~くれる~gave us~nos deram|。~.~.|私[わたし]~I~eu|は~(topic)~(tópico)|それ~them~isso|を~(object)~(objeto)|妹[いもうと]~my sister~minha irmã|に~to~para|あげた~あげる~gave~dei|。~.~.
+= On the way out they gave us sweets. I gave them to my sister. | Na saída nos deram doces. Eu os dei à minha irmã.
+! （　）の中[なか]の語[ご]を用[もち]いて、文[ぶん]を完成[かんせい]しなさい。 | Complete the sentences with the particles in brackets. | Complete as frases com as palavras entre parênteses.
+? ① 私[わたし]（　）祖母[そぼ]（　）運動靴[うんどうぐつ]をもらった。（は／から） | 私[わたし]は祖母[そぼ]から運動靴[うんどうぐつ]をもらった。
+? ② 祖母[そぼ]（　）私[わたし]（　）運動靴[うんどうぐつ]をくれた。（に／が） | 祖母[そぼ]が私[わたし]に運動靴[うんどうぐつ]をくれた。
+? ③ 私[わたし]（　）妹[いもうと]（　）お菓子[かし]をあげた。（に／は） | 私[わたし]は妹[いもうと]にお菓子[かし]をあげた。
+? ④ 私[わたし]（　）両親[りょうしん]（　）デジタルカメラをもらった。（は／から） | 私[わたし]は両親[りょうしん]からデジタルカメラをもらった。
+
+# G 56a
+! ○に助詞[じょし]を入[い]れて、文[ぶん]を完成[かんせい]しなさい。 | Put a particle in each circle. | Coloque uma partícula em cada ○.
+* AはBにあげる: A gives to B. AがBにくれる: A gives to B, where B is the speaker or someone close to the speaker. (Aは) Bからもらう: (A) receives from B. | AはBにあげる: A dá a B. AがBにくれる: A dá a B, sendo B quem fala ou alguém próximo de quem fala. (Aは) Bからもらう: (A) recebe de B.
+? ① 私[わたし]○妹[いもうと]○人形[にんぎょう]をあげた。 | 私[わたし]は妹[いもうと]に人形[にんぎょう]をあげた。
+? ② 彼女[かのじょ]○彼[かれ]○ネクタイをあげた。 | 彼女[かのじょ]は彼[かれ]にネクタイをあげた。
+? ③ 友[とも]だち○私[わたし]○音楽会[おんがくかい]のチケットをくれた。 | 友[とも]だちが私[わたし]に音楽会[おんがくかい]のチケットをくれた。
+? ④ 先生[せんせい]○私[わたし]の妹[いもうと]○手紙[てがみ]をくれた。 | 先生[せんせい]が私[わたし]の妹[いもうと]に手紙[てがみ]をくれた。
+? ⑤ 両親[りょうしん]○デジタルカメラをもらった。 | 両親[りょうしん]からデジタルカメラをもらった。
+? ⑥ 祖母[そぼ]○運動靴[うんどうぐつ]をもらった。 | 祖母[そぼ]から運動靴[うんどうぐつ]をもらった。
+
+# G 57a
+@ 対人[たいじん]関係[かんけい]1 | Relationships 1 (polite style) | Relações pessoais 1 (estilo polido)
+> もうすぐ~soon~logo|私[わたし]~my~meu|の~of~de|誕生日[たんじょうび]~birthday~aniversário|です~is~é|。~.~.
+= My birthday is coming soon. | Logo é o meu aniversário.
+> 誕生日[たんじょうび]~birthday~aniversário|に~on~em|は~(topic)~(tópico)|、~,~,|みな~everyone~todos|から~from~de|プレゼント~presents~presentes|を~(object)~(objeto)|もらいます~もらう~receive~ganho|。~.~.
+= On my birthday I get presents from everyone. | No aniversário, ganho presentes de todos.
+> 今年[ことし]~this year~este ano|は~(topic)~(tópico)|、~,~,|何[なに]~what~o que|を~(object)~(objeto)|くれる~to give (me)~me dar|でしょう~I wonder~será que|。~.~.
+= I wonder what they'll give me this year. | O que será que vão me dar este ano?
+> 去年[きょねん]~last year~ano passado|、~,~,|両親[りょうしん]~my parents~meus pais|から~from~de|は~(topic)~(tópico)|デジタルカメラ~digital camera~câmera digital|を~(object)~(objeto)|、~,~,
+= Last year I got a digital camera from my parents | No ano passado, ganhei uma câmera digital dos meus pais
+> 祖母[そぼ]~my grandmother~minha avó|から~from~de|は~(topic)~(tópico)|運動靴[うんどうぐつ]~sneakers~tênis|を~(object)~(objeto)|もらいました~もらう~received~ganhei|。~.~.
+= and sneakers from my grandmother. | e um par de tênis da minha avó.
+> 妹[いもうと]~my little sister~minha irmã mais nova|は~(topic)~(tópico)|自分[じぶん]~herself~ela mesma|で~by~por|かいた~かく~drew~desenhou|絵[え]~picture~desenho|を~(object)~(objeto)|くれました~くれる~gave me~me deu|。~.~.
+= My little sister gave me a picture she drew herself. | Minha irmã mais nova me deu um desenho que ela mesma fez.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|妹[いもうと]~my sister~minha irmã|の~of~de|誕生日[たんじょうび]~birthday~aniversário|に~on~em|人形[にんぎょう]~doll~boneca|を~(object)~(objeto)|あげました~あげる~gave~dei|。~.~.
+= I gave my sister a doll for her birthday. | Eu dei uma boneca à minha irmã no aniversário dela.
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write these words in Japanese. | Escreva as palavras em japonês.
+? ① birthday // ① aniversário | 誕生日[たんじょうび]
+? ② my grandmother // ② minha avó | 祖母[そぼ]
+? ③ sneakers // ③ par de tênis | 運動靴[うんどうぐつ]
+? ④ a picture she drew herself // ④ desenho que ela mesma fez | 自分[じぶん]でかいた絵[え]
+
+# G 58a
+> 買[か]い物[もの]~shopping~compras|に~(purpose)~(finalidade)|行[い]く~to go~ir|とき~when~quando|、~,~,|祖母[そぼ]~my grandmother~minha avó|が~(subject)~(sujeito)|レストラン~restaurant~restaurante|の~of~de|割引券[わりびきけん]~discount coupon~cupom de desconto|を~(object)~(objeto)|くれました~くれる~gave me~me deu|。~.~.
+= When we went shopping, my grandmother gave me a restaurant discount coupon. | Quando fomos às compras, minha avó me deu um cupom de desconto de um restaurante.
+> これ~this~isto|を~(object)~(objeto)|持[も]って行[い]けば~持[も]って行[い]く~if you take~se levar|、~,~,|料金[りょうきん]~the bill~preço|が~(subject)~(sujeito)|二十[にじゅっ]パーセント~twenty percent~vinte por cento|割引[わりびき]~discount~desconto|に~(result)~(resultado)|なります~なる~becomes~fica|。~.~.
+= If you take it with you, you get twenty percent off the bill. | Levando isto, o preço fica com vinte por cento de desconto.
+> 食後[しょくご]~after the meal~depois da refeição|の~of~de|飲[の]み物[もの]~drink~bebida|も~also~também|ただ~free~de graça|で~(manner)~(modo)|くれます~くれる~they give~dão|。~.~.
+= They also give you a free drink after the meal. | A bebida depois da refeição também é de graça.
+> 私[わたし]たち~we~nós|は~(topic)~(tópico)|その~that~aquele|レストラン~restaurant~restaurante|に~to~a|行[い]きました~行[い]く~went~fomos|。~.~.
+= We went to that restaurant. | Nós fomos àquele restaurante.
+> 食後[しょくご]~after the meal~depois da refeição|に~(time)~(tempo)|、~,~,|父[ちち]~my father~meu pai|は~(topic)~(tópico)|コーヒー~coffee~café|を~(object)~(objeto)|、~,~,|私[わたし]~I~eu|は~(topic)~(tópico)|コーラ~cola~refrigerante de cola|を~(object)~(objeto)|、~,~,
+= After the meal, my father got coffee, I got a cola, | Depois da refeição, meu pai ganhou café, eu ganhei refrigerante de cola
+> 妹[いもうと]~my sister~minha irmã|は~(topic)~(tópico)|ジュース~juice~suco|を~(object)~(objeto)|もらいました~もらう~received~ganhou|。~.~.
+= and my sister got juice. | e minha irmã ganhou suco.
+> 帰[かえ]り~on the way out~na saída|に~(time)~(tempo)|は~(topic)~(tópico)|お菓子[かし]~sweets~doces|を~(object)~(objeto)|くれました~くれる~gave us~nos deram|。~.~.|私[わたし]~I~eu|は~(topic)~(tópico)|それ~them~isso|を~(object)~(objeto)|妹[いもうと]~my sister~minha irmã|に~to~para|あげました~あげる~gave~dei|。~.~.
+= On the way out they gave us sweets. I gave them to my sister. | Na saída nos deram doces. Eu os dei à minha irmã.
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write these words in Japanese. | Escreva as palavras em japonês.
+? ① discount coupon // ① cupom de desconto | 割引券[わりびきけん]
+? ② twenty percent // ② 20% | 二十[にじゅっ]パーセント
+? ③ free of charge // ③ gratuitamente | ただ
+? ④ sweets // ④ doces | お菓子[かし]
+
+# G 59a
+@ 対人[たいじん]関係[かんけい]1 | Complete text | Texto completo
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。（くれる／くれた／あげた／もらった／もらう） | Complete the text with くれる, くれた, あげた, もらった or もらう. | Complete o texto com くれる, くれた, あげた, もらった ou もらう.
+> もうすぐ~soon~logo|私[わたし]~my~meu|の~of~de|誕生日[たんじょうび]~birthday~aniversário|だ~is~é|。~.~.
+= My birthday is coming soon. | Logo é o meu aniversário.
+> 誕生日[たんじょうび]~birthday~aniversário|に~on~em|は~(topic)~(tópico)|、~,~,|みな~everyone~todos|から~from~de|プレゼント~presents~presentes|を~(object)~(objeto)|もらう~to receive~ganho|。~.~.
+= On my birthday I get presents from everyone. | No aniversário, ganho presentes de todos.
+> 今年[ことし]~this year~este ano|は~(topic)~(tópico)|、~,~,|何[なに]~what~o que|を~(object)~(objeto)|くれる~to give (me)~me dar|だろう~I wonder~será que|。~.~.
+= I wonder what they'll give me this year. | O que será que vão me dar este ano?
+> 去年[きょねん]~last year~ano passado|、~,~,|両親[りょうしん]~my parents~meus pais|から~from~de|は~(topic)~(tópico)|デジタルカメラ~digital camera~câmera digital|を~(object)~(objeto)|、~,~,
+= Last year I got a digital camera from my parents | No ano passado, ganhei uma câmera digital dos meus pais
+> 祖母[そぼ]~my grandmother~minha avó|から~from~de|は~(topic)~(tópico)|運動靴[うんどうぐつ]~sneakers~tênis|を~(object)~(objeto)|もらった~もらう~received~ganhei|。~.~.
+= and sneakers from my grandmother. | e um par de tênis da minha avó.
+> 妹[いもうと]~my little sister~minha irmã mais nova|は~(topic)~(tópico)|自分[じぶん]~herself~ela mesma|で~by~por|かいた~かく~drew~desenhou|絵[え]~picture~desenho|を~(object)~(objeto)|くれた~くれる~gave me~me deu|。~.~.
+= My little sister gave me a picture she drew herself. | Minha irmã mais nova me deu um desenho que ela mesma fez.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|妹[いもうと]~my sister~minha irmã|の~of~de|誕生日[たんじょうび]~birthday~aniversário|に~on~em|人形[にんぎょう]~doll~boneca|を~(object)~(objeto)|あげた~あげる~gave~dei|。~.~.
+= I gave my sister a doll for her birthday. | Eu dei uma boneca à minha irmã no aniversário dela.
+/
+> 買[か]い物[もの]~shopping~compras|に~(purpose)~(finalidade)|行[い]く~to go~ir|とき~when~quando|、~,~,|祖母[そぼ]~my grandmother~minha avó|が~(subject)~(sujeito)|レストラン~restaurant~restaurante|の~of~de|割引券[わりびきけん]~discount coupon~cupom de desconto|を~(object)~(objeto)|くれた~くれる~gave me~me deu|。~.~.
+= When we went shopping, my grandmother gave me a restaurant discount coupon. | Quando fomos às compras, minha avó me deu um cupom de desconto de um restaurante.
+> これ~this~isto|を~(object)~(objeto)|持[も]って行[い]けば~持[も]って行[い]く~if you take~se levar|、~,~,|料金[りょうきん]~the bill~preço|が~(subject)~(sujeito)|二十[にじゅっ]パーセント~twenty percent~vinte por cento|割引[わりびき]~discount~desconto|に~(result)~(resultado)|なる~becomes~fica|。~.~.
+= If you take it with you, you get twenty percent off the bill. | Levando isto, o preço fica com vinte por cento de desconto.
+> 食後[しょくご]~after the meal~depois da refeição|の~of~de|飲[の]み物[もの]~drink~bebida|も~also~também|ただ~free~de graça|で~(manner)~(modo)|くれる~they give~dão|。~.~.
+= They also give you a free drink after the meal. | A bebida depois da refeição também é de graça.
+> 私[わたし]たち~we~nós|は~(topic)~(tópico)|その~that~aquele|レストラン~restaurant~restaurante|に~to~a|行[い]った~行[い]く~went~fomos|。~.~.
+= We went to that restaurant. | Nós fomos àquele restaurante.
+> 食後[しょくご]~after the meal~depois da refeição|に~(time)~(tempo)|、~,~,|父[ちち]~my father~meu pai|は~(topic)~(tópico)|コーヒー~coffee~café|を~(object)~(objeto)|、~,~,|私[わたし]~I~eu|は~(topic)~(tópico)|コーラ~cola~refrigerante de cola|を~(object)~(objeto)|、~,~,
+= After the meal, my father got coffee, I got a cola, | Depois da refeição, meu pai ganhou café, eu ganhei refrigerante de cola
+> 妹[いもうと]~my sister~minha irmã|は~(topic)~(tópico)|ジュース~juice~suco|を~(object)~(objeto)|もらった~もらう~received~ganhou|。~.~.
+= and my sister got juice. | e minha irmã ganhou suco.
+> 帰[かえ]り~on the way out~na saída|に~(time)~(tempo)|は~(topic)~(tópico)|お菓子[かし]~sweets~doces|を~(object)~(objeto)|くれた~くれる~gave us~nos deram|。~.~.|私[わたし]~I~eu|は~(topic)~(tópico)|それ~them~isso|を~(object)~(objeto)|妹[いもうと]~my sister~minha irmã|に~to~para|あげた~あげる~gave~dei|。~.~.
+= On the way out they gave us sweets. I gave them to my sister. | Na saída nos deram doces. Eu os dei à minha irmã.
+
+# G 60a
+@ 対人[たいじん]関係[かんけい]2 | Complete text | Texto completo
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+> 今年[ことし]~this year~este ano|の~of~de|誕生日[たんじょうび]~birthday~aniversário|に~on~em|は~(topic)~(tópico)|、~,~,|時計[とけい]~watch~relógio|を~(object)~(objeto)|買[か]ってもらう~買[か]う~to have bought for me~ganhar (comprado por alguém)|こと~(decision)~(decisão)|に~(choice)~(escolha)|した~する~decided~decidi|。~.~.
+= For my birthday this year, I decided to have a watch bought for me. | Neste aniversário, decidi ganhar um relógio.
+> 父[ちち]~my father~meu pai|と~with~com|いっしょに~together~junto|デパート~department store~loja de departamentos|に~to~a|行[い]った~行[い]く~went~fui|。~.~.
+= I went to a department store with my father. | Fui a uma loja de departamentos com meu pai.
+> 入[い]り口[ぐち]~entrance~entrada|の~of~de|案内所[あんないじょ]~information desk~balcão de informações|で~at~em|時計[とけい]~watch~relógio|売[う]り場[ば]~section~seção|を~(object)~(objeto)|教[おし]えてもらった~教[おし]える~was told~me indicaram|。~.~.
+= At the information desk by the entrance, they told us where the watch section was. | No balcão de informações da entrada, me indicaram a seção de relógios.
+> 「~“~“|うで時計[どけい]~wristwatch~relógio de pulso|を~(object)~(objeto)|見[み]せてくれます~見[み]せる~will you show me~me mostra|か~(question)~(pergunta)|。~.~.|」~”~”
+= “Could you show me some wristwatches?” | “Pode me mostrar relógios de pulso?”
+> 店[みせ]の人[ひと]~shop clerk~vendedor|が~(subject)~(sujeito)|いろいろな~various~vários|種類[しゅるい]~kinds~tipos|の~of~de|うで時計[どけい]~wristwatches~relógios de pulso|を~(object)~(objeto)|出[だ]してくれた~出[だ]す~took out for me~me mostrou|。~.~.
+= The clerk brought out many kinds of wristwatches for me. | O vendedor trouxe vários tipos de relógio de pulso para mim.
+> そして~and~e|、~,~,|使[つか]い方[かた]~how to use~modo de usar|も~also~também|説明[せつめい]してくれた~説明[せつめい]する~explained to me~me explicou|。~.~.
+= And he also explained how to use them. | E também me explicou como usá-los.
+> 「~“~“|気[き]に入[い]った~気[き]に入[い]る~that you like~que gostar|時計[とけい]~watch~relógio|を~(object)~(objeto)|プレゼントしてあげる~プレゼントする~I'll give you~vou te dar de presente|よ~(emphasis)~(ênfase)|。~.~.|」~”~”
+= “I'll give you whichever watch you like.” | “Vou te dar de presente o relógio de que você gostar.”
+> 私[わたし]~I~eu|は~(topic)~(tópico)|皮[かわ]~leather~couro|の~of~de|バンド~band~pulseira|の~of~de|デジタル時計[どけい]~digital watch~relógio digital|を~(object)~(objeto)|選[えら]んだ~選[えら]ぶ~chose~escolhi|。~.~.
+= I chose a digital watch with a leather band. | Escolhi um relógio digital com pulseira de couro.
+> 「~“~“|バンド~band~pulseira|の~of~de|長[なが]さ~length~comprimento|を~(object)~(objeto)|調節[ちょうせつ]してあげて~調節[ちょうせつ]する~please adjust (for her)~ajuste para ela|。~.~.|」~”~”
+= “Please adjust the length of the band for her.” | “Ajuste o comprimento da pulseira para ela, por favor.”
+> 父[ちち]~my father~meu pai|が~(subject)~(sujeito)|店[みせ]の人[ひと]~shop clerk~vendedor|に~(to)~(a)|頼[たの]んでくれた~頼[たの]む~asked for me~pediu por mim|。~.~.
+= My father asked the clerk for me. | Meu pai pediu ao vendedor por mim.
+> お金[かね]~money~dinheiro|は~(topic)~(tópico)|父[ちち]~my father~meu pai|が~(subject)~(sujeito)|はらってくれた~はらう~paid for me~pagou para mim|。~.~.
+= My father paid for it. | Meu pai pagou para mim.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|買[か]ってもらった~買[か]う~that was bought for me~que ganhei|時計[とけい]~watch~relógio|が~(subject)~(sujeito)|とても~very~muito|気[き]に入[い]った~気[き]に入[い]る~liked~gostei|。~.~.
+= I really liked the watch he bought me. | Gostei muito do relógio que ganhei.
+> 家[いえ]~home~casa|に~to~para|帰[かえ]ったら~帰[かえ]る~when I get back~quando voltar|、~,~,|妹[いもうと]~my sister~minha irmã|に~to~para|見[み]せてあげる~見[み]せる~to show (her)~mostrar a ela|つもり~intention~intenção|だ~is~é|。~.~.
+= When I get home, I'm going to show it to my sister. | Quando voltar para casa, pretendo mostrá-lo à minha irmã.
+* Kanji: 種類 · 案内 · 皮 · 頼 · 調節 · 長 | Kanji: 種類 · 案内 · 皮 · 頼 · 調節 · 長

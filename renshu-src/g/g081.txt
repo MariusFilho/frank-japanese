@@ -1,0 +1,37 @@
+title: G 81–90 · Relationships 4: at the café with the teacher | G 81–90 · Relações pessoais 4: no café com o professor
+description: 対人関係 4: humble お〜する and polite お〜ください, at a café with the Japanese teacher. | 対人関係 4: お〜する (modéstia) e お〜ください (polido), num café com o professor de japonês.
+
+# G 90a
+@ 対人[たいじん]関係[かんけい]4 | Relationships 4 · complete text | Relações pessoais 4 · texto completo
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+> 昨日[きのう]~yesterday~ontem|、~,~,|日本語[にほんご]~Japanese~japonês|の~of~de|先生[せんせい]~teacher~professor|に~(with)~(com)|お会[あ]いした~会[あ]う~met (humble)~encontrei (modéstia)|。~.~.
+= Yesterday I met my Japanese teacher. | Ontem encontrei meu professor de japonês.
+> 「~“~“|先生[せんせい]~teacher~professor|、~,~,|かばん~bag~bolsa|を~(object)~(objeto)|お持[も]ちします~持[も]つ~let me carry (humble)~eu levo (modéstia)|。~.~.|」~”~”
+= “Sensei, let me carry your bag.” | “Professor, eu levo a sua bolsa.”
+> 「~“~“|いいよ~it's fine~não precisa|。~.~.|それほど~that much~tanto assim|重[おも]くない~重[おも]い~isn't heavy~não é pesada|から~because~porque|。~.~.|」~”~”
+= “That's all right. It's not that heavy.” | “Não precisa. Não é tão pesada assim.”
+> 私[わたし]たち~we~nós|は~(topic)~(tópico)|駅前[えきまえ]~in front of the station~em frente à estação|の~of~de|喫茶店[きっさてん]~café~café|に~into~em|入[はい]った~入[はい]る~went in~entramos|。~.~.
+= We went into a café in front of the station. | Entramos num café em frente à estação.
+> 「~“~“|コーヒー~coffee~café|を~(object)~(objeto)|二[ふた]つ~two~dois|、~,~,|お願[ねが]いします~願[ねが]う~please~por favor|。~.~.|」~”~”
+= “Two coffees, please.” | “Dois cafés, por favor.”
+> 「~“~“|はい~yes~sim|。~.~.|では~then~então|、~,~,|こちら~here~aqui|から~from~de|お選[えら]びください~選[えら]ぶ~please choose~escolham, por favor|。~.~.|」~”~”
+= “Certainly. Then please choose from here.” | “Pois não. Então, escolham por aqui, por favor.”
+> 私[わたし]~I~eu|は~(topic)~(tópico)|先[さき]に~first~primeiro|先生[せんせい]~teacher~professor|に~to~a|メニュー~menu~cardápio|を~(object)~(objeto)|お見[み]せした~見[み]せる~showed (humble)~mostrei (modéstia)|。~.~.
+= I showed the menu to the teacher first. | Primeiro mostrei o cardápio ao professor.
+> 「~“~“|ホットコーヒー~hot coffee~café quente|を~(object)~(objeto)|ください~please give me~por favor|。~.~.|君[きみ]~you~você|は~(topic)~(tópico)|何[なに]~what~o quê|に~(choice)~(escolha)|する~to have~vai querer|。~.~.|」~”~”
+= “A hot coffee, please. What will you have?” | “Um café quente, por favor. E você, vai querer o quê?”
+> 「~“~“|私[わたし]~I~eu|は~(topic)~(tópico)|アイスコーヒー~iced coffee~café gelado|を~(object)~(objeto)|ください~please give me~por favor|。~.~.|」~”~”
+= “An iced coffee for me, please.” | “Para mim, um café gelado, por favor.”
+> 「~“~“|かしこまりました~certainly~pois não|。~.~.
+= “Certainly. | “Pois não.
+> 砂糖[さとう]~sugar~açúcar|と~and~e|ミルク~milk~leite|は~(topic)~(tópico)|自由[じゆう]に~freely~à vontade|お持[も]ちください~持[も]つ~please take~sirvam-se|。~.~.
+= Please help yourselves to sugar and milk. | Sirvam-se à vontade de açúcar e leite.
+> 当店[とうてん]~our shop~nossa loja|は~(topic)~(tópico)|セルフサービス~self-service~self-service|です~is~é|ので~so~por isso|、~,~,
+= This is a self-service shop, so | Nossa loja é self-service, por isso
+> カップ~cups~xícaras|は~(topic)~(tópico)|あちら~over there~ali|へ~to~para|お返[かえ]しください~返[かえ]す~please return~devolvam, por favor|。~.~.|」~”~”
+= please return your cups over there.” | devolvam as xícaras ali, por favor.”
++ お会[あ]いする~会[あ]う~to meet (humble)~encontrar (modéstia)
++ 喫茶店[きっさてん]~café, coffee shop~café, cafeteria
++ かしこまりました~certainly (polite)~pois não (polido)
++ 当店[とうてん]~our shop~nossa loja
+* Kanji: 砂糖 · 喫茶 · 願 · 重 · 自由 · 選 | Kanji: 砂糖 · 喫茶 · 願 · 重 · 自由 · 選

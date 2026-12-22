@@ -1,0 +1,135 @@
+title: G 1–10 · Verb expressions 1: a traffic accident | G 1–10 · Expressões verbais 1: um acidente de trânsito
+description: 動詞のいろいろな表現 1: intransitive and transitive verb pairs (見える／見る, 開く／開ける…) in a short text about an accident. | 動詞のいろいろな表現 1: pares de verbos intransitivos e transitivos (見える／見る, 開く／開ける…) num texto sobre um acidente.
+
+# G 1a
+@ 動詞[どうし]のいろいろな表現[ひょうげん]1 | Verb expressions 1 | Expressões verbais 1
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e escreva as palavras sublinhadas em japonês.
+> 「~“~“|ガチャン~crash!~crás!|」~”~”
+= “Crash!” | “Crás!”
+> 大[おお]きな~big~alto|音[おと]~sound~barulho|が~(subject)~(sujeito)|聞[き]こえた~聞[き]こえる~could be heard~ouviu-se|。~.~.
+= I heard a loud noise. | Ouvi um barulho alto.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|窓[まど]~window~janela|を~(object)~(objeto)|開[あ]けて~開[あ]ける~opened and~abri e|外[そと]~outside~lado de fora|を~(object)~(objeto)|見[み]た~見[み]る~looked~olhei|。~.~.
+= I opened the window and looked outside. | Abri a janela e olhei para fora.
+> 家[いえ]~house~casa|の~of~de|前[まえ]~front~frente|の~of~de|交差点[こうさてん]~intersection~cruzamento|で~at~em|、~,~,|二台[にだい]~two (vehicles)~dois (veículos)|の~of~de|車[くるま]~cars~carros|が~(subject)~(sujeito)|止[と]まっている~止[と]まる~are stopped~estão parados|の~(nominalizer)~(nominalizador)|が~(subject)~(sujeito)|見[み]えた~見[み]える~could be seen~dava para ver|。~.~.
+= At the intersection in front of my house I could see two cars stopped. | No cruzamento em frente de casa, dava para ver dois carros parados.
+> トラック~truck~caminhão|の~of~de|ドア~door~porta|が~(subject)~(sujeito)|開[あ]いて~開[あ]く~opened and~abriu e|、~,~,|運転手[うんてんしゅ]~driver~motorista|が~(subject)~(sujeito)|降[お]りて来[き]た~降[お]りる~got out~desceu|。~.~.
+= The truck's door opened and the driver got out. | A porta do caminhão abriu e o motorista desceu.
+> すぐに~right away~logo|人[ひと]~people~pessoas|が~(subject)~(sujeito)|集[あつ]まった~集[あつ]まる~gathered~juntaram-se|。~.~.
+= People gathered right away. | Logo as pessoas se juntaram.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|警察[けいさつ]~police~polícia|に~to~para|電話[でんわ]をかけた~電話[でんわ]をかける~phoned~telefonei|。~.~.
+= I phoned the police. | Telefonei para a polícia.
+> 「~“~“|交通[こうつう]事故[じこ]~traffic accident~acidente de trânsito|が~(subject)~(sujeito)|起[お]こりました~起[お]こる~has happened~aconteceu|。~.~.|すぐ~right away~imediatamente|来[き]てください~来[く]る~please come~venham, por favor|。~.~.|」~”~”
+= “There has been a traffic accident. Please come right away.” | “Aconteceu um acidente de trânsito. Venham imediatamente, por favor.”
+> 電話[でんわ]している~電話[でんわ]する~was on the phone~estava telefonando|間[あいだ]~while~enquanto|に~(time)~(tempo)|、~,~,|見物人[けんぶつにん]~onlookers~curiosos|が~(subject)~(sujeito)|増[ふ]えていた~増[ふ]える~had increased~tinham aumentado|。~.~.
+= While I was on the phone, more onlookers had gathered. | Enquanto eu telefonava, os curiosos tinham aumentado.
+? ① window // ① janela | 窓[まど]
+? ② driver // ② motorista | 運転手[うんてんしゅ]
+? ③ has happened // ③ aconteceu | 起[お]こりました
+? ④ had increased // ④ tinham aumentado | 増[ふ]えていた
++ 台[だい]~counter for vehicles and machines~contador de veículos e máquinas
++ 警察[けいさつ]~police~polícia
++ 見物人[けんぶつにん]~onlookers~curiosos
+* Kanji: 窓 · 増 | Kanji: 窓 · 増
+
+# G 2a
+> 「~“~“|ガチャン~crash!~crás!|」~”~”
+= “Crash!” | “Crás!”
+> 大[おお]きな~big~alto|音[おと]~sound~barulho|が~(subject)~(sujeito)|聞[き]こえた~聞[き]こえる~could be heard~ouviu-se|。~.~.
+= I heard a loud noise. | Ouvi um barulho alto.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|窓[まど]~window~janela|を~(object)~(objeto)|開[あ]けて~開[あ]ける~opened and~abri e|外[そと]~outside~lado de fora|を~(object)~(objeto)|見[み]た~見[み]る~looked~olhei|。~.~.
+= I opened the window and looked outside. | Abri a janela e olhei para fora.
+> 家[いえ]~house~casa|の~of~de|前[まえ]~front~frente|の~of~de|交差点[こうさてん]~intersection~cruzamento|で~at~em|、~,~,|二台[にだい]~two (vehicles)~dois (veículos)|の~of~de|車[くるま]~cars~carros|が~(subject)~(sujeito)|止[と]まっている~止[と]まる~are stopped~estão parados|の~(nominalizer)~(nominalizador)|が~(subject)~(sujeito)|見[み]えた~見[み]える~could be seen~dava para ver|。~.~.
+= At the intersection in front of my house I could see two cars stopped. | No cruzamento em frente de casa, dava para ver dois carros parados.
+> トラック~truck~caminhão|の~of~de|ドア~door~porta|が~(subject)~(sujeito)|開[あ]いて~開[あ]く~opened and~abriu e|、~,~,|運転手[うんてんしゅ]~driver~motorista|が~(subject)~(sujeito)|降[お]りて来[き]た~降[お]りる~got out~desceu|。~.~.
+= The truck's door opened and the driver got out. | A porta do caminhão abriu e o motorista desceu.
+* Intransitive (〜が): 聞[き]こえる · 見[み]える · 開[あ]く — transitive (〜を): 聞[き]く · 見[み]る · 開[あ]ける | Intransitivo (〜が): 聞[き]こえる · 見[み]える · 開[あ]く — transitivo (〜を): 聞[き]く · 見[み]る · 開[あ]ける
+! 上[うえ]の表[ひょう]から、□に適切[てきせつ]な語[ご]を書[か]きなさい。 | Fill in the boxes with a word from the table. | Escreva no □ a palavra adequada da tabela.
+? ① 車[くるま]が□　外[そと]を□ | 車[くるま]が見[み]える　外[そと]を見[み]る
+? ② ドアが□　窓[まど]を□ | ドアが開[あ]く　窓[まど]を開[あ]ける
+? ③ 音[おと]が□　音楽[おんがく]を□ | 音[おと]が聞[き]こえる　音楽[おんがく]を聞[き]く
+
+# G 3a
+> すぐに~right away~logo|人[ひと]~people~pessoas|が~(subject)~(sujeito)|集[あつ]まった~集[あつ]まる~gathered~juntaram-se|。~.~.
+= People gathered right away. | Logo as pessoas se juntaram.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|警察[けいさつ]~police~polícia|に~to~para|電話[でんわ]をかけた~電話[でんわ]をかける~phoned~telefonei|。~.~.
+= I phoned the police. | Telefonei para a polícia.
+> 「~“~“|交通[こうつう]事故[じこ]~traffic accident~acidente de trânsito|が~(subject)~(sujeito)|起[お]こりました~起[お]こる~has happened~aconteceu|。~.~.|すぐ~right away~imediatamente|来[き]てください~来[く]る~please come~venham, por favor|。~.~.|」~”~”
+= “There has been a traffic accident. Please come right away.” | “Aconteceu um acidente de trânsito. Venham imediatamente, por favor.”
+> 電話[でんわ]している~電話[でんわ]する~was on the phone~estava telefonando|間[あいだ]~while~enquanto|に~(time)~(tempo)|、~,~,|見物人[けんぶつにん]~onlookers~curiosos|が~(subject)~(sujeito)|増[ふ]えていた~増[ふ]える~had increased~tinham aumentado|。~.~.
+= While I was on the phone, more onlookers had gathered. | Enquanto eu telefonava, os curiosos tinham aumentado.
+* Intransitive (〜が): 集[あつ]まる · 起[お]こる · 増[ふ]える — transitive (〜を): 集[あつ]める · 起[お]こす · 増[ふ]やす | Intransitivo (〜が): 集[あつ]まる · 起[お]こる · 増[ふ]える — transitivo (〜を): 集[あつ]める · 起[お]こす · 増[ふ]やす
+! 上[うえ]の表[ひょう]から、□に適切[てきせつ]な語[ご]を書[か]きなさい。 | Fill in the boxes with a word from the table. | Escreva no □ a palavra adequada da tabela.
+? ① 事故[じこ]が□　事件[じけん]を□ | 事故[じこ]が起[お]こる　事件[じけん]を起[お]こす
+? ② 見物人[けんぶつにん]が□　宿題[しゅくだい]を□ | 見物人[けんぶつにん]が増[ふ]える　宿題[しゅくだい]を増[ふ]やす
+? ③ 人[ひと]が□　切手[きって]を□ | 人[ひと]が集[あつ]まる　切手[きって]を集[あつ]める
+
+# G 4a
+> まもなく~soon~logo depois|、~,~,|パトカー~patrol car~viatura|が~(subject)~(sujeito)|来[き]た~来[く]る~came~chegou|。~.~.
+= Soon a patrol car arrived. | Logo depois, chegou uma viatura.
+> 警察官[けいさつかん]~police officer~policial|は~(topic)~(tópico)|二人[ふたり]~two people~dois|の~of~de|運転手[うんてんしゅ]~drivers~motoristas|から~from~de|話[はなし]~account~relato|を~(object)~(objeto)|聞[き]いた~聞[き]く~heard~ouviu|。~.~.
+= The police officer heard what the two drivers had to say. | O policial ouviu o relato dos dois motoristas.
+> 車[くるま]~cars~carros|の~of~de|まわり~around~ao redor|に~at~em|は~(topic)~(tópico)|割[わ]れた~割[わ]れる~broken~quebrado|ガラス~glass~vidro|が~(subject)~(sujeito)|落[お]ちていた~落[お]ちる~was lying~estava caído|。~.~.
+= Broken glass was lying around the cars. | Ao redor dos carros havia vidro quebrado caído.
+* Intransitive (〜が): 聞[き]こえる · 割[わ]れる · 落[お]ちる — transitive (〜を): 聞[き]く · 割[わ]る · 落[お]とす | Intransitivo (〜が): 聞[き]こえる · 割[わ]れる · 落[お]ちる — transitivo (〜を): 聞[き]く · 割[わ]る · 落[お]とす
+! 上[うえ]の表[ひょう]から、□に適切[てきせつ]な語[ご]を書[か]きなさい。 | Fill in the boxes with a word from the table. | Escreva no □ a palavra adequada da tabela.
+? ① 音[おと]が□　話[はなし]を□ | 音[おと]が聞[き]こえる　話[はなし]を聞[き]く
+? ② ガラスが□　財布[さいふ]を□ | ガラスが落[お]ちる　財布[さいふ]を落[お]とす
+? ③ コップが□　卵[たまご]を□ | コップが割[わ]れる　卵[たまご]を割[わ]る
+
+# G 5a
+> 道[みち]~road~rua|に~on~em|は~(topic)~(tópico)|黒[くろ]い~black~pretas|タイヤ~tire~pneu|の~of~de|あと~marks~marcas|が~(subject)~(sujeito)|残[のこ]っていた~残[のこ]る~remained~tinham ficado|。~.~.
+= Black tire marks remained on the road. | Na rua tinham ficado marcas pretas de pneu.
+> 原因[げんいん]~cause~causa|は~(topic)~(tópico)|、~,~,|赤信号[あかしんごう]~red light~sinal vermelho|に~to~para|変[か]わった~変[か]わる~changed~mudou|のに~even though~apesar de|トラック~truck~caminhão|の~of~de|運転手[うんてんしゅ]~driver~motorista|が~(subject)~(sujeito)|車[くるま]~vehicle~veículo|を~(object)~(objeto)|止[と]めなかった~止[と]める~didn't stop~não parou|こと~the fact that~o fato de que|だ~is~é|。~.~.
+= The cause was that the truck driver didn't stop even though the light had turned red. | A causa foi que o motorista do caminhão não parou o veículo, apesar de o sinal ter ficado vermelho.
+> 運転[うんてん]する~to drive~dirigir|とき~when~quando|は~(topic)~(tópico)|、~,~,|気[き]をつけなければならない~気[き]をつける~must be careful~é preciso tomar cuidado|。~.~.
+= When you drive, you must be careful. | Quando se dirige, é preciso tomar cuidado.
+* Intransitive (〜が): 残[のこ]る · 変[か]わる · 止[と]まる — transitive (〜を): 残[のこ]す · 変[か]える · 止[と]める | Intransitivo (〜が): 残[のこ]る · 変[か]わる · 止[と]まる — transitivo (〜を): 残[のこ]す · 変[か]える · 止[と]める
+! 上[うえ]の表[ひょう]から、□に適切[てきせつ]な語[ご]を書[か]きなさい。 | Fill in the boxes with a word from the table. | Escreva no □ a palavra adequada da tabela.
+? ① 色[いろ]が□　予定[よてい]を□ | 色[いろ]が変[か]わる　予定[よてい]を変[か]える
+? ② 電車[でんしゃ]が□　車[くるま]を□ | 電車[でんしゃ]が止[と]まる　車[くるま]を止[と]める
+? ③ あとが□　ご飯[はん]を□ | あとが残[のこ]る　ご飯[はん]を残[のこ]す
+
+# G 7a
+@ 動詞[どうし]のいろいろな表現[ひょうげん]1 | Verb expressions 1 (polite style) | Expressões verbais 1 (estilo polido)
+> 「~“~“|ガチャン~crash!~crás!|」~”~”
+= “Crash!” | “Crás!”
+> 大[おお]きな~big~alto|音[おと]~sound~barulho|が~(subject)~(sujeito)|聞[き]こえました~聞[き]こえる~could be heard~ouviu-se|。~.~.
+= I heard a loud noise. | Ouvi um barulho alto.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|窓[まど]~window~janela|を~(object)~(objeto)|開[あ]けて~開[あ]ける~opened and~abri e|外[そと]~outside~lado de fora|を~(object)~(objeto)|見[み]ました~見[み]る~looked~olhei|。~.~.
+= I opened the window and looked outside. | Abri a janela e olhei para fora.
+> 家[いえ]~house~casa|の~of~de|前[まえ]~front~frente|の~of~de|交差点[こうさてん]~intersection~cruzamento|で~at~em|、~,~,|二台[にだい]~two (vehicles)~dois (veículos)|の~of~de|車[くるま]~cars~carros|が~(subject)~(sujeito)|止[と]まっている~止[と]まる~are stopped~estão parados|の~(nominalizer)~(nominalizador)|が~(subject)~(sujeito)|見[み]えました~見[み]える~could be seen~dava para ver|。~.~.
+= At the intersection in front of my house I could see two cars stopped. | No cruzamento em frente de casa, dava para ver dois carros parados.
+> トラック~truck~caminhão|の~of~de|ドア~door~porta|が~(subject)~(sujeito)|開[あ]いて~開[あ]く~opened and~abriu e|、~,~,|運転手[うんてんしゅ]~driver~motorista|が~(subject)~(sujeito)|降[お]りて来[き]ました~降[お]りる~got out~desceu|。~.~.
+= The truck's door opened and the driver got out. | A porta do caminhão abriu e o motorista desceu.
+> すぐに~right away~logo|人[ひと]~people~pessoas|が~(subject)~(sujeito)|集[あつ]まりました~集[あつ]まる~gathered~juntaram-se|。~.~.
+= People gathered right away. | Logo as pessoas se juntaram.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|警察[けいさつ]~police~polícia|に~to~para|電話[でんわ]をかけました~電話[でんわ]をかける~phoned~telefonei|。~.~.
+= I phoned the police. | Telefonei para a polícia.
+> 「~“~“|交通[こうつう]事故[じこ]~traffic accident~acidente de trânsito|が~(subject)~(sujeito)|起[お]こりました~起[お]こる~has happened~aconteceu|。~.~.|すぐ~right away~imediatamente|来[き]てください~来[く]る~please come~venham, por favor|。~.~.|」~”~”
+= “There has been a traffic accident. Please come right away.” | “Aconteceu um acidente de trânsito. Venham imediatamente, por favor.”
+> 電話[でんわ]している~電話[でんわ]する~was on the phone~estava telefonando|間[あいだ]~while~enquanto|に~(time)~(tempo)|、~,~,|見物人[けんぶつにん]~onlookers~curiosos|が~(subject)~(sujeito)|増[ふ]えていました~増[ふ]える~had increased~tinham aumentado|。~.~.
+= While I was on the phone, more onlookers had gathered. | Enquanto eu telefonava, os curiosos tinham aumentado.
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write these words in Japanese. | Escreva as palavras em japonês.
+? ① window // ① janela | 窓[まど]
+? ② driver // ② motorista | 運転手[うんてんしゅ]
+? ③ onlookers // ③ curiosos | 見物人[けんぶつにん]
+? ④ had increased // ④ haviam aumentado | 増[ふ]えていました
+
+# G 8a
+> まもなく~soon~logo depois|、~,~,|パトカー~patrol car~viatura|が~(subject)~(sujeito)|来[き]ました~来[く]る~came~chegou|。~.~.
+= Soon a patrol car arrived. | Logo depois, chegou uma viatura.
+> 警察官[けいさつかん]~police officer~policial|は~(topic)~(tópico)|二人[ふたり]~two people~dois|の~of~de|運転手[うんてんしゅ]~drivers~motoristas|から~from~de|話[はなし]~account~relato|を~(object)~(objeto)|聞[き]きました~聞[き]く~heard~ouviu|。~.~.
+= The police officer heard what the two drivers had to say. | O policial ouviu o relato dos dois motoristas.
+> 車[くるま]~cars~carros|の~of~de|まわり~around~ao redor|に~at~em|は~(topic)~(tópico)|割[わ]れた~割[わ]れる~broken~quebrado|ガラス~glass~vidro|が~(subject)~(sujeito)|落[お]ちていました~落[お]ちる~was lying~estava caído|。~.~.
+= Broken glass was lying around the cars. | Ao redor dos carros havia vidro quebrado caído.
+> 道[みち]~road~rua|に~on~em|は~(topic)~(tópico)|黒[くろ]い~black~pretas|タイヤ~tire~pneu|の~of~de|あと~marks~marcas|が~(subject)~(sujeito)|残[のこ]っていました~残[のこ]る~remained~tinham ficado|。~.~.
+= Black tire marks remained on the road. | Na rua tinham ficado marcas pretas de pneu.
+> 原因[げんいん]~cause~causa|は~(topic)~(tópico)|、~,~,|赤信号[あかしんごう]~red light~sinal vermelho|に~to~para|変[か]わった~変[か]わる~changed~mudou|のに~even though~apesar de|トラック~truck~caminhão|の~of~de|運転手[うんてんしゅ]~driver~motorista|が~(subject)~(sujeito)|車[くるま]~vehicle~veículo|を~(object)~(objeto)|止[と]めなかった~止[と]める~didn't stop~não parou|こと~the fact that~o fato de que|です~is~é|。~.~.
+= The cause was that the truck driver didn't stop even though the light had turned red. | A causa foi que o motorista do caminhão não parou o veículo, apesar de o sinal ter ficado vermelho.
+> 運転[うんてん]する~to drive~dirigir|とき~when~quando|は~(topic)~(tópico)|、~,~,|気[き]をつけなければなりません~気[き]をつける~must be careful~é preciso tomar cuidado|。~.~.
+= When you drive, you must be careful. | Quando se dirige, é preciso tomar cuidado.
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write these words in Japanese. | Escreva as palavras em japonês.
+? ① broken glass // ① vidros quebrados | 割[わ]れたガラス
+? ② were lying (fallen) // ② caídos | 落[お]ちていました
+? ③ had remained // ③ haviam sobrado | 残[のこ]っていました
+? ④ didn't stop // ④ não parou | 止[と]めなかった

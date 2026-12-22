@@ -1,0 +1,65 @@
+title: G 41–50 · Story 1: Hachikō, the faithful dog | G 41–50 · História 1: Hachikō, o cão fiel
+description: ストーリー 1: 忠犬ハチ公, the dog who waited at Shibuya Station. | ストーリー 1: 忠犬ハチ公, o cão que esperava na estação de Shibuya.
+
+# G 50a
+@ ストーリー1　忠犬[ちゅうけん]ハチ公[こう] | Story 1: Hachikō, the faithful dog | História 1: Hachikō, o cão fiel
+! 次[つぎ]の文章[ぶんしょう]を読[よ]みなさい。読[よ]みにかかった時間[じかん]も計[はか]りなさい。 | Read the text and time your reading. | Leia o texto e marque o tempo de leitura.
+> 一九二三年[せんきゅうひゃくにじゅうさんねん]~1923~1923|十二月[じゅうにがつ]~December~dezembro|、~,~,|秋田県[あきたけん]~Akita Prefecture~província de Akita|の~of~de|ある~a certain~certa|町[まち]~town~cidade|で~in~em|、~,~,|一匹[いっぴき]~one (animal)~um (animal)|の~of~de|秋田犬[あきたいぬ]~Akita dog~cão akita|が~(subject)~(sujeito)|子犬[こいぬ]~puppies~filhotes|を~(object)~(objeto)|生[う]みました~生[う]む~gave birth to~deu à luz|。~.~.
+= In December 1923, in a town in Akita Prefecture, an Akita dog gave birth to puppies. | Em dezembro de 1923, numa cidade da província de Akita, uma cadela akita deu à luz filhotes.
+> その~that~esse|犬[いぬ]~dog~cão|の~of~de|飼[か]い主[ぬし]~owner~dono|は~(topic)~(tópico)|、~,~,|生[う]まれた~生[う]まれる~born~nascidos|子犬[こいぬ]~puppies~filhotes|の~of~de|中[なか]~among~entre|の~of~de|一匹[いっぴき]~one~um|を~(object)~(objeto)|、~,~,|東京[とうきょう]~Tokyo~Tóquio|の~of~de|大学[だいがく]教授[きょうじゅ]~university professor~professor universitário|、~,~,|上野[うえの]博士[はかせ]~Dr. Ueno~Dr. Ueno|に~to~para|贈[おく]りました~贈[おく]る~gave~presenteou|。~.~.
+= The dog's owner gave one of the newborn puppies to Dr. Ueno, a university professor in Tokyo. | O dono da cadela deu um dos filhotes recém-nascidos de presente ao Dr. Ueno, professor universitário em Tóquio.
+> 子犬[こいぬ]~puppy~filhote|を~(object)~(objeto)|もらった~もらう~received~recebeu|上野[うえの]博士[はかせ]~Dr. Ueno~Dr. Ueno|は~(topic)~(tópico)|、~,~,|たいへん~very~muito|喜[よろこ]びました~喜[よろこ]ぶ~was glad~ficou contente|。~.~.
+= Dr. Ueno, who received the puppy, was very happy. | O Dr. Ueno, que recebeu o filhote, ficou muito contente.
+> 子犬[こいぬ]~puppy~filhote|の~of~de|名前[なまえ]~name~nome|は~(topic)~(tópico)|「~“~“|ハチ~Hachi~Hachi|」~”~”|に~(choice)~(escolha)|しました~する~decided on~escolheu|。~.~.
+= He named the puppy “Hachi.” | Ele deu ao filhote o nome de “Hachi”.
+> 子犬[こいぬ]~puppy~filhote|を~(object)~(objeto)|後[うし]ろ~behind~por trás|から~from~de|見[み]た~見[み]る~looked~viu|とき~when~quando|、~,~,|足[あし]~legs~patas|の~of~de|形[かたち]~shape~forma|が~(subject)~(sujeito)|漢字[かんじ]~kanji~kanji|の~of~de|「~“~“|八[はち]~eight~oito|」~”~”|に~(resemble)~(semelhança)|似[に]ていた~似[に]る~resembled~parecia|から~because~porque|です~is~é|。~.~.
+= Because when he looked at the puppy from behind, the shape of its legs looked like the kanji 八 (eight). | Porque, quando ele viu o filhote por trás, a forma das patas parecia o kanji 八 (oito).
+> 秋田犬[あきたいぬ]~Akita dogs~cães akita|は~(topic)~(tópico)|体[からだ]~body~corpo|も~also~também|大[おお]きく~大[おお]きい~big~grande|、~,~,|飼[か]いにくい~飼[か]う~hard to keep~difícil de criar|犬[いぬ]~dog~cão|だ~is~é|と~(quote)~(citação)|言[い]われています~言[い]う~is said~diz-se|。~.~.
+= Akita dogs are big, and they are said to be hard to raise. | Os cães akita são grandes e dizem que são difíceis de criar.
+> しかし~however~porém|、~,~,|上野[うえの]博士[はかせ]~Dr. Ueno~Dr. Ueno|が~(subject)~(sujeito)|愛情[あいじょう]~affection~carinho|を~(object)~(objeto)|持[も]って~持[も]つ~with~com|育[そだ]てた~育[そだ]てる~raised~criou|ので~because~como|、~,~,|ハチ~Hachi~Hachi|は~(topic)~(tópico)|すぐに~soon~logo|上野[うえの]博士[はかせ]~Dr. Ueno~Dr. Ueno|に~to~a|なつきました~なつく~became attached~apegou-se|。~.~.
+= But because Dr. Ueno raised him with love, Hachi soon became attached to him. | Porém, como o Dr. Ueno o criou com carinho, Hachi logo se apegou a ele.
+> 上野[うえの]博士[はかせ]~Dr. Ueno~Dr. Ueno|は~(topic)~(tópico)|渋谷[しぶや]~Shibuya~Shibuya|に~in~em|住[す]んでいました~住[す]む~lived~morava|。~.~.
+= Dr. Ueno lived in Shibuya. | O Dr. Ueno morava em Shibuya.
+> 博士[はかせ]~the professor~o professor|は~(topic)~(tópico)|朝食[ちょうしょく]~breakfast~café da manhã|を~(object)~(objeto)|食[た]べ終[お]わる~食[た]べ終[お]わる~to finish eating~terminar de comer|と~when~quando|、~,~,|渋谷駅[しぶやえき]~Shibuya Station~estação de Shibuya|から~from~de|電車[でんしゃ]~train~trem|に~(onto)~(em)|乗[の]って~乗[の]る~took and~pegou e|、~,~,|大学[だいがく]~university~universidade|に~to~para|通[かよ]いました~通[かよ]う~commuted~ia|。~.~.
+= After finishing breakfast, he took the train from Shibuya Station to the university. | Depois de tomar o café da manhã, ele pegava o trem na estação de Shibuya e ia para a universidade.
+> 毎朝[まいあさ]~every morning~toda manhã|、~,~,|博士[はかせ]~the professor~o professor|が~(subject)~(sujeito)|家[いえ]~house~casa|を~(object)~(objeto)|出[で]る~to leave~sair|とき~when~quando|、~,~,|ハチ~Hachi~Hachi|は~(topic)~(tópico)|駅[えき]~station~estação|まで~as far as~até|ついて行[い]きました~ついて行[い]く~went along~acompanhava|。~.~.
+= Every morning, when the professor left home, Hachi went with him to the station. | Toda manhã, quando o professor saía de casa, Hachi o acompanhava até a estação.
+> そして~and~e|、~,~,|夕方[ゆうがた]~evening~fim de tarde|、~,~,|博士[はかせ]~the professor~o professor|が~(subject)~(sujeito)|帰[かえ]って来[く]る~帰[かえ]る~to come back~voltar|とき~when~quando|も~also~também|、~,~,|必[かなら]ず~without fail~sempre|駅[えき]~station~estação|まで~as far as~até|迎[むか]えに行[い]きました~迎[むか]える~went to meet~ia buscar|。~.~.
+= And in the evening, when the professor came home, Hachi always went to the station to meet him. | E, no fim da tarde, quando o professor voltava, Hachi sempre ia buscá-lo na estação.
+> 博士[はかせ]~the professor~o professor|が~(subject)~(sujeito)|ハチ~Hachi~Hachi|を~(object)~(objeto)|飼[か]い始[はじ]めて~飼[か]い始[はじ]める~began keeping~começou a criar|、~,~,|一年半[いちねんはん]~a year and a half~um ano e meio|ほど~about~cerca de|過[す]ぎた~過[す]ぎる~had passed~tinha passado|とき~when~quando|、~,~,|不幸[ふこう]な~sad~triste|こと~thing~coisa|が~(subject)~(sujeito)|起[お]こりました~起[お]こる~happened~aconteceu|。~.~.
+= About a year and a half after the professor began keeping Hachi, something sad happened. | Cerca de um ano e meio depois que o professor começou a criar Hachi, aconteceu uma coisa triste.
+> 博士[はかせ]~the professor~o professor|が~(subject)~(sujeito)|大学[だいがく]~university~universidade|の~of~de|授業中[じゅぎょうちゅう]~during class~durante a aula|に~(time)~(tempo)|、~,~,|突然[とつぜん]~suddenly~de repente|、~,~,|死[し]んでしまいました~死[し]ぬ~died~morreu|。~.~.
+= The professor suddenly died during a class at the university. | O professor morreu de repente durante uma aula na universidade.
+/
+> 博士[はかせ]~the professor~o professor|が~(subject)~(sujeito)|死[し]んだ~死[し]ぬ~died~morreu|後[あと]~after~depois|、~,~,|奥[おく]さん~his wife~a esposa|は~(topic)~(tópico)|親戚[しんせき]~relatives~parentes|の~of~de|家[いえ]~house~casa|に~to~para|引[ひ]っ越[こ]しました~引[ひ]っ越[こ]す~moved~mudou-se|。~.~.
+= After the professor died, his wife moved to a relative's house. | Depois que o professor morreu, a esposa se mudou para a casa de parentes.
+> 奥[おく]さん~his wife~a esposa|は~(topic)~(tópico)|、~,~,|ハチ~Hachi~Hachi|を~(object)~(objeto)|近[ちか]く~nearby~vizinha|の~of~de|家[いえ]~house~casa|の~of~de|人[ひと]~people~pessoas|に~to~a|預[あず]けておきました~預[あず]ける~left in the care of~deixou aos cuidados de|。~.~.
+= His wife left Hachi in the care of a family nearby. | A esposa deixou Hachi aos cuidados de uma família vizinha.
+> それからも~even after that~mesmo depois disso|、~,~,|ハチ~Hachi~Hachi|は~(topic)~(tópico)|夕方[ゆうがた]~evening~fim de tarde|に~(result)~(resultado)|なる~to become~chegar|と~when~quando|、~,~,|渋谷駅[しぶやえき]~Shibuya Station~estação de Shibuya|に~to~para|行[い]き~行[い]く~went and~ia e|、~,~,
+= Even after that, every evening Hachi went to Shibuya Station | Mesmo depois disso, toda vez que chegava o fim da tarde, Hachi ia à estação de Shibuya
+> 上野[うえの]博士[はかせ]~Dr. Ueno~Dr. Ueno|の~of~de|帰[かえ]り~return~volta|を~(object)~(objeto)|待[ま]ち続[つづ]けました~待[ま]ち続[つづ]ける~kept waiting for~continuou esperando|。~.~.
+= and kept waiting for Dr. Ueno to come back. | e continuava esperando a volta do Dr. Ueno.
+> いつの間[ま]にか~before anyone knew~sem que se percebesse|、~,~,|ハチ~Hachi~Hachi|は~(topic)~(tópico)|有名[ゆうめい]に~famous~famoso|なり~なる~became and~ficou e|、~,~,|ハチ~Hachi~Hachi|の~of~de|こと~story~história|が~(subject)~(sujeito)|新聞[しんぶん]記事[きじ]~newspaper article~matéria de jornal|に~(result)~(resultado)|なりました~なる~became~virou|。~.~.
+= Before long Hachi became famous, and his story appeared in the newspaper. | Sem que se percebesse, Hachi ficou famoso e sua história virou matéria de jornal.
+> そして~and~e|、~,~,|小学校[しょうがっこう]~elementary school~escola primária|の~of~de|道徳[どうとく]~ethics~educação moral|の~of~de|教科書[きょうかしょ]~textbook~livro didático|に~in~em|も~also~também|載[の]りました~載[の]る~appeared~foi publicada|。~.~.
+= And it was even printed in the elementary school ethics textbook. | E também foi publicada no livro didático de educação moral da escola primária.
+> 全国[ぜんこく]~the whole country~todo o país|の~of~de|子供[こども]たち~children~crianças|が~(subject)~(sujeito)|、~,~,|ハチ~Hachi~Hachi|の~of~de|こと~story~história|を~(object)~(objeto)|知[し]りました~知[し]る~learned about~conheceram|。~.~.
+= Children all over the country learned about Hachi. | As crianças de todo o país conheceram a história de Hachi.
+> 一九三五年[せんきゅうひゃくさんじゅうごねん]~1935~1935|の~of~de|ある~a certain~certo|寒[さむ]い~cold~frio|日[ひ]~day~dia|、~,~,|ハチ~Hachi~Hachi|は~(topic)~(tópico)|とうとう~at last~finalmente|死[し]んでしまいました~死[し]ぬ~died~morreu|。~.~.
+= On a cold day in 1935, Hachi finally died. | Num dia frio de 1935, Hachi finalmente morreu.
+> 今[いま]~now~hoje|、~,~,|渋谷駅[しぶやえき]~Shibuya Station~estação de Shibuya|の~of~de|前[まえ]~front~frente|に~in~em|は~(topic)~(tópico)|ハチ~Hachi~Hachi|の~of~de|銅像[どうぞう]~bronze statue~estátua de bronze|が~(subject)~(sujeito)|立[た]っています~立[た]つ~stands~está de pé|。~.~.
+= Today a bronze statue of Hachi stands in front of Shibuya Station. | Hoje, em frente à estação de Shibuya, há uma estátua de bronze de Hachi.
+> 「~“~“|忠犬[ちゅうけん]ハチ公[こう]~Hachikō the faithful dog~Hachikō, o cão fiel|」~”~”|の~of~de|銅像[どうぞう]~bronze statue~estátua de bronze|は~(topic)~(tópico)|、~,~,|待[ま]ち合[あ]わせ~meeting up~encontros|の~of~de|名所[めいしょ]~famous spot~ponto famoso|に~(result)~(resultado)|なりました~なる~became~tornou-se|。~.~.
+= The statue of “Hachikō the faithful dog” has become a famous meeting spot. | A estátua do “cão fiel Hachikō” tornou-se um ponto famoso de encontros.
++ 忠犬[ちゅうけん]~faithful dog~cão fiel
++ 飼[か]い主[ぬし]~owner (of an animal)~dono (de animal)
++ なつく~to become attached~apegar-se
++ 預[あず]ける~to leave in someone's care~deixar aos cuidados de
++ 銅像[どうぞう]~bronze statue~estátua de bronze
++ 待[ま]ち合[あ]わせ~meeting up~encontro marcado
+* 630 characters. | 630 caracteres.
+
+# G 50b
+! 次[つぎ]の問題[もんだい]に答[こた]えなさい。 | Answer the questions. | Responda às perguntas.
+? ① Why was the puppy named “Hachi”? // ① Por que o filhote recebeu o nome “Hachi”? | 子犬[こいぬ]を後[うし]ろから見[み]たとき、足[あし]の形[かたち]が漢字[かんじ]の「八[はち]」に似[に]ていたからです。
+? ② What has the place with the bronze statue become? // ② Em que se tornou o local onde está a estátua de bronze? | 待[ま]ち合[あ]わせの名所[めいしょ]になりました。

@@ -1,0 +1,114 @@
+title: G 71–80 · Relationships 3: honorific verbs | G 71–80 · Relações pessoais 3: verbos honoríficos
+description: 対人関係 3: いらっしゃる, くださる, いただく and さしあげる, in a phone call to a teacher's home. | 対人関係 3: いらっしゃる, くださる, いただく e さしあげる, num telefonema para a casa de um professor.
+
+# G 71a
+@ 対人[たいじん]関係[かんけい]3 | Relationships 3 | Relações pessoais 3
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e escreva as palavras sublinhadas em japonês.
+> 「~“~“|もしもし~hello (phone)~alô|。~.~.|田中[たなか]先生[せんせい]~Mr. Tanaka (teacher)~professor Tanaka|の~of~de|お宅[たく]~home~residência|です~is~é|か~(question)~(pergunta)|。~.~.|」~”~”
+= “Hello. Is this Mr. Tanaka's home?” | “Alô. É da residência do professor Tanaka?”
+> 「~“~“|はい~yes~sim|、~,~,|そう~so~isso|です~is~é|。~.~.|」~”~”
+= “Yes, it is.” | “Sim, é.”
+> 「~“~“|田中[たなか]先生[せんせい]~Mr. Tanaka~professor Tanaka|は~(topic)~(tópico)|いらっしゃいます~いらっしゃる~is there (hon.)~está (hon.)|か~(question)~(pergunta)|。~.~.|」~”~”
+= “Is Mr. Tanaka in?” | “O professor Tanaka está?”
+> 「~“~“|いいえ~no~não|、~,~,|今[いま]~now~agora|、~,~,|旅行[りょこう]~a trip~viagem|に~(purpose)~(finalidade)|行[い]っています~行[い]く~has gone~foi|。~.~.|」~”~”
+= “No, he's away on a trip right now.” | “Não, agora ele está viajando.”
+> 先生[せんせい]~the teacher~o professor|は~(topic)~(tópico)|三泊[さんぱく]四日[よっか]~three nights and four days~três noites e quatro dias|の~of~de|予定[よてい]~plan~programação|で~with~com|、~,~,
+= The teacher, on a four-day, three-night trip, | O professor, com uma programação de três noites e quatro dias,
+> 昨日[きのう]~yesterday~ontem|から~since~desde|北海道[ほっかいどう]~Hokkaido~Hokkaido|に~to~para|いらっしゃった~いらっしゃる~went (hon.)~foi (hon.)|そう~I hear~parece|だ~is~é|。~.~.
+= apparently went to Hokkaido yesterday. | parece que foi para Hokkaido ontem.
+> 今度[こんど]~next time~da próxima vez|、~,~,|学校[がっこう]~school~escola|に~to~à|いらっしゃる~to come (hon.)~vir (hon.)|の~(nominalizer)~(nominalizador)|は~(topic)~(tópico)|来週[らいしゅう]~next week~semana que vem|に~(result)~(resultado)|なる~will be~será|。~.~.
+= He'll next come to school next week. | A próxima vez que ele vier à escola será na semana que vem.
+? ① home (hon.) // ① residência | お宅[たく]
+? ② three nights and four days // ② três noites e quatro dias | 三泊[さんぱく]四日[よっか]
+? ③ plan // ③ programação | 予定[よてい]
+? ④ next week // ④ semana que vem | 来週[らいしゅう]
++ いらっしゃいます~いらっしゃる~is (honorific of います)~está (honorífico de います)
++ いらっしゃった~いらっしゃる~went (honorific of 行った)~foi (honorífico de 行った)
++ いらっしゃる~to come (honorific of 来る)~vir (honorífico de 来る)
++ 〜そうだ~I hear that…~dizem que…
+* Kanji: 宅 · 泊 · 定 | Kanji: 宅 · 泊 · 定
+
+# G 71b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e escreva as palavras sublinhadas em japonês.
+> 先生[せんせい]~the teacher~o professor|は~(topic)~(tópico)|、~,~,|旅行[りょこう]~trip~viagem|の~of~de|たび~every time~toda vez|に~(time)~(tempo)|おみやげ~souvenir~lembrancinha|を~(object)~(objeto)|くださる~to give (hon.)~dar (hon.)|。~.~.
+= The teacher gives us souvenirs every time he travels. | O professor nos dá lembrancinhas toda vez que viaja.
+> 今回[こんかい]~this time~desta vez|、~,~,|私[わたし]たち~we~nós|は~(topic)~(tópico)|木[き]~wood~madeira|で~of~de|できた~できる~made~feito|キーホルダー~key chain~chaveiro|を~(object)~(objeto)|いただいた~いただく~received (humble)~recebemos (modéstia)|。~.~.
+= This time we received wooden key chains. | Desta vez, recebemos chaveiros feitos de madeira.
+> また~also~além disso|、~,~,|先生[せんせい]~the teacher~o professor|は~(topic)~(tópico)|美[うつく]しい~beautiful~bonitas|写真[しゃしん]~photos~fotos|を~(object)~(objeto)|見[み]せてくださった~見[み]せる~showed us (hon.)~nos mostrou (hon.)|。~.~.
+= The teacher also showed us beautiful photos. | Além disso, o professor nos mostrou fotos bonitas.
+> 今度[こんど]~this time~agora|は~(topic)~(tópico)|、~,~,|私[わたし]たち~we~nós|が~(subject)~(sujeito)|プレゼント~present~presente|を~(object)~(objeto)|さしあげる~to give (humble)~dar (modéstia)|つもり~intention~intenção|だ~is~é|。~.~.
+= This time we plan to give him a present. | Agora somos nós que pretendemos lhe dar um presente.
+> 皆[みな]~everyone~todos|、~,~,|それぞれ~each~cada um|自分[じぶん]~one's own~seu próprio|の~of~de|国[くに]~country~país|の~of~de|特産品[とくさんひん]~local specialty~produto típico|を~(object)~(objeto)|用意[ようい]した~用意[ようい]する~prepared~preparou|。~.~.
+= Everyone prepared a specialty from their own country. | Todos prepararam, cada um, um produto típico do seu país.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|母[はは]~my mother~minha mãe|に~to~para|電話[でんわ]して~電話[でんわ]する~phoned and~telefonei e|、~,~,|めずらしい~unusual~diferentes|お菓子[かし]~sweets~doces|を~(object)~(objeto)|送[おく]ってもらった~送[おく]る~had sent to me~ela me mandou|。~.~.
+= I called my mother and had her send me some unusual sweets. | Telefonei para minha mãe e pedi que me mandasse uns doces diferentes.
+? ① gives (hon.) // ① dá (hon.) | くださる
+? ② received (humble) // ② recebemos (modéstia) | いただいた
+? ③ to give (humble) // ③ dar (modéstia) | さしあげる
+? ④ local specialty // ④ produto típico | 特産品[とくさんひん]
++ たび~every time~toda vez
++ できた~できる~made of~feito de
++ キーホルダー~key chain~chaveiro
++ それぞれ~each~cada um
++ 用意[ようい]した~用意[ようい]する~prepared~preparou
+* Kanji: 産 · 品 | Kanji: 産 · 品
+
+# G 72a
+> 「~“~“|もしもし~hello (phone)~alô|。~.~.|田中[たなか]先生[せんせい]~Mr. Tanaka (teacher)~professor Tanaka|の~of~de|お宅[たく]~home~residência|です~is~é|か~(question)~(pergunta)|。~.~.|」~”~”
+= “Hello. Is this Mr. Tanaka's home?” | “Alô. É da residência do professor Tanaka?”
+> 「~“~“|はい~yes~sim|、~,~,|そう~so~isso|です~is~é|。~.~.|」~”~”
+= “Yes, it is.” | “Sim, é.”
+> 「~“~“|田中[たなか]先生[せんせい]~Mr. Tanaka~professor Tanaka|は~(topic)~(tópico)|いらっしゃいます~いらっしゃる~is there (hon.)~está (hon.)|か~(question)~(pergunta)|。~.~.|」~”~”
+= “Is Mr. Tanaka in?” | “O professor Tanaka está?”
+> 「~“~“|いいえ~no~não|、~,~,|今[いま]~now~agora|、~,~,|旅行[りょこう]~a trip~viagem|に~(purpose)~(finalidade)|行[い]っています~行[い]く~has gone~foi|。~.~.|」~”~”
+= “No, he's away on a trip right now.” | “Não, agora ele está viajando.”
+* Honorific of いる: いる → いらっしゃる · いた → いらっしゃった · います → いらっしゃいます · いました → いらっしゃいました | Honorífico de いる: いる → いらっしゃる · いた → いらっしゃった · います → いらっしゃいます · いました → いらっしゃいました
+! （　）の語[ご]を正[ただ]しい敬語[けいご]に直[なお]して、文[ぶん]を完成[かんせい]しなさい。 | Put the word in brackets into the correct honorific form. | Passe a palavra entre parênteses para o honorífico correto.
+? ① 社長[しゃちょう]は会議室[かいぎしつ]に（いる）。 | 社長[しゃちょう]は会議室[かいぎしつ]にいらっしゃる。
+? ② 先生[せんせい]は一日中[いちにちじゅう]研究室[けんきゅうしつ]に（いた）。 | 先生[せんせい]は一日中[いちにちじゅう]研究室[けんきゅうしつ]にいらっしゃった。
+? ③ 林[はやし]さんのお母[かあ]さんは去年[きょねん]まで北海道[ほっかいどう]に（いました）。 | 林[はやし]さんのお母[かあ]さんは去年[きょねん]まで北海道[ほっかいどう]にいらっしゃいました。
+
+# G 73a
+> 先生[せんせい]~the teacher~o professor|は~(topic)~(tópico)|三泊[さんぱく]四日[よっか]~three nights and four days~três noites e quatro dias|の~of~de|予定[よてい]~plan~programação|で~with~com|、~,~,
+= The teacher, on a four-day, three-night trip, | O professor, com uma programação de três noites e quatro dias,
+> 昨日[きのう]~yesterday~ontem|から~since~desde|北海道[ほっかいどう]~Hokkaido~Hokkaido|に~to~para|いらっしゃった~いらっしゃる~went (hon.)~foi (hon.)|そう~I hear~parece|だ~is~é|。~.~.
+= apparently went to Hokkaido yesterday. | parece que foi para Hokkaido ontem.
+> 今度[こんど]~next time~da próxima vez|、~,~,|学校[がっこう]~school~escola|に~to~à|いらっしゃる~to come (hon.)~vir (hon.)|の~(nominalizer)~(nominalizador)|は~(topic)~(tópico)|来週[らいしゅう]~next week~semana que vem|に~(result)~(resultado)|なる~will be~será|。~.~.
+= He'll next come to school next week. | A próxima vez que ele vier à escola será na semana que vem.
+* Honorific of 行く and 来る: 行[い]く・来[く]る → いらっしゃる · 行[い]った・来[き]た → いらっしゃった · 行[い]きます・来[き]ます → いらっしゃいます · 行[い]きました・来[き]ました → いらっしゃいました | Honorífico de 行く e 来る: 行[い]く・来[く]る → いらっしゃる · 行[い]った・来[き]た → いらっしゃった · 行[い]きます・来[き]ます → いらっしゃいます · 行[い]きました・来[き]ました → いらっしゃいました
+! （　）の語[ご]を正[ただ]しい敬語[けいご]に直[なお]して、文[ぶん]を完成[かんせい]しなさい。 | Put the word in brackets into the correct honorific form. | Passe a palavra entre parênteses para o honorífico correto.
+? ① 教授[きょうじゅ]は六月[ろくがつ]に九州[きゅうしゅう]に（行[い]く）。 | 教授[きょうじゅ]は六月[ろくがつ]に九州[きゅうしゅう]にいらっしゃる。
+? ② 村田[むらた]さんは先月[せんげつ]沖縄[おきなわ]に（行[い]った）。 | 村田[むらた]さんは先月[せんげつ]沖縄[おきなわ]にいらっしゃった。
+? ③ 外国[がいこく]の王様[おうさま]が日本[にほん]に（来[き]ました）。 | 外国[がいこく]の王様[おうさま]が日本[にほん]にいらっしゃいました。
+
+# G 80a
+@ 対人[たいじん]関係[かんけい]3 | Complete text | Texto completo
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+> 「~“~“|もしもし~hello (phone)~alô|。~.~.|田中[たなか]先生[せんせい]~Mr. Tanaka (teacher)~professor Tanaka|の~of~de|お宅[たく]~home~residência|です~is~é|か~(question)~(pergunta)|。~.~.|」~”~”
+= “Hello. Is this Mr. Tanaka's home?” | “Alô. É da residência do professor Tanaka?”
+> 「~“~“|はい~yes~sim|、~,~,|そう~so~isso|です~is~é|。~.~.|」~”~”
+= “Yes, it is.” | “Sim, é.”
+> 「~“~“|田中[たなか]先生[せんせい]~Mr. Tanaka~professor Tanaka|は~(topic)~(tópico)|いらっしゃいます~いらっしゃる~is there (hon.)~está (hon.)|か~(question)~(pergunta)|。~.~.|」~”~”
+= “Is Mr. Tanaka in?” | “O professor Tanaka está?”
+> 「~“~“|いいえ~no~não|、~,~,|今[いま]~now~agora|、~,~,|旅行[りょこう]~a trip~viagem|に~(purpose)~(finalidade)|行[い]っています~行[い]く~has gone~foi|。~.~.|」~”~”
+= “No, he's away on a trip right now.” | “Não, agora ele está viajando.”
+> 先生[せんせい]~the teacher~o professor|は~(topic)~(tópico)|三泊[さんぱく]四日[よっか]~three nights and four days~três noites e quatro dias|の~of~de|予定[よてい]~plan~programação|で~with~com|、~,~,
+= The teacher, on a four-day, three-night trip, | O professor, com uma programação de três noites e quatro dias,
+> 昨日[きのう]~yesterday~ontem|から~since~desde|北海道[ほっかいどう]~Hokkaido~Hokkaido|に~to~para|いらっしゃった~いらっしゃる~went (hon.)~foi (hon.)|そう~I hear~parece|だ~is~é|。~.~.
+= apparently went to Hokkaido yesterday. | parece que foi para Hokkaido ontem.
+> 今度[こんど]~next time~da próxima vez|、~,~,|学校[がっこう]~school~escola|に~to~à|いらっしゃる~to come (hon.)~vir (hon.)|の~(nominalizer)~(nominalizador)|は~(topic)~(tópico)|来週[らいしゅう]~next week~semana que vem|に~(result)~(resultado)|なる~will be~será|。~.~.
+= He'll next come to school next week. | A próxima vez que ele vier à escola será na semana que vem.
+/
+> 先生[せんせい]~the teacher~o professor|は~(topic)~(tópico)|、~,~,|旅行[りょこう]~trip~viagem|の~of~de|たび~every time~toda vez|に~(time)~(tempo)|おみやげ~souvenir~lembrancinha|を~(object)~(objeto)|くださる~to give (hon.)~dar (hon.)|。~.~.
+= The teacher gives us souvenirs every time he travels. | O professor nos dá lembrancinhas toda vez que viaja.
+> 今回[こんかい]~this time~desta vez|、~,~,|私[わたし]たち~we~nós|は~(topic)~(tópico)|木[き]~wood~madeira|で~of~de|できた~できる~made~feito|キーホルダー~key chain~chaveiro|を~(object)~(objeto)|いただいた~いただく~received (humble)~recebemos (modéstia)|。~.~.
+= This time we received wooden key chains. | Desta vez, recebemos chaveiros feitos de madeira.
+> また~also~além disso|、~,~,|先生[せんせい]~the teacher~o professor|は~(topic)~(tópico)|美[うつく]しい~beautiful~bonitas|写真[しゃしん]~photos~fotos|を~(object)~(objeto)|見[み]せてくださった~見[み]せる~showed us (hon.)~nos mostrou (hon.)|。~.~.
+= The teacher also showed us beautiful photos. | Além disso, o professor nos mostrou fotos bonitas.
+> 今度[こんど]~this time~agora|は~(topic)~(tópico)|、~,~,|私[わたし]たち~we~nós|が~(subject)~(sujeito)|プレゼント~present~presente|を~(object)~(objeto)|さしあげる~to give (humble)~dar (modéstia)|つもり~intention~intenção|だ~is~é|。~.~.
+= This time we plan to give him a present. | Agora somos nós que pretendemos lhe dar um presente.
+> 皆[みな]~everyone~todos|、~,~,|それぞれ~each~cada um|自分[じぶん]~one's own~seu próprio|の~of~de|国[くに]~country~país|の~of~de|特産品[とくさんひん]~local specialty~produto típico|を~(object)~(objeto)|用意[ようい]した~用意[ようい]する~prepared~preparou|。~.~.
+= Everyone prepared a specialty from their own country. | Todos prepararam, cada um, um produto típico do seu país.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|母[はは]~my mother~minha mãe|に~to~para|電話[でんわ]して~電話[でんわ]する~phoned and~telefonei e|、~,~,|めずらしい~unusual~diferentes|お菓子[かし]~sweets~doces|を~(object)~(objeto)|送[おく]ってもらった~送[おく]る~had sent to me~ela me mandou|。~.~.
+= I called my mother and had her send me some unusual sweets. | Telefonei para minha mãe e pedi que me mandasse uns doces diferentes.
+* Kanji: 美 · 泊 · 産品 · 宅 · 予定 · 用意 | Kanji: 美 · 泊 · 産品 · 宅 · 予定 · 用意

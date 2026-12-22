@@ -1,0 +1,75 @@
+title: G 91–100 · Story 2: Japanese honorifics | G 91–100 · História 2: a linguagem honorífica japonesa
+description: ストーリー 2: 日本語の敬語 — respectful (尊敬語) and humble (謙譲語) language. | ストーリー 2: 日本語の敬語 — linguagem de respeito (尊敬語) e de modéstia (謙譲語).
+
+# G 100a
+@ ストーリー2　日本語[にほんご]の敬語[けいご] | Story 2: Japanese honorifics | História 2: a linguagem honorífica japonesa
+! 次[つぎ]の文章[ぶんしょう]を読[よ]みなさい。読[よ]みにかかった時間[じかん]も計[はか]りなさい。 | Read the text and time your reading. | Leia o texto e marque o tempo de leitura.
+> 「~“~“|友達[ともだち]~friend~amigo|が~(subject)~(sujeito)|本[ほん]~book~livro|を~(object)~(objeto)|くれた~くれる~gave me~me deu|。~.~.|」~”~”|「~“~“|先生[せんせい]~teacher~professor|が~(subject)~(sujeito)|本[ほん]~book~livro|を~(object)~(objeto)|くださった~くださる~gave me (hon.)~me deu (hon.)|。~.~.|」~”~”
+= “My friend gave me a book.” “My teacher gave me a book.” | “Meu amigo me deu um livro.” “O professor me deu um livro.”
+> 「~“~“|ちょっと~a moment~um pouco|待[ま]って~待[ま]つ~wait~espere|。~.~.|」~”~”|「~“~“|少々[しょうしょう]~a moment~um momento|お待[ま]ちください~待[ま]つ~please wait~aguarde, por favor|。~.~.|」~”~”
+= “Wait a moment.” “Please wait a moment.” | “Espere um pouco.” “Aguarde um momento, por favor.”
+> 上[うえ]~above~acima|の~of~de|文[ぶん]~sentences~frases|で~in~em|、~,~,|「~“~“|くださった~くださる~gave (hon.)~deu (hon.)|」~”~”|は~(topic)~(tópico)|「~“~“|くれた~くれる~gave~deu|」~”~”|の~of~de|敬語[けいご]~honorific~honorífico|で~and~e|、~,~,
+= In the sentences above, “kudasatta” is the honorific of “kureta,” | Nas frases acima, “kudasatta” é o honorífico de “kureta”,
+> 「~“~“|お待[ま]ちください~待[ま]つ~please wait~aguarde, por favor|」~”~”|は~(topic)~(tópico)|「~“~“|待[ま]って~待[ま]つ~wait~espere|」~”~”|の~of~de|敬語[けいご]~honorific~honorífico|です~is~é|。~.~.
+= and “omachi kudasai” is the honorific of “matte.” | e “omachi kudasai” é o honorífico de “matte”.
+> 尊敬[そんけい]する~to respect~respeitar|相手[あいて]~person~pessoa|に~to~com|は~(topic)~(tópico)|必[かなら]ず~always~sempre|敬語[けいご]~honorifics~linguagem honorífica|を~(object)~(objeto)|使[つか]う~to use~usar|の~(explanation)~(explicação)|でしょう~I wonder~será|か~(question)~(pergunta)|。~.~.
+= Do we always use honorifics with people we respect? | Será que sempre se usa linguagem honorífica com as pessoas que respeitamos?
+> 実[じつ]は~actually~na verdade|、~,~,|敬語[けいご]~honorifics~linguagem honorífica|を~(object)~(objeto)|使[つか]わない~使[つか]う~don't use~não usar|場合[ばあい]~cases~casos|が~(subject)~(sujeito)|あります~ある~there are~há|。~.~.
+= Actually, there are cases where we don't use them. | Na verdade, há casos em que não se usa.
+> 日本語[にほんご]~Japanese~japonês|で~in~em|は~(topic)~(tópico)|、~,~,|自分[じぶん]~one's own~próprio|の~of~de|家族[かぞく]~family~família|の~of~de|行動[こうどう]~actions~ações|に~for~para|は~(topic)~(tópico)|敬語[けいご]~honorifics~linguagem honorífica|を~(object)~(objeto)|使[つか]いません~使[つか]う~don't use~não se usa|。~.~.
+= In Japanese, you don't use honorifics for the actions of your own family. | Em japonês, não se usa linguagem honorífica para as ações da própria família.
+> 自分[じぶん]~one's own~próprio|の~of~de|会社[かいしゃ]~company~empresa|の~of~de|上司[じょうし]~boss~chefe|の~of~de|行動[こうどう]~actions~ações|に~for~para|も~also~também|敬語[けいご]~honorifics~linguagem honorífica|を~(object)~(objeto)|使[つか]いません~使[つか]う~don't use~não se usa|。~.~.
+= Nor for the actions of your own boss at your company. | Nem para as ações do chefe da própria empresa.
+> 敬語[けいご]~honorifics~linguagem honorífica|の~of~de|中[なか]~among~entre|で~in~em|も~even~mesmo|「~“~“|いらっしゃる~irassharu~irassharu|」~”~”|は~(topic)~(tópico)|意味[いみ]~meaning~significado|の~of~de|広[ひろ]い~broad~amplo|言葉[ことば]~word~palavra|です~is~é|。~.~.
+= Among honorifics, “irassharu” is a word with a broad meaning. | Entre as palavras honoríficas, “irassharu” é uma palavra de significado amplo.
+> 「~“~“|教室[きょうしつ]~classroom~sala de aula|に~in~em|生徒[せいと]~students~alunos|が~(subject)~(sujeito)|いる~there are~há|。~.~.|」~”~”
+= “There are students in the classroom.” | “Há alunos na sala de aula.”
+> 「~“~“|先生[せんせい]~the teacher~o professor|は~(topic)~(tópico)|先[さき]ほど~a while ago~há pouco|から~since~desde|教室[きょうしつ]~classroom~sala de aula|に~in~em|いらっしゃる~いらっしゃる~is (hon.)~está (hon.)|。~.~.|」~”~”
+= “The teacher has been in the classroom for a while.” | “O professor está na sala desde há pouco.”
+> 「~“~“|弟[おとうと]~my little brother~meu irmão mais novo|が~(subject)~(sujeito)|沖縄[おきなわ]~Okinawa~Okinawa|に~to~para|行[い]った~行[い]く~went~foi|。~.~.|」~”~”
+= “My little brother went to Okinawa.” | “Meu irmão mais novo foi para Okinawa.”
+> 「~“~“|先生[せんせい]~the teacher~o professor|は~(topic)~(tópico)|先月[せんげつ]~last month~mês passado|沖縄[おきなわ]~Okinawa~Okinawa|に~to~para|いらっしゃった~いらっしゃる~went (hon.)~foi (hon.)|。~.~.|」~”~”
+= “The teacher went to Okinawa last month.” | “O professor foi para Okinawa no mês passado.”
+> 「~“~“|山田[やまだ]君[くん]~Yamada~Yamada|は~(topic)~(tópico)|ぼく~me~eu|の~of~de|家[いえ]~house~casa|に~to~para|来[き]た~来[く]る~came~veio|。~.~.|」~”~”
+= “Yamada came to my house.” | “O Yamada veio à minha casa.”
+> 「~“~“|先生[せんせい]~the teacher~o professor|が~(subject)~(sujeito)|私[わたし]~my~meu|の~of~de|家[いえ]~house~casa|に~to~para|いらっしゃった~いらっしゃる~came (hon.)~veio (hon.)|。~.~.|」~”~”
+= “The teacher came to my house.” | “O professor veio à minha casa.”
+> つまり~in other words~ou seja|、~,~,|「~“~“|いらっしゃる~irassharu~irassharu|」~”~”|は~(topic)~(tópico)|「~“~“|いる~to be~estar|」~”~”|「~“~“|行[い]く~to go~ir|」~”~”|「~“~“|来[く]る~to come~vir|」~”~”|という~called~chamadas|三[みっ]つ~three~três|の~of~de|言葉[ことば]~words~palavras|の~of~de|敬語[けいご]~honorific~honorífico|です~is~é|。~.~.
+= In other words, “irassharu” is the honorific of three words: “iru,” “iku” and “kuru.” | Ou seja, “irassharu” é o honorífico de três palavras: “iru”, “iku” e “kuru”.
+/
+> 相手[あいて]~the other person~o outro|に~(toward)~(para)|対[たい]する~対[たい]する~toward~em relação a|尊敬[そんけい]~respect~respeito|の~of~de|気持[きも]ち~feeling~sentimento|を~(object)~(objeto)|表[あらわ]す~to express~expressar|に~(purpose)~(finalidade)|は~(topic)~(tópico)|、~,~,|二[ふた]つ~two~dois|の~of~de|方法[ほうほう]~ways~modos|が~(subject)~(sujeito)|あります~ある~there are~há|。~.~.
+= There are two ways to express respect for the other person. | Para expressar o sentimento de respeito pelo outro, há dois modos.
+> 一[ひと]つ~one~um|は~(topic)~(tópico)|、~,~,|直接[ちょくせつ]~directly~diretamente|、~,~,|相手[あいて]~the other person~o outro|を~(object)~(objeto)|高[たか]める~to raise~elevar|「~“~“|尊敬語[そんけいご]~respectful language~linguagem de respeito|」~”~”|です~is~é|。~.~.
+= One is “sonkeigo,” respectful language, which raises the other person directly. | Um é o “sonkeigo”, linguagem de respeito, que eleva o outro diretamente.
+> 「~“~“|友達[ともだち]~friend~amigo|が~(subject)~(sujeito)|私[わたし]~me~mim|に~to~a|本[ほん]~book~livro|を~(object)~(objeto)|くれた~くれる~gave~deu|。~.~.|」~”~”
+= “My friend gave me a book.” | “Meu amigo me deu um livro.”
+> 「~“~“|先生[せんせい]~teacher~professor|が~(subject)~(sujeito)|私[わたし]~me~mim|に~to~a|本[ほん]~book~livro|を~(object)~(objeto)|くださった~くださる~gave (hon.)~deu (hon.)|。~.~.|」~”~”
+= “My teacher gave me a book.” | “O professor me deu um livro.”
+> 「~“~“|くださった~くださる~gave (hon.)~deu (hon.)|」~”~”|は~(topic)~(tópico)|「~“~“|くれた~くれる~gave~deu|」~”~”|の~of~de|尊敬語[そんけいご]~respectful form~linguagem de respeito|です~is~é|。~.~.
+= “Kudasatta” is the respectful form of “kureta.” | “Kudasatta” é a linguagem de respeito de “kureta”.
+> もう一[ひと]つ~the other~o outro|は~(topic)~(tópico)|、~,~,|自分[じぶん]~oneself~si mesmo|の~of~de|ほう~side~lado|を~(object)~(objeto)|低[ひく]くする~to lower~rebaixar|「~“~“|謙譲語[けんじょうご]~humble language~linguagem de modéstia|」~”~”|です~is~é|。~.~.
+= The other is “kenjōgo,” humble language, which lowers one's own side. | O outro é o “kenjōgo”, linguagem de modéstia, que rebaixa o próprio lado.
+> 自分[じぶん]~oneself~si mesmo|を~(object)~(objeto)|低[ひく]くする~to lower~rebaixar|こと~(the act)~(o ato)|で~by~ao|相手[あいて]~the other person~o outro|を~(object)~(objeto)|高[たか]めて~高[たか]める~raise and~eleva e|、~,~,
+= By lowering yourself, you raise the other person | Ao rebaixar a si mesmo, eleva-se o outro
+> 尊敬[そんけい]~respect~respeito|の~of~de|気持[きも]ち~feeling~sentimento|を~(object)~(objeto)|表[あらわ]す~to express~expressar|こと~(the act)~(o ato)|が~(subject)~(sujeito)|できます~できる~can~é possível|。~.~.
+= and can express your respect. | e é possível expressar o sentimento de respeito.
+> 「~“~“|私[わたし]~I~eu|は~(topic)~(tópico)|友達[ともだち]~friend~amigo|に~from~de|本[ほん]~book~livro|を~(object)~(objeto)|もらった~もらう~received~ganhei|。~.~.|」~”~”
+= “I got a book from my friend.” | “Ganhei um livro do meu amigo.”
+> 「~“~“|私[わたし]~I~eu|は~(topic)~(tópico)|先生[せんせい]~teacher~professor|に~from~de|本[ほん]~book~livro|を~(object)~(objeto)|いただいた~いただく~received (humble)~recebi (modéstia)|。~.~.|」~”~”
+= “I received a book from my teacher.” | “Recebi um livro do professor.”
+> 「~“~“|いただいた~いただく~received (humble)~recebi (modéstia)|」~”~”|は~(topic)~(tópico)|「~“~“|もらった~もらう~received~ganhei|」~”~”|の~of~de|謙譲語[けんじょうご]~humble form~linguagem de modéstia|です~is~é|。~.~.
+= “Itadaita” is the humble form of “moratta.” | “Itadaita” é a linguagem de modéstia de “moratta”.
+> この~this~este|よう~way~modo|に~(manner)~(modo)|日本語[にほんご]~Japanese~japonês|に~in~em|は~(topic)~(tópico)|いろいろな~various~vários tipos de|敬語[けいご]~honorifics~linguagem honorífica|が~(subject)~(sujeito)|あります~ある~there are~há|。~.~.
+= In this way, Japanese has many kinds of honorifics. | Dessa forma, o japonês tem vários tipos de linguagem honorífica.
+> 一[ひと]つ一[ひと]つ~one by one~um por um|、~,~,|正[ただ]しい~correct~correto|使[つか]い方[かた]~usage~uso|を~(object)~(objeto)|覚[おぼ]えていきましょう~覚[おぼ]える~let's learn~vamos aprender|。~.~.
+= Let's learn the correct usage of each one, one by one. | Vamos aprender, um por um, o uso correto.
++ 尊敬語[そんけいご]~respectful language~linguagem de respeito
++ 謙譲語[けんじょうご]~humble language~linguagem de modéstia
++ 上司[じょうし]~boss~chefe
++ 場合[ばあい]~case~caso
+* 589 characters. | 589 caracteres.
+
+# G 100b
+! 次[つぎ]の問題[もんだい]に答[こた]えなさい。 | Answer the questions. | Responda às perguntas.
+? ① What kind of word is 「いらっしゃる」? // ① Que tipo de palavra é 「いらっしゃる」? | 「いる」「行[い]く」「来[く]る」の三[みっ]つの言葉[ことば]の敬語[けいご]です。
+? ② Write the sentence with the humble form of 「もらった」. // ② Escreva a frase na qual aparece o termo de modéstia de 「もらった」. | 私[わたし]は先生[せんせい]に本[ほん]をいただいた。

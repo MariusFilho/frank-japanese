@@ -1,0 +1,246 @@
+title: I 151–160 · Respect 1: my Japanese class | I 151–160 · Respeito 1: minha aula de japonês
+description: 尊敬の気持ち 1: passive, potential and respectful 〜れる／〜られる, in a text about a Japanese class. | 尊敬の気持ち 1: 〜れる／〜られる passivo, potencial e de respeito, num texto sobre uma aula de japonês.
+
+# I 151b
+@ 尊敬[そんけい]の気持[きも]ち1 | Respect 1 | Respeito 1
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線部[かせんぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e escreva as palavras sublinhadas em japonês.
+> 私[わたし]~my~minha|の~of~de|クラス~class~turma|の~of~de|先生[せんせい]~teacher~professor|は~(topic)~(tópico)|日本人[にほんじん]~Japanese~japonês|で~is and~é e|、~,~,|五年前[ごねんまえ]~five years ago~cinco anos atrás|に~(time)~(tempo)|日本[にほん]~Japan~Japão|から~from~de|来[こ]られた~来[く]る~came (resp.)~veio (resp.)|そう~I hear~parece|だ~is~é|。~.~.
+= The teacher of my class is Japanese and came from Japan five years ago, I hear. | O professor da minha turma é japonês e parece que veio do Japão há cinco anos.
+> 二年前[にねんまえ]~two years ago~dois anos atrás|に~(time)~(tempo)|結婚[けっこん]され~結婚[けっこん]する~got married (resp.) and~casou-se (resp.) e|、~,~,|この~this~esta|教室[きょうしつ]~school~escola|で~at~em|日本語[にほんご]~Japanese~japonês|を~(object)~(objeto)|教[おし]えられている~教[おし]える~is teaching (resp.)~está ensinando (resp.)|。~.~.
+= Two years ago he got married, and he teaches Japanese at this school. | Casou-se há dois anos e ensina japonês nesta escola.
+> 授業中[じゅぎょうちゅう]~during class~durante a aula|は~(topic)~(tópico)|、~,~,|日本語[にほんご]~Japanese~japonês|だけ~only~só|で~in~em|話[はな]す~to speak~falar|こと~(rule)~(regra)|に~(result)~(resultado)|なっている~なる~is the rule~é a regra|。~.~.
+= In class, the rule is to speak only Japanese. | Durante a aula, a regra é falar só em japonês.
+> 先生[せんせい]~the teacher~o professor|は~(topic)~(tópico)|日本語[にほんご]~Japanese~japonês|で~in~em|質問[しつもん]され~質問[しつもん]する~asks (resp.) and~pergunta (resp.) e|、~,~,|私[わたし]たち~we~nós|も~also~também|日本語[にほんご]~Japanese~japonês|で~in~em|答[こた]える~to answer~respondemos|。~.~.
+= The teacher asks questions in Japanese, and we answer in Japanese too. | O professor faz perguntas em japonês, e nós também respondemos em japonês.
+> 間違[まちが]い~mistake~erro|が~(subject)~(sujeito)|あれば~ある~if there is~se houver|、~,~,|先生[せんせい]~the teacher~o professor|が~(subject)~(sujeito)|正[ただ]しい~correct~correta|表現[ひょうげん]~expression~expressão|に~into~para|直[なお]される~直[なお]す~corrects (resp.)~corrige (resp.)|。~.~.
+= If there's a mistake, the teacher corrects it to the right expression. | Se houver um erro, o professor corrige para a expressão correta.
+> 先生[せんせい]~the teacher~o professor|の~of~de|授業[じゅぎょう]~class~aula|は~(topic)~(tópico)|面白[おもしろ]くて~面白[おもしろ]い~is interesting and~é interessante e|役[やく]に立[た]つ~is useful~é útil|ので~so~por isso|、~,~,|生徒[せいと]~students~alunos|に~among~entre|人気[にんき]がある~is popular~é popular|。~.~.
+= His classes are interesting and useful, so he is popular with the students. | As aulas do professor são interessantes e úteis, por isso ele é popular entre os alunos.
+? ① got married (resp.) // ① casou-se (resp.) | 結婚[けっこん]され
+? ② mistake // ② erro | 間違[まちが]い
+? ③ the correct expression // ③ a expressão correta | 正[ただ]しい表現[ひょうげん]
+? ④ is useful // ④ é útil | 役[やく]に立[た]つ
+* Kanji: 婚 · 役 | Kanji: 婚 · 役
+
+# I 152a
+@ 尊敬[そんけい]の気持[きも]ち1 | Respect 1 · the passive | Respeito 1 · a voz passiva
+> 先月[せんげつ]~last month~mês passado|から~since~desde|私[わたし]~I~eu|は~(topic)~(tópico)|日本語[にほんご]~Japanese~japonês|教室[きょうしつ]~school~escola|に~to~a|通[かよ]い始[はじ]めた~通[かよ]い始[はじ]める~began attending~comecei a frequentar|。~.~.
+= Since last month I've been attending a Japanese school. | Desde o mês passado, comecei a frequentar uma escola de japonês.
+> 授業[じゅぎょう]~class~aula|で~in~em|使[つか]われる~使[つか]う~are used~são usados|教材[きょうざい]~teaching materials~materiais didáticos|は~(topic)~(tópico)|、~,~,|日本[にほん]~Japan~Japão|で~in~em|出版[しゅっぱん]された~出版[しゅっぱん]する~published~publicado|教科書[きょうかしょ]~textbook~livro didático|と~and~e|、~,~,|日本[にほん]~Japan~Japão|の~of~de|テレビ番組[ばんぐみ]~TV programs~programas de TV|を~(object)~(objeto)|録画[ろくが]した~録画[ろくが]する~recorded~gravados|DVD~DVD~DVD|だ~is~é|。~.~.
+= The materials used in class are a textbook published in Japan and DVDs of recorded Japanese TV programs. | Os materiais usados na aula são um livro didático publicado no Japão e DVDs com programas de TV japoneses gravados.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Substitua as palavras conforme o exemplo.
+* Example: 使[つか]う → 使[つか]われる → 使[つか]われた (passive) | Exemplo: 使[つか]う → 使[つか]われる → 使[つか]われた (passiva)
+? ① 選[えら]ぶ | 選[えら]ばれる → 選[えら]ばれた
+? ② ゆるす | ゆるされる → ゆるされた
+? ③ 紹介[しょうかい]する | 紹介[しょうかい]される → 紹介[しょうかい]された
+? ④ 出版[しゅっぱん]する | 出版[しゅっぱん]される → 出版[しゅっぱん]された
+
+# I 152b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases conforme o exemplo.
+* Example: 日本[にほん]で出版[しゅっぱん]された教科書[きょうかしょ]を使[つか]う。→ 日本[にほん]で出版[しゅっぱん]された教科書[きょうかしょ]が使[つか]われた。 | Exemplo: 日本[にほん]で出版[しゅっぱん]された教科書[きょうかしょ]を使[つか]う。→ 日本[にほん]で出版[しゅっぱん]された教科書[きょうかしょ]が使[つか]われた。
+? ① 国会[こっかい]で首相[しゅしょう]を選[えら]ぶ。 | 国会[こっかい]で首相[しゅしょう]が選[えら]ばれた。
+? ② 二十歳[はたち]になったら、一人[ひとり]暮[ぐ]らしをゆるす。 | 二十歳[はたち]になったら、一人[ひとり]暮[ぐ]らしがゆるされた。
+? ③ 朝礼[ちょうれい]で彼[かれ]の話[はなし]を紹介[しょうかい]する。 | 朝礼[ちょうれい]で彼[かれ]の話[はなし]が紹介[しょうかい]された。
+? ④ 子供[こども]のための日本語[にほんご]の辞書[じしょ]を出版[しゅっぱん]する。 | 子供[こども]のための日本語[にほんご]の辞書[じしょ]が出版[しゅっぱん]された。
++ 国会[こっかい]~parliament (the Diet)~parlamento (Dieta)
++ 首相[しゅしょう]~prime minister~primeiro-ministro
++ 二十歳[はたち]~twenty years old~vinte anos de idade
++ 朝礼[ちょうれい]~morning assembly~reunião matinal
+
+# I 153a
+@ 尊敬[そんけい]の気持[きも]ち1 | Respect 1 · the potential | Respeito 1 · o potencial
+> ふだん~usually~normalmente|、~,~,|なかなか~hardly~dificilmente|見[み]られない~見[み]る~can't see~não se consegue ver|日本[にほん]~Japan~Japão|の~of~de|ドラマ~dramas~novelas|を~(object)~(objeto)|見[み]られる~見[み]る~can watch~poder ver|ので~because~como|、~,~,|テレビ~TV~TV|の~of~de|授業[じゅぎょう]~class~aula|は~(topic)~(tópico)|皆[みな]~everyone~todos|楽[たの]しみにしている~楽[たの]しみにする~look forward to~aguardam ansiosos|。~.~.
+= Because we can watch Japanese dramas we rarely get to see, everyone looks forward to the TV class. | Como podemos ver novelas japonesas que normalmente dificilmente se conseguem ver, todos aguardam ansiosos a aula de TV.
+> それに~besides~além disso|、~,~,|ドラマ~dramas~novelas|なら~if it's~se for|自然[しぜん]な~natural~natural|会話[かいわ]表現[ひょうげん]~conversational expressions~expressões de conversação|が~(subject)~(sujeito)|覚[おぼ]えられる~覚[おぼ]える~can learn~dá para aprender|。~.~.
+= Besides, with dramas you can learn natural conversational expressions. | Além disso, com novelas dá para aprender expressões naturais de conversação.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Substitua as palavras conforme o exemplo.
+* Example: 覚[おぼ]える → 覚[おぼ]えられる → 覚[おぼ]えられた (potential: for group II verbs and 来[く]る it has the same form as the passive) | Exemplo: 覚[おぼ]える → 覚[おぼ]えられる → 覚[おぼ]えられた (potencial: nos verbos do grupo II e em 来[く]る tem a mesma forma da passiva)
+? ① 食[た]べる | 食[た]べられる → 食[た]べられた
+? ② 見[み]る | 見[み]られる → 見[み]られた
+? ③ 曲[ま]げる | 曲[ま]げられる → 曲[ま]げられた
+? ④ 続[つづ]ける | 続[つづ]けられる → 続[つづ]けられた
+
+# I 153b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences following the example. | Reescreva as frases conforme o exemplo.
+* Example: 自然[しぜん]な会話[かいわ]表現[ひょうげん]を覚[おぼ]える。→ 自然[しぜん]な会話[かいわ]表現[ひょうげん]が覚[おぼ]えられる。 | Exemplo: 自然[しぜん]な会話[かいわ]表現[ひょうげん]を覚[おぼ]える。→ 自然[しぜん]な会話[かいわ]表現[ひょうげん]が覚[おぼ]えられる。
+? ① マイクさんはさしみを食[た]べる。 | マイクさんはさしみが食[た]べられる。
+? ② 日本[にほん]のテレビ番組[ばんぐみ]を見[み]る。 | 日本[にほん]のテレビ番組[ばんぐみ]が見[み]られる。
+? ③ 彼[かれ]は手[て]をふれないでスプーンを曲[ま]げる。 | 彼[かれ]は手[て]をふれないでスプーンが曲[ま]げられる。
+? ④ これからもこの場所[ばしょ]で野球[やきゅう]の練習[れんしゅう]を続[つづ]ける。 | これからもこの場所[ばしょ]で野球[やきゅう]の練習[れんしゅう]が続[つづ]けられる。
+
+# I 154a
+@ 尊敬[そんけい]の気持[きも]ち1 | Respect 1 · the respectful form | Respeito 1 · a forma de respeito
+> 私[わたし]~my~minha|の~of~de|クラス~class~turma|の~of~de|先生[せんせい]~teacher~professor|は~(topic)~(tópico)|日本人[にほんじん]~Japanese~japonês|で~is and~é e|、~,~,|五年前[ごねんまえ]~five years ago~cinco anos atrás|に~(time)~(tempo)|日本[にほん]~Japan~Japão|から~from~de|来[こ]られた~来[く]る~came (resp.)~veio (resp.)|そう~I hear~parece|だ~is~é|。~.~.
+= The teacher of my class is Japanese and came from Japan five years ago, I hear. | O professor da minha turma é japonês e parece que veio do Japão há cinco anos.
+> 二年前[にねんまえ]~two years ago~dois anos atrás|に~(time)~(tempo)|結婚[けっこん]され~結婚[けっこん]する~got married (resp.) and~casou-se (resp.) e|、~,~,|この~this~esta|教室[きょうしつ]~school~escola|で~at~em|日本語[にほんご]~Japanese~japonês|を~(object)~(objeto)|教[おし]えられている~教[おし]える~is teaching (resp.)~está ensinando (resp.)|。~.~.
+= Two years ago he got married, and he teaches Japanese at this school. | Casou-se há dois anos e ensina japonês nesta escola.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Substitua as palavras conforme o exemplo.
+* Example: 来[く]る → 来[こ]られる → 来[こ]られた (respectful: for group II verbs and 来[く]る it has the same form as the passive and potential; for する, the same form as the passive) | Exemplo: 来[く]る → 来[こ]られる → 来[こ]られた (respeito: nos verbos do grupo II e em 来[く]る tem a mesma forma da passiva e do potencial; em する, a mesma forma da passiva)
+? ① 結婚[けっこん]する | 結婚[けっこん]される → 結婚[けっこん]された
+? ② やめる | やめられる → やめられた
+? ③ 育[そだ]てる | 育[そだ]てられる → 育[そだ]てられた
+? ④ 教[おし]える | 教[おし]えられる → 教[おし]えられた
+
+# I 154b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。（尊敬[そんけい]） | Rewrite the sentences in the respectful form, following the example. | Reescreva as frases na forma de respeito, conforme o exemplo.
+* Example: 私[わたし]のクラスの先生[せんせい]は、五年前[ごねんまえ]に日本[にほん]から来[き]た。→ 私[わたし]のクラスの先生[せんせい]は、五年前[ごねんまえ]に日本[にほん]から来[こ]られた。 | Exemplo: 私[わたし]のクラスの先生[せんせい]は、五年前[ごねんまえ]に日本[にほん]から来[き]た。→ 私[わたし]のクラスの先生[せんせい]は、五年前[ごねんまえ]に日本[にほん]から来[こ]られた。
+? ① 先生[せんせい]は二年前[にねんまえ]に結婚[けっこん]した。 | 先生[せんせい]は二年前[にねんまえ]に結婚[けっこん]された。
+? ② 山田[やまだ]教授[きょうじゅ]は健康上[けんこうじょう]の理由[りゆう]で大学[だいがく]をやめた。 | 山田[やまだ]教授[きょうじゅ]は健康上[けんこうじょう]の理由[りゆう]で大学[だいがく]をやめられた。
+? ③ 森田[もりた]部長[ぶちょう]は女手[おんなで]一[ひと]つで子供[こども]を育[そだ]てた。 | 森田[もりた]部長[ぶちょう]は女手[おんなで]一[ひと]つで子供[こども]を育[そだ]てられた。
+? ④ 彼[かれ]のお父[とう]さんは二十年間[にじゅうねんかん]高校[こうこう]で物理[ぶつり]を教[おし]えた。 | 彼[かれ]のお父[とう]さんは二十年間[にじゅうねんかん]高校[こうこう]で物理[ぶつり]を教[おし]えられた。
++ 女手[おんなで]一[ひと]つ~as a single mother~sozinha, como mãe solteira
++ 物理[ぶつり]~physics~física
+
+# I 155a
+> 授業中[じゅぎょうちゅう]~during class~durante a aula|は~(topic)~(tópico)|、~,~,|日本語[にほんご]~Japanese~japonês|だけ~only~só|で~in~em|話[はな]す~to speak~falar|こと~(rule)~(regra)|に~(result)~(resultado)|なっている~なる~is the rule~é a regra|。~.~.
+= In class, the rule is to speak only Japanese. | Durante a aula, a regra é falar só em japonês.
+> 先生[せんせい]~the teacher~o professor|は~(topic)~(tópico)|日本語[にほんご]~Japanese~japonês|で~in~em|質問[しつもん]され~質問[しつもん]する~asks (resp.) and~pergunta (resp.) e|、~,~,|私[わたし]たち~we~nós|も~also~também|日本語[にほんご]~Japanese~japonês|で~in~em|答[こた]える~to answer~respondemos|。~.~.
+= The teacher asks questions in Japanese, and we answer in Japanese too. | O professor faz perguntas em japonês, e nós também respondemos em japonês.
+> 間違[まちが]い~mistake~erro|が~(subject)~(sujeito)|あれば~ある~if there is~se houver|、~,~,|先生[せんせい]~the teacher~o professor|が~(subject)~(sujeito)|正[ただ]しい~correct~correta|表現[ひょうげん]~expression~expressão|に~into~para|直[なお]される~直[なお]す~corrects (resp.)~corrige (resp.)|。~.~.
+= If there's a mistake, the teacher corrects it to the right expression. | Se houver um erro, o professor corrige para a expressão correta.
+> 先生[せんせい]~the teacher~o professor|の~of~de|授業[じゅぎょう]~class~aula|は~(topic)~(tópico)|面白[おもしろ]くて~面白[おもしろ]い~is interesting and~é interessante e|役[やく]に立[た]つ~is useful~é útil|ので~so~por isso|、~,~,|生徒[せいと]~students~alunos|に~among~entre|人気[にんき]がある~is popular~é popular|。~.~.
+= His classes are interesting and useful, so he is popular with the students. | As aulas do professor são interessantes e úteis, por isso ele é popular entre os alunos.
+! 例[れい]にならって、次[つぎ]の語[ご]を書[か]きかえなさい。 | Rewrite the words following the example. | Substitua as palavras conforme o exemplo.
+* Example: 直[なお]す → 直[なお]される → 直[なお]された (respectful: for group I verbs it has the same form as the passive) | Exemplo: 直[なお]す → 直[なお]される → 直[なお]された (respeito: nos verbos do grupo I tem a mesma forma da passiva)
+? ① 過[す]ごす | 過[す]ごされる → 過[す]ごされた
+? ② はらう | はらわれる → はらわれた
+? ③ 急[いそ]ぐ | 急[いそ]がれる → 急[いそ]がれた
+? ④ （経験[けいけん]を）つむ | つまれる → つまれた
+
+# I 155b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。（尊敬[そんけい]） | Rewrite the sentences in the respectful form, following the example. | Reescreva as frases na forma de respeito, conforme o exemplo.
+* Example: 先生[せんせい]は正[ただ]しい日本語[にほんご]表現[ひょうげん]に直[なお]した。→ 先生[せんせい]は正[ただ]しい日本語[にほんご]表現[ひょうげん]に直[なお]された。 | Exemplo: 先生[せんせい]は正[ただ]しい日本語[にほんご]表現[ひょうげん]に直[なお]した。→ 先生[せんせい]は正[ただ]しい日本語[にほんご]表現[ひょうげん]に直[なお]された。
+? ① 田中[たなか]教授[きょうじゅ]は晩年[ばんねん]を九州[きゅうしゅう]で過[す]ごした。 | 田中[たなか]教授[きょうじゅ]は晩年[ばんねん]を九州[きゅうしゅう]で過[す]ごされた。
+? ② 部長[ぶちょう]が全員[ぜんいん]の食事[しょくじ]の代金[だいきん]をはらった。 | 部長[ぶちょう]が全員[ぜんいん]の食事[しょくじ]の代金[だいきん]をはらわれた。
+? ③ 子供[こども]が病気[びょうき]と聞[き]いて、佐藤[さとう]さんは帰[かえ]りを急[いそ]いだ。 | 子供[こども]が病気[びょうき]と聞[き]いて、佐藤[さとう]さんは帰[かえ]りを急[いそ]がれた。
+? ④ 加藤[かとう]さんはアフリカで通訳[つうやく]としての経験[けいけん]をつんだ。 | 加藤[かとう]さんはアフリカで通訳[つうやく]としての経験[けいけん]をつまれた。
++ 晩年[ばんねん]~one's later years~últimos anos de vida
++ 通訳[つうやく]~interpreter~intérprete
+
+# I 156a
+! □に適切[てきせつ]な語[ご]を書[か]きなさい。（日本語[にほんご]の尊敬語[そんけいご]1） | Fill in the boxes (Japanese respectful forms 1). | Escreva no □ a palavra adequada (formas de respeito 1).
+* Group I: はらう → はらわれる. Group II: 教[おし]える → 教[おし]えられる. Irregular: 来[く]る → 来[こ]られる, する → される. | Grupo I: はらう → はらわれる. Grupo II: 教[おし]える → 教[おし]えられる. Irregulares: 来[く]る → 来[こ]られる, する → される.
+? ① （経験[けいけん]を）つむ | つまれる
+? ② 過[す]ごす | 過[す]ごされる
+? ③ 育[そだ]てる | 育[そだ]てられる
+? ④ やめる | やめられる
+? ⑤ 結婚[けっこん]する | 結婚[けっこん]される
+
+# I 156b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。ふつう体[たい]を使[つか]いなさい。（尊敬[そんけい]） | Complete the sentences in the plain style, using the respectful form. | Complete as frases no estilo simples, usando a forma de respeito.
+? ① 私[わたし]のクラスの先生[せんせい]は、五年前[ごねんまえ]に日本[にほん]から（来[く]る）。 | 私[わたし]のクラスの先生[せんせい]は、五年前[ごねんまえ]に日本[にほん]から来[こ]られた。
+? ② 彼[かれ]のお父[とう]さんは二十年間[にじゅうねんかん]高校[こうこう]で物理[ぶつり]を（教[おし]える）。 | 彼[かれ]のお父[とう]さんは二十年間[にじゅうねんかん]高校[こうこう]で物理[ぶつり]を教[おし]えられた。
+? ③ 部長[ぶちょう]が全員[ぜんいん]の食事[しょくじ]の代金[だいきん]を（はらう）。 | 部長[ぶちょう]が全員[ぜんいん]の食事[しょくじ]の代金[だいきん]をはらわれた。
+? ④ 加藤[かとう]さんはアフリカで通訳[つうやく]としての経験[けいけん]を（つむ）。 | 加藤[かとう]さんはアフリカで通訳[つうやく]としての経験[けいけん]をつまれた。
+? ⑤ 先生[せんせい]は二年前[にねんまえ]に（結婚[けっこん]する）。 | 先生[せんせい]は二年前[にねんまえ]に結婚[けっこん]された。
+? ⑥ 森田[もりた]部長[ぶちょう]は女手[おんなで]一[ひと]つで子供[こども]を（育[そだ]てる）。 | 森田[もりた]部長[ぶちょう]は女手[おんなで]一[ひと]つで子供[こども]を育[そだ]てられた。
+? ⑦ 田中[たなか]教授[きょうじゅ]は晩年[ばんねん]を九州[きゅうしゅう]で（過[す]ごす）。 | 田中[たなか]教授[きょうじゅ]は晩年[ばんねん]を九州[きゅうしゅう]で過[す]ごされた。
+? ⑧ 山田[やまだ]教授[きょうじゅ]は健康上[けんこうじょう]の理由[りゆう]で大学[だいがく]を（やめる）。 | 山田[やまだ]教授[きょうじゅ]は健康上[けんこうじょう]の理由[りゆう]で大学[だいがく]をやめられた。
+
+# I 157a
+@ 尊敬[そんけい]の気持[きも]ち1 | Respect 1 (polite style) | Respeito 1 (estilo polido)
+> 先月[せんげつ]~last month~mês passado|から~since~desde|私[わたし]~I~eu|は~(topic)~(tópico)|日本語[にほんご]~Japanese~japonês|教室[きょうしつ]~school~escola|に~to~a|通[かよ]い始[はじ]めました~通[かよ]い始[はじ]める~began attending~comecei a frequentar|。~.~.
+= Since last month I've been attending a Japanese school. | Desde o mês passado, comecei a frequentar uma escola de japonês.
+> 授業[じゅぎょう]~class~aula|で~in~em|使[つか]われる~使[つか]う~are used~são usados|教材[きょうざい]~teaching materials~materiais didáticos|は~(topic)~(tópico)|、~,~,|日本[にほん]~Japan~Japão|で~in~em|出版[しゅっぱん]された~出版[しゅっぱん]する~published~publicado|教科書[きょうかしょ]~textbook~livro didático|と~and~e|、~,~,|日本[にほん]~Japan~Japão|の~of~de|テレビ番組[ばんぐみ]~TV programs~programas de TV|を~(object)~(objeto)|録画[ろくが]した~録画[ろくが]する~recorded~gravados|DVD~DVD~DVD|です~is~é|。~.~.
+= The materials used in class are a textbook published in Japan and DVDs of recorded Japanese TV programs. | Os materiais usados na aula são um livro didático publicado no Japão e DVDs com programas de TV japoneses gravados.
+> ふだん~usually~normalmente|、~,~,|なかなか~hardly~dificilmente|見[み]られない~見[み]る~can't see~não se consegue ver|日本[にほん]~Japan~Japão|の~of~de|ドラマ~dramas~novelas|を~(object)~(objeto)|見[み]る~to watch~ver|こと~(the act)~(o ato)|が~(subject)~(sujeito)|できる~can~poder|ので~because~como|、~,~,|テレビ~TV~TV|の~of~de|授業[じゅぎょう]~class~aula|は~(topic)~(tópico)|皆[みな]~everyone~todos|楽[たの]しみにしています~楽[たの]しみにする~look forward to~aguardam ansiosos|。~.~.
+= Because we can watch Japanese dramas we rarely get to see, everyone looks forward to the TV class. | Como podemos ver novelas japonesas que normalmente dificilmente se conseguem ver, todos aguardam ansiosos a aula de TV.
+> それに~besides~além disso|、~,~,|ドラマ~dramas~novelas|なら~if it's~se for|自然[しぜん]な~natural~natural|会話[かいわ]表現[ひょうげん]~conversational expressions~expressões de conversação|が~(subject)~(sujeito)|覚[おぼ]えられます~覚[おぼ]える~can learn~dá para aprender|。~.~.
+= Besides, with dramas you can learn natural conversational expressions. | Além disso, com novelas dá para aprender expressões naturais de conversação.
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write these words in Japanese. | Escreva as palavras em japonês.
+? ① teaching materials // ① materiais didáticos | 教材[きょうざい]
+? ② published // ② publicado | 出版[しゅっぱん]された
+? ③ recorded // ③ gravados | 録画[ろくが]した
+? ④ natural // ④ natural | 自然[しぜん]な
+
+# I 157b
+! 下線部[かせんぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings of the underlined words in hiragana. | Escreva em hiragana a leitura das palavras sublinhadas.
+? ① 出版[しゅっぱん] | しゅっぱん
+? ② 録画[ろくが] | ろくが
+? ③ 自然[しぜん] | しぜん
+? ④ 会話[かいわ]表現[ひょうげん] | かいわひょうげん
+! 次[つぎ]の文[ぶん]を日本語[にほんご]にしなさい。 | Write these sentences in Japanese. | Escreva as frases em japonês.
+? ① The materials used in class are a textbook published in Japan. // ① Os materiais usados na aula são um livro didático publicado no Japão. | 授業[じゅぎょう]で使[つか]われる教材[きょうざい]は、日本[にほん]で出版[しゅっぱん]された教科書[きょうかしょ]です。
+? ② Everyone looks forward to the TV class. // ② Todos aguardam ansiosos a aula de TV. | テレビの授業[じゅぎょう]は皆[みな]楽[たの]しみにしています。
+? ③ With dramas you can learn natural conversational expressions. // ③ Com novelas dá para aprender expressões naturais de conversação. | ドラマなら自然[しぜん]な会話[かいわ]表現[ひょうげん]が覚[おぼ]えられます。
+
+# I 158a
+> 私[わたし]~my~minha|の~of~de|クラス~class~turma|の~of~de|先生[せんせい]~teacher~professor|は~(topic)~(tópico)|日本人[にほんじん]~Japanese~japonês|で~is and~é e|、~,~,|五年前[ごねんまえ]~five years ago~cinco anos atrás|に~(time)~(tempo)|日本[にほん]~Japan~Japão|から~from~de|来[こ]られた~来[く]る~came (resp.)~veio (resp.)|そう~I hear~parece|です~is~é|。~.~.
+= The teacher of my class is Japanese and came from Japan five years ago, I hear. | O professor da minha turma é japonês e parece que veio do Japão há cinco anos.
+> 二年前[にねんまえ]~two years ago~dois anos atrás|に~(time)~(tempo)|結婚[けっこん]され~結婚[けっこん]する~got married (resp.) and~casou-se (resp.) e|、~,~,|この~this~esta|教室[きょうしつ]~school~escola|で~at~em|日本語[にほんご]~Japanese~japonês|を~(object)~(objeto)|教[おし]えられています~教[おし]える~is teaching (resp.)~está ensinando (resp.)|。~.~.
+= Two years ago he got married, and he teaches Japanese at this school. | Casou-se há dois anos e ensina japonês nesta escola.
+> 授業中[じゅぎょうちゅう]~during class~durante a aula|は~(topic)~(tópico)|、~,~,|日本語[にほんご]~Japanese~japonês|だけ~only~só|で~in~em|話[はな]す~to speak~falar|こと~(rule)~(regra)|に~(result)~(resultado)|なっています~なる~is the rule~é a regra|。~.~.
+= In class, the rule is to speak only Japanese. | Durante a aula, a regra é falar só em japonês.
+> 先生[せんせい]~the teacher~o professor|は~(topic)~(tópico)|日本語[にほんご]~Japanese~japonês|で~in~em|質問[しつもん]され~質問[しつもん]する~asks (resp.) and~pergunta (resp.) e|、~,~,|私[わたし]たち~we~nós|も~also~também|日本語[にほんご]~Japanese~japonês|で~in~em|答[こた]えます~答[こた]える~answer~respondemos|。~.~.
+= The teacher asks questions in Japanese, and we answer in Japanese too. | O professor faz perguntas em japonês, e nós também respondemos em japonês.
+> 間違[まちが]い~mistake~erro|が~(subject)~(sujeito)|あれば~ある~if there is~se houver|、~,~,|先生[せんせい]~the teacher~o professor|が~(subject)~(sujeito)|正[ただ]しい~correct~correta|表現[ひょうげん]~expression~expressão|に~into~para|直[なお]されます~直[なお]す~corrects (resp.)~corrige (resp.)|。~.~.
+= If there's a mistake, the teacher corrects it to the right expression. | Se houver um erro, o professor corrige para a expressão correta.
+> 先生[せんせい]~the teacher~o professor|の~of~de|授業[じゅぎょう]~class~aula|は~(topic)~(tópico)|面白[おもしろ]くて~面白[おもしろ]い~is interesting and~é interessante e|役[やく]に立[た]つ~is useful~é útil|ので~so~por isso|、~,~,|生徒[せいと]~students~alunos|に~among~entre|人気[にんき]があります~人気[にんき]がある~is popular~é popular|。~.~.
+= His classes are interesting and useful, so he is popular with the students. | As aulas do professor são interessantes e úteis, por isso ele é popular entre os alunos.
+! 次[つぎ]の語[ご]を日本語[にほんご]にしなさい。 | Write these words in Japanese. | Escreva as palavras em japonês.
+? ① got married (resp.) // ① casou-se (resp.) | 結婚[けっこん]され
+? ② mistake // ② erro | 間違[まちが]い
+? ③ the correct expression // ③ a expressão correta | 正[ただ]しい表現[ひょうげん]
+? ④ is useful // ④ é útil | 役[やく]に立[た]つ
+
+# I 158b
+! 下線部[かせんぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings of the underlined words in hiragana. | Escreva em hiragana a leitura das palavras sublinhadas.
+? ① 結婚[けっこん] | けっこん
+? ② 質問[しつもん] | しつもん
+? ③ 直[なお]されます | なおされます
+? ④ 役[やく]に立[た]つ | やくにたつ
+! 次[つぎ]の文[ぶん]を日本語[にほんご]にしなさい。 | Write these sentences in Japanese. | Escreva as frases em japonês.
+? ① The teacher of my class is Japanese and came from Japan five years ago, I hear. // ① O professor da minha turma é japonês e parece que veio do Japão há cinco anos. | 私[わたし]のクラスの先生[せんせい]は日本人[にほんじん]で、五年前[ごねんまえ]に日本[にほん]から来[こ]られたそうです。
+? ② He got married two years ago and teaches Japanese at this school. // ② Casou-se há dois anos e ensina japonês nesta escola. | 二年前[にねんまえ]に結婚[けっこん]され、この教室[きょうしつ]で日本語[にほんご]を教[おし]えられています。
+? ③ If there's a mistake, the teacher corrects it to the right expression. // ③ Se houver um erro, o professor corrige para a expressão correta. | 間違[まちが]いがあれば、先生[せんせい]が正[ただ]しい表現[ひょうげん]に直[なお]されます。
+
+# I 159a
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。（出版[しゅっぱん]された／直[なお]される／来[こ]られた／質問[しつもん]され／使[つか]われる／覚[おぼ]えられる） | Complete the text with the words given. | Complete o texto com as palavras dadas.
+? ① 授業[じゅぎょう]で（　）教材[きょうざい]は… | 使[つか]われる
+? ② 日本[にほん]で（　）教科書[きょうかしょ]と… | 出版[しゅっぱん]された
+? ③ 自然[しぜん]な会話[かいわ]表現[ひょうげん]が（　）。 | 覚[おぼ]えられる
+? ④ 五年前[ごねんまえ]に日本[にほん]から（　）そうだ。 | 来[こ]られた
+? ⑤ 先生[せんせい]は日本語[にほんご]で（　）、… | 質問[しつもん]され
+? ⑥ 先生[せんせい]が正[ただ]しい表現[ひょうげん]に（　）。 | 直[なお]される
+
+# I 159b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[あと]の問題[もんだい]に答[こた]えなさい。 | Read the text and answer the questions. | Leia o texto e responda às perguntas.
+? ① What teaching materials are used at the Japanese school? // ① Quais materiais didáticos são usados na escola de japonês? | 日本[にほん]で出版[しゅっぱん]された教科書[きょうかしょ]と、日本[にほん]のテレビ番組[ばんぐみ]を録画[ろくが]したDVDです。
+? ② What is the rule during class? // ② Qual é a regra durante a aula? | 日本語[にほんご]だけで話[はな]すことになっています。
+
+# I 160a
+! □に漢字[かんじ]を書[か]いて、文章[ぶんしょう]を完成[かんせい]しなさい。 | Write the missing kanji. | Escreva os kanji que faltam.
+? ① □い始[はじ]めた | 通[かよ]い始[はじ]めた
+? ② 出[しゅっ]□ | 出版[しゅっぱん]
+? ③ □画[が] | 録画[ろくが]
+? ④ 自[し]□ | 自然[しぜん]
+? ⑤ 結[けっ]□ | 結婚[けっこん]
+? ⑥ □問[もん] | 質問[しつもん]
+? ⑦ □される | 直[なお]される
+? ⑧ □に立[た]つ | 役[やく]に立[た]つ
+* Kanji: 婚 · 直 · 録 · 質 · 版 · 然 · 役 · 通 | Kanji: 婚 · 直 · 録 · 質 · 版 · 然 · 役 · 通
+
+# I 160b
+@ 尊敬[そんけい]の気持[きも]ち1 | Complete text | Texto completo
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+> 先月[せんげつ]~last month~mês passado|から~since~desde|私[わたし]~I~eu|は~(topic)~(tópico)|日本語[にほんご]~Japanese~japonês|教室[きょうしつ]~school~escola|に~to~a|通[かよ]い始[はじ]めた~通[かよ]い始[はじ]める~began attending~comecei a frequentar|。~.~.
+= Since last month I've been attending a Japanese school. | Desde o mês passado, comecei a frequentar uma escola de japonês.
+> 授業[じゅぎょう]~class~aula|で~in~em|使[つか]われる~使[つか]う~are used~são usados|教材[きょうざい]~teaching materials~materiais didáticos|は~(topic)~(tópico)|、~,~,|日本[にほん]~Japan~Japão|で~in~em|出版[しゅっぱん]された~出版[しゅっぱん]する~published~publicado|教科書[きょうかしょ]~textbook~livro didático|と~and~e|、~,~,|日本[にほん]~Japan~Japão|の~of~de|テレビ番組[ばんぐみ]~TV programs~programas de TV|を~(object)~(objeto)|録画[ろくが]した~録画[ろくが]する~recorded~gravados|DVD~DVD~DVD|だ~is~é|。~.~.
+= The materials used in class are a textbook published in Japan and DVDs of recorded Japanese TV programs. | Os materiais usados na aula são um livro didático publicado no Japão e DVDs com programas de TV japoneses gravados.
+> ふだん~usually~normalmente|、~,~,|なかなか~hardly~dificilmente|見[み]られない~見[み]る~can't see~não se consegue ver|日本[にほん]~Japan~Japão|の~of~de|ドラマ~dramas~novelas|を~(object)~(objeto)|見[み]る~to watch~ver|こと~(the act)~(o ato)|が~(subject)~(sujeito)|できる~can~poder|ので~because~como|、~,~,|テレビ~TV~TV|の~of~de|授業[じゅぎょう]~class~aula|は~(topic)~(tópico)|皆[みな]~everyone~todos|楽[たの]しみにしている~楽[たの]しみにする~look forward to~aguardam ansiosos|。~.~.
+= Because we can watch Japanese dramas we rarely get to see, everyone looks forward to the TV class. | Como podemos ver novelas japonesas que normalmente dificilmente se conseguem ver, todos aguardam ansiosos a aula de TV.
+> それに~besides~além disso|、~,~,|ドラマ~dramas~novelas|なら~if it's~se for|自然[しぜん]な~natural~natural|会話[かいわ]表現[ひょうげん]~conversational expressions~expressões de conversação|が~(subject)~(sujeito)|覚[おぼ]えられる~覚[おぼ]える~can learn~dá para aprender|。~.~.
+= Besides, with dramas you can learn natural conversational expressions. | Além disso, com novelas dá para aprender expressões naturais de conversação.
+/
+> 私[わたし]~my~minha|の~of~de|クラス~class~turma|の~of~de|先生[せんせい]~teacher~professor|は~(topic)~(tópico)|日本人[にほんじん]~Japanese~japonês|で~is and~é e|、~,~,|五年前[ごねんまえ]~five years ago~cinco anos atrás|に~(time)~(tempo)|日本[にほん]~Japan~Japão|から~from~de|来[こ]られた~来[く]る~came (resp.)~veio (resp.)|そう~I hear~parece|だ~is~é|。~.~.
+= The teacher of my class is Japanese and came from Japan five years ago, I hear. | O professor da minha turma é japonês e parece que veio do Japão há cinco anos.
+> 二年前[にねんまえ]~two years ago~dois anos atrás|に~(time)~(tempo)|結婚[けっこん]され~結婚[けっこん]する~got married (resp.) and~casou-se (resp.) e|、~,~,|この~this~esta|教室[きょうしつ]~school~escola|で~at~em|日本語[にほんご]~Japanese~japonês|を~(object)~(objeto)|教[おし]えられている~教[おし]える~is teaching (resp.)~está ensinando (resp.)|。~.~.
+= Two years ago he got married, and he teaches Japanese at this school. | Casou-se há dois anos e ensina japonês nesta escola.
+> 授業中[じゅぎょうちゅう]~during class~durante a aula|は~(topic)~(tópico)|、~,~,|日本語[にほんご]~Japanese~japonês|だけ~only~só|で~in~em|話[はな]す~to speak~falar|こと~(rule)~(regra)|に~(result)~(resultado)|なっている~なる~is the rule~é a regra|。~.~.
+= In class, the rule is to speak only Japanese. | Durante a aula, a regra é falar só em japonês.
+> 先生[せんせい]~the teacher~o professor|は~(topic)~(tópico)|日本語[にほんご]~Japanese~japonês|で~in~em|質問[しつもん]され~質問[しつもん]する~asks (resp.) and~pergunta (resp.) e|、~,~,|私[わたし]たち~we~nós|も~also~também|日本語[にほんご]~Japanese~japonês|で~in~em|答[こた]える~to answer~respondemos|。~.~.
+= The teacher asks questions in Japanese, and we answer in Japanese too. | O professor faz perguntas em japonês, e nós também respondemos em japonês.
+> 間違[まちが]い~mistake~erro|が~(subject)~(sujeito)|あれば~ある~if there is~se houver|、~,~,|先生[せんせい]~the teacher~o professor|が~(subject)~(sujeito)|正[ただ]しい~correct~correta|表現[ひょうげん]~expression~expressão|に~into~para|直[なお]される~直[なお]す~corrects (resp.)~corrige (resp.)|。~.~.
+= If there's a mistake, the teacher corrects it to the right expression. | Se houver um erro, o professor corrige para a expressão correta.
+> 先生[せんせい]~the teacher~o professor|の~of~de|授業[じゅぎょう]~class~aula|は~(topic)~(tópico)|面白[おもしろ]くて~面白[おもしろ]い~is interesting and~é interessante e|役[やく]に立[た]つ~is useful~é útil|ので~so~por isso|、~,~,|生徒[せいと]~students~alunos|に~among~entre|人気[にんき]がある~is popular~é popular|。~.~.
+= His classes are interesting and useful, so he is popular with the students. | As aulas do professor são interessantes e úteis, por isso ele é popular entre os alunos.
