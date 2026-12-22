@@ -10,3 +10,10 @@ próxima foto: 0242 (I 51a)
 - G: g/g001–g091 = G 1a–5a, 7a, 8a, 11a–18a, 20a–28a, 30a–38a, 40a, 50a/b, 51a/b–59a, 60a, 61a/b–69a, 71a/b, 72a, 73a, 80a, 90a, 100a/b.
   Faltam (fotos ainda não extraídas): g2_025 em diante e g3 inteira.
 - I: i/i151.txt = I 151b–160b. Faltam I 50b–151a (pacotes não incluídos no consolidado).
+
+2026-12-22: entrou a extração do resto (Desktop\Kumon\Transcricao\extracao):
+- I 51a–151a (i051–i141 + I 151a no i151). Sem foto: I 53b, 54a, 60b, 70b, 80b, 90b.
+- G 74a–200b (folhas novas em g071/g081/g091 + g101–g191). Sem foto: lados b de G 74–89, G 90b, 120, 128b–130, 150b, 159b–160, 168b–170, 179b–180.
+- C 1–110 + revisão C 191 (c001–c101). Folhas de kanji (traços) não transcritas.
+- D: só os 4 textos corridos (d131: 日本, 野球; d181: お正月, かぜ); o resto do D são tabelas.
+Gerador usado: furigana e separação automáticas (janome) + glossário por palavra de dicionário.
