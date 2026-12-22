@@ -60,8 +60,7 @@ description: じょし 1: が marks the subject, は the topic; が with すき,
 
 # C 16b
 * が goes with words of ability, liking or dislike (すき, きらい, じょうず, へた); を is not used. Pattern: 〜は〜が〜です. | が acompanha palavras de capacidade, gosto ou aversão (すき, きらい, じょうず, へた); não se usa を. Estrutura: 〜は〜が〜です.
-> 兄[あに]~older brother~irmão mais velho|は~(topic)~(tópico)|英語[えいご]~English~inglês|が~(subject)~(sujeito)|へたです~bad at~ruim em|。~.~.
-= My older brother is bad at English. | Meu irmão mais velho não é bom em inglês.
+* 兄[あに]は英語[えいご]がへたです。 — My older brother is bad at English. | 兄[あに]は英語[えいご]がへたです。 — Meu irmão mais velho não é bom em inglês.
 * Kanji: 歌 (うた, song) · 英 (英語, English) | Kanji: 歌 (うた, canção) · 英 (英語, inglês)
 
 # C 17a
