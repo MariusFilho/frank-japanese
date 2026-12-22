@@ -2140,6 +2140,10 @@ export const spokenJapanese = {
 "あそこに はさみが あります",
 "a-so-ko-ni ha-sa-mi-ga a-ri-ma-s."
 ],
+"あそこに図書かんがあります。": [
+"あそこに としょかんが あります",
+"a-so-ko-ni to-sho-ka-n-ga a-ri-ma-s."
+],
 "あそこに自動販売機があります。": [
 "あそこに じどうはんばいきが あります",
 "a-so-ko-ni ji-doh-ha-m-ba-i-ki-ga a-ri-ma-s."
@@ -2443,6 +2447,10 @@ export const spokenJapanese = {
 "あの角を左に曲がってください。": [
 "あの かどお ひだりに まがって ください",
 "a-no ka-doh hi-da-ri-ni ma-ga-t-te ku-da-sa-i."
+],
+"あの車はしんごうで止まりました。": [
+"あの くるまわ しんごうで とまりました",
+"a-no ku-ru-ma-wa shi-n-goh-de to-ma-ri-ma-sh-ta."
 ],
 "あの音は何事ですか？": [
 "あの おとわ なにごとですか",
@@ -2920,6 +2928,10 @@ export const spokenJapanese = {
 "あれが わたしの いえです",
 "a-re-ga wa-ta-shi-no i-e-de-s."
 ],
+"あれが東京タワーです。": [
+"あれが とうきょうタワーです",
+"a-re-ga toh-kyoh-ta-wah-de-s."
+],
 "あれは": [
 "あれわ",
 "a-re-wa"
@@ -2967,6 +2979,10 @@ export const spokenJapanese = {
 "いいえ": [
 "いいえ",
 "ii-e"
+],
+"いいえ、そちらではありません。": [
+"いいえ、そちらでわありません",
+"ii-e, so-chi-ra-de-wah-ri-ma-se-n."
 ],
 "いいえ、大丈夫です。": [
 "いいえ、だいじょうぶです",
@@ -3079,6 +3095,10 @@ export const spokenJapanese = {
 "いくつも": [
 "いくつも",
 "i-k-tsu-mo"
+],
+"いくつ注文しましたか。": [
+"いくつちゅうもん しましたか",
+"i-k-tsu-chuu-mo-n shi-ma-sh-ta-ka."
 ],
 "いくら": [
 "いくら",
@@ -3407,6 +3427,10 @@ export const spokenJapanese = {
 "いつも七時に起きます。": [
 "いつも しちじに おきます",
 "i-tsu-mo sh-chi-ji-ni o-ki-ma-s."
+],
+"いつも同じホテルにとまります。": [
+"いつも おなじ ホテルに とまります",
+"i-tsu-mo o-na-ji ho-te-ru-ni to-ma-ri-ma-s."
 ],
 "いつ日本へ行きますか。": [
 "いつにほんえ いきますか",
@@ -7648,6 +7672,10 @@ export const spokenJapanese = {
 "かばんわ ちゃいろです",
 "ka-ba-n-wa cha-i-ro-de-s."
 ],
+"かばんをあちらにおきました。": [
+"かばんお あちらに おきました",
+"ka-ba-n-o a-chi-ra-ni o-ki-ma-sh-ta."
+],
 "かばんをいすに置きます。": [
 "かばんお いすに おきます",
 "ka-ba-n-o i-su-ni o-ki-ma-s."
@@ -9400,6 +9428,10 @@ export const spokenJapanese = {
 "ここから やまが よく みえます",
 "ko-ko-ka-ra ya-ma-ga yo-ku mi-e-ma-s."
 ],
+"ここがわたしたちの大学です。": [
+"ここが わたしたちの だいがくです",
+"ko-ko-ga wa-ta-shi-ta-chi-no da-i-ga-ku-de-s."
+],
 "ここだ": [
 "ここだ",
 "ko-ko-da"
@@ -9748,6 +9780,10 @@ export const spokenJapanese = {
 "この おちゃわ ごひゃくえんです",
 "ko-no o-cha-wa go-hya-ku-e-n-de-s."
 ],
+"このかいは海の生きものです。": [
+"この かいわ うみの いきものです",
+"ko-no ka-i-wa u-mi-no i-ki-mo-no-de-s."
+],
 "このかきはあまいです。": [
 "この かきわ あまいです",
 "ko-no ka-ki-wa a-ma-i-de-s."
@@ -9783,6 +9819,10 @@ export const spokenJapanese = {
 "このきものには花のもようがあります。": [
 "この きものにわ はなの もようが あります",
 "ko-no ki-mo-no-ni-wa ha-na-no mo-yoh-ga a-ri-ma-s."
+],
+"このきょくが一ばん短いです。": [
+"この きょくが いちばん みじかいです",
+"ko-no kyo-ku-ga i-chi-ba-n mi-ji-ka-i-de-s."
 ],
 "このくすりはすぐにききました。": [
 "この くすりわ すぐに ききました",
@@ -9899,6 +9939,10 @@ export const spokenJapanese = {
 "このシャツを試着します。": [
 "この シャツお しちゃく します",
 "ko-no sha-tsu-o sh-cha-k shi-ma-s."
+],
+"このシャツを買います。": [
+"この シャツお かいます",
+"ko-no sha-tsu-o ka-i-ma-s."
 ],
 "このチーズはおいしいです。": [
 "この チーズわ おいしいです",
@@ -10188,6 +10232,10 @@ export const spokenJapanese = {
 "この ごくらくの はすいけの したわ、ちょう どじごくの そこに あたって おりますから、すいしょうの ような みずお すき とお して、さんずの かわや はりの やまの けしきが、ちょ うどの ぞきめがねお みる ように、はっきりと み える のでございます",
 "ko-no go-ku-ra-ku-no ha-su-i-ke-no shi-ta-wa, choh do-ji-go-ku-no so-ko-ni a-ta-t-te o-ri-ma-s-ka-ra, su-i-shoh-no yoh-na mi-zu-o s-ki toh sh-te, sa-n-zu-no ka-wa-ya ha-ri-no ya-ma-no ke-sh-ki-ga, cho u-do-no zo-ki-me-ga-ne-o mi-ru yoh-ni, ha-k-ki-ri-to mi e-ru no-de-go-za-i-ma-s."
 ],
+"この楽きはあれと音がちがいます。": [
+"この がっ きわ あれと おとが ちがいます",
+"ko-no ga-t ki-wa a-re-to o-to-ga chi-ga-i-ma-s."
+],
 "この様子では雨が降るに決まっている。": [
 "この ようすでわ あめが ふるに きまって いる",
 "ko-no yoh-su-de-wa a-me-ga fu-ru-ni ki-ma-t-te i-ru."
@@ -10295,6 +10343,10 @@ export const spokenJapanese = {
 "この老人は、じつは神さまだったという。": [
 "この ろうじんわ、じつわ かみさまだったと いう",
 "ko-no roh-ji-n-wa, ji-tsu-wa ka-mi-sa-ma-da-t-ta-to i-u."
+],
+"この肉屋にはいろいろ肉があります。": [
+"この にくやにわ いろいろ にくが あります",
+"ko-no ni-ku-ya-ni-wa i-ro-i-ro ni-ku-ga a-ri-ma-s."
 ],
 "この花はきれいです。": [
 "この はなわ きれいです",
@@ -10723,6 +10775,10 @@ export const spokenJapanese = {
 "これは私の本です。": [
 "これわ わたしの ほんです",
 "ko-re-wa wa-ta-shi-no ho-n-de-s."
+],
+"これは空港行きのバスですか。": [
+"これわ くうこうゆきの バスですか",
+"ko-re-wa kuu-koh-yu-ki-no ba-su-de-s-ka."
 ],
 "これは英語ではなく、日本語をローマ字で書いたときの頭文字をとったものだ。": [
 "これわ えいごでわなく、にほんごお ローマじで かいた ときの かしらもじお とった ものだ",
@@ -13464,6 +13520,10 @@ export const spokenJapanese = {
 "そこで かんだたわ さっ そくあしお あげて、ふ みころ そうと いたしましたが",
 "so-ko-de ka-n-da-ta-wa sa-t so-ku-a-shi-o a-ge-te, fu mi-ko-ro soh-to i-ta-shi-ma-sh-ta-ga"
 ],
+"そこにはだれもいませんでした。": [
+"そこにわ だれも いませんでした",
+"so-ko-ni-wa da-re-mo i-ma-se-n-de-sh-ta."
+],
 "そこに火がついたマッチを入れると、火は勢いよくもえた。": [
 "そこに ひが ついた マッチお いれると、ひわ いきおい よく もえた",
 "so-ko-ni hi-ga tsu-i-ta ma-t-chi-o i-re-ru-to, hi-wa i-ki-o-i yo-ku mo-e-ta."
@@ -13824,6 +13884,10 @@ export const spokenJapanese = {
 "その よる、そとから うたが きこえました",
 "so-no yo-ru, so-to-ka-ra u-ta-ga k-ko-e-ma-sh-ta."
 ],
+"そのスカーフはいくらですか。": [
+"その スカーフわ いくらですか",
+"so-no s-kah-fu-wa i-ku-ra-de-s-ka."
+],
 "そのペンをとってください。": [
 "その ペンお とって ください",
 "so-no pe-n-o to-t-te ku-da-sa-i."
@@ -13867,6 +13931,10 @@ export const spokenJapanese = {
 "その人を知っています。": [
 "その ひとお しって います",
 "so-no h-toh shi-t-te i-ma-s."
+],
+"その人形はいくらですか。": [
+"その にんぎょうわ いくらですか",
+"so-no ni-n-gyoh-wa i-ku-ra-de-s-ka."
 ],
 "その便は欠航です。": [
 "その びんわ けっこうです",
@@ -14435,6 +14503,10 @@ export const spokenJapanese = {
 "それはわたしの傘です。": [
 "それわ わたしの かさです",
 "so-re-wa wa-ta-shi-no ka-sa-de-s."
+],
+"それは五千円です。": [
+"それわ ごせんえんです",
+"so-re-wa go-se-n-e-n-de-s."
 ],
 "それは何ですか？": [
 "それわ なんですか",
@@ -15435,6 +15507,10 @@ export const spokenJapanese = {
 "だれにも": [
 "だれにも",
 "da-re-ni-mo"
+],
+"だれに聞きましたか。": [
+"だれに ききましたか",
+"da-re-ni k-ki-ma-sh-ta-ka."
 ],
 "だれも": [
 "だれも",
@@ -17356,6 +17432,10 @@ export const spokenJapanese = {
 "どちらが すきですか",
 "do-chi-ra-ga s-ki-de-s-ka."
 ],
+"どちらで日本語を勉強しましたか。": [
+"どちらで にほんごお べんきょう しましたか",
+"do-chi-ra-de ni-ho-n-goh be-n-kyoh shi-ma-sh-ta-ka."
+],
 "どっこいしょ": [
 "どっこいしょ",
 "do-k-ko-i-sho"
@@ -17412,6 +17492,10 @@ export const spokenJapanese = {
 "どの みせも しまって いた",
 "do-no mi-se-mo shi-ma-t-te i-ta."
 ],
+"どの服を買いますか。": [
+"どの ふくお かいますか",
+"do-no f-ku-o ka-i-ma-s-ka."
+],
 "どの素材にも、もっともおいしい季節がある。": [
 "どの そざいにも、もっとも おいしい きせつが ある",
 "do-no so-za-i-ni-mo, mo-t-to-mo o-i-shii ki-se-tsu-ga a-ru."
@@ -17419,6 +17503,10 @@ export const spokenJapanese = {
 "どの魚も、「とぼん」と音を立てながら、にごった水の中へもぐりこみました。": [
 "どの さかなも、とぼん、と おとお たてながら、にごった みずの なかえ もぐりこみました",
 "do-no sa-ka-na-mo, to-bo-n, to o-toh ta-te-na-ga-ra, ni-go-t-ta mi-zu-no na-ka-e mo-gu-ri-ko-mi-ma-sh-ta."
+],
+"どれを買いますか。": [
+"どれお かいますか",
+"do-re-o ka-i-ma-s-ka."
 ],
 "どろ": [
 "どろ",
@@ -20964,6 +21052,10 @@ export const spokenJapanese = {
 "まだ わかいから、だいじょうぶです",
 "ma-da wa-ka-i-ka-ra, da-i-joh-bu-de-s."
 ],
+"まだ金子さんが来ません。": [
+"まだ かねこさんが きません",
+"ma-da ka-ne-ko-sa-n-ga ki-ma-se-n."
+],
 "まだ食べていません。": [
 "まだ たべて いません",
 "ma-da ta-be-te i-ma-se-n."
@@ -21668,6 +21760,10 @@ export const spokenJapanese = {
 "むかしわ、わたしたちの むらの ちかくの、なかやまと いう ところに ちいさな おしろが あって、なかやまさまと いう おとのさまが、おられた そうです",
 "mu-ka-shi-wa, wa-ta-shi-ta-chi-no mu-ra-no ch-ka-ku-no, na-ka-ya-ma-to i-u to-ko-ro-ni chii-sa-na o-shi-ro-ga a-t-te, na-ka-ya-ma-sa-ma-to i-u o-to-no-sa-ma-ga, o-ra-re-ta soh-de-s."
 ],
+"むかしはよくやきゅうをしました。": [
+"むかしわ よく やきゅうお しました",
+"mu-ka-shi-wa yo-ku ya-kyuu-o shi-ma-sh-ta."
+],
 "むかしむかし": [
 "むかしむかし",
 "mu-ka-shi-mu-ka-shi"
@@ -22100,6 +22196,10 @@ export const spokenJapanese = {
 "もう にどと きません",
 "moh ni-do-to ki-ma-se-n."
 ],
+"もう全いんがあつまりましたか。": [
+"もう ぜんいんが あつまりましたか",
+"moh ze-n-i-n-ga a-tsu-ma-ri-ma-sh-ta-ka."
+],
 "もう八時です。": [
 "もう はちじです",
 "moh ha-chi-ji-de-s."
@@ -22219,6 +22319,10 @@ export const spokenJapanese = {
 "もっと大きいサイズはありますか？": [
 "もっと おおきい サイズわ ありますか",
 "mo-t-to oh-kii sa-i-zu-wa a-ri-ma-s-ka?"
+],
+"もっと大きいセーターはありませんか。": [
+"もっと おおきい セーターわありませんか",
+"mo-t-to oh-kii seh-tah-wah-ri-ma-se-n-ka."
 ],
 "もっと安いのはありますか？": [
 "もっと やすい のわ ありますか",
@@ -23612,6 +23716,10 @@ export const spokenJapanese = {
 "わたしわ あなたお しんじます",
 "wa-ta-shi-wa a-na-ta-o shi-n-ji-ma-s."
 ],
+"わたしはいつも六時半におきます。": [
+"わたしわ いつも ろくじはんに おきます",
+"wa-ta-shi-wa i-tsu-mo ro-ku-ji-ha-n-ni o-ki-ma-s."
+],
 "わたしはおばけなんてこわくない。": [
 "わたしわ おばけなんて こわくない",
 "wa-ta-shi-wa o-ba-ke-na-n-te ko-wa-ku-na-i."
@@ -23619,6 +23727,14 @@ export const spokenJapanese = {
 "わたしはさむさに弱いです。": [
 "わたしわ さむさに よわいです",
 "wa-ta-shi-wa sa-mu-sa-ni yo-wa-i-de-s."
+],
+"わたしはしん夜まで勉強しました。": [
+"わたしわ しん やまで べんきょう しました",
+"wa-ta-shi-wa shi-n ya-ma-de be-n-kyo-u shi-ma-sh-ta."
+],
+"わたしはときどき母を手つだいます。": [
+"わたしわ ときどき ははお てつだいます",
+"wa-ta-shi-wa to-ki-do-k ha-ha-o te-tsu-da-i-ma-s."
 ],
 "わたしはにんじんがきらいです。": [
 "わたしわ にんじんが きらいです",
@@ -23651,6 +23767,14 @@ export const spokenJapanese = {
 "わたしは日本語のもんだいを読みます。": [
 "わたしわ にほんごの もんだいお よみます",
 "wa-ta-shi-wa ni-ho-n-go-no mo-n-da-i-o yo-mi-ma-s."
+],
+"わたしは水を少し飲みました。": [
+"わたしわ みずお すこし のみました",
+"wa-ta-shi-wa mi-zu-o s-ko-shi no-mi-ma-sh-ta."
+],
+"わたしは牛肉をたくさん買いました。": [
+"わたしわ ぎゅうにくお たくさん かいました",
+"wa-ta-shi-wa gyuu-ni-ku-o ta-k-sa-n ka-i-ma-sh-ta."
 ],
 "わたしは牛若丸です。": [
 "わたしわ うしわかまるです",
@@ -24948,6 +25072,10 @@ export const spokenJapanese = {
 "タクシーに のります",
 "ta-k-shii-ni no-ri-ma-s."
 ],
+"タクシーはどちらに行きましたか。": [
+"タクシーわ どちらに いきましたか",
+"ta-k-shii-wa do-chi-ra-ni i-ki-ma-sh-ta-ka."
+],
 "タクシーを呼びます。": [
 "タクシーお よびます",
 "ta-k-shii-o yo-bi-ma-s."
@@ -25232,6 +25360,10 @@ export const spokenJapanese = {
 "トイレわ あちらです",
 "to-i-re-wa a-chi-ra-de-s."
 ],
+"トイレはこちらですか。": [
+"トイレわ こちらですか",
+"to-i-re-wa ko-chi-ra-de-s-ka."
+],
 "トイレはどこですか。": [
 "トイレわ どこですか",
 "to-i-re-wa do-ko-de-s-ka."
@@ -25351,6 +25483,10 @@ export const spokenJapanese = {
 "ドライブには山田さんを誘おうと思う。": [
 "ドライブにわ やまださんお さそ おうと おもう",
 "do-ra-i-bu-ni-wa ya-ma-da-sa-n-o sa-so o-u-to o-mo-u."
+],
+"ドレスを着ます。": [
+"ドレスお きます",
+"do-re-su-o ki-ma-s."
 ],
 "ドンと": [
 "ドンと",
@@ -25512,6 +25648,10 @@ export const spokenJapanese = {
 "バスが とまりました",
 "ba-su-ga to-ma-ri-ma-sh-ta."
 ],
+"バスが通ります。": [
+"バスが とおります",
+"ba-su-ga toh-ri-ma-s."
+],
 "バスで行きます。": [
 "バスで いきます",
 "ba-su-de i-ki-ma-s."
@@ -25523,6 +25663,10 @@ export const spokenJapanese = {
 "バスに乗って、学校へ行きます。": [
 "バスに のって、がっこうえ いきます",
 "ba-su-ni no-t-te, ga-k-koh-e i-ki-ma-s."
+],
+"バスに乗ります。": [
+"バスに のります",
+"ba-su-ni no-ri-ma-s."
 ],
 "バス停": [
 "バスてい",
@@ -27252,6 +27396,10 @@ export const spokenJapanese = {
 "さんがつの せっくわ おんなのこの おまつりです",
 "sa-n-ga-tsu-no se-k-ku-wa o-n-na-no-ko-no o-ma-tsu-ri-de-s."
 ],
+"三月はまださむいです。": [
+"さんがつわ まだ さむいです",
+"sa-n-ga-tsu-wa ma-da sa-mu-i-de-s."
+],
 "三月二十四日月曜日(曇り)": [
 "さんがつ にじゅう よっか げつようび、くもり",
 "sa-n-ga-tsu ni-juu yo-k-ka ge-tsu-yoh-bi, ku-mo-ri"
@@ -28844,6 +28992,10 @@ export const spokenJapanese = {
 "いま、いきます",
 "i-ma, i-ki-ma-s."
 ],
+"今からかんたんなせつ明をします。": [
+"いまから かんたんな せつめいお します",
+"i-ma-ka-ra ka-n-ta-n-na se-tsu-meh-o shi-ma-s."
+],
 "今から千五百年くらい前に中国から日本に伝えられた。": [
 "いまから せんご ひゃくねんくらい まえに ちゅう ごくから にほんに つた えられた",
 "i-ma-ka-ra se-n-go hya-ku-ne-n-ku-ra-i ma-e-ni chuu go-k-ka-ra ni-ho-n-ni ts-ta e-ra-re-ta."
@@ -28991,6 +29143,10 @@ export const spokenJapanese = {
 "今年もよろしくお願いします。": [
 "ことしも よろしくおねがいします",
 "ko-to-shi-mo yo-ro-sh-ku-o-ne-ga-i-shi-ma-s."
+],
+"今年何才になりますか。": [
+"ことし なんさいに なりますか",
+"ko-to-shi na-n-sa-i-ni na-ri-ma-s-ka."
 ],
 "今度、学校にいらっしゃるのは来週になる。": [
 "こんど、がっこうに いらっしゃる のわ らいしゅうに なる",
@@ -29608,6 +29764,10 @@ export const spokenJapanese = {
 "なにも たべませんでした",
 "na-ni-mo ta-be-ma-se-n-de-sh-ta."
 ],
+"何よう日が休みですか。": [
+"なんようびが やすみですか",
+"na-n-yoh-bi-ga ya-su-mi-de-s-ka."
+],
 "何を": [
 "なにお",
 "na-ni-o"
@@ -29619,6 +29779,10 @@ export const spokenJapanese = {
 "何をしていますか？": [
 "なにお して いますか",
 "na-ni-o sh-te i-ma-s-ka?"
+],
+"何をちゅう文しましたか。": [
+"なにお ちゅうもん しましたか",
+"na-ni-o chuu-mo-n shi-ma-sh-ta-ka."
 ],
 "何を考えていますか？": [
 "なにお かんがえて いますか",
@@ -29747,6 +29911,10 @@ export const spokenJapanese = {
 "何時": [
 "なんじ",
 "na-n-ji"
+],
+"何時にとう着しましたか。": [
+"なんじに とうちゃく しましたか",
+"na-n-ji-ni toh-cha-k shi-ma-sh-ta-ka."
 ],
 "何時に帰りますか？": [
 "なんじに かえりますか",
@@ -31180,6 +31348,10 @@ export const spokenJapanese = {
 "しゅっぱつわ じゅうじです",
 "shu-p-pa-tsu-wa juu-ji-de-s."
 ],
+"出発まであまり時間がありません。": [
+"しゅっぱつまで あまり じかんが ありません",
+"shu-p-pa-tsu-ma-de a-ma-ri ji-ka-n-ga a-ri-ma-se-n."
+],
 "出発ロビーはどこですか？": [
 "しゅっぱつロビーわ どこですか",
 "shu-p-pa-tsu-ro-bii-wa do-ko-de-s-ka?"
@@ -31835,6 +32007,10 @@ export const spokenJapanese = {
 "午後には、風も強く吹き始めました。": [
 "ごごにわ、かぜも つよくふきはじめました",
 "go-go-ni-wa, ka-ze-mo tsu-yo-k-fu-k-ha-ji-me-ma-sh-ta."
+],
+"午後何時に着きましたか。": [
+"ごご なんじに つきましたか",
+"go-go na-n-ji-ni ts-ki-ma-sh-ta-ka."
 ],
 "半分": [
 "はんぶん",
@@ -32975,6 +33151,10 @@ export const spokenJapanese = {
 "国に": [
 "くにに",
 "ku-ni-ni"
+],
+"国にいつ帰りますか。": [
+"くにに いつ かえりますか",
+"ku-ni-ni i-ts ka-e-ri-ma-s-ka."
 ],
 "国の": [
 "くにの",
@@ -34336,6 +34516,10 @@ export const spokenJapanese = {
 "だいがくで にほんごお べんきょう します",
 "da-i-ga-ku-de ni-ho-n-goh be-n-kyoh shi-ma-s."
 ],
+"大学に通います。": [
+"だいがくに かよいます",
+"da-i-ga-ku-ni ka-yo-i-ma-s."
+],
 "大学は駅から近いです。": [
 "だいがくわ えきから ちかいです",
 "da-i-ga-ku-wa e-k-ka-ra ch-ka-i-de-s."
@@ -34967,6 +35151,10 @@ export const spokenJapanese = {
 "女の子は三か月で美しい娘に育ち、「かぐや姫」と呼ばれた。": [
 "おんなのこわ さんかげつで うつくしい むすめに そだち、かぐやひめ、と よばれた",
 "o-n-na-no-ko-wa sa-n-ka-ge-tsu-de u-ts-ku-shii mu-su-me-ni so-da-chi, ka-gu-ya-hi-me, to yo-ba-re-ta."
+],
+"女の子は何人いましたか。": [
+"おんなのこわ なんにん いましたか",
+"o-n-na-no-ko-wa na-n-ni-n i-ma-sh-ta-ka."
 ],
 "女の子は美しい娘になりました。": [
 "おんなのこわ うつくしい むすめに なりました",
@@ -36148,6 +36336,10 @@ export const spokenJapanese = {
 "いえが",
 "i-e-ga"
 ],
+"家ぐ売りばはどこですか。": [
+"か ぐうりばわ どこですか",
+"ka guu-ri-ba-wa do-ko-de-s-ka."
+],
 "家で": [
 "いえで",
 "i-e-de"
@@ -36287,6 +36479,10 @@ export const spokenJapanese = {
 "家も": [
 "いえも",
 "i-e-mo"
+],
+"家もお金も大切です。": [
+"いえも おかねも たいせつです",
+"i-e-mo o-ka-ne-mo ta-i-se-tsu-de-s."
 ],
 "家を": [
 "いえお",
@@ -38407,6 +38603,10 @@ export const spokenJapanese = {
 "店に": [
 "みせに",
 "mi-se-ni"
+],
+"店にはおきゃくさんが一人しかいませんでした。": [
+"みせにわ おきゃくさんが ひとりしか いませんでした",
+"mi-se-ni-wa o-kya-k-sa-n-ga h-to-ri-sh-ka i-ma-se-n-de-sh-ta."
 ],
 "店に入ると、いいにおいがしました。": [
 "みせに はいると、いい においが しました",
@@ -41727,6 +41927,10 @@ export const spokenJapanese = {
 "朝ご飯はパンです。": [
 "あさ ごはんわ パンです",
 "a-sa go-ha-n-wa pa-n-de-s."
+],
+"朝とても早い時間におきました。": [
+"あさ とても はやい じかんに おきました",
+"a-sa to-te-mo ha-ya-i ji-ka-n-ni o-ki-ma-sh-ta."
 ],
 "朝に": [
 "あさに",
@@ -47799,6 +48003,10 @@ export const spokenJapanese = {
 "空港で友だちを待ちます。": [
 "くうこうで ともだちお まちます",
 "kuu-koh-de to-mo-da-chi-o ma-chi-ma-s."
+],
+"空港に着きます。": [
+"くうこうに つきます",
+"kuu-koh-ni ts-ki-ma-s."
 ],
 "空港の免税店で買いました。": [
 "くうこうの めんぜいてんで かいました",
