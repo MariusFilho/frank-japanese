@@ -1,0 +1,160 @@
+title: G 111–120 · Expressing feelings 2: 〜(よ)うと思う, 〜(よ)うとする | G 111–120 · Expressões de sentimentos 2: 〜(よ)うと思う, 〜(よ)うとする
+description: 気持ちの表現 2: a drive that ends before it starts; volitional form + と思う (I think I'll) and + とする (try to, be about to). | 気持ちの表現 2: um passeio de carro que não sai; forma volitiva + と思う (pensar em) e + とする (tentar, estar prestes a).
+
+# G 111a
+@ 気持[きも]ちの表現[ひょうげん]2 | Expressing feelings 2 | Expressões de sentimentos 2
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線[かせん]部[ぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 今日[きょう]~today~hoje|は~(topic)~(tópico)|天気[てんき]~weather~tempo (clima)|が~(subject)~(sujeito)|いい~good~bom|ので~so, because~por isso|、~,~,|ドライブ~drive~passeio de carro|に~(to/at)~(a/em)|行[い]こう~行[い]く~to go~ir|と~with; (quote)~com; (citação)|思[おも]う~to think~pensar|。~.~.
+= The weather is nice today, so I think I'll go for a drive. | Hoje, como o tempo está bom, penso em ir passear de carro.
+> 昨日[きのう]~yesterday~ontem|は~(topic)~(tópico)|雨[あめ]~rain~chuva|が~(subject)~(sujeito)|降[ふ]った~降[ふ]る~to fall (rain)~chover, cair|ので~so, because~por isso|、~,~,|車[くるま]~car~carro|が~(subject)~(sujeito)|汚[よご]れた~汚[よご]れる~to get dirty~sujar-se|。~.~.
+= It rained yesterday, so the car got dirty. | Ontem, como choveu, o carro ficou sujo.
+> 出[で]かける~to go out~sair|前[まえ]~before, front~antes, frente|に~(to/at)~(a/em)|、~,~,|まず~first~primeiro|洗車[せんしゃ]~car wash~lavagem do carro|を~(object)~(objeto)|しよう~する~to do~fazer|と~with; (quote)~com; (citação)|思[おも]う~to think~pensar|。~.~.
+= Before going out, I think I'll wash the car first. | Antes de sair, primeiramente penso em lavar o carro.
+> ドライブ~drive~passeio de carro|に~(to/at)~(a/em)|は~(topic)~(tópico)|山田[やまだ]さん~Mr. Yamada~Yamada-san|を~(object)~(objeto)|誘[さそ]おう~誘[さそ]う~to invite~convidar|と~with; (quote)~com; (citação)|思[おも]う~to think~pensar|。~.~.
+= I think I'll invite Mr. Yamada on the drive. | Penso em convidar Yamada-san para o passeio de carro.
+> 山田[やまだ]さん~Mr. Yamada~Yamada-san|は~(topic)~(tópico)|海[うみ]~sea~mar|より~than~que|山[やま]~mountain~montanha|が~(subject)~(sujeito)|好[す]きだ~liked~gostar|。~.~.
+= Mr. Yamada prefers the mountains to the sea. | Yamada-san gosta mais da montanha do que do mar.
+> バーベキュー~barbecue~churrasco|の~'s~de|道具[どうぐ]~gear, tools~utensílios|も~also, even~também, até|持[も]って行[い]こう~持[も]つ~to hold, have~ter, segurar|と~with; (quote)~com; (citação)|思[おも]う~to think~pensar|。~.~.
+= I think I'll take the barbecue gear too. | Também penso em levar os utensílios de churrasco.
+? ① got dirty // ① ficou sujo | 汚[よご]れた
+? ② let's wash the car // ② lavar o carro | 洗車[せんしゃ]をしよう
+? ③ let's invite // ③ convidar | 誘[さそ]おう
+? ④ gear, tools // ④ utensílios | 道具[どうぐ]
++ ドライブ~drive~passeio de carro
++ バーベキュー~barbecue~churrasco
+* Kanji: 汚 · 誘 · 具 | Kanji: 汚 · 誘 · 具
+
+# G 111b
+> 洗車[せんしゃ]~car wash~lavagem do carro|が~(subject)~(sujeito)|終[お]わって~終[お]わる~to end~terminar|、~,~,|出発[しゅっぱつ]しよう~出発[しゅっぱつ]する~(to do) departure~(fazer) partida|と~with; (quote)~com; (citação)|した~する~to do~fazer|とき~when, time~quando|の~'s~de|ことだ~thing, matter~coisa, fato|。~.~.
+= It happened when I'd finished washing the car and was about to set off. | Terminei de lavar o carro, era o momento em que estava prestes a partir.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|、~,~,|エンジン~engine~motor|を~(object)~(objeto)|かけよう~かける~to call out (声を〜)~dirigir (a palavra)|と~with; (quote)~com; (citação)|した~する~to do~fazer|。~.~.
+= I tried to start the engine. | Eu tentei ligar o motor.
+> ところが~however~no entanto|、~,~,|エンジン~engine~motor|が~(subject)~(sujeito)|かからない~かかる~to start (engine)~pegar (motor)|。~.~.|故障[こしょう]だ~breakdown~defeito, quebra|。~.~.
+= But the engine wouldn't start. It had broken down. | No entanto, o motor não ligou. Quebrou.
+> ああ~oh~ah|、~,~,|ドライブ~drive~passeio de carro|は~(topic)~(tópico)|中止[ちゅうし]だ~cancellation~cancelamento|。~.~.
+= Oh no, the drive is off. | Oh não, o passeio de carro está cancelado.
+> この~this~este|車[くるま]~car~carro|は~(topic)~(tópico)|、~,~,|二[に]年[ねん]~two years~dois anos|前[まえ]~before, front~antes, frente|に~(to/at)~(a/em)|買[か]った~買[か]う~to buy~comprar|中古[ちゅうこ]車[しゃ]だ~used car~carro usado|。~.~.
+= This car is a used car I bought two years ago. | Este carro é um carro usado comprado há dois anos.
+> その~that~esse|とき~when, time~quando|は~(topic)~(tópico)|新車[しんしゃ]~new car~carro novo|を~(object)~(objeto)|買[か]おう~買[か]う~to buy~comprar|と~with; (quote)~com; (citação)|した~する~to do~fazer|が~but~mas|、~,~,|お金[かね]~money~dinheiro|が~(subject)~(sujeito)|足[た]りなかった~足[た]りる~to be enough~ser suficiente|。~.~.
+= At the time I tried to buy a new car, but I didn't have enough money. | Nessa época, tentei comprar um carro novo, mas o dinheiro não foi suficiente.
+> 来年[らいねん]~next year~ano que vem|は~(topic)~(tópico)|、~,~,|この~this~este|車[くるま]~car~carro|を~(object)~(objeto)|売[う]って~売[う]る~to sell~vender|新車[しんしゃ]~new car~carro novo|に~(to/at)~(a/em)|買[か]い換[か]えよう~買[か]い換[か]える~to trade in~trocar (comprando outro)|と~with; (quote)~com; (citação)|思[おも]う~to think~pensar|。~.~.
+= Next year I think I'll sell this car and trade up to a new one. | No próximo ano, penso em vender este carro e trocar por um carro novo.
+? ① it's broken down // ① quebrou | 故障[こしょう]だ
+? ② used car // ② carro usado | 中古[ちゅうこ]車[しゃ]
+? ③ new car // ③ carro novo | 新車[しんしゃ]
+? ④ let's trade (it) in // ④ trocar | 買[か]い換[か]えよう
++ エンジン~engine~motor
++ 足[た]りる~to be enough~ser suficiente
+* Kanji: 障 · 換 | Kanji: 障 · 換
+
+# G 112a
+* Volitional form + と思[おも]う: what you intend (the forms are on G 116a). | Forma volitiva + と思[おも]う: intenção (a conjugação está no G 116a).
+? Ex. 行[い]く | 行[い]こう → 行[い]こうと思[おも]う
+? ① 作[つく]る | 作[つく]ろう → 作[つく]ろうと思[おも]う
+? ② 帰[かえ]る | 帰[かえ]ろう → 帰[かえ]ろうと思[おも]う
+? ③ 休[やす]む | 休[やす]もう → 休[やす]もうと思[おも]う
+? ④ 勉強[べんきょう]する | 勉強[べんきょう]しよう → 勉強[べんきょう]しようと思[おも]う
+
+# G 112b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences as in the example. | Reescreva as frases conforme o exemplo.
+? Ex. 日曜日[にちようび]にドライブに行[い]く。 | 日曜日[にちようび]にドライブに行[い]こうと思[おも]う。
+? ① 今日[きょう]の晩[ばん]ご飯[はん]はカレーライスを作[つく]る。 | 今日[きょう]の晩[ばん]ご飯[はん]はカレーライスを作[つく]ろうと思[おも]う。
+? ② 疲[つか]れているので、早[はや]く家[いえ]に帰[かえ]る。 | 疲[つか]れているので、早[はや]く家[いえ]に帰[かえ]ろうと思[おも]う。
+? ③ 何[なに]も予定[よてい]がないので、家[いえ]でゆっくり休[やす]む。 | 何[なに]も予定[よてい]がないので、家[いえ]でゆっくり休[やす]もうと思[おも]う。
+? ④ 来年[らいねん]から日本語[にほんご]を勉強[べんきょう]する。 | 来年[らいねん]から日本語[にほんご]を勉強[べんきょう]しようと思[おも]う。
+
+# G 113a
+? Ex. 誘[さそ]う | 誘[さそ]おう → 誘[さそ]おうと思[おも]う
+? ① 持[も]って行[い]く | 持[も]って行[い]こう → 持[も]って行[い]こうと思[おも]う
+? ② 過[す]ごす | 過[す]ごそう → 過[す]ごそうと思[おも]う
+? ③ 書[か]く | 書[か]こう → 書[か]こうと思[おも]う
+? ④ 寝[ね]る | 寝[ね]よう → 寝[ね]ようと思[おも]う
+
+# G 113b
+? Ex. ドライブに山田[やまだ]さんを誘[さそ]う。 | ドライブに山田[やまだ]さんを誘[さそ]おうと思[おも]います。
+? ① バーベキューの道具[どうぐ]を持[も]って行[い]く。 | バーベキューの道具[どうぐ]を持[も]って行[い]こうと思[おも]います。
+? ② 今年[ことし]の夏[なつ]は南[みなみ]の島[しま]で過[す]ごす。 | 今年[ことし]の夏[なつ]は南[みなみ]の島[しま]で過[す]ごそうと思[おも]います。
+? ③ 週末[しゅうまつ]にレポートを書[か]く。 | 週末[しゅうまつ]にレポートを書[か]こうと思[おも]います。
+? ④ 明日[あした]の朝[あさ]は遅[おそ]くまで寝[ね]る。 | 明日[あした]の朝[あさ]は遅[おそ]くまで寝[ね]ようと思[おも]います。
+
+# G 114a
+* Volitional form + とする: be about to do, try to do. | Forma volitiva + とする: estar prestes a, tentar.
+? Ex. 出発[しゅっぱつ]する | 出発[しゅっぱつ]しよう → 出発[しゅっぱつ]しようとする
+? ① 入[はい]る | 入[にゅう]ろう → 入[にゅう]ろうとする
+? ② 着[き]る | 着[き]よう → 着[き]ようとする
+? ③ かける | かけよう → かけようとする
+? ④ 調[しら]べる | 調[しら]べよう → 調[しら]べようとする
+
+# G 114b
+? Ex. 三[さん]時[じ]に出発[しゅっぱつ]する。 | 三[さん]時[じ]に出発[しゅっぱつ]しようとした。
+? ① 出[で]かける前[まえ]に、おふろに入[はい]る。 | 出[で]かける前[まえ]に、おふろに入[にゅう]ろうとした。
+? ② 寒[さむ]いから、セーターを着[き]る。 | 寒[さむ]いから、セーターを着[き]ようとした。
+? ③ 車[くるま]のエンジンをかける。 | 車[くるま]のエンジンをかけようとした。
+? ④ 店[みせ]の場所[ばしょ]をインターネットで調[しら]べる。 | 店[みせ]の場所[ばしょ]をインターネットで調[しら]べようとした。
+
+# G 115a
+? Ex. 買[か]う | 買[か]おう → 買[か]おうとする
+? ① 買[か]い換[か]える | 買[か]い換[か]えよう → 買[か]い換[か]えようとする
+? ② ぬすむ | ぬすもう → ぬすもうとする
+? ③ あいさつする | あいさつしよう → あいさつしようとする
+? ④ 入[い]れる | 入[い]れよう → 入[い]れようとする
+
+# G 115b
+? Ex. 新車[しんしゃ]を買[か]う。 | 新車[しんしゃ]を買[か]おうとしました。
+? ① 冷蔵庫[れいぞうこ]を買[か]い換[か]える。 | 冷蔵庫[れいぞうこ]を買[か]い換[か]えようとしました。
+? ② どろぼうがさいふをぬすむ。 | どろぼうがさいふをぬすもうとしました。
+? ③ 木村[きむら]さんにあいさつする。 | 木村[きむら]さんにあいさつしようとしました。
+? ④ コーヒーに砂糖[さとう]を入[い]れる。 | コーヒーに砂糖[さとう]を入[い]れようとしました。
+
+# G 116a
+* Volitional form: group I changes the last sound to the お-row + う (行[い]く → 行[い]こう, 買[か]う → 買[か]おう); group II る → よう (かける → かけよう); する → しよう, 来[く]る → 来[こ]よう. | Forma volitiva: grupo I, última letra → “linha お” + う (行[い]く → 行[い]こう, 買[か]う → 買[か]おう); grupo II, る → よう (かける → かけよう); する → しよう, 来[く]る → 来[こ]よう.
+
+# G 116b
+! 適切[てきせつ]な語[ご]を書[か]きなさい。 | Fill in the right form. | Escreva a forma adequada.
+? 天気[てんき]がいいのでドライブに…と思[おも]う。 | 行[い]こう
+? この車[くるま]を売[う]って、新車[しんしゃ]に…と思[おも]う。 | 買[か]い換[か]えよう
+? 出[で]かける前[まえ]に、まず洗車[せんしゃ]を…と思[おも]う。 | しよう
+? そのときは新車[しんしゃ]を…とした。 | 買[か]おう
+? 車[くるま]のエンジンを…とした。 | かけよう
+? 洗車[せんしゃ]が終[お]わって、…とした。 | 出発[しゅっぱつ]しよう
+
+# G 117a
+* Text: G 111a in the polite style. | Texto: G 111a no estilo formal.
+? ① got dirty // ① ficou sujo | 汚[よご]れました
+? ② let's invite // ② convidar | 誘[さそ]おう
+? ③ barbecue // ③ churrasco | バーベキュー
+? ④ gear, tools // ④ utensílios | 道具[どうぐ]
+
+# G 117b
+! 下線[かせん]部[ぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings in hiragana. | Escreva a leitura em hiragana.
+? ① 汚[よご]れました | よごれました
+? ② 洗車[せんしゃ] | せんしゃ
+? ③ 誘[さそ]おう | さそおう
+? ④ 道具[どうぐ] | どうぐ
+? ① The weather is nice today, so I think I'll go for a drive. // ① Hoje, como o tempo está bom, penso em ir passear de carro. | 今日[きょう]は天気[てんき]がいいので、ドライブに行[い]こうと思[おも]います。
+? ② I think I'll wash the car first. // ② Primeiramente penso em lavar o carro. | まず洗車[せんしゃ]をしようと思[おも]います。
+? ③ I think I'll take the barbecue gear too. // ③ Também penso em levar os utensílios de churrasco. | バーベキューの道具[どうぐ]も持[も]って行[い]こうと思[おも]います。
+
+# G 118a
+* Text: G 111b in the polite style. | Texto: G 111b no estilo formal.
+? ① it's broken down // ① quebrou | 故障[こしょう]です
+? ② two years ago // ② há dois anos | 二[に]年[ねん]前[まえ]
+? ③ let's trade (it) in // ③ trocar | 買[か]い換[か]えよう
+
+# G 118b
+? ① 故障[こしょう]です | こしょうです
+? ② 中古車[ちゅうこしゃ] | ちゅうこしゃ
+? ③ 足[た]りませんでした | たりませんでした
+? ④ 買[か]い換[か]えよう | かいかえよう
+? ① It happened when I'd finished washing the car and was about to set off. // ① Terminei de lavar o carro, era o momento em que estava prestes a partir. | 洗車[せんしゃ]が終[お]わって、出発[しゅっぱつ]しようとしたときのことです。
+? ② I tried to start the engine. // ② Eu tentei ligar o motor. | 私[わたし]は、エンジンをかけようとしました。
+? ③ Next year I think I'll sell this car and trade up to a new one. // ③ No próximo ano, penso em vender este carro e trocar por um novo. | 来年[らいねん]は、この車[くるま]を売[う]って新車[しんしゃ]に買[か]い換[か]えようと思[おも]います。
+
+# G 119a
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+? 今日[きょう]は天気[てんき]がいいので、ドライブに…。 | 行[い]こうと思[おも]う
+? 出[で]かける前[まえ]に、まず洗車[せんしゃ]を…。 | しようと思[おも]う
+? ドライブには山田[やまだ]さんを…。 | 誘[さそ]おうと思[おも]う
+? 洗車[せんしゃ]が終[お]わって、…ときのことだ。 | 出発[しゅっぱつ]しようとした
+? 私[わたし]は、エンジンを…。 | かけようとした
+? そのときは新車[しんしゃ]を…が、お金[かね]が足[た]りなかった。 | 買[か]おうとした

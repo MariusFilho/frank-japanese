@@ -73,3 +73,75 @@ description: ストーリー 2: 日本語の敬語 — respectful (尊敬語) an
 ! 次[つぎ]の問題[もんだい]に答[こた]えなさい。 | Answer the questions. | Responda às perguntas.
 ? ① What kind of word is 「いらっしゃる」? // ① Que tipo de palavra é 「いらっしゃる」? | 「いる」「行[い]く」「来[く]る」の三[みっ]つの言葉[ことば]の敬語[けいご]です。
 ? ② Write the sentence with the humble form of 「もらった」. // ② Escreva a frase na qual aparece o termo de modéstia de 「もらった」. | 私[わたし]は先生[せんせい]に本[ほん]をいただいた。
+
+# G 91a
+@ ストーリー2　日本語[にほんご]の敬語[けいご] | Story 2: Japanese honorifics | História 2: a linguagem honorífica japonesa
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の問題[もんだい]に答[こた]えなさい。本文[ほんぶん]に合[あ]うものは「合[あ]う」、合[あ]わないものは「合[あ]わない」。 | Read the text (G 100a) and answer: does each statement match the text (合う) or not (合わない)? | Leia o texto (G 100a) e responda: a frase confere com o texto (合う) ou não (合わない)?
+? 「くれた」は「くださった」の敬語[けいご]だ。 | × 合[あ]わない
+? 「待[ま]って」の敬語[けいご]は「お待[ま]ちください」だ。 | ✓ 合[あ]う
+? 「少々[しょうしょう]お待[ま]ちください。」には敬語[けいご]を使[つか]っている。 | ✓ 合[あ]う
+
+# G 91b
+? ① The teacher gave me a book. (honorific) // ① O professor me deu um livro. (tratamento) | 先生[せんせい]が本[ほん]をくださった。
+? ② Please wait a moment. (honorific) // ② Espere um momento, por favor. (tratamento) | 少々[しょうしょう]お待[ま]ちください。
+
+# G 92a
+> 「~“~“|弟[おとうと]~younger brother~irmão mais novo|に~(to/at)~(a/em)|荷物[にもつ]~package~bagagem, pacote|を~(object)~(objeto)|送[おく]った~送[おく]る~to send~enviar|。~.~.|」~”~”
+= “I sent a package to my little brother.” | “Enviei uma bagagem ao meu irmão mais novo.”
+> 「~“~“|山田[やまだ]さん~Mr. Yamada~Yamada-san|に~(to/at)~(a/em)|荷物[にもつ]~package~bagagem, pacote|を~(object)~(objeto)|送[おく]りました~送[おく]る~to send~enviar|。~.~.|」~”~”
+= “I sent a package to Mr. Yamada.” | “Enviei uma bagagem a Yamada-san.”
+> 「~“~“|お客様[きゃくさま]~customer~cliente|に~(to/at)~(a/em)|荷物[にもつ]~package~bagagem, pacote|を~(object)~(objeto)|お送[おく]りしました~お送[おく]りする~to send (humble)~enviar (modéstia)|。~.~.|」~”~”
+= “We sent the package to the customer.” | “Enviei uma bagagem ao cliente.”
+> 上[うえ]~on top~em cima|の~'s~de|文[ぶん]~sentence~frase|で~at, by, with~em, com|、~,~,|「~“~“|送[おく]りました~送[おく]る~to send~enviar|」~”~”|も~also, even~também, até|「~“~“|お送[おく]りしました~お送[おく]りする~to send (humble)~enviar (modéstia)|」~”~”|も~also, even~também, até|「~“~“|送[おく]った~送[おく]る~to send~enviar|」~”~”|の~'s~de|敬語[けいご]です~honorific language~linguagem de tratamento|。~.~.
+= In the sentences above, both “okurimashita” and “ookuri shimashita” are polite forms of “okutta.” | Nas frases acima, tanto “okurimashita” como “ookuri shimashita” são linguagem de tratamento de “okutta”.
+> 「~“~“|お送[おく]りしました~お送[おく]りする~to send (humble)~enviar (modéstia)|」~”~”|は~(topic)~(tópico)|、~,~,|より~than~que|ていねいな~polite~polido|言[い]い方[かた]~way of saying~modo de dizer|に~(to/at)~(a/em)|なります~なる~to become~ficar, tornar-se|。~.~.
+= “Ookuri shimashita” is the more polite way to say it. | “Ookuri shimashita” é o estilo mais polido.
+? 「送[おく]りました」は敬語[けいご]ではない。 | × 合[あ]わない
+? 「送[おく]りました」よりも「お送[おく]りしました」のほうが、ていねいな言[い]い方[かた]だ。 | ✓ 合[あ]う
+? 「送[おく]りました」は「お送[おく]りしました」の敬語[けいご]だ。 | × 合[あ]わない
+
+# G 93a
+* Text: part of G 100a. | Texto: parte do G 100a.
+> 日本語[にほんご]~Japanese (language)~japonês (língua)|で~at, by, with~em, com|は~(topic)~(tópico)|「~“~“|父[ちち]~father~pai|が~(subject)~(sujeito)|旅行[りょこう]~trip~viagem|に~(to/at)~(a/em)|いらっしゃった~いらっしゃる~to be, go, come (hon.)~estar, ir, vir (hon.)|。~.~.|」~”~”|と~with; (quote)~com; (citação)|は~(topic)~(tópico)|言[い]いません~言[い]う~to say~dizer|。~.~.
+= In Japanese you don't say “My father went (hon.) on a trip.” | Em japonês não dizemos “Meu pai foi (hon.) viajar”.
+> 「~“~“|父[ちち]~father~pai|が~(subject)~(sujeito)|旅行[りょこう]~trip~viagem|に~(to/at)~(a/em)|行[い]った~行[い]く~to go~ir|。~.~.|」~”~”|と~with; (quote)~com; (citação)|言[い]います~言[い]う~to say~dizer|。~.~.
+= You say “My father went on a trip.” | Dizemos “Meu pai foi viajar”.
+? 尊敬[そんけい]する相手[あいて]には必[かなら]ず敬語[けいご]を使[つか]う。 | × 合[あ]わない
+? 自分[じぶん]の家族[かぞく]の行動[こうどう]には敬語[けいご]を使[つか]う。 | × 合[あ]わない
+? 尊敬[そんけい]する相手[あいて]にも敬語[けいご]を使[つか]わない場合[ばあい]がある。 | ✓ 合[あ]う
+
+# G 94a
+* Text: part of G 100a. | Texto: parte do G 100a.
+? 「行[い]く」は「いらっしゃる」の敬語[けいご]だ。 | × 合[あ]わない
+? 「行[い]く」は意味[いみ]の広[ひろ]い言葉[ことば]だ。 | × 合[あ]わない
+? 「いる」の敬語[けいご]は「いらっしゃる」だ。 | ✓ 合[あ]う
+
+# G 95a
+* Text: part of G 100a. | Texto: parte do G 100a.
+? 「いらっしゃる」は三[みっ]つの言葉[ことば]の敬語[けいご]だ。 | ✓ 合[あ]う
+? 「来[く]る」の敬語[けいご]は「いらっしゃる」ではない。 | × 合[あ]わない
+? 「行[い]く」の敬語[けいご]は「いらっしゃる」ではない。 | × 合[あ]わない
+
+# G 96a
+* Text: part of G 100a. | Texto: parte do G 100a.
+? 「尊敬[そんけい]語[ご]」は直接[ちょくせつ]、相手[あいて]を高[たか]める。 | ✓ 合[あ]う
+? 「くださった」の尊敬[そんけい]語[ご]は「くれた」だ。 | × 合[あ]わない
+? 尊敬[そんけい]の気持[きも]ちを表[あらわ]すには、三[みっ]つの方法[ほうほう]がある。 | × 合[あ]わない
+
+# G 97a
+* Text: part of G 100a. | Texto: parte do G 100a.
+? 「謙譲[けんじょう]語[ご]」は尊敬[そんけい]の気持[きも]ちを表[あらわ]す。 | ✓ 合[あ]う
+? 「もらった」の謙譲[けんじょう]語[ご]は「いただいた」だ。 | ✓ 合[あ]う
+? 「謙譲[けんじょう]語[ご]」は相手[あいて]を低[ひく]くして自分[じぶん]を高[たか]める。 | × 合[あ]わない
+
+# G 98a
+* Text: part of G 100a. | Texto: parte do G 100a.
+? 「やる」は「あげる」の敬語[けいご]だ。 | × 合[あ]わない
+? 「あげる」は自分[じぶん]より下[した]の人[ひと]に対[たい]する表現[ひょうげん]だ。 | × 合[あ]わない
+? 日本語[にほんご]には、自分[じぶん]より下[した]の存在[そんざい]に対[たい]する表現[ひょうげん]がある。 | ✓ 合[あ]う
+
+# G 99a
+* Text: part of G 100a. | Texto: parte do G 100a.
+? 「あげる」より「やる」のほうがていねいな言[い]い方[かた]だ。 | × 合[あ]わない
+? 日本語[にほんご]にはいろいろな敬語[けいご]がある。 | ✓ 合[あ]う
+? 日本語[にほんご]の敬語[けいご]には正[ただ]しい使[つか]い方[かた]がない。 | × 合[あ]わない

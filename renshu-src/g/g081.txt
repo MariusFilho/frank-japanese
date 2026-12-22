@@ -35,3 +35,79 @@ description: 対人関係 4: humble お〜する and polite お〜ください, 
 + かしこまりました~certainly (polite)~pois não (polido)
 + 当店[とうてん]~our shop~nossa loja
 * Kanji: 砂糖 · 喫茶 · 願 · 重 · 自由 · 選 | Kanji: 砂糖 · 喫茶 · 願 · 重 · 自由 · 選
+
+# G 81a
+@ 対人[たいじん]関係[かんけい]4 | Relationships 4 | Relações pessoais 4
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線[かせん]部[ぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+* Text: G 90a, lines 1–6. | Texto: G 90a, linhas 1–6.
+? ① that's all right // ① não se preocupe | いいよ
+? ② in front of the station // ② em frente à estação | 駅前[えきまえ]
+? ③ café // ③ lanchonete | 喫茶店[きっさてん]
+? ④ please // ④ por favor | お願[ねが]いします
+* お会[あ]いする < 会[あ]う: お〜する is humble. · お選[えら]びください < 選[えら]ぶ: お〜ください is a polite request. | お会[あ]いする < 会[あ]う: お〜する é modéstia. · お選[えら]びください < 選[えら]ぶ: お〜ください é um pedido respeitoso.
+* Kanji: 喫 · 願 | Kanji: 喫 · 願
+
+# G 81b
+* Text: G 90a, lines 7–13. | Texto: G 90a, linhas 7–13.
+? ① sugar // ① açúcar | 砂糖[さとう]
+? ② freely // ② à vontade | 自由[じゆう]に
+? ③ self-service // ③ self-service | セルフサービス
+? ④ cup // ④ xícara | カップ
+* 君[きみ]: “you”, used mainly by men to equals or juniors · かしこまりました: polite わかりました · お持[も]ちください here means “please take (some)”. | 君[きみ]: “você”, usado principalmente por homens com iguais ou inferiores · かしこまりました: forma respeitosa de わかりました · お持[も]ちください aqui é “levem, sirvam-se”.
+* Kanji: 砂 · 糖 · 由 | Kanji: 砂 · 糖 · 由
+
+# G 82a
+* お + ます-stem + する: humble form, for the speaker's own actions. | お + radical da forma ます + する: linguagem de modéstia, para as ações do falante.
+? Ex. 会[あ]う | お会[あ]いする
+? ① 持[も]つ | お持[も]ちする
+? ② 返[かえ]す | お返[かえ]しする
+? ③ 送[おく]る | お送[おく]りする
+? ④ 知[し]らせる | お知[し]らせする
+
+# G 83a
+* お + ます-stem + ください: a respectful request to a superior. | お + radical da forma ます + ください: pedido respeitoso a um superior.
+? Ex. 選[えら]ぶ | お選[えら]びください
+? ① 答[こた]える | お答[こた]えください
+? ② 閉[し]める | お閉[し]めください
+? ③ 集[あつ]まる | お集[あつ]まりください
+? ④ 書[か]く | お書[か]きください
+
+# G 84a
+? Ex. 見[み]せる | お見[み]せする
+? ① 教[おし]える | お教[おし]えする
+? ② わたす | おわたしする
+? ③ 出[だ]す | お出[だ]しする
+? ④ とる | おとりする
+
+# G 85a
+? Ex. 返[かえ]す | お返[かえ]しください
+? ① 持[も]つ | お持[も]ちください
+? ② 出[だ]す | お出[だ]しください
+? ③ ぬぐ | おぬぎください
+? ④ 乗[の]りかえる | お乗[の]りかえください
+
+# G 86a
+* お〜する (humble): 会[あ]う → お会[あ]いする · 持[も]つ → お持[も]ちする · 出[だ]す → お出[だ]しする · 送[おく]る → お送[おく]りする · 返[かえ]す → お返[かえ]しする · 知[し]らせる → お知[し]らせする. | お〜する (modéstia): 会[あ]う → お会[あ]いする · 持[も]つ → お持[も]ちする · 出[だ]す → お出[だ]しする · 送[おく]る → お送[おく]りする · 返[かえ]す → お返[かえ]しする · 知[し]らせる → お知[し]らせする.
+
+# G 87a
+* Text: G 81a (G 90a) in the polite style. | Texto: G 81a (G 90a) no estilo formal.
+? ① that's all right // ① não se preocupe | いいよ
+? ② in front of the station // ② em frente à estação | 駅前[えきまえ]
+? ③ café // ③ lanchonete | 喫茶店[きっさてん]
+? ④ please // ④ por favor | お願[ねが]いします
+
+# G 88a
+* Text: G 81b (G 90a) in the polite style. | Texto: G 81b (G 90a) no estilo formal.
+? ① certainly // ① pois não | かしこまりました
+? ② sugar // ② açúcar | 砂糖[さとう]
+? ③ freely // ③ à vontade | 自由[じゆう]に
+? ④ self-service // ④ self-service | セルフサービス
+
+# G 89a
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+? 昨日[きのう]、日本語[にほんご]の先生[せんせい]に…。 | お会[あ]いした
+? 「先生[せんせい]、かばんを…。」 | お持[も]ちします
+? 「はい。では、こちらから…。」 | お選[えら]びください
+? 私[わたし]は先[さき]に先生[せんせい]にメニューを…。 | お見[み]せした
+? 砂糖[さとう]とミルクは自由[じゆう]に…。 | お持[も]ちください
+? カップはあちらへ…。 | お返[かえ]しください

@@ -1,0 +1,156 @@
+title: G 191–200 · Story 4: Planning a trip | G 191–200 · História 4: Planos de viagem
+description: ストーリー4 旅行の計画 — Golden Week, Mount Fuji and a teru teru bōzu. | ストーリー4 旅行の計画 — Golden Week, o monte Fuji e um teru teru bōzu.
+
+# G 191a
+@ ストーリー4　旅行[りょこう]の計画[けいかく] | Story 4: Planning a trip | História 4: Planos de viagem
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の問題[もんだい]に答[こた]えなさい。本文[ほんぶん]に合[あ]うものは「合[あ]う」、合[あ]わないものは「合[あ]わない」。 | Read the text and answer: does each statement match the text (合う) or not (合わない)? | Leia o texto e responda: a frase confere com o texto (合う) ou não (合わない)?
+> 「~“~“|今度[こんど]~this time, next time~desta vez, da próxima vez|の~'s~de|ゴールデン・ウィーク~Golden Week~Golden Week|に~(to/at)~(a/em)|、~,~,|いっしょ~together~junto|に~(to/at)~(a/em)|旅行[りょこう]~trip~viagem|に~(to/at)~(a/em)|行[い]きません~行[い]く~to go~ir|か~(question)~(pergunta)|。~.~.|」~”~”
+= “Would you like to go on a trip together this Golden Week?” | “Que tal viajarmos juntos no próximo Golden Week?”
+> 同[おな]じ~same~mesmo|会社[かいしゃ]~company~empresa|で~at, by, with~em, com|働[はたら]く~to work~trabalhar|山田[やまだ]さん~Mr. Yamada~Yamada-san|が~(subject)~(sujeito)|旅行[りょこう]~trip~viagem|に~(to/at)~(a/em)|誘[さそ]ってくれました~誘[さそ]う~to invite~convidar|。~.~.
+= Ms. Yamada, who works at my company, invited me on a trip. | Yamada-san, que trabalha na mesma empresa, me convidou para uma viagem.
+> 私[わたし]~I~eu|は~(topic)~(tópico)|、~,~,|日本[にっぽん]~Japan~Japão|を~(object)~(objeto)|旅行[りょこう]するの~旅行[りょこう]する~(to do) trip~(fazer) viagem|は~(topic)~(tópico)|今回[こんかい]~this time~desta vez|が~(subject)~(sujeito)|初[はじ]めてです~for the first time~pela primeira vez|。~.~.
+= This is my first time traveling around Japan. | Esta é a primeira vez que eu viajo pelo Japão.
+> 山田[やまだ]さん~Mr. Yamada~Yamada-san|と~with; (quote)~com; (citação)|いっしょ~together~junto|に~(to/at)~(a/em)|旅行[りょこう]~trip~viagem|を~(object)~(objeto)|するの~to do~fazer|は~(topic)~(tópico)|、~,~,|とても~very~muito|楽[たの]し~楽[たの]しい~fun~divertido|そうです~seems; so~parece; assim|。~.~.
+= Traveling with Ms. Yamada looks like it will be great fun. | Viajar junto com Yamada-san parece ser muito divertido.
+? 私[わたし]は、山田[やまだ]さんと同[おな]じ会社[かいしゃ]で働[はたら]いている。 | ✓ 合[あ]う
+? 私[わたし]は、日本[にっぽん]を旅行[りょこう]するのは初[はじ]めてだ。 | ✓ 合[あ]う
+? 私[わたし]が山田[やまだ]さんを旅行[りょこう]に誘[さそ]った。 | × 合[あ]わない
+
+# G 191b
+? ① Ms. Yamada, who works at my company, invited me on a trip. // ① Yamada-san, que trabalha na mesma empresa, me convidou para uma viagem. | 同[おな]じ会社[かいしゃ]で働[はたら]く山田[やまだ]さんが旅行[りょこう]に誘[さそ]ってくれました。
+? ② Traveling with Ms. Yamada looks like it will be great fun. // ② Viajar com Yamada-san parece ser muito divertido. | 山田[やまだ]さんといっしょに旅行[りょこう]をするのは、とても楽[たの]しそうです。
+
+# G 192a
+> 四月二十九日[しがつにじゅうくにち]~April 29~29 de abril|、~,~,|五月三日[ごがつみっか]~May 3~3 de maio|・~·~·|四日[よっか]~the 4th~dia 4|・~·~·|五日[いつか]~the 5th~dia 5|は~(topic)~(tópico)|日本[にっぽん]~Japan~Japão|の~'s~de|祝日[しゅくじつ]です~national holiday~feriado|。~.~.
+= April 29 and May 3, 4 and 5 are national holidays in Japan. | 29 de abril, 3, 4 e 5 de maio são feriados no Japão.
+> 土曜日[どようび]~Saturday~sábado|、~,~,|日曜日[にちようび]~Sunday~domingo|と~with; (quote)~com; (citação)|合[あ]わせて~合[あ]わせる~to match~ajustar, combinar|、~,~,|一[いち]週間[しゅうかん]~one week~uma semana|前後[ぜんご]~about~aproximadamente|の~'s~de|休[やす]み~holiday, break~folga, férias|に~(to/at)~(a/em)|なる~to become~ficar, tornar-se|こと~thing, matter~coisa, fato|も~also, even~também, até|あります~ある~to exist, have~haver, ter|。~.~.
+= Together with Saturdays and Sundays, it can make a break of about a week. | Somando o sábado e o domingo, por vezes, chega a ser um descanso de aproximadamente uma semana.
+> この~this~este|時期[じき]~time, period~época|を~(object)~(objeto)|ゴールデン・ウィーク~Golden Week~Golden Week|と~with; (quote)~com; (citação)|呼[よ]びます~呼[よ]ぶ~to call~chamar|。~.~.
+= This period is called Golden Week. | Este período é chamado de Golden Week.
+> 学校[がっこう]~school~escola|も~also, even~também, até|休[やす]み~holiday, break~folga, férias|に~(to/at)~(a/em)|なる~to become~ficar, tornar-se|ので~so, because~por isso|、~,~,|子供[こども]たち~children~crianças|も~also, even~também, até|うれし~うれしい~happy~feliz|そうな~seems; so~parece; assim|顔[かお]~face~rosto|を~(object)~(objeto)|しています~する~to do~fazer|。~.~.
+= Schools close too, so the children look happy as well. | Como as escolas também entram em férias, as crianças também parecem ficar com o rosto radiante.
++ 祝日[しゅくじつ]~national holiday~feriado
+? 五月[ごがつ]二[に]日[にち]は日本[にっぽん]の祝日[しゅくじつ]だ。 | × 合[あ]わない
+? ゴールデン・ウィークは学校[がっこう]も休[やす]みになる。 | ✓ 合[あ]う
+? ゴールデン・ウィークは土曜日[どようび]と日曜日[にちようび]だ。 | × 合[あ]わない
+
+# G 193a
+> ゴールデン・ウィーク~Golden Week~Golden Week|は~(topic)~(tópico)|多[おお]く~many~muitos|の~'s~de|人[ひと]~person~pessoa|が~(subject)~(sujeito)|旅行[りょこう]~trip~viagem|に~(to/at)~(a/em)|行[い]きます~行[い]く~to go~ir|。~.~.
+= Many people travel during Golden Week. | Durante o Golden Week, muitas pessoas viajam.
+> どこ~where~onde|も~also, even~também, até|非常[ひじょう]に~extremely~extremamente|混雑[こんざつ]する~to be crowded~ficar cheio|ので~so, because~por isso|、~,~,|早[はや]め~early, in good time~com antecedência|に~(to/at)~(a/em)|ホテル~hotel~hotel|を~(object)~(objeto)|予約[よやく]しなくて~予約[よやく]する~(to do) reservation~(fazer) reserva|は~(topic)~(tópico)|なりません~なる~to become~ficar, tornar-se|。~.~.
+= Everywhere gets extremely crowded, so you must book a hotel early. | Como todos os lugares ficam extremamente cheios, devemos reservar o hotel com antecedência.
+> そう~seems; so~parece; assim|しない~する~to do~fazer|と~when, if~quando, se|、~,~,|ホテル~hotel~hotel|に~(to/at)~(a/em)|泊[と]まれない~泊[と]まれる~can stay (overnight)~poder se hospedar|かも~maybe~talvez|しれません~しれる~(かもしれない: may)~(かもしれない: pode ser)|。~.~.
+= Otherwise, you may not get a hotel room. | Caso contrário, talvez não possamos nos hospedar num hotel.
+> 行[ゆ]き先[さき]~destination~destino|を~(object)~(objeto)|決[き]めて~決[き]める~to decide~decidir|、~,~,|すぐ~right away~logo|に~(to/at)~(a/em)|ホテル~hotel~hotel|を~(object)~(objeto)|探[さが]す~to search~procurar|こと~thing, matter~coisa, fato|に~(to/at)~(a/em)|しました~する~to do~fazer|。~.~.
+= We decided to choose our destination and look for a hotel right away. | Resolvemos decidir o destino e imediatamente procurar um hotel.
++ 非常[ひじょう]に~extremely~extremamente
++ 混雑[こんざつ]する~to be crowded~ficar cheio
++ 早[はや]め~early, in good time~com antecedência
++ 行[ゆ]き先[さき]~destination~destino
+? ゴールデン・ウィークはどこも非常[ひじょう]に混雑[こんざつ]する。 | ✓ 合[あ]う
+? 旅行[りょこう]の行[ゆ]き先[さき]をもう決[き]めた。 | ✓ 合[あ]う
+? ホテルを予約[よやく]できなかった。 | × 合[あ]わない
+
+# G 194a
+> 山田[やまだ]さん~Mr. Yamada~Yamada-san|が~(subject)~(sujeito)|パンフレット~brochure~panfleto|を~(object)~(objeto)|たくさん~a lot~muito|持[も]って来[き]てくれました~持[も]つ~to hold, have~ter, segurar|。~.~.
+= Ms. Yamada brought me lots of brochures. | Yamada-san me trouxe vários panfletos.
+> 「~“~“|まず~first~primeiro|、~,~,|どこ~where~onde|に~(to/at)~(a/em)|行[い]く~to go~ir|か~(question)~(pergunta)|決[き]めなくちゃならない~決[き]める~to decide~decidir|わ~(emphasis)~(ênfase)|。~.~.|」~”~”
+= “First, we have to decide where to go.” | “Primeiramente, devemos decidir aonde iremos.”
+> パンフレット~brochure~panfleto|に~(to/at)~(a/em)|は~(topic)~(tópico)|美[うつく]しい~beautiful~belo|写真[しゃしん]~photo~foto|が~(subject)~(sujeito)|載[の]っています~載[の]る~to appear (in print)~ser publicado|。~.~.
+= The brochures have beautiful photos. | Os panfletos trazem belas fotos.
+> きれいな~pretty~bonito|風景[ふうけい]~scenery~paisagem|は~(topic)~(tópico)|、~,~,|まるで~just like~exatamente como|絵[え]~picture~pintura|の~'s~de|ようです~like, way~como, jeito|。~.~.
+= The lovely scenery is just like a painting. | As bonitas paisagens são exatamente como pinturas.
+> 見[み]ている~見[み]る~to see, watch~ver|と~when, if~quando, se|、~,~,|時間[じかん]~time, hours~tempo, horas|が~(subject)~(sujeito)|たつの~to pass (time)~passar (tempo)|を~(object)~(objeto)|忘[わす]れ~忘[わす]れる~to forget~esquecer|そうです~seems; so~parece; assim|。~.~.
+= Looking at them, I almost forget the time. | Olhando, parece que nos esquecemos das horas que passam.
++ パンフレット~brochure~panfleto
++ 風景[ふうけい]~scenery~paisagem
+? 私[わたし]はパンフレットを持[も]って来[き]た。 | × 合[あ]わない
+? パンフレットにはきれいな風景[ふうけい]が載[の]っている。 | ✓ 合[あ]う
+? 山田[やまだ]さんは時間[じかん]がたつのを忘[わす]れそうだ。 | × 合[あ]わない
+
+# G 195a
+> 一[いち]枚[まい]~one (sheet)~um (folha)|の~'s~de|パンフレット~brochure~panfleto|に~(to/at)~(a/em)|目[め]~eye~olho|が~(subject)~(sujeito)|とまりました~とまる~to stop, be caught~parar, prender|。~.~.
+= One brochure caught my eye. | Detive os olhos em um panfleto.
+> 夢[ゆめ]~dream~sonho|の~'s~de|よう~like, way~como, jeito|に~(to/at)~(a/em)|美[うつく]しい~beautiful~belo|山[やま]~mountain~montanha|の~'s~de|写真[しゃしん]~photo~foto|が~(subject)~(sujeito)|載[の]っていました~載[の]る~to appear (in print)~ser publicado|。~.~.
+= It had a photo of a mountain as beautiful as a dream. | Trazia uma foto de uma montanha linda como de um sonho.
+> 山[やま]の上[うえ]~mountaintop~alto da montanha|の~'s~de|方[ほう]~way, direction~modo, lado|に~(to/at)~(a/em)|は~(topic)~(tópico)|、~,~,|白[しろ]い~white~branco|冠[かんむり]~crown~coroa|の~'s~de|ような~like, way~como, jeito|雪[ゆき]~snow~neve|が~(subject)~(sujeito)|積[つ]もっています~積[つ]もる~to pile up~acumular-se|。~.~.
+= Near the top, snow lies like a white crown. | No pico da montanha, há neve acumulada como uma coroa branca.
+> 「~“~“|こんなに~so (much)~tão|きれいな~pretty~bonito|山[やま]~mountain~montanha|は~(topic)~(tópico)|初[はじ]めて~for the first time~pela primeira vez|見[み]ました~見[み]る~to see, watch~ver|。~.~.|これ~this~isto|は~(topic)~(tópico)|なんと~what~como|いう~to say, call~dizer, chamar|山[やま]です~mountain~montanha|か~(question)~(pergunta)|。~.~.|」~”~”
+= “I've never seen such a beautiful mountain. What's it called?” | “É a primeira vez que vejo uma montanha tão bonita. Como se chama esta montanha?”
++ 冠[かんむり]~crown~coroa
++ 積[つ]もる~to pile up~acumular-se
++ こんなに~so (much)~tão
+? パンフレットには白[しろ]い冠[かんむり]が載[の]っている。 | × 合[あ]わない
+? 山[やま]の上[うえ]の方[ほう]には雪[ゆき]が積[つ]もっている。 | ✓ 合[あ]う
+? 私[わたし]は山[やま]の写真[しゃしん]を初[はじ]めて見[み]た。 | × 合[あ]わない
+
+# G 196a
+> 「~“~“|それ~that~isso|は~(topic)~(tópico)|富士山[ふじさん]です~Mount Fuji~monte Fuji|。~.~.|富士山[ふじさん]~Mount Fuji~monte Fuji|は~(topic)~(tópico)|日本[にっぽん]~Japan~Japão|で~at, by, with~em, com|いちばん~most~o mais|高[たか]い~high, expensive~alto, caro|山[やま]です~mountain~montanha|よ~(emphasis)~(ênfase)|。~.~.|」~”~”
+= “That's Mount Fuji. It's the highest mountain in Japan.” | “Esse é o Monte Fuji. O Monte Fuji é a montanha mais alta do Japão.”
+> 「~“~“|富士山[ふじさん]~Mount Fuji~monte Fuji|に~(to/at)~(a/em)|登[のぼ]る~to climb~escalar|こと~thing, matter~coisa, fato|は~(topic)~(tópico)|できます~できる~can, be able~poder, conseguir|か~(question)~(pergunta)|。~.~.|」~”~”
+= “Can you climb Mount Fuji?” | “É possível escalar o Monte Fuji?”
+> 「~“~“|富士山[ふじさん]~Mount Fuji~monte Fuji|は~(topic)~(tópico)|とても~very~muito|高[たか]い~high, expensive~alto, caro|山[やま]な~mountain~montanha|ので~so, because~por isso|、~,~,|上[うえ]~on top~em cima|の~'s~de|方[ほう]~way, direction~modo, lado|は~(topic)~(tópico)|かなり~quite~bastante|寒[さむ]いんです~cold~frio|よ~(emphasis)~(ênfase)|。~.~.
+= “Mount Fuji is very high, so it's quite cold near the top. | “Como o Monte Fuji é uma montanha muito alta, no pico é bastante frio.
+> 今[いま]~now~agora|の~'s~de|時期[じき]~time, period~época|は~(topic)~(tópico)|、~,~,|まだ~still, not yet~ainda|無理[むり]~forced, unreasonable~forçado, impossível|かも~maybe~talvez|しれません~しれる~(かもしれない: may)~(かもしれない: pode ser)|。~.~.|」~”~”
+= At this time of year, it may still be impossible.” | Nesta época, talvez ainda seja impossível.”
++ 時期[じき]~time, period~época
+? 日本[にっぽん]でいちばん高[たか]い山[やま]は富士山[ふじさん]だ。 | ✓ 合[あ]う
+? 富士山[ふじさん]の上[うえ]の方[ほう]はかなり寒[さむ]い。 | ✓ 合[あ]う
+? 今[いま]の時期[じき]は、富士山[ふじさん]にはまだ登[のぼ]れないかもしれない。 | ✓ 合[あ]う
+
+# G 197a
+> 「~“~“|山登[やまのぼ]り~mountain climbing~escalada|は~(topic)~(tópico)|無理[むり]~forced, unreasonable~forçado, impossível|でも~even~mesmo|、~,~,|ふもと~foot of a mountain~sopé|まで~until~até|行[い]く~to go~ir|こと~thing, matter~coisa, fato|は~(topic)~(tópico)|できます~できる~can, be able~poder, conseguir|よ~(emphasis)~(ênfase)|。~.~.
+= “Even if climbing is impossible, we can go to the foot of the mountain. | “Apesar de ser impossível escalarmos a montanha, é possível irmos até o sopé.
+> 富士山[ふじさん]~Mount Fuji~monte Fuji|の~'s~de|近[ちか]く~nearby~perto|に~(to/at)~(a/em)|は~(topic)~(tópico)|きれいな~pretty~bonito|湖[みずうみ]~lake~lago|も~also, even~também, até|あります~ある~to exist, have~haver, ter|。~.~.
+= There are pretty lakes near Mount Fuji too. | Próximo do Monte Fuji, há também lagos bonitos.
+> 今[いま]~now~agora|の~'s~de|季節[きせつ]なら~season~estação|、~,~,|チューリップ~tulip~tulipa|や~and~e|つつじ~azalea~azaleia|が~(subject)~(sujeito)|見[み]られる~見[み]る~to see, watch~ver|かも~maybe~talvez|しれません~しれる~(かもしれない: may)~(かもしれない: pode ser)|。~.~.|」~”~”
+= At this season, we may be able to see tulips and azaleas.” | Se for nesta estação, talvez possamos ver tulipas e azaleias.”
+> 山田[やまだ]さん~Mr. Yamada~Yamada-san|は~(topic)~(tópico)|ホテル~hotel~hotel|も~also, even~também, até|調[しら]べてくれました~調[しら]べる~to look up~pesquisar|。~.~.
+= Ms. Yamada looked up hotels for me as well. | Yamada-san também pesquisou o hotel.
++ 山登[やまのぼ]り~mountain climbing~escalada
++ ふもと~foot of a mountain~sopé
+? 富士山[ふじさん]のふもとまで行[い]くことは無理[むり]だ。 | × 合[あ]わない
+? チューリップやつつじを見[み]るのは無理[むり]だ。 | × 合[あ]わない
+? 山田[やまだ]さんはホテルを調[しら]べた。 | ✓ 合[あ]う
+
+# G 198a
+> 旅行[りょこう]好[す]き~lover of travel~quem gosta de viajar|の~'s~de|山田[やまだ]さん~Mr. Yamada~Yamada-san|は~(topic)~(tópico)|、~,~,|計画[けいかく]~plan~plano|を~(object)~(objeto)|立[た]てるの~to make (plans)~fazer (planos)|が~(subject)~(sujeito)|楽[たの]し~楽[たの]しい~fun~divertido|そうでした~seems; so~parece; assim|。~.~.
+= Ms. Yamada, who loves travel, seemed to enjoy making the plans. | Yamada-san, que gosta de viagens, parecia se divertir programando o roteiro.
+> ゴールデン・ウィーク~Golden Week~Golden Week|は~(topic)~(tópico)|道路[どうろ]~road~estrada|も~also, even~também, até|とても~very~muito|混雑[こんざつ]します~混雑[こんざつ]する~to be crowded~ficar cheio|。~.~.
+= During Golden Week the roads are very congested too. | Durante o Golden Week, as estradas também ficam muito congestionadas.
+> 何[なん]時間[じかん]~for hours~horas a fio|も~also, even~também, até|、~,~,|ほとんど~almost all~quase todos|車[くるま]~car~carro|が~(subject)~(sujeito)|進[すす]まない~進[すす]む~to advance~avançar|こと~thing, matter~coisa, fato|も~also, even~também, até|あります~ある~to exist, have~haver, ter|。~.~.
+= Sometimes cars hardly move for hours. | Às vezes o carro não avança quase nada durante horas.
+> 私[わたし]たち~we~nós|は~(topic)~(tópico)|電車[でんしゃ]~train~trem|で~at, by, with~em, com|行[い]く~to go~ir|こと~thing, matter~coisa, fato|に~(to/at)~(a/em)|しました~する~to do~fazer|。~.~.
+= We decided to go by train. | Nós decidimos ir de trem.
+> 電車[でんしゃ]~train~trem|も~also, even~também, até|ホテル~hotel~hotel|も~also, even~também, até|予約[よやく]する~(to do) reservation~(fazer) reserva|こと~thing, matter~coisa, fato|が~(subject)~(sujeito)|できました~できる~can, be able~poder, conseguir|。~.~.
+= We managed to book both the train and the hotel. | Conseguimos reservar tanto o trem como o hotel.
++ 旅行[りょこう]好[す]き~lover of travel~quem gosta de viajar
+? 山田[やまだ]さんは旅行[りょこう]好[す]きだ。 | ✓ 合[あ]う
+? 何[なん]時間[じかん]も、電車[でんしゃ]が進[すす]まないこともある。 | × 合[あ]わない
+? 私[わたし]たちは車[くるま]で行[い]くことにした。 | × 合[あ]わない
+
+# G 199a
+> 「~“~“|もう~already~já|一[ひと]つ~one~um|、~,~,|しなくて~する~to do~fazer|は~(topic)~(tópico)|ならない~なる~to become~ficar, tornar-se|こと~thing, matter~coisa, fato|が~(subject)~(sujeito)|ある~to exist, have~haver, ter|わ~(emphasis)~(ênfase)|。~.~.|」~”~”
+= “There's one more thing we have to do.” | “Há mais uma coisa que devemos fazer.”
+> 旅行[りょこう]~trip~viagem|の~'s~de|前日[ぜんじつ]~the day before~dia anterior|、~,~,|山田[やまだ]さん~Mr. Yamada~Yamada-san|は~(topic)~(tópico)|白[しろ]い~white~branco|布[ぬの]~cloth~pano|で~at, by, with~em, com|人形[にんぎょう]~doll~boneco|を~(object)~(objeto)|作[つく]りました~作[つく]る~to make~fazer, preparar|。~.~.
+= The day before the trip, Ms. Yamada made a doll out of white cloth. | No dia anterior à viagem, Yamada-san fez um bonequinho de pano branco.
+> 「~“~“|これ~this~isto|は~(topic)~(tópico)|てるてる坊主[ぼうず]~teru teru bōzu (weather doll)~teru teru bozu (boneco do tempo)|と~with; (quote)~com; (citação)|言[い]って~言[い]う~to say~dizer|、~,~,|日本[にっぽん]~Japan~Japão|の~'s~de|おまじないです~charm, spell~crendice|。~.~.
+= “This is called a teru teru bōzu, a Japanese good-luck charm. | “Isto se chama teru teru bozu, e é uma crendice japonesa.
+> 軒下[のきした]~under the eaves~sob o beiral|に~(to/at)~(a/em)|つるして~つるす~to hang~pendurar|、~,~,|晴[は]れ~fine weather~tempo bom|を~(object)~(objeto)|祈[いの]るのです~to pray~rezar|。~.~.|」~”~”
+= You hang it under the eaves and pray for fine weather.” | Penduramos em um lugar coberto e oramos para que faça sol.”
+> てるてる坊主[ぼうず]~teru teru bōzu (weather doll)~teru teru bozu (boneco do tempo)|、~,~,|明日[あした]~tomorrow~amanhã|天気[てんき]~weather~tempo (clima)|に~(to/at)~(a/em)|してください~する~to do~fazer|。~.~.
+= Teru teru bōzu, please make tomorrow sunny. | Teru teru bozu, que amanhã esteja ensolarado, por favor.
++ おまじない~charm, spell~crendice
++ 軒下[のきした]~under the eaves~sob o beiral
++ つるす~to hang~pendurar
+? 山田[やまだ]さんはてるてる坊主[ぼうず]を作[つく]った。 | ✓ 合[あ]う
+? てるてる坊主[ぼうず]は白[しろ]い布[ぬの]の人形[にんぎょう]だ。 | ✓ 合[あ]う
+? てるてる坊主[ぼうず]は日本[にっぽん]のおまじないではない。 | × 合[あ]わない
+
+# G 200a
+* Full text (541 characters): G 191a–199a, read through and time yourself. | Texto completo (541 caracteres): G 191a–199a; leia e marque o tempo.
+
+# G 200b
+! 次[つぎ]の問題[もんだい]に答[こた]えなさい。 | Answer the questions. | Responda às perguntas.
+? ① What may happen if you don't book a hotel early? // ① O que pode acontecer se não reservar o hotel com antecedência? | ホテルに泊[と]まれないかもしれません。
+? ② Why did one brochure catch my eye? // ② Por que um dos panfletos chamou minha atenção? | 夢[ゆめ]のように美[うつく]しい山[やま]の写真[しゃしん]が載[の]っていたからです。

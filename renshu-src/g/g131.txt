@@ -1,0 +1,168 @@
+title: G 131–140 · Expressing feelings 4: 〜と (when, if) | G 131–140 · Expressões de sentimentos 4: 〜と (quando, se)
+description: 気持ちの表現 4: the seasons in the fields; 〜と (whenever), 〜ないと (if not) and 〜ていると (while doing). | 気持ちの表現 4: as estações no campo; 〜と (quando), 〜ないと (se não) e 〜ていると (enquanto).
+
+# G 131a
+@ 気持[きも]ちの表現[ひょうげん]4 | Expressing feelings 4 | Expressões de sentimentos 4
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線[かせん]部[ぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 春[はる]~spring~primavera|に~(to/at)~(a/em)|なる~to become~ficar, tornar-se|と~when, if~quando, se|、~,~,|気温[きおん]~temperature~temperatura|が~(subject)~(sujeito)|上[あ]がる~to rise~subir|。~.~.
+= When spring comes, the temperature rises. | Quando chega a primavera, a temperatura sobe.
+> 気温[きおん]~temperature~temperatura|が~(subject)~(sujeito)|上[あ]がる~to rise~subir|と~when, if~quando, se|、~,~,|野原[のはら]~field~campo|の~'s~de|生[い]き物[もの]~living thing~ser vivo|が~(subject)~(sujeito)|活動[かつどう]~activity~atividade|を~(object)~(objeto)|始[はじ]める~to begin~começar|。~.~.
+= When the temperature rises, the creatures of the fields become active. | Quando sobe a temperatura, os bichos do campo entram em ação.
+> 冬[ふゆ]~winter~inverno|の~'s~de|間[ま]~between, interval~entre, intervalo|、~,~,|土[ど]~soil~terra|の~'s~de|中[なか]~inside~dentro|に~(to/at)~(a/em)|いた~いる~to be, exist~estar, haver|かえる~frog~sapo|が~(subject)~(sujeito)|地上[ちじょう]~ground surface~superfície|に~(to/at)~(a/em)|出[で]て来[く]る~出[で]る~to go out~sair|。~.~.
+= Frogs that spent the winter underground come up to the surface. | Os sapos, que durante o inverno estavam dentro da terra, saem à superfície.
+> 暖[あたた]かく~暖[あたた]かい~warm~quente, quentinho|なる~to become~ficar, tornar-se|と~when, if~quando, se|、~,~,|植物[しょくぶつ]~plant~planta|の~'s~de|芽[め]~sprout~broto|が~(subject)~(sujeito)|出[で]て~出[で]る~to go out~sair|、~,~,|葉[は]~leaf~folha|が~(subject)~(sujeito)|のびる~to grow~crescer|。~.~.
+= When it gets warm, plants sprout and their leaves grow. | Quando o tempo fica ameno, os brotos das plantas germinam e as folhas crescem.
+> 花[はな]~flower~flor|が~(subject)~(sujeito)|さく~to bloom~desabrochar|と~when, if~quando, se|、~,~,|ちょう~butterfly~borboleta|や~and~e|はち~bee~abelha|が~(subject)~(sujeito)|飛[と]んで来[く]る~飛[と]ぶ~to fly~voar|。~.~.
+= When flowers bloom, butterflies and bees come flying. | Quando as flores desabrocham, as borboletas e as abelhas vêm voando.
+> 春[はる]~spring~primavera|の~'s~de|野原[のはら]~field~campo|は~(topic)~(tópico)|いそがしく~いそがしい~busy~agitado|なる~to become~ficar, tornar-se|。~.~.
+= The spring fields get busy. | O campo da primavera fica agitado.
+? ① field // ① campo | 野原[のはら]
+? ② become active // ② entram em ação | 活動[かつどう]を始[はじ]める
+? ③ sprout, bud // ③ brotos | 芽[め]
+? ④ butterflies and bees // ④ as borboletas e as abelhas | ちょうやはち
++ 地上[ちじょう]~ground surface~superfície
++ のびる~to grow~crescer
+* Kanji: 原 · 芽 | Kanji: 原 · 芽
+
+# G 131b
+> 梅雨[つゆ]~rainy season~estação das chuvas|に~(to/at)~(a/em)|なる~to become~ficar, tornar-se|と~when, if~quando, se|、~,~,|雨[あめ]~rain~chuva|が~(subject)~(sujeito)|降[ふ]る~to fall (rain)~chover, cair|。~.~.|雨[あめ]~rain~chuva|が~(subject)~(sujeito)|降[ふ]る~to fall (rain)~chover, cair|と~when, if~quando, se|、~,~,|かえる~frog~sapo|は~(topic)~(tópico)|喜[よろこ]ぶ~to be glad~alegrar-se|。~.~.
+= When the rainy season comes, it rains. When it rains, the frogs are happy. | Quando chega a estação das chuvas, chove. Quando chove, os sapos se alegram.
+> 梅雨[つゆ]~rainy season~estação das chuvas|に~(to/at)~(a/em)|雨[あめ]~rain~chuva|が~(subject)~(sujeito)|降[ふ]らない~降[ふ]る~to fall (rain)~chover, cair|と~when, if~quando, se|、~,~,|農民[のうみん]~farmer~lavrador|は~(topic)~(tópico)|こまる~to be in trouble~passar dificuldades|。~.~.
+= If it doesn't rain in the rainy season, farmers are in trouble. | Se não chove na estação das chuvas, os lavradores passam por dificuldades.
+> 稲[いね]~rice plant~arroz (planta)|が~(subject)~(sujeito)|よく~often, well~muitas vezes, bem|育[そだ]たない~育[そだ]つ~to grow~crescer|から~because~porque|だ~is~é|。~.~.
+= Because the rice doesn't grow well. | Pois o arroz não cresce bem.
+> 夏[なつ]~summer~verão|に~(to/at)~(a/em)|なる~to become~ficar, tornar-se|と~when, if~quando, se|、~,~,|せみ~cicada~cigarra|が~(subject)~(sujeito)|鳴[な]き始[はじ]める~to start singing~começar a cantar|。~.~.
+= When summer comes, the cicadas start to sing. | Quando chega o verão, a cigarra começa a cantar.
+> せみ~cicada~cigarra|の~'s~de|声[こえ]~voice~voz|を~(object)~(objeto)|聞[き]いている~聞[き]く~to hear, ask~ouvir, perguntar|と~when, if~quando, se|、~,~,|私[わたし]~I~eu|は~(topic)~(tópico)|子供[こども]~child~criança|の~'s~de|ころ~time, days~época|を~(object)~(objeto)|思[おも]い出[だ]す~to remember~recordar|。~.~.
+= Listening to the cicadas, I remember my childhood. | Quando estou ouvindo o canto da cigarra, eu me recordo da minha infância.
+> 昔[むかし]~long ago~antigamente|、~,~,|夏休[なつやす]み~summer holidays~férias de verão|に~(to/at)~(a/em)|田舎[いなか]~countryside~interior|へ~to~para|行[い]って~行[い]く~to go~ir|、~,~,|よく~often, well~muitas vezes, bem|せみ~cicada~cigarra|を~(object)~(objeto)|とった~とる~to take~consumir, tomar|。~.~.
+= Long ago I'd go to the countryside in the summer holidays and often catch cicadas. | Antigamente, ia ao interior nas férias de verão e com frequência apanhava cigarras.
+? ① farmers // ① lavradores | 農民[のうみん]
+? ② doesn't grow // ② não cresce | 育[そだ]たない
+? ③ start to sing // ③ começa a cantar | 鳴[な]き始[はじ]める
+? ④ to remember // ④ recordo | 思[おも]い出[だ]す
++ 稲[いね]~rice plant~arroz (planta)
+* Kanji: 農 · 民 · 鳴 | Kanji: 農 · 民 · 鳴
+
+# G 132a
+* Dictionary form + と: one thing happens as a result of another — “when…”. | Infinitivo + と: uma ação ocorre em consequência de outra — “quando…”.
+? Ex. 春[はる]になる。 | 春[はる]になると
+? ① 気温[きおん]が上[あ]がる。 | 気温[きおん]が上[あ]がると
+? ② 花[はな]がさく。 | 花[はな]がさくと
+? ③ 家[いえ]を出[で]る。 | 家[いえ]を出[で]ると
+? ④ 冬[ふゆ]が来[く]る。 | 冬[ふゆ]が来[く]ると
+
+# G 132b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences as in the example. | Reescreva as frases conforme o exemplo.
+? Ex. 春[はる]になる。気温[きおん]が上[あ]がる。 | 春[はる]になると、気温[きおん]が上[あ]がる。
+? ① 気温[きおん]が上[あ]がる。野原[のはら]の生[い]き物[もの]が活動[かつどう]を始[はじ]める。 | 気温[きおん]が上[あ]がると、野原[のはら]の生[い]き物[もの]が活動[かつどう]を始[はじ]める。
+? ② 花[はな]がさく。ちょうやはちが飛[と]んで来[く]る。 | 花[はな]がさくと、ちょうやはちが飛[と]んで来[く]る。
+? ③ 今[いま]すぐ家[いえ]を出[で]る。予約[よやく]した電車[でんしゃ]に間[ま]に合[あ]う。 | 今[いま]すぐ家[いえ]を出[で]ると、予約[よやく]した電車[でんしゃ]に間[ま]に合[あ]う。
+? ④ 冬[ふゆ]が来[く]る。湖[みずうみ]がこおる。 | 冬[ふゆ]が来[く]ると、湖[みずうみ]がこおる。
+
+# G 133a
+? Ex. 暖[あたた]かい | 暖[あたた]かくなる → 暖[あたた]かくなると
+? ① いそがしい | いそがしくなる → いそがしくなると
+? ② 寒[さむ]い | 寒[さむ]くなる → 寒[さむ]くなると
+? ③ 暑[あつ]い | 暑[あつ]くなる → 暑[あつ]くなると
+? ④ 多[おお]い | 多[おお]くなる → 多[おお]くなると
+
+# G 133b
+? Ex. 暖[あたた]かい。植物[しょくぶつ]の芽[め]が出[で]る。 | 暖[あたた]かくなると、植物[しょくぶつ]の芽[め]が出[で]る。
+? ① 仕事[しごと]がいそがしい。友達[ともだち]に会[あ]うのが難[むずか]しい。 | 仕事[しごと]がいそがしくなると、友達[ともだち]に会[あ]うのが難[むずか]しい。
+? ② 寒[さむ]い。かぜをひきやすい。 | 寒[さむ]くなると、かぜをひきやすい。
+? ③ 暑[あつ]い。アイスクリームが食[た]べたくなる。 | 暑[あつ]くなると、アイスクリームが食[た]べたくなる。
+? ④ 車[くるま]が多[おお]い。空気[くうき]が汚[よご]れる。 | 車[くるま]が多[おお]くなると、空気[くうき]が汚[よご]れる。
+
+# G 134a
+* ない-form + と: “if not…”, a condition. | Forma ない + と: “se não…”, condição.
+? Ex. 降[ふ]る | 降[ふ]らない → 降[ふ]らないと
+? ① やむ | やまない → やまないと
+? ② 食[た]べてみる | 食[た]べてみない → 食[た]べてみないと
+? ③ (注射[ちゅうしゃ]を)する | しない → しないと
+? ④ 来[く]る | 来[こ]ない → 来[こ]ないと
+
+# G 134b
+? Ex. 雨[あめ]が降[ふ]る。農民[のうみん]はこまる。 | 雨[あめ]が降[ふ]らないと、農民[のうみん]はこまる。
+? ① 雨[あめ]がやむ。試合[しあい]は中止[ちゅうし]だ。 | 雨[あめ]がやまないと、試合[しあい]は中止[ちゅうし]だ。
+? ② 食[た]べてみる。味[あじ]がわからない。 | 食[た]べてみないと、味[あじ]がわからない。
+? ③ 注射[ちゅうしゃ]をする。病気[びょうき]が治[なお]らないだろう。 | 注射[ちゅうしゃ]をしないと、病気[びょうき]が治[なお]らないだろう。
+? ④ 大人[おとな]といっしょに来[く]る。入[はい]ることができない。 | 大人[おとな]といっしょに来[こ]ないと、入[はい]ることができない。
+
+# G 135a
+* 〜ていると: something results from an action that goes on for a while. | 〜ていると: algo ocorre em consequência de uma ação que continua por um tempo.
+? Ex. 聞[き]く | 聞[き]いている → 聞[き]いていると
+? ① 見[み]る | 見[み]ている → 見[み]ていると
+? ② 遊[あそ]ぶ | 遊[あそ]んでいる → 遊[あそ]んでいると
+? ③ 読[よ]む | 読[よ]んでいる → 読[よ]んでいると
+? ④ 立[た]つ | 立[た]っている → 立[た]っていると
+
+# G 135b
+? Ex. せみの声[こえ]を聞[き]く。子供[こども]のころを思[おも]い出[だ]す。 | せみの声[こえ]を聞[き]いていると、子供[こども]のころを思[おも]い出[だ]す。
+? ① 子供[こども]のころの写真[しゃしん]を見[み]る。昔[むかし]のことを思[おも]い出[だ]す。 | 子供[こども]のころの写真[しゃしん]を見[み]ていると、昔[むかし]のことを思[おも]い出[だ]す。
+? ② 子供[こども]たちと遊[あそ]ぶ。心配[しんぱい]ごとを忘[わす]れる。 | 子供[こども]たちと遊[あそ]んでいると、心配[しんぱい]ごとを忘[わす]れる。
+? ③ 暗[くら]い所[ところ]で本[ほん]を読[よ]む。目[め]が悪[わる]くなる。 | 暗[くら]い所[ところ]で本[ほん]を読[よ]んでいると、目[め]が悪[わる]くなる。
+? ④ 長時間[ちょうじかん]立[た]つ。足[あし]が痛[いた]くなる。 | 長時間[ちょうじかん]立[た]っていると、足[あし]が痛[いた]くなる。
+
+# G 136a
+* 春[はる]になると、気温[きおん]が上[あ]がる (when) · 雨[あめ]が降[ふ]らないと、農民[のうみん]はこまる (if not) · せみの声[こえ]を聞[き]いていると、子供[こども]のころを思[おも]い出[だ]す (while). | 春[はる]になると、気温[きおん]が上[あ]がる (quando) · 雨[あめ]が降[ふ]らないと、農民[のうみん]はこまる (se não) · せみの声[こえ]を聞[き]いていると、子供[こども]のころを思[おも]い出[だ]す (enquanto).
+
+# G 136b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。 | Write the sentences in Japanese. | Escreva as frases em japonês.
+? ① When spring comes, the temperature rises. // ① Quando chega a primavera, a temperatura sobe. | 春[はる]になると、気温[きおん]が上[あ]がる。
+? ② Listening to the cicadas, I remember my childhood. // ② Ouvindo as cigarras, recordo a infância. | せみの声[こえ]を聞[き]いていると、子供[こども]のころを思[おも]い出[だ]す。
+? ③ If it doesn't rain, the farmers are in trouble. // ③ Se não chove, os lavradores passam dificuldades. | 雨[あめ]が降[ふ]らないと、農民[のうみん]はこまる。
+? ④ When flowers bloom, butterflies and bees come flying. // ④ Quando as flores desabrocham, vêm borboletas e abelhas. | 花[はな]がさくと、ちょうやはちが飛[と]んで来[く]る。
+? ⑤ Unless you come with an adult, you can't go in. // ⑤ Se não vier com um adulto, não poderá entrar. | 大人[おとな]といっしょに来[こ]ないと、入[はい]ることができない。
+? ⑥ Looking at this photo, I remember the old days. // ⑥ Olhando esta foto, recordo o passado. | この写真[しゃしん]を見[み]ていると、昔[むかし]のことを思[おも]い出[だ]す。
+
+# G 137a
+* Text: G 131a in the polite style. | Texto: G 131a no estilo formal.
+? ① become active // ① entram em ação | 活動[かつどう]を始[はじ]めます
+? ② plant buds // ② brotos das plantas | 植物[しょくぶつ]の芽[め]
+? ③ leaves grow // ③ as folhas crescem | 葉[は]がのびます
+? ④ spring fields // ④ campo da primavera | 春[はる]の野原[のはら]
+
+# G 137b
+! 下線[かせん]部[ぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings in hiragana. | Escreva a leitura em hiragana.
+? ① 気温[きおん] | きおん
+? ② 野原[のはら]の生[い]き物[もの] | のはらのいきもの
+? ③ 冬[ふゆ]の間[あいだ] | ふゆのあいだ
+? ④ 芽[め]が出[で]て | めがでて
+? ① When the temperature rises, the creatures of the fields become active. // ① Quando sobe a temperatura, os bichos do campo entram em ação. | 気温[きおん]が上[あ]がると、野原[のはら]の生[い]き物[もの]が活動[かつどう]を始[はじ]めます。
+? ② When it gets warm, plants sprout and their leaves grow. // ② Quando fica ameno, as plantas brotam e as folhas crescem. | 暖[あたた]かくなると、植物[しょくぶつ]の芽[め]が出[で]て、葉[は]がのびます。
+? ③ When flowers bloom, butterflies and bees come flying. // ③ Quando as flores desabrocham, vêm voando borboletas e abelhas. | 花[はな]がさくと、ちょうやはちが飛[と]んで来[き]ます。
+
+# G 138a
+* Text: G 131b in the polite style. | Texto: G 131b no estilo formal.
+? ① farmers // ① lavradores | 農民[のうみん]
+? ② start to sing // ② começa a cantar | 鳴[な]き始[はじ]めます
+? ③ cicadas' song // ③ canto da cigarra | せみの声[こえ]
+? ④ childhood // ④ infância | 子供[こども]のころ
+
+# G 138b
+? ① 梅雨[つゆ] | つゆ
+? ② 農民[のうみん] | のうみん
+? ③ 稲[いね] | いね
+? ④ 鳴[な]き始[はじ]めます | なきはじめます
+? ① When it rains, the frogs are happy. // ① Quando chove, os sapos se alegram. | 雨[あめ]が降[ふ]ると、かえるは喜[よろこ]びます。
+? ② If it doesn't rain in the rainy season, farmers are in trouble. // ② Se não chove na estação das chuvas, os lavradores passam dificuldades. | 梅雨[つゆ]に雨[あめ]が降[ふ]らないと、農民[のうみん]はこまります。
+? ③ Listening to the cicadas, I remember my childhood. // ③ Ouvindo as cigarras, recordo a infância. | せみの声[こえ]を聞[き]いていると、私[わたし]は子供[こども]のころを思[おも]い出[だ]します。
+
+# G 139a
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+? 気温[きおん]が…、野原[のはら]の生[い]き物[もの]が活動[かつどう]を始[はじ]める。 | 上[あ]がると
+? …、植物[しょくぶつ]の芽[め]が出[で]て、葉[は]がのびる。 | 暖[あたた]かくなると
+? 雨[あめ]が…、かえるは喜[よろこ]ぶ。梅雨[つゆ]に雨[あめ]が…、農民[のうみん]はこまる。 | 降[ふ]ると ／ 降[ふ]らないと
+? 夏[なつ]になると、せみが…。 | 鳴[な]き始[はじ]める
+? せみの声[こえ]を…、私[わたし]は子供[こども]のころを思[おも]い出[だ]す。 | 聞[き]いていると
+
+# G 139b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の問題[もんだい]に答[こた]えなさい。 | Answer the questions about the text. | Responda às perguntas sobre o texto.
+? ① When the temperature rises in spring, what comes up to the surface? // ① Quando sobe a temperatura na primavera, o que sai à superfície? | 冬[ふゆ]の間[ま]、土[ど]の中[なか]にいたかえるが地上[ちじょう]に出[で]て来[き]ます。
+? ② If it doesn't rain in the rainy season, who is in trouble? // ② Se não chove na estação das chuvas, quem passa dificuldades? | 農民[のうみん]はこまります。
+
+# G 140a
+! 漢字[かんじ]を書[か]きなさい。 | Write the kanji. | Escreva os kanji.
+? のはら ／ かつどう ／ め ／ よろこぶ ／ のうみん ／ なき始[はじ]める | 野原[のはら] ／ 活動[かつどう] ／ 芽[め] ／ 喜[よろこ]ぶ ／ 農民[のうみん] ／ 鳴[な]き始[はじ]める
+* Kanji: 野原 · 鳴 · 農民 · 喜 · 活動 · 芽 | Kanji: 野原 · 鳴 · 農民 · 喜 · 活動 · 芽

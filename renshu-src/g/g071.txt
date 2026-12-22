@@ -112,3 +112,46 @@ description: 対人関係 3: いらっしゃる, くださる, いただく and 
 > 私[わたし]~I~eu|は~(topic)~(tópico)|母[はは]~my mother~minha mãe|に~to~para|電話[でんわ]して~電話[でんわ]する~phoned and~telefonei e|、~,~,|めずらしい~unusual~diferentes|お菓子[かし]~sweets~doces|を~(object)~(objeto)|送[おく]ってもらった~送[おく]る~had sent to me~ela me mandou|。~.~.
 = I called my mother and had her send me some unusual sweets. | Telefonei para minha mãe e pedi que me mandasse uns doces diferentes.
 * Kanji: 美 · 泊 · 産品 · 宅 · 予定 · 用意 | Kanji: 美 · 泊 · 産品 · 宅 · 予定 · 用意
+
+# G 74a
+@ 対人[たいじん]関係[かんけい]3 | Relationships 3 | Relações pessoais 3
+* Honorifics of くれる / もらう: くれる → くださる, くれた → くださった · もらう → いただく, もらった → いただいた. | Linguagem de tratamento de くれる / もらう: くれる → くださる, くれた → くださった · もらう → いただく, もらった → いただいた.
+! (　)の語[ご]を正[ただ]しい敬語[けいご]に直[なお]して、文[ぶん]を完成[かんせい]しなさい。 | Rewrite the word in brackets in the correct honorific form. | Passe a palavra entre parênteses para a linguagem de tratamento correta.
+? ① 教授[きょうじゅ]からお祝[いわ]いを（もらった）。 | 教授[きょうじゅ]からお祝[いわ]いをいただいた。
+? ② 先生[せんせい]がキーホルダーを（くれた）。 | 先生[せんせい]がキーホルダーをくださった。
+? ③ お客様[きゃくさま]に代金[だいきん]を（もらう）。 | お客様[きゃくさま]に代金[だいきん]をいただく。
++ お祝[いわ]い~congratulatory gift~presente
++ 代金[だいきん]~payment~pagamento
+
+# G 75a
+@ 対人[たいじん]関係[かんけい]3 | Relationships 3 | Relações pessoais 3
+* Honorific (humble) of あげる: あげる → さしあげる, あげた → さしあげた, あげます → さしあげます. | Linguagem de tratamento de あげる: あげる → さしあげる, あげた → さしあげた, あげます → さしあげます.
+? ① お客様[きゃくさま]に記念[きねん]品[ひん]を（あげる）。 | お客様[きゃくさま]に記念[きねん]品[ひん]をさしあげる。
+? ② 先生[せんせい]に誕生[たんじょう]日[び]プレゼントを（あげました）。 | 先生[せんせい]に誕生[たんじょう]日[び]プレゼントをさしあげました。
+? ③ 鈴木[すずき]君[くん]のお母[かあ]さんに外国[がいこく]の特産[とくさん]品[ひん]を（あげた）。 | 鈴木[すずき]君[くん]のお母[かあ]さんに外国[がいこく]の特産[とくさん]品[ひん]をさしあげた。
++ 記念[きねん]品[ひん]~souvenir, commemorative gift~brinde comemorativo
+
+# G 76a
+* Respectful language raises the other person (used for their actions); humble language lowers yourself (used for your own actions). いる・行[い]く・来[く]る → いらっしゃる (respect) · あげる → さしあげる (humble) · くれる → くださる (respect) · もらう → いただく (humble). | A linguagem de respeito enaltece a outra pessoa (usada para as ações dela); a de modéstia rebaixa a si mesmo (usada para as próprias ações). いる・行[い]く・来[く]る → いらっしゃる (respeito) · あげる → さしあげる (modéstia) · くれる → くださる (respeito) · もらう → いただく (modéstia).
+
+# G 77a
+* Text: G 71a in the polite style. | Texto: G 71a no estilo formal.
+? ① hello (on the phone) // ① alô | もしもし
+? ② (someone's) home // ② residência | お宅[たく]
+? ③ four days, three nights // ③ 4 dias e 3 noites | 三[さん]泊[はく]四[よん]日[にち]
+? ④ plans, schedule // ④ planos | 予定[よてい]
+
+# G 78a
+* Text: G 71b in the polite style. | Texto: G 71b no estilo formal.
+? ① (he) gives us // ① (nos) dá | くださいます
+? ② we received // ② ganhamos | いただきました
+? ③ to give (to him) // ③ dar (a ele) | さしあげる
+? ④ local specialty // ④ artigo típico | 特産[とくさん]品[ひん]
+
+# G 79a
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+? 「田中[たなか]先生[せんせい]は…。」 | いらっしゃいますか
+? 今度[こんど]、学校[がっこう]に…のは来週[らいしゅう]になる。 | いらっしゃる
+? 先生[せんせい]は、旅行[りょこう]のたびにおみやげを…。 | くださる
+? 今回[こんかい]、私[わたし]たちは木[き]でできたキーホルダーを…。 | いただいた
+? 今度[こんど]は、私[わたし]たちがプレゼントを…つもりだ。 | さしあげる

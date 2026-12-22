@@ -1,0 +1,132 @@
+title: G 101–110 · Expressing feelings 1: と言う, という, counters | G 101–110 · Expressões de sentimentos 1: と言う, という, contadores
+description: 気持ちの表現 1: introducing yourself, と (quoting), AというB, 〜たり〜たり and counters for people and animals. | 気持ちの表現 1: apresentação pessoal, と (citação), AというB, 〜たり〜たり e contadores de pessoas e animais.
+
+# G 101a
+@ 気持[きも]ちの表現[ひょうげん]1 | Expressing feelings 1 | Expressões de sentimentos 1
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線[かせん]部[ぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 「~“~“|はじめまして~how do you do~muito prazer|。~.~.|私[わたし]~I~eu|は~(topic)~(tópico)|田中[たなか]~Tanaka~Tanaka|と~with; (quote)~com; (citação)|言[い]います~言[い]う~to say~dizer|。~.~.
+= “How do you do? My name is Tanaka. | “Muito prazer. Eu me chamo Tanaka.
+> 名前[なまえ]~name~nome|は~(topic)~(tópico)|『~“~“|健二[けんじ]~Kenji~Kenji|』~”~”|と~with; (quote)~com; (citação)|書[か]いて~書[か]く~to write~escrever|、~,~,|『~“~“|けんじ~Kenji~Kenji|』~”~”|と~with; (quote)~com; (citação)|読[よ]みます~読[よ]む~to read~ler|。~.~.
+= My first name is written 健二 and read Kenji. | (Meu) nome se escreve ‘健二’ e se lê ‘Kenji’.
+> 友達[ともだち]~friend~amigo|は~(topic)~(tópico)|私[わたし]~I~eu|の~'s~de|こと~thing, matter~coisa, fato|を~(object)~(objeto)|『~“~“|けんちゃん~Ken-chan~Ken-chan|』~”~”|と~with; (quote)~com; (citação)|呼[よ]びます~呼[よ]ぶ~to call~chamar|。~.~.
+= My friends call me Ken-chan. | (Meus) amigos me chamam de ‘Ken-chan’.
+> 日本[にっぽん]~Japan~Japão|の~'s~de|大阪[おおさか]~Osaka~Osaka|という~called, that~chamado, que|町[まち]~town~cidade|から~from~de, desde|来[き]ました~来[く]る~to come~vir|。~.~.
+= I come from a city called Osaka, in Japan. | Vim de uma cidade chamada Osaka no Japão.
+> 来年[らいねん]~next year~ano que vem|の~'s~de|三月[さんがつ]~March~março|まで~until~até|、~,~,|この~this~este|町[まち]~town~cidade|に~(to/at)~(a/em)|いる~to be, exist~estar, haver|と~with; (quote)~com; (citação)|思[おも]います~思[おも]う~to think~pensar|。~.~.
+= I think I'll be in this town until March next year. | Penso em ficar nesta cidade até março do próximo ano.
+> これから~from now on~daqui em diante|よろしく~nice to meet you~prazer|お願[ねが]いします~お願[ねが]いする~to ask (humble)~pedir (modéstia)|。~.~.|」~”~”
+= I look forward to getting to know you.” | De agora em diante, conto com seu apoio.”
+? ① friends // ① amigos | 友達[ともだち]
+? ② Osaka // ② Osaka | 大阪[おおさか]
+? ③ until March next year // ③ até março do próximo ano | 来年[らいねん]の三月[さんがつ]まで
+? ④ from now on // ④ de agora em diante | これから
+* 『』: quotation marks for a quote inside a quote. | 『』: sinais para indicar uma citação dentro de outra citação.
+* Kanji: 健 · 達 · 阪 | Kanji: 健 · 達 · 阪
+
+# G 101b
+> 「~“~“|二[に]~two~dois|」~”~”|という~called, that~chamado, que|漢字[かんじ]~kanji~kanji|は~(topic)~(tópico)|、~,~,|「~“~“|に~ni~ni|」~”~”|と~with; (quote)~com; (citação)|読[よ]んだり~読[よ]む~to read~ler|、~,~,|「~“~“|じ~ji~ji|」~”~”|と~with; (quote)~com; (citação)|読[よ]んだり~読[よ]む~to read~ler|する~to do~fazer|。~.~.
+= The kanji 二 is sometimes read “ni,” sometimes “ji.” | O kanji “二” ora se lê “ni”, ora “ji”.
+> さらに~even more (≒ いっそう)~ainda mais (≒ いっそう)|、~,~,|「~“~“|二[ふた]つ~two (things)~dois|」~”~”|の~'s~de|とき~when, time~quando|は~(topic)~(tópico)|「~“~“|ふた~futa~futa|」~”~”|と~with; (quote)~com; (citação)|読[よ]む~to read~ler|。~.~.
+= Moreover, in 二つ it's read “futa.” | Além disso, no caso de “二つ” se lê “futa”.
+> 人[ひと]~person~pessoa|の~'s~de|数[かず]~number~número|は~(topic)~(tópico)|「~“~“|一人[ひとり]~one person~uma pessoa|」~”~”|、~,~,|「~“~“|二人[ふたり]~two people~duas pessoas|」~”~”|と~with; (quote)~com; (citação)|数[かぞ]える~to count~contar|。~.~.
+= People are counted hitori, futari. | Número de pessoas conta-se “hitori”, “futari”.
+> 虫[むし]~insect~inseto|や~and~e|小[ちい]さな~small~pequeno|動物[どうぶつ]~animal~animal|は~(topic)~(tópico)|「~“~“|一匹[いっぴき]~one (small animal)~um (animal pequeno)|」~”~”|、~,~,|「~“~“|二匹[にひき]~two (small animals)~dois (animais pequenos)|」~”~”|と~with; (quote)~com; (citação)|数[かぞ]える~to count~contar|。~.~.
+= Insects and small animals are counted ippiki, nihiki. | Insetos e animais de pequeno porte contam-se “ippiki”, “nihiki”.
+> けれども~but~mas|、~,~,|大[おお]きな~big~grande|動物[どうぶつ]~animal~animal|は~(topic)~(tópico)|「~“~“|一頭[いっとう]~one (large animal)~um (animal grande)|」~”~”|、~,~,|「~“~“|二頭[にとう]~two (large animals)~dois (animais grandes)|」~”~”|と~with; (quote)~com; (citação)|数[かぞ]える~to count~contar|ので~so, because~por isso|、~,~,|気[き]~attention~atenção|を~(object)~(objeto)|付[つ]けよう~付[つ]ける~to attach~pôr|。~.~.
+= But large animals are counted ittō, nitō, so be careful. | Entretanto, como animais de grande porte são contados “ittō”, “nitō”, vamos prestar atenção.
+? ① moreover // ① além disso | さらに
+? ② to count // ② conta-se | 数[かぞ]える
+? ③ however // ③ entretanto | けれども
+? ④ let's be careful // ④ vamos prestar atenção | 気[き]を付[つ]けよう
+* Kanji: 匹 · 付 | Kanji: 匹 · 付
+
+# G 102a
+* と marks what is said, written, read or called. | と indica o conteúdo do que se diz, escreve, lê ou chama.
+? Ex. 言[い]う | 田中[たなか]と言[い]う。
+? ① 書[か]く | 「健二[けんじ]」と書[か]く。
+? ② 読[よ]む | 「けんじ」と読[よ]む。
+? ③ 呼[よ]ぶ | 「けんちゃん」と呼[よ]ぶ。
+? ④ 思[おも]う | 三月[さんがつ]までこの町[まち]にいると思[おも]う。
+
+# G 103a
+* AというB: “a B called A” (という in hiragana). | AというB: “B chamado A” (という em hiragana).
+? Ex. 大阪[おおさか]／町[まち] | 大阪[おおさか]という町[まち]
+? ① のぞみ／電車[でんしゃ] | のぞみという電車[でんしゃ]
+? ② みそ／調味[ちょうみ]料[りょう] | みそという調味[ちょうみ]料[りょう]
+? ③ さくら／花[はな] | さくらという花[はな]
+? ④ きつね／動物[どうぶつ] | きつねという動物[どうぶつ]
+
+# G 104a
+* 〜たり、〜たり: listing actions that happen alternately or repeatedly. | 〜たり、〜たり: ações que ocorrem alternadamente ou continuamente.
+? Ex. 読[よ]む | 読[よ]んだ → 読[よ]んだり
+? ① 食[た]べる | 食[た]べた → 食[た]べたり
+? ② 質問[しつもん]する | 質問[しつもん]した → 質問[しつもん]したり
+? ③ 行[い]く | 行[い]った → 行[い]ったり
+? ④ 来[く]る | 来[き]た → 来[き]たり
+
+# G 105a
+! 例[れい]にならって、文[ぶん]を完成[かんせい]しなさい。 | Make sentences as in the example. | Complete as frases conforme o exemplo.
+? Ex. 人[ひと] | 人[ひと]は「一人[ひとり]」、「二人[ふたり]」と数[かぞ]える。
+? ① 小[ちい]さな動物[どうぶつ]（匹[ひき]） | 小[ちい]さな動物[どうぶつ]は「一匹[いっぴき]」、「二匹[にひき]」と数[かぞ]える。
+? ② 大[おお]きな動物[どうぶつ]（頭[あたま]） | 大[おお]きな動物[どうぶつ]は「一頭[いっとう]」、「二頭[にとう]」と数[かぞ]える。
+? ③ 紙[かみ]（枚[まい]） | 紙[かみ]は「一枚[いちまい]」、「二枚[にまい]」と数[かぞ]える。
+? ④ 本[ほん]や雑誌[ざっし]（冊[さつ]） | 本[ほん]や雑誌[ざっし]は「一冊[いっさつ]」、「二冊[にさつ]」と数[かぞ]える。
+
+# G 106a
+* と: あの人[ひと]は田中[たなか]と言[い]う · 名前[なまえ]は「健二[けんじ]」と書[か]いて、「けんじ」と読[よ]む · 私[わたし]は彼[かれ]を「けんちゃん」と呼[よ]ぶ. 〜たり: 読[よ]んだり · 聞[き]いたり · 行[い]ったり · 来[き]たり. | と: あの人[ひと]は田中[たなか]と言[い]う · 名前[なまえ]は「健二[けんじ]」と書[か]いて、「けんじ」と読[よ]む · 私[わたし]は彼[かれ]を「けんちゃん」と呼[よ]ぶ. 〜たり: 読[よ]んだり · 聞[き]いたり · 行[い]ったり · 来[き]たり.
+
+# G 107a
+* Text: G 101a. | Texto: G 101a.
+? ① my name is Tanaka // ① eu me chamo Tanaka | 田中[たなか]と言[い]います
+? ② friends // ② amigos | 友達[ともだち]
+? ③ a city called Osaka // ③ cidade chamada Osaka | 大阪[おおさか]という町[まち]
+? ④ from now on // ④ de agora em diante | これから
+
+# G 107b
+! 下線[かせん]部[ぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings in hiragana. | Escreva a leitura em hiragana.
+? ① 友達[ともだち] | ともだち
+? ② 大阪[おおさか] | おおさか
+? ③ 町[まち] | まち
+? ④ 来年[らいねん] | らいねん
+? ① My name is Tanaka. // ① Eu me chamo Tanaka. | 私[わたし]は田中[たなか]と言[い]います。
+? ② My first name is written 健二[けんじ] and read Kenji. // ② Meu nome se escreve ‘健二[けんじ]’ e se lê ‘Kenji’. | 名前[なまえ]は『健二[けんじ]』と書[か]いて、『けんじ』と読[よ]みます。
+? ③ I think I'll be in this town until March next year. // ③ Penso em ficar nesta cidade até março do próximo ano. | 来年[らいねん]の三月[さんがつ]まで、この町[まち]にいると思[おも]います。
+
+# G 108a
+* Text: G 101b in the polite style. | Texto: G 101b no estilo formal.
+? ① moreover // ① além disso | さらに
+? ② two people // ② duas pessoas | 二人[ふたり]
+? ③ one (small animal) // ③ um (animal pequeno) | 一匹[いっぴき]
+? ④ let's be careful // ④ vamos prestar atenção | 気[き]を付[つ]けましょう
+
+# G 108b
+? ① 一人[ひとり] | ひとり
+? ② 一匹[いっぴき] | いっぴき
+? ③ 二頭[にとう] | にとう
+? ④ 気[き]を付[つ]けましょう | きをつけましょう
+? ① The kanji 二[に] is sometimes read “ni,” sometimes “ji.” // ① O kanji “二[に]” ora se lê “ni”, ora “ji”. | 「二[に]」という漢字[かんじ]は、「に」と読[よ]んだり、「じ」と読[よ]んだりします。
+? ② Insects and small animals are counted ippiki, nihiki. // ② Insetos e animais pequenos contam-se “ippiki”, “nihiki”. | 虫[むし]や小[ちい]さな動物[どうぶつ]は「一匹[いっぴき]」、「二匹[にひき]」と数[かぞ]えます。
+
+# G 109a
+! 次[つぎ]の文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text. | Complete o texto.
+? 「はじめまして。私[わたし]は田中[たなか]…。」 | と言[い]います
+? 友達[ともだち]は私[わたし]のことを『けんちゃん』…。 | と呼[よ]びます
+? 日本[にっぽん]の大阪[おおさか]…町[まち]から来[き]ました。 | という
+? 「二[に]」という漢字[かんじ]は、「に」と読[よ]んだり、「じ」…。 | と読[よ]んだりする
+? 虫[むし]や小[ちい]さな動物[どうぶつ]は「一匹[いっぴき]」、「二匹[にひき]」…。 | と数[かぞ]える
+
+# G 109b
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、後[ご]の問題[もんだい]に答[こた]えなさい。 | Answer the questions about the text. | Responda às perguntas sobre o texto.
+? ① Where did I come from? // ① De onde eu vim? | 日本[にっぽん]の大阪[おおさか]という町[まち]から来[き]ました。
+? ② How is the kanji 二[に] read? // ② Como se lê o kanji “二[に]”? | 「に」と読[よ]んだり、「じ」と読[よ]んだりします。
+
+# G 110a
+! 漢字[かんじ]を書[か]きなさい。 | Write the kanji. | Escreva os kanji.
+? 『けん二[じ]』 ／ ともだち ／ おおさか ／ ふたり ／ 二[に]ひき ／ 気[き]をつけよう | 『健二[けんじ]』 ／ 友達[ともだち] ／ 大阪[おおさか] ／ 二人[ふたり] ／ 二[に]匹[ひき] ／ 気[き]を付[つ]けよう
+* Kanji: 匹 · 健 · 付 · 友達 · 大阪 | Kanji: 匹 · 健 · 付 · 友達 · 大阪
+
+# G 110b
+! 訳[わけ]を見[み]て、文章[ぶんしょう]を完成[かんせい]しなさい。 | Complete the text from the translation. | Complete o texto a partir da tradução.
+? 「はじめまして。私[わたし]は田中[たなか]と言[い]います。… | 名前[なまえ]は『健二[けんじ]』と書[か]いて、『けんじ』と読[よ]みます。日本[にっぽん]の大阪[おおさか]という町[まち]から来[き]ました。
+? 「二[に]」という漢字[かんじ]は、… | 「に」と読[よ]んだり、「じ」と読[よ]んだりする。
+? 虫[むし]や… | 小[ちい]さな動物[どうぶつ]は「一匹[いっぴき]」、「二匹[にひき]」と数[かぞ]える。

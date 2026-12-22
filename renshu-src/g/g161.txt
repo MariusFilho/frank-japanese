@@ -1,0 +1,143 @@
+title: G 161–170 · Judging 2: 〜そうだ (looks like) | G 161–170 · Expressões decisivas 2: 〜そうだ (parece)
+description: 判断表現 2: curry for dinner; adjective stem / ます-stem + そうだ (looks, seems about to) and 〜そうな. | 判断表現 2: curry no jantar; radical do adjetivo / da forma ます + そうだ (parece) e 〜そうな.
+
+# G 161a
+@ 判断[はんだん]表現[ひょうげん]2 | Judging 2 | Expressões decisivas 2
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線[かせん]部[ぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> 台所[だいどころ]~kitchen~cozinha|から~from~de, desde|おいし~おいしい~tasty~gostoso|そうな~seems; so~parece; assim|におい~smell~cheiro|が~(subject)~(sujeito)|する~to do~fazer|。~.~.
+= A delicious-smelling aroma comes from the kitchen. | Da cozinha vem um cheiro que parece ser saboroso.
+> 「~“~“|あ~oh~ah|、~,~,|今日[きょう]~today~hoje|の~'s~de|晩[ばん]ご飯[はん]~dinner~jantar|は~(topic)~(tópico)|カレーだ~curry~curry|。~.~.|」~”~”
+= “Oh, tonight's dinner is curry!” | “Ah, o jantar de hoje é curry!”
+> カレー~curry~curry|が~(subject)~(sujeito)|好[す]きな~liked~gostar|弟[おとうと]~younger brother~irmão mais novo|は~(topic)~(tópico)|、~,~,|うれし~うれしい~happy~feliz|そうだ~seems; so~parece; assim|。~.~.
+= My little brother, who loves curry, looks happy. | Meu irmão mais novo, que gosta de curry, parece estar contente.
+> 「~“~“|今日[きょう]~today~hoje|の~'s~de|カレー~curry~curry|は~(topic)~(tópico)|特別[とくべつ]~special~especial|辛[つら]い~spicy~picante|わ~(emphasis)~(ênfase)|よ~(emphasis)~(ênfase)|。~.~.|」~”~”
+= “Today's curry is extra hot, you know.” | “O curry de hoje está especialmente picante, viu!”
+> いつも~always~sempre|より~than~que|色[いろ]~color~cor|が~(subject)~(sujeito)|濃[こ]くて~濃[こ]い~dark, thick~escuro, forte|、~,~,|辛[つら]~辛[つら]い~spicy~picante|そうな~seems; so~parece; assim|カレーだ~curry~curry|。~.~.
+= It's darker than usual and looks hot. | É um curry que tem uma cor mais escura que a de costume e que tem a aparência picante.
+> でも~even~mesmo|、~,~,|とても~very~muito|おいし~おいしい~tasty~gostoso|そうだ~seems; so~parece; assim|。~.~.
+= But it looks really delicious. | Porém, parece estar muito saboroso.
+? ① smell // ① cheiro | におい
+? ② dinner // ② jantar | 晩[ばん]ご飯[はん]
+? ③ it's hot, you know // ③ picante, viu | 辛[つら]いわよ
+? ④ the color is dark // ④ cor mais escura | 色[いろ]が濃[こ]くて
+* Kanji: 晩 · 辛 · 濃 | Kanji: 晩 · 辛 · 濃
+
+# G 161b
+> 「~“~“|いただきます~いただく~to receive (humble); let's eat~receber (modéstia); vamos comer|。~.~.|」~”~”
+= “Let's eat!” | “Vamos comer!”
+> 私[わたし]~I~eu|は~(topic)~(tópico)|早速[さっそく]~right away~imediatamente|一[いち]口[くち]~a bite~uma bocada|食[た]べた~食[た]べる~to eat~comer|。~.~.|熱[あつ]い~hot~quente|。~.~.|そして~and then~e então|辛[つら]い~spicy~picante|。~.~.
+= I took a bite right away. Hot. And spicy. | Imediatamente eu comi uma bocada. Está quente. E picante.
+> 辛[つら]くて~辛[つら]い~spicy~picante|、~,~,|涙[なみだ]~tears~lágrimas|が~(subject)~(sujeito)|出[で]~出[で]る~to go out~sair|そうだ~seems; so~parece; assim|。~.~.
+= It's so spicy I could cry. | Está picante, por isso parece sair lágrimas.
+> 弟[おとうと]~younger brother~irmão mais novo|は~(topic)~(tópico)|あっという間[ま]に~in an instant~num instante|、~,~,|食[た]べてしまった~食[た]べる~to eat~comer|。~.~.
+= My little brother finished it in no time. | Meu irmão mais novo acabou comendo em um instante.
+> おかわり~second helping~repetição do prato|を~(object)~(objeto)|欲[ほ]しがった~欲[ほ]しい~wanted~querer|。~.~.
+= He wanted seconds. | Queria repetir o prato.
+> 「~“~“|まだ~still, not yet~ainda|たくさん~a lot~muito|残[のこ]っている~残[のこ]る~to remain~sobrar, ficar|わ~(emphasis)~(ênfase)|よ~(emphasis)~(ênfase)|。~.~.|」~”~”
+= “There's still plenty left.” | “Ainda tem bastante sobrando!”
+> 母[はは]~mother~mãe|は~(topic)~(tópico)|とても~very~muito|うれし~うれしい~happy~feliz|そうだった~seems; so~parece; assim|。~.~.
+= Mom looked very happy. | Nossa mãe parecia estar muito contente.
+? ① right away // ① imediatamente | 早速[さっそく]
+? ② hot // ② quente | 熱[あつ]い
+? ③ tears // ③ lágrimas | 涙[なみだ]
+? ④ wanted // ④ queria | 欲[ほ]しがった
++ 一口[ひとくち]~a bite~uma bocada
++ おかわり~second helping~repetição do prato
+* Kanji: 涙 · 欲 | Kanji: 涙 · 欲
+
+# G 162a
+* Adjective stem + そうだ: it looks …. | Radical do adjetivo + そうだ: parece ….
+? Ex. うれしい | うれしそうだ
+? ① おいしい | おいしそうだ
+? ② 楽[たの]しい | 楽[たの]しそうだ
+? ③ さびしい | さびしそうだ
+? ④ 高[たか]い | 高[たか]そうだ
+
+# G 162b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences as in the example. | Reescreva as frases conforme o exemplo.
+? Ex. 姉[あね]は恋人[こいびと]からプレゼントをもらった。（うれしい） | 姉[あね]は恋人[こいびと]からプレゼントをもらって、うれしそうだ。
+? ① 鍋[なべ]料理[りょうり]に肉[にく]が入[はい]っている。（おいしい） | 鍋[なべ]料理[りょうり]に肉[にく]が入[はい]っていて、おいしそうだ。
+? ② 妹[いもうと]はピアノを習[なら]い始[はじ]めた。（楽[たの]しい） | 妹[いもうと]はピアノを習[なら]い始[はじ]めて、楽[たの]しそうだ。
+? ③ 彼[かれ]は恋人[こいびと]と別[わか]れた。（さびしい） | 彼[かれ]は恋人[こいびと]と別[わか]れて、さびしそうだ。
+? ④ あのダイヤモンドは大[おお]きい。（高[たか]い） | あのダイヤモンドは大[おお]きくて、高[たか]そうだ。
++ 別[わか]れる~to break up~separar-se
+
+# G 163a
+* 〜そうだ becomes 〜そうな before a noun. | 〜そうだ vira 〜そうな antes de um substantivo.
+? Ex. 辛[つら]そうだ | 辛[つら]そうな
+? ① おいしそうだ | おいしそうな
+? ② おもしろそうだ | おもしろそうな
+? ③ やさしそうだ | やさしそうな
+? ④ まじめそうだ | まじめそうな
+
+# G 163b
+? Ex. カレーが辛[つら]そうだ。 | 辛[つら]そうなカレー。
+? ① パンがおいしそうだ。 | おいしそうなパン。
+? ② マンガがおもしろそうだ。 | おもしろそうなマンガ。
+? ③ 高田[たかだ]さんのお姉[ねえ]さんはやさしそうだ。 | やさしそうな高田[たかだ]さんのお姉[ねえ]さん。
+? ④ 田中[たなか]さんの弟[おとうと]はまじめそうだ。 | まじめそうな田中[たなか]さんの弟[おとうと]。
+
+# G 164a
+* ます-stem + そうだ: it looks like it's going to …. | Radical da forma ます + そうだ: parece que vai ….
+? Ex. 出[で]る | 出[で]ます → 出[で]そうだ
+? ① 消[き]える | 消[き]えます → 消[き]えそうだ
+? ② 太[ふと]る | 太[ふと]ります → 太[ふと]りそうだ
+? ③ 降[ふ]る | 降[お]ります → 降[お]りそうだ
+? ④ 出発[しゅっぱつ]する | 出発[しゅっぱつ]します → 出発[しゅっぱつ]しそうだ
+
+# G 164b
+? Ex. 悲[かな]しいドラマを見[み]る。涙[なみだ]が出[で]る。 | 悲[かな]しいドラマを見[み]て、涙[なみだ]が出[で]そうだ。
+? ① 風[かぜ]が吹[ふ]く。火[ひ]が消[き]える。 | 風[かぜ]が吹[ふ]いて、火[ひ]が消[き]えそうだ。
+? ② あまいものを食[た]べる。太[ふと]る。 | あまいものを食[た]べて、太[ふと]りそうだ。
+? ③ 空[そら]がくもっている。雨[あめ]が降[ふ]る。 | 空[そら]がくもっていて、雨[あめ]が降[お]りそうだ。
+? ④ 予定[よてい]の時間[じかん]になる。バスが出発[しゅっぱつ]する。 | 予定[よてい]の時間[じかん]になって、バスが出発[しゅっぱつ]しそうだ。
+
+# G 165a
+? Ex. うれしい | うれしそうだ → うれしそうだった
+? ① 辛[つら]い | 辛[つら]そうだ → 辛[つら]そうだった
+? ② 暑[あつ]い | 暑[あつ]そうだ → 暑[あつ]そうだった
+? ③ かぜをひく | かぜをひきそうだ → かぜをひきそうだった
+? ④ 泣[な]く | 泣[な]きそうだ → 泣[な]きそうだった
+
+# G 165b
+? Ex. 姉[あね]は大学[だいがく]に合格[ごうかく]した。（うれしい） | 姉[あね]は大学[だいがく]に合格[ごうかく]して、うれしそうだった。
+? ① カレーの色[いろ]が濃[こ]い。（辛[つら]い） | カレーの色[いろ]が濃[こ]くて、辛[つら]そうだった。
+? ② エアコンがない。（暑[あつ]い） | エアコンがなくて、暑[あつ]そうだった。
+? ③ とても寒[さむ]い。（かぜをひく） | とても寒[さむ]くて、かぜをひきそうだった。
+? ④ 悲[かな]しいドラマを見[み]る。（泣[な]く） | 悲[かな]しいドラマを見[み]て、泣[な]きそうだった。
+
+# G 166a
+* Adjective stem + そうだ / そうな: おいしそうだ · うれしそうな · まじめそうだ. ます-stem + そうだ / そうな: 降[お]りそうだ · 出[だ]そうな · 出発[しゅっぱつ]しそうだ. | Radical do adjetivo + そうだ / そうな: おいしそうだ · うれしそうな · まじめそうだ. Radical da forma ます + そうだ / そうな: 降[お]りそうだ · 出[だ]そうな · 出発[しゅっぱつ]しそうだ.
+
+# G 166b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。 | Write the sentences in Japanese. | Escreva as frases em japonês.
+? ① A delicious-smelling aroma comes from the kitchen. // ① Da cozinha vem um cheiro gostoso. | 台所[だいどころ]からおいしそうなにおいがする。
+? ② It's so spicy I could cry. // ② Está tão picante que parece que vou chorar. | 辛[つら]くて、涙[なみだ]が出[で]そうだ。
+? ③ My brother, who loves curry, looks happy. // ③ Meu irmão, que adora curry, parece contente. | カレーが好[す]きな弟[おとうと]は、うれしそうだ。
+? ④ A sky that looks like rain. // ④ Céu com cara de chuva. | 雨[あめ]が降[お]りそうな空[そら]。
+? ⑤ It's the scheduled time, and the bus looks about to leave. // ⑤ Chegou a hora marcada e o ônibus parece que vai partir. | 予定[よてい]の時間[じかん]になって、バスが出発[しゅっぱつ]しそうだ。
+? ⑥ A dark curry that looks hot. // ⑥ Um curry escuro com cara de picante. | 色[いろ]が濃[こ]くて、辛[つら]そうなカレー。
+
+# G 167a
+* Text: G 161a in the polite style. | Texto: G 161a no estilo formal.
+? ① dinner // ① jantar | 晩[ばん]ご飯[はん]
+? ② curry // ② curry | カレー
+? ③ it's extra hot, you know // ③ está especialmente picante, viu | 特別[とくべつ]辛[つら]いわよ
+? ④ the color is dark // ④ cor escura | 色[いろ]が濃[こ]くて
+
+# G 167b
+! 下線[かせん]部[ぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings in hiragana. | Escreva a leitura em hiragana.
+? ① 台所[だいどころ] | だいどころ
+? ② 晩[ばん]ご飯[はん] | ばんごはん
+? ③ 辛[から]いわよ | からいわよ
+? ④ 濃[こ]くて | こくて
+? ① A delicious-smelling aroma comes from the kitchen. // ① Da cozinha vem um cheiro que parece saboroso. | 台所[だいどころ]からおいしそうなにおいがします。
+? ② My little brother, who loves curry, looks happy. // ② Meu irmão, que gosta de curry, parece contente. | カレーが好[す]きな弟[おとうと]は、うれしそうです。
+? ③ It's darker than usual and looks hot. // ③ É um curry mais escuro que de costume e com cara de picante. | いつもより色[いろ]が濃[こ]くて、辛[つら]そうなカレーです。
+
+# G 168a
+* Text: G 161b in the polite style. | Texto: G 161b no estilo formal.
+? ① a bite // ① uma bocada | 一口[ひとくち]
+? ② tears // ② lágrimas | 涙[なみだ]
+? ③ in no time // ③ em um instante | あっという間[ま]に
+? ④ wanted // ④ queria | 欲[ほ]しがりました

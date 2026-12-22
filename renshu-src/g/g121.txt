@@ -1,0 +1,139 @@
+title: G 121–130 · Expressing feelings 3: たがる, ほしがる, てほしい | G 121–130 · Expressões de sentimentos 3: たがる, ほしがる, てほしい
+description: 気持ちの表現 3: Koro the dog; 〜たがる (seems to want to), 〜をほしがる (wants something) and 〜てほしい (I want you to). | 気持ちの表現 3: o cachorro Koro; 〜たがる (parece querer), 〜をほしがる (quer algo) e 〜てほしい (quero que).
+
+# G 121a
+@ 気持[きも]ちの表現[ひょうげん]3 | Expressing feelings 3 | Expressões de sentimentos 3
+! 次[つぎ]の文章[ぶんしょう]を読[よ]み、下線[かせん]部[ぶ]の語[ご]を日本語[にほんご]にしなさい。 | Read the text and write the underlined words in Japanese. | Leia o texto e passe para o japonês as palavras sublinhadas.
+> コロ~Koro (dog)~Koro (cão)|が~(subject)~(sujeito)|外[そと]~outside~fora|に~(to/at)~(a/em)|出[で]たがっている~出[で]る~to go out~sair|。~.~.
+= Koro wants to go outside. | Koro parece estar querendo sair.
+> 「~“~“|健一[けんいち]~Ken'ichi~Ken-ichi|、~,~,|コロ~Koro (dog)~Koro (cão)|が~(subject)~(sujeito)|散歩[さんぽ]~walk~passeio|に~(to/at)~(a/em)|行[い]きたがっている~行[い]く~to go~ir|よ~(emphasis)~(ênfase)|。~.~.|」~”~”
+= “Ken'ichi, Koro wants to go for a walk.” | “Ken-ichi, Koro parece estar querendo ir a passeio.”
+> 「~“~“|今[いま]~now~agora|勉強[べんきょう]している~勉強[べんきょう]する~to study~estudar|から~because~porque|、~,~,|健二[けんじ]~Kenji~Kenji|に~(to/at)~(a/em)|言[い]って~言[い]う~to say~dizer|よ~(emphasis)~(ênfase)|。~.~.|」~”~”
+= “I'm studying now, so tell Kenji.” | “Diga ao Kenji, porque agora estou estudando.”
+> コロ~Koro (dog)~Koro (cão)|は~(topic)~(tópico)|三[さん]年[ねん]~three years~três anos|前[まえ]~before, front~antes, frente|に~(to/at)~(a/em)|飼[か]い始[はじ]めた~飼[か]い始[はじ]める~to start keeping (a pet)~começar a criar|犬[いぬ]だ~dog~cachorro|。~.~.
+= Koro is a dog we started keeping three years ago. | Koro é um cachorro que começamos a criar há três anos.
+> 子供[こども]たち~children~crianças|が~(subject)~(sujeito)|ペット~pet~animal de estimação|を~(object)~(objeto)|ほしがった~ほしい~want~querer|。~.~.
+= The children wanted a pet. | As crianças queriam um animal de estimação.
+> 私[わたし]~I~eu|も~also, even~também, até|かわいい~cute~gracioso|子犬[こいぬ]~puppy~cachorrinho|が~(subject)~(sujeito)|ほしかった~ほしい~want~querer|。~.~.
+= I wanted a cute puppy too. | Eu também queria um cachorrinho gracioso.
+? ① wants to go outside // ① parece estar querendo sair | 外[そと]に出[で]たがって
+? ② walk // ② passeio | 散歩[さんぽ]
+? ③ started keeping // ③ começamos a criar | 飼[か]い始[はじ]めた
+? ④ the children // ④ as crianças | 子供[こども]たち
++ ペット~pet~animal de estimação
+* Kanji: 飼 · 供 | Kanji: 飼 · 供
+
+# G 121b
+> 子犬[こいぬ]~puppy~cachorrinho|を~(object)~(objeto)|買[か]ってもらった~買[か]う~to buy~comprar|とき~when, time~quando|、~,~,|子供[こども]たち~children~crianças|は~(topic)~(tópico)|とても~very~muito|喜[よろこ]んだ~喜[よろこ]ぶ~to be glad~alegrar-se|。~.~.
+= When they got the puppy, the children were overjoyed. | Quando lhes compramos o cachorrinho, as crianças ficaram muito contentes.
+> 二人[ふたり]~two people~duas pessoas|は~(topic)~(tópico)|、~,~,|毎日[まいにち]~every day~todos os dias|犬[いぬ]~dog~cachorro|と~with; (quote)~com; (citação)|遊[あそ]びたがった~遊[あそ]ぶ~to play~brincar|。~.~.
+= The two wanted to play with the dog every day. | Os dois pareciam querer brincar com o cachorro todos os dias.
+> でも~even~mesmo|、~,~,|今[いま]~now~agora|は~(topic)~(tópico)|散歩[さんぽ]~walk~passeio|に~(to/at)~(a/em)|も~also, even~também, até|行[い]きたがらない~行[い]く~to go~ir|。~.~.
+= But now they don't even want to take it for walks. | Mas agora, nem para passear parecem querer ir.
+> えさ~animal feed~ração|の~'s~de|準備[じゅんび]~preparation~preparação|も~also, even~também, até|、~,~,|シャワー~shower~chuveiro|も~also, even~também, até|、~,~,|散歩[さんぽ]~walk~passeio|も~also, even~também, até|私[わたし]~I~eu|が~(subject)~(sujeito)|する~to do~fazer|。~.~.
+= Feeding, showering and walking — I do it all. | Sou eu que coloco a ração, dou (banho de) chuveiro e o levo para o passeio.
+> 子供[こども]たち~children~crianças|に~(to/at)~(a/em)|、~,~,|もっと~more~mais|コロ~Koro (dog)~Koro (cão)|の~'s~de|世話[せわ]~care~cuidado|を~(object)~(objeto)|してほしい~する~to do~fazer|。~.~.
+= I want the children to look after Koro more. | Quero que as crianças cuidem mais de Koro.
+> 一度[いちど]~once~uma vez|飼[か]い始[はじ]めたら~飼[か]い始[はじ]める~to start keeping (a pet)~começar a criar|、~,~,|責任[せきにん]~responsibility~responsabilidade|を~(object)~(objeto)|持[も]ってほしい~持[も]つ~to hold, have~ter, segurar|。~.~.
+= Once you start keeping a pet, I want you to take responsibility. | Uma vez que começaram a criar, quero que tenham responsabilidade.
+? ① I want (them) to look after // ① quero que cuidem | 世話[せわ]をしてほしい
+? ② I want (them) to take responsibility // ② quero que tenham responsabilidade | 責任[せきにん]を持[も]ってほしい
++ 一[いち]度[ど]~once~uma vez
+* Kanji: 世 · 責 · 任 | Kanji: 世 · 責 · 任
+
+# G 122a
+* ます-stem + たがる: someone else seems to want to. | Radical da forma ます + たがる: (outra pessoa) parece querer.
+? Ex. 行[い]く | 行[い]きます → 行[い]きたがる
+? ① 出[で]る | 出[で]ます → 出[で]たがる
+? ② 着[き]る | 着[き]ます → 着[き]たがる
+? ③ なる | なります → なりたがる
+? ④ 運転[うんてん]する | 運転[うんてん]します → 運転[うんてん]したがる
+
+# G 122b
+! 例[れい]にならって、文[ぶん]を書[か]きかえなさい。 | Rewrite the sentences as in the example. | Reescreva as frases conforme o exemplo.
+? Ex. 散歩[さんぽ]に行[い]く。（コロ） | コロが散歩[さんぽ]に行[い]きたがる。
+? ① 外[そと]に出[で]る。（犬[いぬ]） | 犬[いぬ]が外[そと]に出[で]たがる。
+? ② お姉[ねえ]さんの服[ふく]を着[き]る。（妹[いもうと]） | 妹[いもうと]がお姉[ねえ]さんの服[ふく]を着[き]たがる。
+? ③ 生徒[せいと]会長[かいちょう]になる。（田中[たなか]くん） | 田中[たなか]くんが生徒[せいと]会長[かいちょう]になりたがる。
+? ④ 車[くるま]を運転[うんてん]する。（弟[おとうと]） | 弟[おとうと]が車[くるま]を運転[うんてん]したがる。
++ 生徒[せいと]会長[かいちょう]~student council president~presidente do grêmio
+
+# G 123a
+* (〜が)ほしい: what I want · (〜を)ほしがる: what someone else wants. | (〜が)ほしい: vontade do falante · (〜を)ほしがる: vontade de outra pessoa.
+? Ex. ペットがほしい。 | ペットをほしがる。
+? ① 自転車[じてんしゃ]がほしい。 | 自転車[じてんしゃ]をほしがる。
+? ② デジタルカメラがほしい。 | デジタルカメラをほしがる。
+? ③ 金[きん]メダルがほしい。 | 金[きん]メダルをほしがる。
+? ④ お菓子[かし]がほしい。 | お菓子[かし]をほしがる。
+
+# G 123b
+? Ex. ペット（私[わたし]）／ペット（子供[こども]たち） | 私[わたし]はペットがほしかった。／子供[こども]たちはペットをほしがった。
+? ① 自転車[じてんしゃ]（私[わたし]） | 私[わたし]は自転車[じてんしゃ]がほしかった。
+? ② デジタルカメラ（竹内[たけうち]くん） | 竹内[たけうち]くんはデジタルカメラをほしがった。
+? ③ 金[きん]メダル（私[わたし]） | 私[わたし]は金[きん]メダルがほしかった。
+? ④ お菓子[かし]（子供[こども]たち） | 子供[こども]たちはお菓子[かし]をほしがった。
+
+# G 124a
+? Ex. 行[い]く | 行[い]きたがる → 行[い]きたがらない
+? ① 見[み]る | 見[み]たがる → 見[み]たがらない
+? ② 食[た]べる | 食[た]べたがる → 食[た]べたがらない
+? ③ 乗[の]る | 乗[の]りたがる → 乗[の]りたがらない
+? ④ 運転[うんてん]する | 運転[うんてん]したがる → 運転[うんてん]したがらない
+
+# G 124b
+? Ex. 犬[いぬ]の散歩[さんぽ]に行[い]く。（弟[おとうと]） | 弟[おとうと]は犬[いぬ]の散歩[さんぽ]に行[い]きたがらない。
+? ① こわいテレビ番組[ばんぐみ]を見[み]る。（子供[こども]） | 子供[こども]はこわいテレビ番組[ばんぐみ]を見[み]たがらない。
+? ② からいものを食[た]べる。（木村[きむら]さん） | 木村[きむら]さんはからいものを食[た]べたがらない。
+? ③ バスに乗[の]る。（妹[いもうと]） | 妹[いもうと]はバスに乗[の]りたがらない。
+? ④ 車[くるま]を運転[うんてん]する。（お姉[ねえ]さん） | お姉[ねえ]さんは車[くるま]を運転[うんてん]したがらない。
+
+# G 125a
+* て-form + ほしい: I want someone (the listener) to do it. | Verbo na forma て + ほしい: quero que (o ouvinte) faça.
+? Ex. 持[も]つ | 持[も]って → 持[も]ってほしい
+? ① 世話[せわ]をする | 世話[せわ]をして → 世話[せわ]をしてほしい
+? ② 聞[き]く | 聞[き]いて → 聞[き]いてほしい
+? ③ 治[なお]る | 治[なお]って → 治[なお]ってほしい
+? ④ 来[く]る | 来[き]て → 来[き]てほしい
+
+# G 125b
+? Ex. 自分[じぶん]の仕事[しごと]に責任[せきにん]を持[も]つ。 | 自分[じぶん]の仕事[しごと]に責任[せきにん]を持[も]ってほしい。
+? ① 犬[いぬ]の世話[せわ]をする。 | 犬[いぬ]の世話[せわ]をしてほしい。
+? ② 私[わたし]の話[はなし]を聞[き]く。 | 私[わたし]の話[はなし]を聞[き]いてほしい。
+? ③ 病気[びょうき]が治[なお]る。 | 病気[びょうき]が治[なお]ってほしい。
+? ④ 暖[あたた]かい春[はる]が来[く]る。 | 暖[あたた]かい春[はる]が来[き]てほしい。
+
+# G 126a
+* 行[い]きたがる / 行[い]きたがらない (seems to want / not want to go) · 私[わたし]は子犬[こいぬ]がほしい / 子供[こども]たちがペットをほしがる · 責任[せきにん]を持[も]ってほしい (I want you to take responsibility). | 行[い]きたがる / 行[い]きたがらない (parece querer / não querer ir) · 私[わたし]は子犬[こいぬ]がほしい / 子供[こども]たちがペットをほしがる · 責任[せきにん]を持[も]ってほしい (quero que tenha responsabilidade).
+
+# G 126b
+! 次[つぎ]の文[ぶん]を完成[かんせい]しなさい。ふつう体[たい]を使[つか]いなさい。 | Write the sentences in Japanese, plain style. | Escreva as frases em japonês, no estilo comum.
+? ① Koro wants to go out. // ① Koro parece querer sair. | コロが外[そと]に出[で]たがる。
+? ② My little brother doesn't want to walk the dog. // ② Meu irmão mais novo não quer passear com o cachorro. | 弟[おとうと]は犬[いぬ]の散歩[さんぽ]に行[い]きたがらない。
+? ③ I want them to look after Koro more. // ③ Quero que cuidem mais de Koro. | もっとコロの世話[せわ]をしてほしい。
+? ④ I want a cute puppy too. // ④ Eu também quero um cachorrinho gracioso. | 私[わたし]もかわいい子犬[こいぬ]がほしい。
+? ⑤ Once you start keeping one, I want you to take responsibility. // ⑤ Uma vez que começaram a criar, quero que tenham responsabilidade. | 一度[いちど]飼[か]い始[はじ]めたら、責任[せきにん]を持[も]ってほしい。
+? ⑥ The children want a pet. // ⑥ As crianças querem um animal de estimação. | 子供[こども]たちがペットをほしがる。
+
+# G 127a
+* Text: G 121a in the polite style. | Texto: G 121a no estilo formal.
+? ① I'm studying // ① estou estudando | 勉強[べんきょう]している
+? ② started keeping // ② começamos a criar | 飼[か]い始[はじ]めた
+? ③ the children // ③ as crianças | 子供[こども]たち
+? ④ pet // ④ animal de estimação | ペット
+
+# G 127b
+! 下線[かせん]部[ぶ]の読[よ]みをひらがなで書[か]きなさい。 | Write the readings in hiragana. | Escreva a leitura em hiragana.
+? ① 散歩[さんぽ] | さんぽ
+? ② 飼[か]い始[はじ]めた | かいはじめた
+? ③ 子供[こども]たち | こどもたち
+? ④ 子犬[こいぬ] | こいぬ
+? ① Koro wants to go outside. // ① Koro parece estar querendo sair. | コロが外[そと]に出[で]たがっています。
+? ② The children wanted a pet. // ② As crianças queriam um animal de estimação. | 子供[こども]たちがペットをほしがりました。
+? ③ I wanted a cute puppy too. // ③ Eu também queria um cachorrinho gracioso. | 私[わたし]もかわいい子犬[こいぬ]がほしかったです。
+
+# G 128a
+* Text: G 121b in the polite style. | Texto: G 121b no estilo formal.
+? ① were overjoyed // ① ficaram contentes | 喜[よろこ]びました
+? ② shower // ② chuveiro | シャワー
+? ③ looking after // ③ cuidar | 世話[せわ]
+? ④ responsibility // ④ responsabilidade | 責任[せきにん]
